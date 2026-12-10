@@ -1,0 +1,47 @@
+{
+  "method": "Uploaded binary Source read without execution; normalize CRLF to LF, compare Git blob SHA-1 with official upstream tree. License files fetched directly from source repositories. Full place identity not established.",
+  "sources": [
+    {
+      "repository": "TheNexusAvenger/Nexus-Battles",
+      "sourcePath": "LICENSE",
+      "gitBlobSHA": "fc9d5f9e54a4e14fc17c7266987d76984896bf3a",
+      "path": "library/third-party/nexus-battles/LICENSE",
+      "matchedUploadedSource": false
+    },
+    {
+      "repository": "TheNexusAvenger/Nexus-Battles",
+      "sourcePath": "src/ReplicatedStorage/Data/GameTypes.lua",
+      "gitBlobSHA": "6fec635c5d8461409c9c8e1ad54ca5408a24e1b6",
+      "path": "library/third-party/nexus-battles/GameTypes.lua",
+      "matchedUploadedSource": true
+    },
+    {
+      "repository": "TheNexusAvenger/Nexus-Battles",
+      "sourcePath": "src/ReplicatedStorage/Data/Armor.lua",
+      "gitBlobSHA": "d9d071e214f3ebc573064fb74b5e2182423a6680",
+      "path": "library/third-party/nexus-battles/Armor.lua",
+      "matchedUploadedSource": true
+    },
+    {
+      "repository": "TheNexusAvenger/Nexus-Battles",
+      "sourcePath": "src/ReplicatedStorage/LocalEffect/FadePart.lua",
+      "gitBlobSHA": "a87d17f46f18b19e7c7a07f8007c41f75600cbf7",
+      "path": "library/third-party/nexus-battles/FadePart.lua",
+      "matchedUploadedSource": true
+    },
+    {
+      "repository": "EgoMoose/Rbx-Gravity-Controller",
+      "sourcePath": "LICENSE",
+      "gitBlobSHA": "2985b8ee5e79fd7cd5f3cdfb0beade8dde2d0427",
+      "path": "library/third-party/gravity-controller/LICENSE",
+      "matchedUploadedSource": false
+    },
+    {
+      "repository": "EgoMoose/Rbx-Gravity-Controller",
+      "sourcePath": "src/ServerScriptService/GravityController/GravityController/Utility/Maid.lua",
+      "gitBlobSHA": "f69f4d5dd72ae68467843696d0efc662e2418285",
+      "path": "library/third-party/gravity-controller/Maid.lua",
+      "matchedUploadedSource": true
+    }
+  ]
+}

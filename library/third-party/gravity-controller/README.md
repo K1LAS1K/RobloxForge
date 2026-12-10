@@ -1,0 +1,3 @@
+# EgoMoose Gravity Controller — exact source extract
+
+Maid.lua is the MIT-licensed cleanup helper, identical to the uploaded Gravity Controller place's module after CRLF-to-LF normalization. Original LICENSE included. Reviewed complete body: supported entries are functions, connections, Instances, and tables with Destroy. No remote requests, numeric requires or runtime evaluation. The helper is not hardened against exceptions or reentrant cleanup callbacks; reference only until caller tests behavior. No upstream camera monkey patch, environment override, bundled Roblox character scripts, or Quenty-derived Signal is installed. See ../source-match-2026-12.json.
