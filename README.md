@@ -24,7 +24,7 @@ Use this repository to build many different Roblox experiences, not to launch Ro
 3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
 4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-The library currently includes 46 standalone place files (44 source derivatives and two original examples: 22 gameplay/interaction adaptations, 22 historical environments, two original examples), 221 independently exported game-derived geometry models across five bulk packs, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
+The library currently includes 47 standalone place files (44 source derivatives and three original examples: 22 gameplay/interaction adaptations, 22 historical environments, three original examples), 221 independently exported game-derived geometry models across five bulk packs, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
 ## Review labels
 
@@ -45,3 +45,5 @@ The [complete game intake catalog](games/intake/README.md) tracks all 818 suppli
 [Original game examples](games/original/README.md): Math Challenge and Workshop Simulator, with separately reusable quiz, crafting, quest and production modules. Original examples do not increase source archive coverage.
 
 [Persistence](library/persistence/README.md), bounded remote budget and [UI binding](library/ui/README.md) are original independent utilities. The 22-module registry distinguishes Luau CLI test candidates from Studio-only code. `tools/test_luau.py` runs selected pure specs and compiles all registered original modules with an installed official Luau CLI; it never executes imported third-party code. The original example payload and asset lookup verification workflows from the previous batch passed.
+
+[Original Tower Defense](games/original/tower-defense/Game.rbxlx) is a cooperative wave/defense example with server-owned tower purchases, upgrades and a bounded enemy pool. [Genre props](assets/models/genre-props/README.md) adds five native static models. Registry now contains 25 modules including StoreAdapter, RemoteRouter and WavePlan. No new source-archive derivative in this batch.

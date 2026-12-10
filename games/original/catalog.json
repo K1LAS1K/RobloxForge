@@ -23,6 +23,17 @@
       ],
       "body": "games/original/workshop-simulator/Gameplay.luau",
       "verification": "generated XML; Studio playtest pending"
+    },
+    {
+      "id": "tower-defense",
+      "path": "games/original/tower-defense/Game.rbxlx",
+      "kind": "original-game-example",
+      "source": "Original RobloxForge",
+      "modules": [
+        "library/gameplay/WavePlan.luau"
+      ],
+      "body": "games/original/tower-defense/Gameplay.luau",
+      "verification": "generated XML; Studio playtest pending"
     }
   ],
   "notice": "Original examples, not restored source archive entries. No third-party code or media."

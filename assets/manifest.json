@@ -702,6 +702,56 @@
       "partCount": 11,
       "dependencies": [],
       "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "defense-turret",
+      "path": "assets/models/genre-props/defense-turret.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 4,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "energy-core",
+      "path": "assets/models/genre-props/energy-core.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 6,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "stone-barricade",
+      "path": "assets/models/genre-props/stone-barricade.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 4,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "market-stall",
+      "path": "assets/models/genre-props/market-stall.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 7,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "dungeon-pillar",
+      "path": "assets/models/genre-props/dungeon-pillar.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 3,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
     }
   ]
 }

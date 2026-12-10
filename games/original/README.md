@@ -1,3 +1,5 @@
 # Original independent game examples
 
 [Math Challenge](math-challenge/Game.rbxlx) is a four-answer educational game with per-player server-generated arithmetic, deadlines, replay protection, streaks and session score. [Workshop Simulator](workshop-simulator/Game.rbxlx) is a resource gathering, crafting, selling, quest and passive-production upgrade example. Both include actual .rbxlx payloads with local server scripts and primitive stations; no remote asset IDs, purchases, persistence or external requests. Shared pure logic is stored separately in library/gameplay. These are not source-derived restorations, and do not increase the 818-source coverage. No Studio testing. The quiz uses physical answer pads, with private question text per player; station distance/cooldown checks are illustrative, not full movement anti-cheat.
+
+[Tower Defense](tower-defense/Game.rbxlx): original ten-wave cooperative defense example with seven build pads, three tower levels, server-owned coins, capped enemies, core health and automatic round reset. WavePlan is separately reusable. Local primitive visuals only. No Studio playtest. Original example count: three.

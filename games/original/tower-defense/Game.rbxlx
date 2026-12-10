@@ -1,0 +1,128 @@
+<roblox version="4"><Item class="Workspace" referent="RBX15"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>88</X><Y>2</Y><Z>66</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283198288</Color3uint8><token name="shape">1</token></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-27</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282423236</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">Path1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>28</X><Y>0.2</Y><Z>7</Z></Vector3><CoordinateFrame name="CFrame"><X>-23</X><Y>0.1</Y><Z>-17</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4287726445</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Path2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>7</X><Y>0.2</Y><Z>38</Z></Vector3><CoordinateFrame name="CFrame"><X>-12</X><Y>0.1</Y><Z>-1.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4287726445</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Path3</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>52</X><Y>0.2</Y><Z>7</Z></Vector3><CoordinateFrame name="CFrame"><X>11</X><Y>0.1</Y><Z>14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4287726445</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Core</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>34</X><Y>2.5</Y><Z>14</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282816220</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Folder" referent="RBX14"><Properties><string name="Name">TowerPads</string></Properties><Item class="Part" referent="RBX7"><Properties><string name="Name">Pad1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-25</X><Y>0.25</Y><Z>-8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284784035</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX8"><Properties><string name="Name">Pad2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-2</X><Y>0.25</Y><Z>-15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284784035</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX9"><Properties><string name="Name">Pad3</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-22</X><Y>0.25</Y><Z>5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284784035</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX10"><Properties><string name="Name">Pad4</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-2</X><Y>0.25</Y><Z>4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284784035</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX11"><Properties><string name="Name">Pad5</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>8</X><Y>0.25</Y><Z>23</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284784035</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX12"><Properties><string name="Name">Pad6</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>21</X><Y>0.25</Y><Z>5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284784035</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX13"><Properties><string name="Name">Pad7</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>28</X><Y>0.25</Y><Z>23</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284784035</Color3uint8><token name="shape">1</token></Properties></Item></Item></Item><Item class="ServerScriptService" referent="RBX17"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX16"><Properties><string name="Name">Game</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original deterministic wave planner for tower defense, survival and raid games.
+local W={}
+type Entry={kind:string,at:number,health:number}
+local function integer(n:any,lo:number,hi:number):boolean return type(n)=="number" and n==n and n%1==0 and n&gt;=lo and n&lt;=hi end
+function W.plan(wave:number):{Entry}
+	assert(integer(wave,1,100),"wave")
+	local count=math.min(50,4+wave*2)
+	local interval=math.max(0.35,1.4-wave*0.025)
+	local out:{Entry}={}
+	for i=1,count do
+		local kind=if wave%5==0 and i==count then "boss" elseif wave&gt;=3 and i%4==0 then "fast" else "normal"
+		local hp=math.min(5000,20+wave*8)
+		if kind=="boss" then hp*=4 elseif kind=="fast" then hp=math.floor(hp*0.65) end
+		table.insert(out,{kind=kind,at=(i-1)*interval,health=hp})
+	end
+	return out
+end
+
+-- Original local cooperative tower defense. WavePlan embedded by builder.
+local Players=game:GetService("Players")
+local route={Vector3.new(-34,2,-17),Vector3.new(-12,2,-17),Vector3.new(-12,2,14),Vector3.new(34,2,14)}
+local enemies={}
+local slots={}
+local accounts={}
+local nextAction={}
+local wave=0
+local core=20
+local phase="intermission"
+local deadline=os.clock()+15
+local schedule={}
+local cursor=1
+local spawnedAt=0
+local runtime=Instance.new("Folder");runtime.Name="DefenseRuntime";runtime.Parent=workspace
+local function part(name,size,pos,color)
+	local p=Instance.new("Part");p.Name=name;p.Size=size;p.Position=pos;p.Color=color;p.Anchored=true;p.CanTouch=false;p.CanCollide=false;p.CanQuery=false;p.Parent=runtime;return p
+end
+local function cash(p,amount)
+	accounts[p]=math.clamp((accounts[p] or 0)+amount,0,10000)
+end
+local function setup(p)
+	accounts[p]=60
+end
+Players.PlayerAdded:Connect(setup);for _,p in Players:GetPlayers() do setup(p) end
+local function removeTower(s)
+	if s.model then s.model:Destroy() end
+	s.model=nil;s.owner=nil;s.level=0;s.nextShot=0
+end
+Players.PlayerRemoving:Connect(function(p)
+	accounts[p]=nil;nextAction[p]=nil
+	for _,s in slots do if s.owner==p then removeTower(s) end end
+end)
+local function hud(p)
+	local pg=p:FindFirstChildOfClass("PlayerGui");if not pg then return end
+	local g=pg:FindFirstChild("DefenseHUD")
+	if not g then
+		g=Instance.new("ScreenGui");g.Name="DefenseHUD";g.ResetOnSpawn=false
+		local l=Instance.new("TextLabel");l.Name="Status";l.Size=UDim2.new(0.9,0,0,72);l.Position=UDim2.new(0.05,0,0,8);l.BackgroundColor3=Color3.fromRGB(22,32,49);l.TextColor3=Color3.new(1,1,1);l.TextScaled=true;l.TextWrapped=true;l.Parent=g;g.Parent=pg
+	end
+	g.Status.Text=string.format("Wave %d/10 | Core %d | Coins %d | %s\nBuild: 30 coins. Upgrade: 25 × current level. Defend together!",wave,core,accounts[p] or 0,phase)
+end
+for _,pad in workspace:WaitForChild("TowerPads"):GetChildren() do
+	if not pad:IsA("BasePart") then continue end
+	local s={pad=pad,owner=nil,model=nil,level=0,nextShot=0};table.insert(slots,s)
+	local prompt=Instance.new("ProximityPrompt");prompt.ActionText="Build / upgrade tower";prompt.MaxActivationDistance=10;prompt.HoldDuration=0.2;prompt.Parent=pad
+	prompt.Triggered:Connect(function(p)
+		local c=p.Character;local r=c and c:FindFirstChild("HumanoidRootPart");local h=c and c:FindFirstChildOfClass("Humanoid");local now=os.clock()
+		if not accounts[p] or not r or not h or h.Health&lt;=0 or (r.Position-pad.Position).Magnitude&gt;12 or (nextAction[p] or 0)&gt;now or phase=="won" or phase=="lost" then return end
+		nextAction[p]=now+0.5
+		if not s.owner and accounts[p]&gt;=30 then
+			cash(p,-30);s.owner=p;s.level=1
+			s.model=part("Tower",Vector3.new(3,6,3),pad.Position+Vector3.new(0,3,0),Color3.fromRGB(67,169,219))
+		elseif s.owner==p and s.level&lt;3 and accounts[p]&gt;=25*s.level then
+			cash(p,-25*s.level);s.level+=1
+			s.model.Color=Color3.fromRGB(80+40*s.level,180,100)
+			s.model.Size=Vector3.new(3,5+s.level,3)
+		end
+	end)
+end
+local function spawn(e)
+	local p=part(e.kind,Vector3.new(3,3,3),route[1],if e.kind=="boss" then Color3.fromRGB(155,68,210) elseif e.kind=="fast" then Color3.fromRGB(230,162,46) else Color3.fromRGB(220,70,78))
+	if e.kind=="boss" then p.Size=Vector3.new(5,5,5) end
+	table.insert(enemies,{part=p,hp=e.health,segment=1,speed=if e.kind=="fast" then 13 elseif e.kind=="boss" then 5 else 8,kind=e.kind})
+end
+local function reset(now)
+	for _,e in enemies do e.part:Destroy() end;table.clear(enemies)
+	for _,s in slots do removeTower(s) end
+	for p in accounts do accounts[p]=60 end
+	core=20;wave=0;phase="intermission";deadline=now+15
+end
+local function beginWave(now)
+	wave+=1;schedule=W.plan(wave);cursor=1;spawnedAt=now;phase="playing"
+end
+local last=os.clock()
+while task.wait(0.1) do
+	local now=os.clock();local dt=math.clamp(now-last,0,0.25);last=now
+	if phase=="intermission" and now&gt;=deadline and #Players:GetPlayers()&gt;0 then beginWave(now)
+	elseif phase=="playing" then
+		while cursor&lt;=#schedule and #enemies&lt;30 and now-spawnedAt&gt;=schedule[cursor].at do spawn(schedule[cursor]);cursor+=1 end
+		for i=#enemies,1,-1 do
+			local e=enemies[i];local target=route[e.segment+1];local delta=target-e.part.Position
+			if delta.Magnitude&lt;=e.speed*dt then
+				e.part.Position=target;e.segment+=1
+				if e.segment==#route then core=math.max(0,core-(if e.kind=="boss" then 4 else 1));e.part:Destroy();table.remove(enemies,i) end
+			else e.part.Position+=delta.Unit*e.speed*dt end
+		end
+		for _,s in slots do
+			if s.owner and s.model and now&gt;=s.nextShot then
+				local best=nil;local distance=19+s.level*3
+				for i,e in enemies do
+					local d=(e.part.Position-s.model.Position).Magnitude
+					if d&lt;=distance then best=i;distance=d end
+				end
+				if best then
+					s.nextShot=now+0.65
+					local e=enemies[best];e.hp-=12*s.level
+					if e.hp&lt;=0 then cash(s.owner,if e.kind=="boss" then 20 else 5);e.part:Destroy();table.remove(enemies,best) end
+				end
+			end
+		end
+		if core&lt;=0 then phase="lost";deadline=now+10
+		elseif cursor&gt;#schedule and #enemies==0 then
+			for p in accounts do cash(p,15) end
+			if wave&gt;=10 then phase="won";deadline=now+10 else phase="intermission";deadline=now+8 end
+		end
+	elseif (phase=="won" or phase=="lost") and now&gt;=deadline then reset(now) end
+	for p in accounts do hud(p) end
+end
+</ProtectedString></Properties></Item></Item></roblox>

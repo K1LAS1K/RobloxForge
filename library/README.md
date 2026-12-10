@@ -10,3 +10,6 @@ Four additional original Packt Chapter03 examples are stored locally: Table, Vec
 
 ## Current module index
 [Registry](../registry.json) indexes 22 original independent modules with authority, paths, and test metadata. [Persistence](persistence/README.md), [UI](ui/README.md) and RemoteBudget in security/ are new reusable primitives. Reviewed Packt reference examples are under third-party/packt; five further files are documented in ADDITIONAL-EXAMPLES.md. CLI tests run only original explicitly selected modules; Roblox engine-dependent modules are compiled but not executed by CLI. Studio remains necessary for engine behavior.
+
+## New modules
+StoreAdapter connects ProfileState to a caller-provided DataStore-compatible object with bounded read retries, revision-aware writes and freeze on ambiguous outcomes. RemoteRouter bounds and validates flat payloads, using RemoteBudget; WavePlan schedules deterministic enemy waves. All three have CLI mock or pure specs. See persistence/ADAPTER.md and security/REMOTE-ROUTER.md. Registry: 25 modules. No live Roblox services tested.

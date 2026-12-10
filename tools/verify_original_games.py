@@ -1,4 +1,4 @@
-"""Verify the two original place payloads match the checked-in source and contain no opaque objects."""
+"""Verify the original place payloads match the checked-in source and contain no opaque objects."""
 import json
 import re
 from pathlib import Path
@@ -9,11 +9,11 @@ def transform(source,name):
     source=re.sub(r'^--!strict\n','',source)
     source=re.sub(r'^export type ','type ',source,flags=re.M)
     source=re.sub(r'\bState\b',name+'State',source)
-    return re.sub(r'\nreturn (Quiz|Craft|Quest|T)\n$','\n',source)
+    return re.sub(r'\nreturn (Quiz|Craft|Quest|T|W)\n$','\n',source)
 
 def verify():
     cat=json.loads((ROOT/'games/original/catalog.json').read_text())
-    assert len(cat['games'])==2
+    assert len(cat['games'])>=2
     for g in cat['games']:
         data=(ROOT/g['path']).read_bytes()
         assert b'<!DOCTYPE' not in data.upper() and b'<!ENTITY' not in data.upper()
@@ -31,7 +31,7 @@ def verify():
         print(g['path'],': source equality and structure OK')
     manifest=json.loads((ROOT/'assets/manifest.json').read_text())
     for a in manifest['assets']:
-        if not a['path'].startswith('assets/models/workshop/'):continue
+        if not a['path'].startswith(('assets/models/workshop/','assets/models/genre-props/')):continue
         root=ET.parse(ROOT/a['path']).getroot()
         items=list(root.iter('Item'))
         assert {i.get('class') for i in items}=={'Model','Part'}
