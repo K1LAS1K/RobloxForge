@@ -1,0 +1,17 @@
+{
+  "sourceArchive": "Old-Open-Source-Levels-master.zip",
+  "sourcePath": "ROBLOX/Miscellaneous/Community Construction.rbxl",
+  "sourceSHA256": "1b5c73cf2d2958f483ff32c8639d48548c265b256339ff5a8031178253dd55ff",
+  "baseGitBlob": "5a982968300d940982d604c6e7682136e06a9cf4",
+  "outputGitBlob": "7bd9b72e13b44c0a839c2251559f953cf7982ad6",
+  "originalScriptSlots": 3,
+  "replacedScriptSlots": 3,
+  "linkedSourceSlotsNonempty": 0,
+  "modifiedProperties": [
+    "Script.Source",
+    "Script.Disabled"
+  ],
+  "studioTested": false,
+  "kind": "original-mechanic-adaptation",
+  "newUniqueSource": false
+}

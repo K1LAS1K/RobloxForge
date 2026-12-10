@@ -1,0 +1,26 @@
+[
+  {
+    "file": "checkpoint-chime.wav",
+    "gitBlob": "faf53ae2741f770e858a794b14a4c62c77154b5a",
+    "sampleRate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "bytes": 18566
+  },
+  {
+    "file": "round-start.wav",
+    "gitBlob": "b556082c2e36a9ef72b4b921297b96824283efac",
+    "sampleRate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "bytes": 22976
+  },
+  {
+    "file": "reward-sparkle.wav",
+    "gitBlob": "6e888caef443edbcd48ad1dd6d3a1f74ca77cc43",
+    "sampleRate": 22050,
+    "channels": 1,
+    "bits": 16,
+    "bytes": 22094
+  }
+]

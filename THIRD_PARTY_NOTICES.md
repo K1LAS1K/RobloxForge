@@ -39,3 +39,6 @@ Copyright (c) 2022 TheNexusAvenger, MIT. Five modules matched to uploaded Two-Ha
 
 ## Packt game component references
 Five exact uploaded-source Git blobs under library/third-party/packt-game-components, copyright (c) 2020 Packt, MIT. Upstream PacktPublishing/Coding-Roblox-Games-Made-Easy commit 7ef4d2e2d9a44807fba4c2fa4017fcaff1899250. Full local license and review manifest included. Reference only; no auto-execution or original remote media.
+
+## Community Construction original-mechanic variant
+The binary map in games/restored/community-construction derives from the existing sanitized MIT Old-Open-Source-Levels map, Roblox Corporation 2020. The three original source behaviors were reviewed and rewritten; all new code is original RobloxForge MIT. Local source license and provenance manifest included. New procedural effect props and synthesized audio are original MIT assets.

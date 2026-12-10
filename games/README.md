@@ -90,3 +90,6 @@ Three existing binary derivatives now include original local replacements on 45 
 
 ## Original independent examples
 [Two original games](original/README.md): Math Challenge and Workshop Simulator, with actual local place files. Current total 46 physical places, including 44 source-derived files. Source coverage remains 70/818 including duplicates. No Studio playtests.
+
+## Original-mechanic restoration variant
+[Community Construction](restored/community-construction/README.md): additional binary place preserving the sanitized map with modern versions of all three original script behaviors. The earlier workshop version remains available. One additional physical adaptation, no new source coverage; no Studio playtest.

@@ -19,3 +19,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 
 ## Ruddev geometry and original media
 [133 independent model shards](models/ruddev/README.md) preserve 87,354 source primitive parts from four associated place files, with creator notice and provenance. [Four original WAV sound effects](audio/ORIGINAL-COMBAT.md) and [three original native R6 keyframe sequences](animations/ORIGINAL-R6.md) are stored locally; they are not copied source-game media. Studio import/playback and listening checks pending.
+
+[Effect props](models/effect-props/README.md): three script-free native models with lights and native visual effects. [Gameplay WAVs](audio/gameplay/README.md): three original sound effects. No external asset IDs or Studio test.

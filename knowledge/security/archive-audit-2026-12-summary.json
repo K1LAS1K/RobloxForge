@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "method": "read-only binary INST/PROP string Source and LinkedSource; XML Item and Source; all direct game places plus four nested Ruddev places; 24 legacy invalid XML 1.0 numeric character references normalized in analysis copy; original bytes hashed before normalization",
+  "archives": [
+    {
+      "archive": "Biggest_Uncopylocked_Roblox_Games_Library-main.zip",
+      "places": 779,
+      "scriptSlots": 215699,
+      "nonemptyScripts": 213138,
+      "linkedSources": 2041,
+      "normalizedXML": 23,
+      "instances": 8986976
+    },
+    {
+      "archive": "Coding-Roblox-Games-Made-Easy-main.zip",
+      "places": 2,
+      "scriptSlots": 29,
+      "nonemptyScripts": 29,
+      "linkedSources": 0,
+      "normalizedXML": 0,
+      "instances": 632
+    },
+    {
+      "archive": "Old-Open-Source-Levels-master.zip",
+      "places": 31,
+      "scriptSlots": 1532,
+      "nonemptyScripts": 1404,
+      "linkedSources": 124,
+      "normalizedXML": 1,
+      "instances": 179064
+    },
+    {
+      "archive": "RobloxGames-main.zip",
+      "places": 5,
+      "scriptSlots": 328,
+      "nonemptyScripts": 328,
+      "linkedSources": 0,
+      "normalizedXML": 0,
+      "instances": 94179
+    },
+    {
+      "archive": "creator-docs-main.zip",
+      "places": 0,
+      "scriptSlots": 0,
+      "nonemptyScripts": 0,
+      "linkedSources": 0,
+      "normalizedXML": 0,
+      "instances": 0
+    },
+    {
+      "archive": "roblox-additive-game-main.zip",
+      "places": 1,
+      "scriptSlots": 17,
+      "nonemptyScripts": 17,
+      "linkedSources": 0,
+      "normalizedXML": 0,
+      "instances": 28
+    },
+    {
+      "archive": "useful-roblox-resources-main.zip",
+      "places": 0,
+      "scriptSlots": 0,
+      "nonemptyScripts": 0,
+      "linkedSources": 0,
+      "normalizedXML": 0,
+      "instances": 0
+    }
+  ],
+  "totals": {
+    "places": 818,
+    "scriptSlots": 217605,
+    "readableSlots": 217605,
+    "nonemptyScripts": 214916,
+    "linkedSources": 2165,
+    "instances": 9260879,
+    "normalizedXML": 24,
+    "parseErrors": 0,
+    "lfsPlaceOrModelPointers": 18
+  },
+  "classCounts": {
+    "Decal": 220564,
+    "Model": 424896,
+    "Part": 4370420,
+    "Sound": 121490,
+    "SpecialMesh": 453984,
+    "Texture": 128969,
+    "Animation": 12369,
+    "BillboardGui": 15468,
+    "Terrain": 620,
+    "Tool": 5790,
+    "ScreenGui": 2895,
+    "Accessory": 1393,
+    "MeshPart": 161648,
+    "Fire": 23688,
+    "Smoke": 2215,
+    "PointLight": 27326,
+    "Sparkles": 1151,
+    "SpotLight": 12661,
+    "SurfaceGui": 15870,
+    "UnionOperation": 174746,
+    "ParticleEmitter": 16978,
+    "SurfaceLight": 10053,
+    "Trail": 203,
+    "KeyframeSequence": 1261,
+    "Beam": 2602,
+    "SurfaceAppearance": 60582
+  },
+  "scriptSignalCounts": {
+    "remote": 3089,
+    "teleport": 265,
+    "dynamic_eval": 391,
+    "environment": 869,
+    "asset_loader": 655,
+    "encoded_string": 442,
+    "data": 299,
+    "http": 359,
+    "purchase": 705,
+    "numeric_require": 176
+  },
+  "limitations": "Counts include duplicates and instances, not independently licensed or exportable files. Keyword matches are not malware verdicts. No original third-party scripts executed or complete semantic review claimed."
+}

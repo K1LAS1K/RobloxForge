@@ -55,3 +55,6 @@ Use `python tools/library_catalog.py --kind asset turret`, `python tools/library
 
 ## Gameplay component recovery kit
 [Five exact Packt game component files](library/third-party/packt-game-components/README.md) are retained as static educational references. [Independent gameplay kit](library/gameplay-kit/README.md) provides weighted loot selection, sequential checkpoints, spectator roster cycling and bounded cosmetic effects. [New source candidates](knowledge/security/next-source-candidates-2026-12.md) distinguish candidate licenses from actual permission. No new source-place coverage is claimed by this batch.
+
+## Expanded archive analysis and Community Construction
+[Expanded static audit](knowledge/security/archive-audit-2026-12.md) covers all 818 actual supplied places, including nested Ruddev; 217,605 script instances and 9,260,879 total instances inventoried, not certified safe. [Community Construction original-mechanic variant](games/restored/community-construction/README.md) adds an independent binary place with three modern replacements for the original reset, spawn and leaderboard scripts. This is a second variant of an already represented source. [Original effect props](assets/models/effect-props/README.md) and [gameplay audio](assets/audio/gameplay/README.md) are independent local assets. Studio testing pending.
