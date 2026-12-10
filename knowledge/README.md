@@ -24,3 +24,6 @@ Priority: authoritative API documentation first, original implementations with t
 - [Literal asset ID index](asset-id-references.json): 161 unique references with source paths, separate from curated asset IDs; examples and unverified IDs must not be automatically loaded.
 - [Crossroads semantic review](security/crossroads.md): behavior removed from four reconstructed models.
 - [Nested game inventory](games/nested-archive.md): four additional places, internals pending.
+
+## Nested archives and reusable replacements
+[Review coverage](games/review-coverage.md): 818 place entries including four nested binary places; selected dangerous external execution and debug HTTP behavior reviewed. [Packt round and loot review](security/packt-round-loot.md): original safe primitives in library/gameplay. [Offline API snapshot](offline/creator-docs/) contains 25 selected full documents, with exact source blob manifests. [Tools](../tools/README.md) includes actual binary and XML review utilities and a primitive geometry reconstruction tool.

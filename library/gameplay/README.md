@@ -3,3 +3,6 @@
 ClaimOnce is an original server-only, in-memory claim state for single-consumer loot, quest rewards and pickup models. It does not perform distance or permission checks and does not award currency or change health. Call only after server-side validation; do not expose directly to remotes. No persistence, cross-server synchronization or automatic reset. If granting can fail, the caller must design a transactional/recovery policy. The accompanying Luau test is not yet executed.
 
 This is a small replacement building block for the reviewed legacy armor stand. For modern gameplay, combine with a bounded rate limiter, catalog and authoritative inventory. Do not copy the legacy contact script.
+
+## Additional independent modules
+RoundState: server-only elimination state with round generation, eligible roster, spawn-count check, deadline, winner/draw, explicit reset. Caller owns countdown, spawn selection, callbacks, cleanup and reward transactions. WeightedLoot: bounded weighted selection from a dense trusted catalog, injected random unit interval [0,1). Does not grant inventory or validate proximity. Both include test scripts, not yet executed in Luau or Studio.

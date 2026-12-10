@@ -27,3 +27,6 @@ These are geometry-only reconstructions, not full original games. Ground alignme
 - Billboard: billboard-blank.rbxmx, 5 parts; excluded Decal.
 - Room: arena-room.rbxmx, 13 parts; excluded no extra classes.
 All models are static visual geometry, not the original gameplay. See knowledge/security/crossroads.md for the reviewed scripts and original replacement approach.
+
+## Automated reconstruction — team beacon color variants
+Blue, Green and Black variants: seven Parts each. All four source beacon scripts (including Red) have identical decoded source SHA-256 8a298fc72bc46144089396ac7f2ab5412fa2dc2bea7ec6a67a02db505b650a7e. The original script, BodyPosition and BodyVelocity are excluded. The new extractor builds fresh geometry-only XML, disables touch and checks finite sizes/rotations. Three local outputs passed class, part-count and no reference/source/content assertions. No Studio test yet. License unchanged.

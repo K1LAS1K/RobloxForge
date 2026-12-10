@@ -425,6 +425,57 @@
       ],
       "verification": "PNG generated with CRC/Adler checksums; external decoder/Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "crossroads-team-beacon-blue",
+      "path": "assets/models/legacy-crossroads/team-beacon-blue.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "TeamBeacon Blue",
+      "partCount": 7,
+      "removedClasses": [
+        "BodyPosition",
+        "BodyVelocity",
+        "Script"
+      ],
+      "gitBlobSHA": "13acd842b77eca50216a79bb2bf0dd7bbf669ebb",
+      "verification": "geometry reconstructed; local XML class/part-count/reference assertions passed; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-team-beacon-green",
+      "path": "assets/models/legacy-crossroads/team-beacon-green.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "TeamBeacon Green",
+      "partCount": 7,
+      "removedClasses": [
+        "BodyPosition",
+        "BodyVelocity",
+        "Script"
+      ],
+      "gitBlobSHA": "c9eba011dcf8aef6b5ad64965dd2252cb4181e92",
+      "verification": "geometry reconstructed; local XML class/part-count/reference assertions passed; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-team-beacon-black",
+      "path": "assets/models/legacy-crossroads/team-beacon-black.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "TeamBeacon Black",
+      "partCount": 7,
+      "removedClasses": [
+        "BodyPosition",
+        "BodyVelocity",
+        "Script"
+      ],
+      "gitBlobSHA": "c38c4960b7c3a48ef08d294592a5089931bb542a",
+      "verification": "geometry reconstructed; local XML class/part-count/reference assertions passed; Studio import pending",
+      "dependencies": []
     }
   ]
 }
