@@ -31,3 +31,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Original obby audio](audio/obby-kit/README.md): five local PCM WAV cues with source reference provenance.
 
 [Modern native lighting](models/modern-lighting/README.md): 60 atmosphere, lighting and native effect presets with exact source hashes and original/adapted settings.
+
+[Historical Sound settings](sound-presets/legacy/README.md) and [Packt Sound settings](sound-presets/packt/README.md): 73 source-derived reusable presets. Original media references recorded as provenance, not active dependencies.

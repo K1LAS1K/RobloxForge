@@ -66,7 +66,9 @@
     "assets/models/legacy-effects/manifest.json",
     "assets/models/packt-particles/manifest.json",
     "assets/models/flipfall/manifest.json",
-    "assets/models/modern-lighting/manifest.json"
+    "assets/models/modern-lighting/manifest.json",
+    "assets/sound-presets/legacy/manifest.json",
+    "assets/sound-presets/packt/manifest.json"
   ],
   "originalExamples": {
     "catalog": "games/original/catalog.json",

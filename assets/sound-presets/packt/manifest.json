@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "Coding-Roblox-Games-Made-Easy-main.zip",
+  "assets": [
+    {
+      "id": "obby-0-next-stage",
+      "path": "assets/sound-presets/packt/obby-0-next-stage.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 2,
+      "originalSoundReference": "1836989284",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "EmitterSize": 10,
+        "RollOffMode": 0
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "obby-2-coin",
+      "path": "assets/sound-presets/packt/obby-2-coin.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "firstSourceClassIndex": 2,
+      "sourceEquivalentInstances": 5,
+      "originalSoundReference": "4481540947",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "EmitterSize": 10,
+        "RollOffMode": 0
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-royale-0-m1911",
+      "path": "assets/sound-presets/packt/battle-royale-0-m1911.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "5034909989",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "EmitterSize": 10,
+        "RollOffMode": 0
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-royale-1-firesound",
+      "path": "assets/sound-presets/packt/battle-royale-1-firesound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "firstSourceClassIndex": 1,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "132373615",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "EmitterSize": 10,
+        "RollOffMode": 0
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-royale-2-firesound",
+      "path": "assets/sound-presets/packt/battle-royale-2-firesound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "firstSourceClassIndex": 2,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "285234709",
+      "sourceProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "EmitterSize": 10,
+        "RollOffMode": 0
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-royale-3-firesound",
+      "path": "assets/sound-presets/packt/battle-royale-3-firesound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "firstSourceClassIndex": 3,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "266985632",
+      "sourceProperties": {
+        "Volume": 5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "EmitterSize": 10,
+        "RollOffMode": 0
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-royale-4-reloadsound",
+      "path": "assets/sound-presets/packt/battle-royale-4-reloadsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "firstSourceClassIndex": 4,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "168615690",
+      "sourceProperties": {
+        "Volume": 5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "EmitterSize": 10,
+        "RollOffMode": 0
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "notice": "Deduplicated within source game by name, media reference and settings. Original IDs are provenance only; no audio bytes retrieved. Volume clamped to 1, PlayOnRemove and Playing disabled, Pitch mapped to PlaybackSpeed. No automatic playback."
+}

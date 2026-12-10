@@ -69,3 +69,6 @@ Map derivative from Roblox/Old-Open-Source-Levels, Roblox Corporation 2020 MIT. 
 
 ## Roblox-minigames
 Copyright (c) 2023 Anoj Ganesh, MIT. Two exact inactive goal script references from commit 9a0b8cae458cdd6d6175049bab9f661f436fa078; local license included. Original RobloxForge arena and match code, no original game map or media copied.
+
+## Source sound configuration presets
+Native Sound settings adapted from two Roblox Corporation 2020 MIT Old-Open-Source-Levels places and two Packt 2020 MIT demo places. Local licenses, exact source hashes, source indices and original settings included. No audio bytes or active external SoundId included.

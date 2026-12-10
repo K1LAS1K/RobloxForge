@@ -1,0 +1,1723 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "Old-Open-Source-Levels-master.zip",
+  "assets": [
+    {
+      "id": "battle-0-boomselectsound",
+      "path": "assets/sound-presets/legacy/battle-0-boomselectsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "106551577",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-1-hitsound",
+      "path": "assets/sound-presets/legacy/battle-1-hitsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 1,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "95522378",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-2-awardsound",
+      "path": "assets/sound-presets/legacy/battle-2-awardsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 2,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "119904200",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-3-explodesound",
+      "path": "assets/sound-presets/legacy/battle-3-explodesound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 3,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "78535292",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 2,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 2,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-4-ticksound",
+      "path": "assets/sound-presets/legacy/battle-4-ticksound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 4,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "106543491",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-5-lightsoutsound",
+      "path": "assets/sound-presets/legacy/battle-5-lightsoutsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 5,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "117336841",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 0.7,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 0.7,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-6-slashsound",
+      "path": "assets/sound-presets/legacy/battle-6-slashsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 6,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds//swordslash.wav",
+      "sourceProperties": {
+        "Volume": 0.35,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.35,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-7-overheadsound",
+      "path": "assets/sound-presets/legacy/battle-7-overheadsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 7,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds//swordslash.wav",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1.17,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1.17,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-8-lungesound",
+      "path": "assets/sound-presets/legacy/battle-8-lungesound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 8,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds//swordlunge.wav",
+      "sourceProperties": {
+        "Volume": 0.25,
+        "Pitch": 0.8,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.25,
+        "PlaybackSpeed": 0.8,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-9-unsheathsound",
+      "path": "assets/sound-presets/legacy/battle-9-unsheathsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 9,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds//unsheath.wav",
+      "sourceProperties": {
+        "Volume": 0.28,
+        "Pitch": 1.3,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.28,
+        "PlaybackSpeed": 1.3,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-10-hitsound",
+      "path": "assets/sound-presets/legacy/battle-10-hitsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 10,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "98220998",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-11-slingshotsound1",
+      "path": "assets/sound-presets/legacy/battle-11-slingshotsound1.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 11,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "94795238",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1.2,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1.2,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-12-slingshotsound2",
+      "path": "assets/sound-presets/legacy/battle-12-slingshotsound2.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 12,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "94795288",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 0.7,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 0.7,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-13-slingshotsound3",
+      "path": "assets/sound-presets/legacy/battle-13-slingshotsound3.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 13,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "94795305",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-14-equip",
+      "path": "assets/sound-presets/legacy/battle-14-equip.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 14,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "97105188",
+      "sourceProperties": {
+        "Volume": 0.35,
+        "Pitch": 1.3,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.35,
+        "PlaybackSpeed": 1.3,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-15-boom",
+      "path": "assets/sound-presets/legacy/battle-15-boom.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 15,
+      "sourceEquivalentInstances": 2,
+      "originalSoundReference": "rbxasset://sounds/Rocket shot.wav",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-16-beep",
+      "path": "assets/sound-presets/legacy/battle-16-beep.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 16,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "94137771",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-17-plant",
+      "path": "assets/sound-presets/legacy/battle-17-plant.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 17,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "94215314",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-18-applause",
+      "path": "assets/sound-presets/legacy/battle-18-applause.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 18,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "97656068",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-19-chargeup",
+      "path": "assets/sound-presets/legacy/battle-19-chargeup.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 19,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101090565",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-20-sonicboom",
+      "path": "assets/sound-presets/legacy/battle-20-sonicboom.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 20,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101084318",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 0.8,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 0.8,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-21-charge",
+      "path": "assets/sound-presets/legacy/battle-21-charge.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 21,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101153932",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-22-burst",
+      "path": "assets/sound-presets/legacy/battle-22-burst.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 22,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101157919",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-23-hum",
+      "path": "assets/sound-presets/legacy/battle-23-hum.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 23,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101158613",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": true,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": true,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-25-fusesound",
+      "path": "assets/sound-presets/legacy/battle-25-fusesound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 25,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "100240645",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-26-equipsound",
+      "path": "assets/sound-presets/legacy/battle-26-equipsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 26,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101064872",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-27-singlereload",
+      "path": "assets/sound-presets/legacy/battle-27-singlereload.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 27,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101064901",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-28-explodesound",
+      "path": "assets/sound-presets/legacy/battle-28-explodesound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 28,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101064920",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-29-launchsound",
+      "path": "assets/sound-presets/legacy/battle-29-launchsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 29,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101064941",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-30-stungunloop",
+      "path": "assets/sound-presets/legacy/battle-30-stungunloop.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 30,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101178423",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": true,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": true,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-31-zap",
+      "path": "assets/sound-presets/legacy/battle-31-zap.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 31,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101180005",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-32-boing",
+      "path": "assets/sound-presets/legacy/battle-32-boing.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 32,
+      "sourceEquivalentInstances": 2,
+      "originalSoundReference": "96543718",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1.1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1.1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-33-equip",
+      "path": "assets/sound-presets/legacy/battle-33-equip.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 33,
+      "sourceEquivalentInstances": 2,
+      "originalSoundReference": "97095034",
+      "sourceProperties": {
+        "Volume": 0.8,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.8,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-34-throw",
+      "path": "assets/sound-presets/legacy/battle-34-throw.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 34,
+      "sourceEquivalentInstances": 2,
+      "originalSoundReference": "97095069",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-35-swing",
+      "path": "assets/sound-presets/legacy/battle-35-swing.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 35,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101164100",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-36-whack",
+      "path": "assets/sound-presets/legacy/battle-36-whack.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 36,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "101166084",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-37-reloadsound",
+      "path": "assets/sound-presets/legacy/battle-37-reloadsound.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 37,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "94132726",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-38-equip",
+      "path": "assets/sound-presets/legacy/battle-38-equip.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 38,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "97103817",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1.33,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1.33,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-39-boom",
+      "path": "assets/sound-presets/legacy/battle-39-boom.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 39,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds/collide.wav",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "battle-40-swoosh",
+      "path": "assets/sound-presets/legacy/battle-40-swoosh.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "firstSourceClassIndex": 40,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds/Rocket whoosh 01.wav",
+      "sourceProperties": {
+        "Volume": 0.7,
+        "Pitch": 1,
+        "Looped": true,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.7,
+        "PlaybackSpeed": 1,
+        "Looped": true,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-0-takeshard",
+      "path": "assets/sound-presets/legacy/ro-quake-0-takeshard.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 13,
+      "originalSoundReference": "81116797",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-1-reload",
+      "path": "assets/sound-presets/legacy/ro-quake-1-reload.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 1,
+      "sourceEquivalentInstances": 8,
+      "originalSoundReference": "2697295",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 0.8,
+        "Looped": false,
+        "PlayOnRemove": true
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 0.8,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-4-takehealth",
+      "path": "assets/sound-presets/legacy/ro-quake-4-takehealth.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 4,
+      "sourceEquivalentInstances": 8,
+      "originalSoundReference": "81116912",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-8-takeweapon",
+      "path": "assets/sound-presets/legacy/ro-quake-8-takeweapon.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 8,
+      "sourceEquivalentInstances": 12,
+      "originalSoundReference": "81116815",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-24-quaddamage",
+      "path": "assets/sound-presets/legacy/ro-quake-24-quaddamage.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 24,
+      "sourceEquivalentInstances": 3,
+      "originalSoundReference": "81116921",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-30-takearmour",
+      "path": "assets/sound-presets/legacy/ro-quake-30-takearmour.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 30,
+      "sourceEquivalentInstances": 3,
+      "originalSoundReference": "81116806",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-32-jumppad",
+      "path": "assets/sound-presets/legacy/ro-quake-32-jumppad.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 32,
+      "sourceEquivalentInstances": 14,
+      "originalSoundReference": "81116553",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-50-ricochet1",
+      "path": "assets/sound-presets/legacy/ro-quake-50-ricochet1.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 50,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116827",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-51-fire1",
+      "path": "assets/sound-presets/legacy/ro-quake-51-fire1.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 51,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116839",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-52-fire2",
+      "path": "assets/sound-presets/legacy/ro-quake-52-fire2.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 52,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116847",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-53-fire3",
+      "path": "assets/sound-presets/legacy/ro-quake-53-fire3.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 53,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116863",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-54-fire4",
+      "path": "assets/sound-presets/legacy/ro-quake-54-fire4.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 54,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116867",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-55-ricochet2",
+      "path": "assets/sound-presets/legacy/ro-quake-55-ricochet2.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 55,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116877",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-56-ricochet3",
+      "path": "assets/sound-presets/legacy/ro-quake-56-ricochet3.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 56,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116886",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-57-ricochet4",
+      "path": "assets/sound-presets/legacy/ro-quake-57-ricochet4.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 57,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116898",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-60-itemwearoff",
+      "path": "assets/sound-presets/legacy/ro-quake-60-itemwearoff.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 60,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116923",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-61-takeammo",
+      "path": "assets/sound-presets/legacy/ro-quake-61-takeammo.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 61,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116781",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-66-change",
+      "path": "assets/sound-presets/legacy/ro-quake-66-change.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 66,
+      "sourceEquivalentInstances": 4,
+      "originalSoundReference": "81116528",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-67-lowammo",
+      "path": "assets/sound-presets/legacy/ro-quake-67-lowammo.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 67,
+      "sourceEquivalentInstances": 4,
+      "originalSoundReference": "81116549",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-68-swoosh",
+      "path": "assets/sound-presets/legacy/ro-quake-68-swoosh.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 68,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds/Rocket whoosh 01.wav",
+      "sourceProperties": {
+        "Volume": 0.7,
+        "Pitch": 1,
+        "Looped": true,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.7,
+        "PlaybackSpeed": 1,
+        "Looped": true,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-69-explosion",
+      "path": "assets/sound-presets/legacy/ro-quake-69-explosion.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 69,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "rbxasset://sounds/collide.wav",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-72-rocketfly",
+      "path": "assets/sound-presets/legacy/ro-quake-72-rocketfly.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 72,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116722",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": true,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": true,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-73-rocketfire",
+      "path": "assets/sound-presets/legacy/ro-quake-73-rocketfire.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 73,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116734",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-74-rocketexplode",
+      "path": "assets/sound-presets/legacy/ro-quake-74-rocketexplode.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 74,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116747",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-75-railfire",
+      "path": "assets/sound-presets/legacy/ro-quake-75-railfire.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 75,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116761",
+      "sourceProperties": {
+        "Volume": 1,
+        "Pitch": 2,
+        "Looped": false,
+        "PlayOnRemove": true
+      },
+      "adaptedProperties": {
+        "Volume": 1,
+        "PlaybackSpeed": 2,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-80-shotfire",
+      "path": "assets/sound-presets/legacy/ro-quake-80-shotfire.rbxmx",
+      "type": "sound-preset",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "firstSourceClassIndex": 80,
+      "sourceEquivalentInstances": 1,
+      "originalSoundReference": "81116710",
+      "sourceProperties": {
+        "Volume": 0.5,
+        "Pitch": 1,
+        "Looped": false,
+        "PlayOnRemove": false
+      },
+      "adaptedProperties": {
+        "Volume": 0.5,
+        "PlaybackSpeed": 1,
+        "Looped": false,
+        "PlayOnRemove": false,
+        "Playing": false
+      },
+      "verification": "native properties decoded; empty SoundId; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "notice": "Deduplicated within source game by name, media reference and settings. Original IDs are provenance only; no audio bytes retrieved. Volume clamped to 1, PlayOnRemove and Playing disabled, Pitch mapped to PlaybackSpeed. No automatic playback."
+}

@@ -1,0 +1,2 @@
+# Historical Sound presets
+66 native standalone Sound objects derived from 130 actual source instances. Original sound reference and settings in manifest.json, not active asset references. All SoundId values intentionally blank. Assign an authorized local/published sound and set the parent to a BasePart/Attachment for spatial audio, or SoundService for global audio. Volume capped at 1 and automatic removal playback disabled. These are settings, not original audio files. Studio import and playback not tested.
