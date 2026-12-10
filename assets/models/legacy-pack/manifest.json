@@ -1,0 +1,1401 @@
+{
+  "schemaVersion": 1,
+  "source": "Old-Open-Source-Levels-master.zip",
+  "sourceManifestSHA256": "151522de195ef29d5c03ac276006de8c4740e2cb84455f679c823796f8fddfbd",
+  "models": [
+    {
+      "id": "crossroads-teambeacon-red-fd48b6721a5a",
+      "path": "crossroads-teambeacon-red-fd48b6721a5a.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "TeamBeacon Red",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 7,
+      "excludedClasses": {
+        "BodyPosition": 1,
+        "BodyVelocity": 1,
+        "Script": 1
+      },
+      "removedScriptSignals": {
+        "legacy_physics": 1,
+        "contact": 1
+      },
+      "geometrySHA256": "fd48b6721a5a1578f4e3e832ae733d1d23fd85ebd1021a59a43a3955f31bcac3",
+      "sha256": "f853f8bb032ed853521ac970f2da92390707591f2beae1b43bb8a322721acdbc",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-teambeacon-blue-18b6917d3df8",
+      "path": "crossroads-teambeacon-blue-18b6917d3df8.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "TeamBeacon Blue",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 7,
+      "excludedClasses": {
+        "BodyPosition": 1,
+        "BodyVelocity": 1,
+        "Script": 1
+      },
+      "removedScriptSignals": {
+        "legacy_physics": 1,
+        "contact": 1
+      },
+      "geometrySHA256": "18b6917d3df8b2078816bc009b7324c5a37e5c88f72480ee275d5fe2caa5e165",
+      "sha256": "2e1e2a4f762e446351539d0e2c0e7e66e820f19287a5d9b6eade79140e8a768f",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-teambeacon-green-cdf7569dbb97",
+      "path": "crossroads-teambeacon-green-cdf7569dbb97.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "TeamBeacon Green",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 7,
+      "excludedClasses": {
+        "BodyPosition": 1,
+        "BodyVelocity": 1,
+        "Script": 1
+      },
+      "removedScriptSignals": {
+        "legacy_physics": 1,
+        "contact": 1
+      },
+      "geometrySHA256": "cdf7569dbb97084a419a67b5c2b361a61eedfa4f58f797fdc427ed5fe7b5c46f",
+      "sha256": "a512da07f1e18d80c5e953df1383a038e7c4b365e36735879fecff7720fba0f9",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-teambeacon-black-b2ab645460c8",
+      "path": "crossroads-teambeacon-black-b2ab645460c8.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "TeamBeacon Black",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 7,
+      "excludedClasses": {
+        "BodyPosition": 1,
+        "BodyVelocity": 1,
+        "Script": 1
+      },
+      "removedScriptSignals": {
+        "legacy_physics": 1,
+        "contact": 1
+      },
+      "geometrySHA256": "b2ab645460c8a40e98282f59ec0cc9843bda018f10837872f24c8cdcc9743be1",
+      "sha256": "7764ade96e3b50bcee8841d5d30329c9493441f9303f746d5da6957485931bf5",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-battlearmorstand-9be10458a7b3",
+      "path": "crossroads-battlearmorstand-9be10458a7b3.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "BattleArmorStand",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 3,
+      "excludedClasses": {
+        "Script": 1
+      },
+      "removedScriptSignals": {
+        "contact": 1
+      },
+      "geometrySHA256": "9be10458a7b35614ae2a29c62e776676c03c17e1a5ce40eefb11db9d333fa832",
+      "sha256": "6352a31e4241dacd574f60d39efd69b1fea07fd5b4ca6a0995900575a5cc9979",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-room-6d8efc041134",
+      "path": "crossroads-room-6d8efc041134.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Room",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 13,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "6d8efc041134f7ba7f79da7930f434cf73146a778bad9aadd6037116b9e61120",
+      "sha256": "09a3775621127bfb8c426581639d1ebc1656b10fa756b8b2c17ac02b37f6b866",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-overhead-ramp-90525ef6aea1",
+      "path": "crossroads-overhead-ramp-90525ef6aea1.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Overhead Ramp",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 25,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "90525ef6aea13b757bc849fe62f6a46bff80d9b5731efe484daf9250d4afee36",
+      "sha256": "ef3914bd9db6fd8bf8716041ee1eb055bcc565f0e52eaf383017b05f2db839e8",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-ramp-section-c311c89822da",
+      "path": "crossroads-ramp-section-c311c89822da.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Ramp Section",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "c311c89822da827831c5dbf0c53b6d0ada89d7efb4a06fc6932d45cc4c789541",
+      "sha256": "08f6d573fe89897fb8a04195474e5a3cb07499f62220a27b6a0ef3d068c5503b",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-ramp-section-5402ea244217",
+      "path": "crossroads-ramp-section-5402ea244217.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Ramp Section",
+        "index": 1,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "5402ea244217f3970f3688e7b501fb391fcbc327f85cd508c17332328c1bba8e",
+      "sha256": "d5424544ccbdafeb53883f45f3edae867b00f5ccee9e8f8b4f1ab2aa30c526ae",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-ramp-section-d5dbbe3251d4",
+      "path": "crossroads-ramp-section-d5dbbe3251d4.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Ramp Section",
+        "index": 2,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "d5dbbe3251d4c4da0d5370022c8051a9eaa63ba18403c52fb04c72f4bbb557e0",
+      "sha256": "9325d92c29c9aaf0753e0e0483944e3c2d7af2b396e94e413bc813805c8a7535",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-ramp-section-8bb7c50a70f0",
+      "path": "crossroads-ramp-section-8bb7c50a70f0.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Ramp Section",
+        "index": 3,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "8bb7c50a70f03956d0cbfba815e4c0006cb0de7fba425b6fbcbcc44e8bc2dce1",
+      "sha256": "ecfee5b5699f3448d67945ba6acd4a799cf93e9d792d8644ff1b8111cb79fc5e",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-climb-ramp-845d55bfd774",
+      "path": "crossroads-climb-ramp-845d55bfd774.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Climb Ramp",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "845d55bfd77405e04504da8864803e1f8336a8dc2e7e9cc53401227216a4085e",
+      "sha256": "9b8b6f59fb347bbeef3af854f6fdc26de130fcaaa8d3908f35077ffa28bab5c8",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-trees-e0c85fe80be0",
+      "path": "crossroads-trees-e0c85fe80be0.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Trees",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 62,
+      "excludedClasses": {
+        "Decal": 4
+      },
+      "removedScriptSignals": {},
+      "geometrySHA256": "e0c85fe80be0beb260cfa30c6d690f10ec8b3968704718211716525160c2e739",
+      "sha256": "657cb4df85901a26559e6e85674d29cfb4ce92b9cafe81f4b52e2e89b29674a0",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-392bc478a96f",
+      "path": "crossroads-model-392bc478a96f.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 2,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 8,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "392bc478a96f494f55e59641a2ca2453553d57d4e8d9058f1e0f14d29f820d90",
+      "sha256": "b094f72da0bd32cfd61133f092601bd21fc35cbd458d6dccdb89f11c1070e5ee",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-49073127e916",
+      "path": "crossroads-model-49073127e916.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 7,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 8,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "49073127e9161aec46d2eaf97efdfeb510eb740812eb34c81597f11f2a897dad",
+      "sha256": "9db97b2aff392b5f7ca12e13d33f78be701602b70fc23226ee76a0c1c0cfa1c6",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-billboard-9d5c0447c593",
+      "path": "crossroads-billboard-9d5c0447c593.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Billboard",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {
+        "Decal": 1
+      },
+      "removedScriptSignals": {},
+      "geometrySHA256": "9d5c0447c5935661b376632d0c5d39308263bbc94b36a4f32a27b607e711a1d1",
+      "sha256": "799c6d873eb304ca7330725c6c24bdf6398085ff2f7bb2637f18e02b2c123e88",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-billboard-d9532aee87b6",
+      "path": "crossroads-billboard-d9532aee87b6.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Billboard",
+        "index": 1,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {
+        "Decal": 1
+      },
+      "removedScriptSignals": {},
+      "geometrySHA256": "d9532aee87b658cdafb3f19b007aee7a3c97ba0f5113c7a702b323e4fe622ebf",
+      "sha256": "e5d7244b78bc3ee861557ce417663dcce283c47f5f88965fa04cb61c9e521fa4",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-billboard-cbcaf0d4ce97",
+      "path": "crossroads-billboard-cbcaf0d4ce97.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Billboard",
+        "index": 2,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {
+        "Decal": 1
+      },
+      "removedScriptSignals": {},
+      "geometrySHA256": "cbcaf0d4ce97a18a53e54e70ec3b647bb1c75f3210a8c8c9272e4a9d0a5dfe20",
+      "sha256": "8094b85d915f51314dfbb7391d1e75683e548b82ab001dc2bfee26be4d1b0ffc",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-billboard-310cc77de35b",
+      "path": "crossroads-billboard-310cc77de35b.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Billboard",
+        "index": 3,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 5,
+      "excludedClasses": {
+        "Decal": 1
+      },
+      "removedScriptSignals": {},
+      "geometrySHA256": "310cc77de35bcb4e6609677695ee60b706473190207c693846bad3034487734a",
+      "sha256": "23b24bf7a218a1285927a8359f6123af62dfe0342791b534bfca08c415fcd3e2",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-tower-8fd5a8aeb943",
+      "path": "crossroads-tower-8fd5a8aeb943.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Tower",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 183,
+      "excludedClasses": {
+        "Script": 13
+      },
+      "removedScriptSignals": {
+        "contact": 13
+      },
+      "geometrySHA256": "8fd5a8aeb9431639b1daa28672caea9ad3f03518bca874f769103cc11a312805",
+      "sha256": "c6feab0e30c6146273cb6e5f67995b84a84fbd3322b6b70b464254b1c428c50c",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-83e2f27c7bd6",
+      "path": "crossroads-model-83e2f27c7bd6.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 16,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 24,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "83e2f27c7bd6a5a5c9e9a0bba7d6ebd13143aa8f4ba2c235bc3f1dcbc09d12b0",
+      "sha256": "d3a0f9a50a5dfa864dee3e20031ea095c9619ab73e584eba1f17be48c2bc0c94",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-2970d6b3f2db",
+      "path": "crossroads-model-2970d6b3f2db.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 17,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 24,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "2970d6b3f2dbff98851aaf7b544f36d060a73f5d4583742c1fc08bb60cca5396",
+      "sha256": "5095bb2d248f716afa22d15d84195edff97a0ee1d7cb3645a8efc8559a38104d",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-36a37e5b85dc",
+      "path": "crossroads-model-36a37e5b85dc.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 18,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 24,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "36a37e5b85dc82f8606abf8895227da258835bee8d4027b095a755e596319134",
+      "sha256": "a8b52c35215f31bc247dc0c67d14b7a817ce4ba6c1d305fece426991978d182e",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-pl3trampoline-4c199027f4fa",
+      "path": "crossroads-pl3trampoline-4c199027f4fa.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "PL3Trampoline",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 66,
+      "excludedClasses": {
+        "Script": 13
+      },
+      "removedScriptSignals": {
+        "contact": 13
+      },
+      "geometrySHA256": "4c199027f4fa903d489d68abafb58c9e63915442ad12397566405b2a8e4aa68c",
+      "sha256": "76087f0819d20cf59b658e290c3d9727f24952bc262d1e6175e0490e1f78af9d",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-lockedhillbricks-715d9f79fb87",
+      "path": "crossroads-lockedhillbricks-715d9f79fb87.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "LockedHillBricks",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 37,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "715d9f79fb8735439cae463724575081de0783d21c526b2fff22bb9e1e3a184f",
+      "sha256": "77aa7ce8283d46b09423e3b5dde7e876726a05d5282d92b5abc0f6767d1291c2",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-hideout-653f8ed8bead",
+      "path": "crossroads-hideout-653f8ed8bead.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Hideout",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 384,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "653f8ed8bead395306b0070cb42866053a798031ce0676b585dcea6f26bcb295",
+      "sha256": "bfa6c24bab329cf58aa30b8ddea527ddd13c2fcf119aaeb4a30f4106bda4208f",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-c9d64643094e",
+      "path": "crossroads-model-c9d64643094e.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 19,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 6,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "c9d64643094eb0a5d21fed8aa5af77ada63f6a3cf69642d3f28c0326a30098e7",
+      "sha256": "eb9fede591bf75fa938fda411b28720421cbb450488b71b8db0b0859ba108c79",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-ac2bcf5d78f2",
+      "path": "crossroads-model-ac2bcf5d78f2.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 20,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 6,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "ac2bcf5d78f207ec605bf513a40922579a090d1118ad3d86d2f29438bdc29517",
+      "sha256": "cc06f99abb1e8a43759a5ca7e3456ce725341dec78927a2e11fedf638e81421b",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-6e62ac95030d",
+      "path": "crossroads-model-6e62ac95030d.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 21,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 6,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "6e62ac95030d4f6ea47dbf134c2344bea00fcbafab1be6cb55413fb9f7bca5ac",
+      "sha256": "f8a645dc930658acc43da17567b863f870ba3413e8317d945914953a6a185ccc",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-0886d106c55d",
+      "path": "crossroads-model-0886d106c55d.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 22,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 6,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "0886d106c55dba1911c449afacbd34ce1a30441b89c04f046708e4dd49fd2c3a",
+      "sha256": "e7370053d82889a8369495d50ab94bf9337c3b4e9c1100d89c60692704f585e9",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-ec7dcdb2238b",
+      "path": "crossroads-model-ec7dcdb2238b.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 23,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 6,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "ec7dcdb2238b897e5d62a1503dd3f40faef0af8716fe77b508ee6d989c792fbb",
+      "sha256": "cffb94a05d3a79be616bd05b20e8f0ca83c61f35b95a703ba7caa5527c5c73f5",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-08dc5566c25f",
+      "path": "crossroads-model-08dc5566c25f.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 24,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 27,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "08dc5566c25f45cdcba4dcc6870a73b8f54f97ec87462ccdefd293698edd09b8",
+      "sha256": "4190f4a940e3e80f387f4352eaa55ba3550e0b43ccd8eeeff2dab71726a8ac7e",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-archbridge-73f66bca125b",
+      "path": "crossroads-archbridge-73f66bca125b.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "ArchBridge",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 109,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "73f66bca125bd9c6e7994a8e397ab3cc53378aaa9ed536cf3caad38cac3db1a9",
+      "sha256": "89be72c7bec420f618f82eff2c3dfe715dc0f1f16ad01ed8d71a08c0f5011cb8",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-ab5881abca37",
+      "path": "crossroads-model-ab5881abca37.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 25,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 14,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "ab5881abca37acf7f08d6ba35ef476571ea59700812b64e5b6dc8e3c7231b7de",
+      "sha256": "a6ecccc20cd71b17183e725dedf81491345c203ebbf8f699c5caff4de32bee49",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-2a6237d21de4",
+      "path": "crossroads-model-2a6237d21de4.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 26,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 7,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "2a6237d21de462aa1edecfe0eb0c9a007120a772a4aca1b018ca2639b1e0b504",
+      "sha256": "24da73ec98464a2aa6cb96dce1c3fba378b4846fc45a8ec49bb979379cd42c9e",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-blackrock-074968865675",
+      "path": "crossroads-blackrock-074968865675.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "BlackRock",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 35,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "074968865675321011a8b5a9528f35fdf978c1fd8f5195cd3679af1ef8a288ff",
+      "sha256": "7467b70c1c4ec93f67c34a4156c986c89ac62801de363737b7d714931d55b0d9",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-secretpassage-75313f6d41fb",
+      "path": "crossroads-secretpassage-75313f6d41fb.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "SecretPassage",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 3,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "75313f6d41fbd7a738c6f4e3092e67e2d8d81a7637e3c6d7dc639024a7da8fa9",
+      "sha256": "2e55732436a285e8c97cef6c95abfe20ecf787e33d2b31b734a1d2289353935e",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-mudhill-a5da9840c24f",
+      "path": "crossroads-mudhill-a5da9840c24f.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "MudHill",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 52,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "a5da9840c24fe6be3216eac8a27d2e3acaed5ad62d368632324dcda48b3c5ca9",
+      "sha256": "b7147e99007738d9b7f91c4cfd34b301edf118a0d31d77cbdb58195e67d8ae1f",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-ruinrock-5f7b597bf6cf",
+      "path": "crossroads-ruinrock-5f7b597bf6cf.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "RuinRock",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 6,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "5f7b597bf6cf71519df7da32c44b002e1467d28aa2717476eb1c9d48296da984",
+      "sha256": "4bf8ebd39a447e4d7e029eb28f9b15ba160f90307b78ebc4fa67d5fd30f74506",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-losttemple-e07613469d3e",
+      "path": "crossroads-losttemple-e07613469d3e.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "LostTemple",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 465,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "e07613469d3e4b1cbf65555816b989dd6e401eca98b4b3a777ce834fc28105d7",
+      "sha256": "805908cd46402772cb88097f9f9d1591326456bd11e7bb4e5507480425377746",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-742d91a7061c",
+      "path": "crossroads-model-742d91a7061c.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 30,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 3,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "742d91a7061cfbc2b2c4d5632958db713936cc44bb40643a84931eafcbc1fd0b",
+      "sha256": "ac1e1c8a09d52d4918ad43a80edb25f5590b58dfe5200e1a046a611d7250885e",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-f34bc79dff66",
+      "path": "crossroads-model-f34bc79dff66.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 31,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 10,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "f34bc79dff660e00ce1233daac59b69d0329b396ae95193bf2cf5a1f90d7f440",
+      "sha256": "8ef4bc3827ed19b48dbc5018ee345cfa4bbed22aa86fb860be54d7c847d6c98a",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-column-f1f2050a6204",
+      "path": "crossroads-column-f1f2050a6204.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Column",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 9,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "f1f2050a62045e95e7a33fc998ad64f9dc6593ec972418a4c0164ab85acfb807",
+      "sha256": "f5f6f2fd21d42d7b982aec934518b9d941f872a3eae9e60c07b788e9e67a9a68",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-ruins-cfdda4c0c31c",
+      "path": "crossroads-ruins-cfdda4c0c31c.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Ruins",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 77,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "cfdda4c0c31c29e37b73da0b67608a156da0a6bf9736c0128fa98f0b473f626e",
+      "sha256": "f9284b0dabe4325f1421833f095cbc80c596abe04f61ce4ce5bcffb45abfdaa2",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-63dc6d5b07c3",
+      "path": "crossroads-model-63dc6d5b07c3.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 37,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 9,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "63dc6d5b07c3ab59089e03f16a1bb8e784992c694ff90cf6a28afc676028c1ce",
+      "sha256": "df345230cd788c5dd2ae7b7614cd3342ed1adddf4bf85e856a2d17735b29e82d",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-afcb81d6f54c",
+      "path": "crossroads-model-afcb81d6f54c.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 38,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 274,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "afcb81d6f54c016b0597cc5d5c07ec6b956cb7937b2aa52b076936e91ad0eeed",
+      "sha256": "ef2a5cac3b4d497a37164b1e806aaa8fcf2fd3257d73d41ab312bb6c9a29907c",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-6d2aad987b38",
+      "path": "crossroads-model-6d2aad987b38.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 39,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 51,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "6d2aad987b38be097a07caf6eb067bbc77eaea2422c89d5f751cb2b79a8e2ddd",
+      "sha256": "a3ee45516f298ad7fca572c44c450fe1aa69a1520d09d904eb810ca256b8859b",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-blackrockcastle-0e0f6769e260",
+      "path": "crossroads-blackrockcastle-0e0f6769e260.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "BlackrockCastle",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 384,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "0e0f6769e260abaef573a4966311f45cf99acb4f4502b3fd80556dd17dacc75c",
+      "sha256": "412011d9175661f3e1dd126b1d22f5e55fb723b89ce5cf827bb8f1b74343b847",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-grill-847d92005f15",
+      "path": "crossroads-grill-847d92005f15.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Grill",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 7,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "847d92005f15b8f4373850d44c99663549b6bc08a6f24db28794366f1fd0b1f4",
+      "sha256": "fd163a95320a9de9d34ed046469f8ba2a07b051350a9d46a6498e67c3b23aa36",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-8c3ddd4f4c7d",
+      "path": "crossroads-model-8c3ddd4f4c7d.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 40,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 232,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "8c3ddd4f4c7d098ef48a2d1c0688138653ef8bb9375f625d3ee0676d5a0829b6",
+      "sha256": "97f8a2cb94bac8df3eb0aef983c4fc500fa08d9fd03a7632503bd604a3d4b6fb",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-ladder-ddb6552ae305",
+      "path": "crossroads-ladder-ddb6552ae305.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Ladder",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 7,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "ddb6552ae305654056740e0e6167140e65b0887b24f5d23775baf876ccc2b9e2",
+      "sha256": "a0de79eb90bc3a204411ce9f39249b32aa47eb59ee128a5030722aa7b4c9f72f",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-358766b10c19",
+      "path": "crossroads-model-358766b10c19.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 41,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 63,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "358766b10c198b7379d90940f129b3b6dc49d75e690b6d0d3c64e1359147e36e",
+      "sha256": "49125cbb14f2cfb33de13b596b24f69f985b7d14f8255ff1c989487bea4267c0",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-e55a8d6350e8",
+      "path": "crossroads-model-e55a8d6350e8.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 42,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 61,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "e55a8d6350e83b88c1cb79c4e6b624f94c30bf9a532d45326c036ab3ebc6317d",
+      "sha256": "e95126f43b2e7fb6306e35f3b317d1528f1e31926cf1064ed155aac14084d574",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-712abf53159d",
+      "path": "crossroads-model-712abf53159d.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 43,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 63,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "712abf53159dc572d6115a493c2008a075d190cd20fbd92f1a4d3c5e0a0564cd",
+      "sha256": "2428b0e20c9e87293bc0ade18e0dc4634d71d78a0d53612a0c412722d88e4376",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-model-ae78b38a3b05",
+      "path": "crossroads-model-ae78b38a3b05.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 44,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 64,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "ae78b38a3b055341689fdf843ee309cfcbc3be3407a58ccf895dcfd53e03a333",
+      "sha256": "dc8a69f961c14cab0ba652f58daed8ea1ab71c23597fd6d29a12761100ba0d21",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-secretwall-9f11c0deed1b",
+      "path": "crossroads-secretwall-9f11c0deed1b.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "SecretWall",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 14,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "9f11c0deed1b72d7ec161899d43e3e1e305aa601583c34c063a59325f97c639e",
+      "sha256": "15864ecb15f7b1d5f7c275d54e527e21c5b2f93dcdc696d9ca5f0fe1ff620208",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "crossroads-secretstair-9379f4e54cb8",
+      "path": "crossroads-secretstair-9379f4e54cb8.rbxmx",
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "SecretStair",
+        "index": 0,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "partCount": 4,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "9379f4e54cb8642e8ec924941a3acdd556f534f317b559bd9c55016caa0a4247",
+      "sha256": "ba5aa30fcfed73bc28880f0f7f53c3f80fec4a416e70c581fd302fb0efd95d87",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "dodge-stuff-model-61739a84865e",
+      "path": "dodge-stuff-model-61739a84865e.rbxmx",
+      "source": {
+        "place": "ROBLOX/Shedletsky/Dodge Stuff.rbxl",
+        "model": "Model",
+        "index": 0,
+        "sourceFileSHA256": "bea405bfa1fb05c2f11ed6a8199f7ebfb3ee6c2d4c4433412c4352c8a2fa230d"
+      },
+      "partCount": 496,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "61739a84865eb52cc3a35ea265bc0254882a2fbdee7648380b0bd12f0280276d",
+      "sha256": "54ae0da2f7014ba0ffe076562aa3a88944a323de651b8b6ccb231a1d6047da76",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "zombie-murder-random-level-gen-tower-18a890e40873",
+      "path": "zombie-murder-random-level-gen-tower-18a890e40873.rbxmx",
+      "source": {
+        "place": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "model": "Tower",
+        "index": 0,
+        "sourceFileSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "partCount": 497,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "18a890e4087367bb3ea50cd9402ffd27cac305feb1aef8d49e193fc73e99a20b",
+      "sha256": "b819f68bd1aea65ec3d8f5cc9513a1f2bb062a40002d5bd96fa91c7a1585b312",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "zombie-murder-random-level-gen-model-6de63f675db8",
+      "path": "zombie-murder-random-level-gen-model-6de63f675db8.rbxmx",
+      "source": {
+        "place": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "model": "Model",
+        "index": 0,
+        "sourceFileSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "partCount": 496,
+      "excludedClasses": {},
+      "removedScriptSignals": {},
+      "geometrySHA256": "6de63f675db8cc1f1a01ca20ac9b403e93e67c34816cbb269f2dfca063a4e4cc",
+      "sha256": "4568effe0cc6396f00b2e9bb28bb7fc2974c2639c378539bfa5361b6c15ac76e",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "zombie-murder-random-level-gen-trees-ddca03c49e93",
+      "path": "zombie-murder-random-level-gen-trees-ddca03c49e93.rbxmx",
+      "source": {
+        "place": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "model": "Trees",
+        "index": 0,
+        "sourceFileSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "partCount": 49,
+      "excludedClasses": {
+        "ManualWeld": 6
+      },
+      "removedScriptSignals": {},
+      "geometrySHA256": "ddca03c49e935b728e763cae7ee709fcb3d85d1ce3c2e57f53bae68eb62b2619",
+      "sha256": "63226d867e7275f16b2e133997cb35a4994aeafe91847e79a6c2d66ec42205f1",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    },
+    {
+      "id": "zombie-murder-random-level-gen-model-4b94b7ffdb08",
+      "path": "zombie-murder-random-level-gen-model-4b94b7ffdb08.rbxmx",
+      "source": {
+        "place": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "model": "Model",
+        "index": 1,
+        "sourceFileSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "partCount": 16,
+      "excludedClasses": {
+        "ManualWeld": 2
+      },
+      "removedScriptSignals": {},
+      "geometrySHA256": "4b94b7ffdb0888d494fb5015b139b20475287b641d3975c2d35a07fc359ce0ee",
+      "sha256": "15ec012b2c8a0993bc0d54e0d47396167fa976e1161d60b6f7586d0f72317eb0",
+      "license": "MIT (Roblox Corporation 2020)",
+      "verification": "allowlisted structural reconstruction; Studio import pending"
+    }
+  ],
+  "duplicateCandidates": [
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 27,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-2a6237d21de4.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 28,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-2a6237d21de4.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 32,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-f34bc79dff66.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Column",
+        "index": 1,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-column-f1f2050a6204.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 33,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-f34bc79dff66.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Column",
+        "index": 2,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-column-f1f2050a6204.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 34,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-f34bc79dff66.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Column",
+        "index": 3,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-column-f1f2050a6204.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 35,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-f34bc79dff66.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Column",
+        "index": 4,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-column-f1f2050a6204.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Model",
+        "index": 36,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-f34bc79dff66.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Column",
+        "index": 5,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-column-f1f2050a6204.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Column",
+        "index": 6,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-model-63dc6d5b07c3.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "model": "Ladder",
+        "index": 1,
+        "sourceFileSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "sameGeometryAs": "crossroads-ladder-ddb6552ae305.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "model": "Model",
+        "index": 2,
+        "sourceFileSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "sameGeometryAs": "zombie-murder-random-level-gen-model-4b94b7ffdb08.rbxmx"
+    },
+    {
+      "source": {
+        "place": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "model": "Model",
+        "index": 3,
+        "sourceFileSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "sameGeometryAs": "zombie-murder-random-level-gen-model-4b94b7ffdb08.rbxmx"
+    }
+  ],
+  "skippedCandidates": [],
+  "placeCoverage": [
+    {
+      "place": "ROBLOX/Community-created/Builderman's Vacation Sim! Relax to Survive!.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Castle Warfare.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Chaos Canyon.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Elemental Lake.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Emerald Forest.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Four Towers Bridge Battle.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Martian Invasion.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Ninjas vs. Samurai Pagoda Battle.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Roblox HQ 2.0.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Community-created/Wishing Castle.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Content team/ROBLOX Base Wars FPS.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Miscellaneous/Building with Friends.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Miscellaneous/Community Construction.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "status": "XML reviewed",
+      "models": 98,
+      "candidates": 71,
+      "repairedInvalidCharacterReferences": false
+    },
+    {
+      "place": "ROBLOX/Miscellaneous/Glass Houses.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Miscellaneous/ROBLOX World Headquarters.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Miscellaneous/Rocket Arena.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Astroland.rbxl",
+      "status": "XML reviewed",
+      "models": 0,
+      "candidates": 0,
+      "repairedInvalidCharacterReferences": true
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Dodge Stuff.rbxl",
+      "status": "XML reviewed",
+      "models": 3,
+      "candidates": 1,
+      "repairedInvalidCharacterReferences": false
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Haunted Mansion.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Pinball Wizards.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Rocket Fight Advanced.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Sword Fight in the Dark.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Timmy and the Killbots.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+      "status": "XML reviewed",
+      "models": 8,
+      "candidates": 6,
+      "repairedInvalidCharacterReferences": false
+    },
+    {
+      "place": "Users/Jardicel/Eagles Castle.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "Users/Jardicel/Lost Thoughts Fortress.rbxl",
+      "status": "binary; not handled by this extractor"
+    },
+    {
+      "place": "Users/Jardicel/Pirates Heaven.rbxl",
+      "status": "binary; not handled by this extractor"
+    }
+  ],
+  "notice": "Geometry only. Original gameplay, textures, scripts, joints, surface behavior, and metadata not included. Anchored, collidable, touch disabled. Some candidates may overlap earlier hand-curated models; internal deduplication only. No safety or runtime claims about original games."
+}
