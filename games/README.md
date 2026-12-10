@@ -97,3 +97,5 @@ Three existing binary derivatives now include original local replacements on 45 
 [External games — FLIPFALL](external/flipfall/README.md): full procedural gravity obby source adaptation with direct XML place. Separate from supplied archive intake; not Studio-tested.
 
 [MineStuff-inspired mining](external/minestuff-adaptation/README.md): independent example adapted from an unfinished upstream MIT project, not an original full port. No Studio test.
+
+[Wishing Castle regeneration restoration](restored/wishing-castle/README.md): partial restoration with five original map-reset behaviors; old tools remain disabled. No Studio test.

@@ -1,0 +1,25 @@
+{
+  "sourcePath": "ROBLOX/Community-created/Wishing Castle.rbxl",
+  "sourceSHA256": "3e024fdca22140ed2da5c477d25397ad7e845c70d7229fc599bbb730ffb41e6f",
+  "basePath": "games/heritage/wishing-castle/Game.rbxl",
+  "baseGitBlob": "a710c5d6544fde26028096de71e6035505dd08de",
+  "outputGitBlob": "72344eb3f26a40f26b14bf99b56257002b3c58c3",
+  "originalScriptSlots": 11,
+  "originalNonemptySources": 9,
+  "originalExternalLinkedSources": 2,
+  "replacedScriptSlots": 1,
+  "restoredMechanics": [
+    "Statues reset at 320 seconds",
+    "Wall4 at 315",
+    "Wall3 at 310",
+    "Wall1 at 300",
+    "Wall2 at 305"
+  ],
+  "excludedMechanics": [
+    "admin model reset",
+    "legacy rocket launcher",
+    "linked timebomb planting and original bomb explosion"
+  ],
+  "notes": "Only Script.Source and Script.Disabled chunks modified from sanitized derivative; all links remain empty, all other chunks copied. Original source has Statues/statues naming ambiguity; missing targets skipped. Studio pending.",
+  "kind": "partial original-mechanic restoration"
+}

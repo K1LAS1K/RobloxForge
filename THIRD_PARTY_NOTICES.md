@@ -60,3 +60,6 @@ Copyright (c) 2024 Dewan Mukto, MIT. Native property configurations adapted from
 
 ## MineStuff reference and adaptation
 Copyright 2018 Austin Reuschle, MIT; exact BasicBlocks.lua from Nimblz/MineStuff commit 7403aace5131b3edce09f6f6f6798d0a4ee14b5f. Full license in games/external/minestuff-adaptation. New finite game and voxel module are original RobloxForge MIT; no upstream framework or binary redistributed.
+
+## Wishing Castle regeneration variant
+Map derivative from supplied MIT Old-Open-Source-Levels, Roblox Corporation 2020; new regeneration code original RobloxForge MIT. No remote source or media reintroduced. License and disposition manifest accompany the binary.

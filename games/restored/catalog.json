@@ -10,6 +10,16 @@
       "gitBlob": "7bd9b72e13b44c0a839c2251559f953cf7982ad6",
       "verification": "binary property patch; Studio pending",
       "newUniqueSource": false
+    },
+    {
+      "id": "wishing-castle-regeneration",
+      "path": "games/restored/wishing-castle/Game.rbxl",
+      "kind": "partial-original-mechanic-restoration",
+      "sourcePath": "ROBLOX/Community-created/Wishing Castle.rbxl",
+      "license": "MIT",
+      "gitBlob": "72344eb3f26a40f26b14bf99b56257002b3c58c3",
+      "verification": "binary property patch; Studio pending",
+      "newUniqueSource": false
     }
   ]
 }
