@@ -33,3 +33,6 @@ Geometry under games/recovered and assets/models/recovered derives from RobloxGa
 
 ## Ruddev source-associated reconstruction
 Copyright 2019 Rudimentality; original MIT notice embedded in supplied Main Menu and Main Game and reproduced in games/ruddev and assets/models/ruddev. Creator public permission: https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548. The nested supplied ZIP is hash-pinned, exact direct creator snapshot identity unconfirmed. Selected primitive geometry only, no original executable source, licensed sound, original animation, external meshes or cosmetics. Newly authored local gameplay and generated R6/WAV assets are RobloxForge MIT originals.
+
+## Nexus VR Backpack historical modules
+Copyright (c) 2022 TheNexusAvenger, MIT. Five modules matched to uploaded Two-Handed VR Backpack source after CRLF normalization, official commit 3886d1cdd365296e65e6a18a7f2444a572dc629c. Four unmodified, ToolIcon adapted to text-only local visuals. Full original license and source hash manifest included under library/third-party/nexus-vr-backpack. Not a complete package or place recovery.

@@ -1,0 +1,5 @@
+# One offline catalog for humans and AI
+
+Run `python tools/library_catalog.py "tower defense"`, `python tools/library_catalog.py --kind asset "turret"`, `python tools/library_catalog.py --kind module --category security`, or `python tools/library_catalog.py --intake "Nexus"`. Query terms match all words in record text. Use `--verify-hashes` to verify every available recorded output SHA-256, and `--output local-catalog.json` to generate a complete JSON inventory without network access. The generator checks the actual path and size of every registered file, duplicates, collection counts, intake IDs and mapped derivative paths. It does not automatically run games or scripts.
+
+The catalog indexes registered place files, independent asset manifests and original modules. Third-party source extracts have their separate provenance manifests. It is not a remote asset downloader; use find_asset.py for historical numeric references. Some original files have no recorded SHA-256; they are existence-checked only. Studio runtime verification and copyright clearance are separate. 
