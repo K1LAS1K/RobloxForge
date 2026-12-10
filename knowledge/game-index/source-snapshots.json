@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "manifestAlgorithm": "SHA-256 of sorted relative path TAB byte length TAB SHA-256 of decompressed file bytes LF; root folder omitted",
+  "sources": [
+    {
+      "id": "old-levels",
+      "repo": "RobloxLabs/Old-Open-Source-Levels",
+      "commit": "ab6927b221ab4a91a5664f69b5be64b98e782e75",
+      "archive": "Old-Open-Source-Levels-master.zip",
+      "files": 35,
+      "bytes": 12141720,
+      "manifest": "151522de195ef29d5c03ac276006de8c4740e2cb84455f679c823796f8fddfbd",
+      "places": 31
+    },
+    {
+      "id": "roblox-games",
+      "repo": "dwmk/RobloxGames",
+      "commit": "46e6241c607f1b7dea8b41380f7041055e86c9bc",
+      "archive": "RobloxGames-main.zip",
+      "files": 7,
+      "bytes": 25424921,
+      "manifest": "361880ea28e1faab79df52e61d0f2dd66153c440e36d7545c9ae22bc74b43d62",
+      "places": 5
+    },
+    {
+      "id": "additive-game",
+      "repo": "awsdataarchitect/roblox-additive-game",
+      "commit": "87c66c24d9a54eb8c2d53adc5f656b77b021f912",
+      "archive": "roblox-additive-game-main.zip",
+      "files": 34,
+      "bytes": 363770,
+      "manifest": "7dc0b06ba6c21bdcbb0b6efd76fe84511d47f06d8a8f98dbbb1e3f8acb27eb25",
+      "places": 1
+    },
+    {
+      "id": "packt-examples",
+      "repo": "PacktPublishing/Coding-Roblox-Games-Made-Easy",
+      "commit": "7ef4d2e2d9a44807fba4c2fa4017fcaff1899250",
+      "archive": "Coding-Roblox-Games-Made-Easy-main.zip",
+      "files": 98,
+      "bytes": 6482212,
+      "manifest": "0764d72dd8960905a82d08b459fac44a7f0bcfe6c3af4f1ce17557750b9701c3",
+      "places": 2
+    },
+    {
+      "id": "uncopylocked-library",
+      "repo": "KH0DIN/Biggest_Uncopylocked_Roblox_Games_Library",
+      "commit": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "archive": "Biggest_Uncopylocked_Roblox_Games_Library-main.zip",
+      "files": 778,
+      "bytes": 2634597140,
+      "manifest": "15174188c5fcdf7ebe148926fada0ac3c0054ba932d6052b747a36a274b07514",
+      "places": 775
+    }
+  ]
+}

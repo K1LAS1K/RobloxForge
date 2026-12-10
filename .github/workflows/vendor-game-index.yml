@@ -1,0 +1,43 @@
+name: Index pinned game asset references
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-game-index.yml'
+      - 'tools/index_pinned_games.py'
+      - 'knowledge/game-index/source-snapshots.json'
+permissions:
+  contents: write
+concurrency:
+  group: vendor-game-index
+  cancel-in-progress: false
+jobs:
+  index:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Index four small verified archives
+        run: python3 tools/index_pinned_games.py --archives "$RUNNER_TEMP/game-archives" --group small --fetch-pinned
+      - name: Commit small archive indexes
+        run: |
+          git add -- knowledge/game-index/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m "Vendor full verified small-game asset indexes"
+            git push origin HEAD:main
+          fi
+      - name: Index large verified archive
+        run: python3 tools/index_pinned_games.py --archives "$RUNNER_TEMP/game-archives" --group large --fetch-pinned
+      - name: Commit large archive indexes
+        run: |
+          git add -- knowledge/game-index/
+          if ! git diff --cached --quiet; then
+            git commit -m "Vendor full verified historical-game asset indexes"
+            git push origin HEAD:main
+          fi

@@ -1,5 +1,6 @@
 """Read Roblox binary INST/PROP string Source properties without running code."""
 import collections
+import functools
 import ctypes as C
 import ctypes.util
 import hashlib
@@ -11,18 +12,27 @@ MAX_TOTAL = 512 * 1024 * 1024
 SIGNALS = {'numeric_require': r'\brequire\s*\(\s*\d+', 'dynamic_eval': r'\bloadstring\s*\(', 'http': r'\bHttpService\b|\bHttpGet\b|\bHttpPost\b', 'asset_loader': r'\bInsertService\b|\bLoadAsset\b|\bGetObjects\b', 'network':r'\b(?:OnServerEvent|OnServerInvoke|FireServer|InvokeServer)\b', 'data':r'\bDataStoreService\b', 'legacy_physics':r'\bBody(?:Velocity|Position|Gyro|Force|Thrust)\b'}
 SCRIPT_CLASSES={'Script','LocalScript','ModuleScript'}
 
+@functools.lru_cache(maxsize=2)
+def decoder(zstd):
+    name = 'zstd' if zstd else 'lz4'
+    lib = C.CDLL(ctypes.util.find_library(name) or ('libzstd.so.1' if zstd else 'liblz4.so.1'))
+    if zstd:
+        f = lib.ZSTD_decompress
+        f.argtypes = [C.c_void_p,C.c_size_t,C.c_void_p,C.c_size_t]
+        f.restype = C.c_size_t
+    else:
+        f = lib.LZ4_decompress_safe
+        f.argtypes = [C.c_void_p,C.c_void_p,C.c_int,C.c_int]
+        f.restype = C.c_int
+    return lib, f
+
 def decompress(payload, n):
     if n > MAX_CHUNK: raise ValueError('chunk exceeds limit')
-    out=C.create_string_buffer(n)
-    if payload.startswith(b'\x28\xb5\x2f\xfd'):
-        lib=C.CDLL(ctypes.util.find_library('zstd') or 'libzstd.so.1')
-        f=lib.ZSTD_decompress; f.argtypes=[C.c_void_p,C.c_size_t,C.c_void_p,C.c_size_t]; f.restype=C.c_size_t
-        size=f(out,n,payload,len(payload))
-    else:
-        lib=C.CDLL(ctypes.util.find_library('lz4') or 'liblz4.so.1')
-        f=lib.LZ4_decompress_safe; f.argtypes=[C.c_void_p,C.c_void_p,C.c_int,C.c_int]; f.restype=C.c_int
-        size=f(payload,out,len(payload),n)
-    if size!=n: raise ValueError('decompressed size mismatch')
+    out = C.create_string_buffer(n)
+    zstd = payload.startswith(b'\x28\xb5\x2f\xfd')
+    lib, f = decoder(zstd)
+    size = f(out,n,payload,len(payload)) if zstd else f(payload,out,len(payload),n)
+    if size != n: raise ValueError('decompressed size mismatch')
     return out.raw
 
 def u32(b,p): return struct.unpack_from('<I',b,p)[0],p+4
