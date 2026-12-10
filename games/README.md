@@ -9,6 +9,9 @@ This is the standalone game collection, separate from the asset and code librari
 | Astroland | Adaptation of MIT historical Astroland | Survive a bounded meteor shower |
 | Zombie Murder | Adaptation of MIT historical Zombie Murder - Random Level Gen | Explore seeded historical tiles and survive chasing enemies |
 
-These are independent adaptations, not identical original games: original executable scripts are excluded, and new server-only scripts replace selected gameplay. No original third-party remote assets, old admin grants, tools or external code loading are retained. The generated .rbxlx files and manifest become available when the build workflow commits them; check [catalog.json](catalog.json) for actual generated entries. Studio runtime verification is pending. The original source archives remain separate and are not automatically shipped. See [review notes](legacy-review.md).
+These are independent adaptations, not identical original games: original executable scripts are excluded, and new server-only scripts replace selected gameplay. No original third-party remote assets, old admin grants, tools or external code loading are retained. The four generated .rbxlx files are committed; see [catalog.json](catalog.json) for exact paths and verification. Studio runtime verification is pending. The original source archives remain separate and are not automatically shipped. See [review notes](legacy-review.md).
 
 Future full restorations should retain audited original code when rights and safety allow. An incomplete source review must not be presented as a clean original game. Models used by these games are also independently exported to assets/models/game-restorations.
+
+## Preserved original binary place derivatives
+[Preserved collection](preserved/README.md): Eagles Castle, Lost Thoughts Fortress and Pirates Heaven. This category retains original binary hierarchy, geometry and most properties, with documented media and script changes. Actual Game.rbxl files are available after the preservation workflow commits them; see the per-collection catalog. Not runtime tested.

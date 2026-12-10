@@ -21,3 +21,6 @@ The generated pack under assets/models/legacy-pack (once committed) is reconstru
 
 ## Standalone historical game adaptations
 Geometry under games/legacy and assets/models/game-restorations is adapted from the supplied MIT Old-Open-Source-Levels archive, copyright (c) 2020 Roblox Corporation. Full source license accompanies the generated files. New gameplay code is original RobloxForge MIT code. No original executable code or underlying remote media is included. See games/legacy-review.md and the generated catalog for limitations.
+
+## Preserved original binary places
+The games/preserved collection is derived from the same MIT historical level archive (Roblox Corporation 2020). Original source license accompanies the generated places. Media references are cleared and some mesh and script properties changed; original hierarchy and unrelated binary chunks are preserved. See games/preserved/README.md and catalog.json.

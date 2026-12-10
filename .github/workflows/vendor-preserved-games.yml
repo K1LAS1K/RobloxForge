@@ -1,0 +1,36 @@
+name: Preserve reviewed historical binary games
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-preserved-games.yml'
+      - 'tools/preserve_binary_games.py'
+      - 'games/preserved/**/*.luau'
+permissions:
+  contents: write
+concurrency:
+  group: preserved-historical-games
+  cancel-in-progress: false
+jobs:
+  preserve:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch verified source
+        run: curl --fail --location --max-time 120 --max-filesize 15000000 'https://codeload.github.com/Roblox/Old-Open-Source-Levels/zip/ab6927b221ab4a91a5664f69b5be64b98e782e75' -o "$RUNNER_TEMP/legacy.zip"
+      - name: Preserve and verify original binary hierarchy
+        run: python3 tools/preserve_binary_games.py "$RUNNER_TEMP/legacy.zip" .
+      - name: Commit validated actual binary files
+        run: |
+          git add -- games/preserved/
+          git add -f -- games/preserved/*/Game.rbxl
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Store three preserved historical binary place derivatives"
+          git push origin HEAD:main
