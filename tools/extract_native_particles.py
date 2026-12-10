@@ -72,7 +72,7 @@ def decode(data,n,typ,allow_infinite_rate=False):
             if not 2<=count<=20 or p+count*k*4>len(data):raise ValueError("sequence bounds")
             points=[[real(v) for v in struct.unpack_from("<"+"f"*k,data,p+i*k*4)] for i in range(count)]
             p+=count*k*4
-            if points[0][0]!=0 or points[-1][0]!=1 or any(a[0]>=b[0] for a,b in zip(points,points[1:])):
+            if points[0][0]!=0 or points[-1][0]!=1 or any(a[0]>b[0] for a,b in zip(points,points[1:])):
                 raise ValueError("invalid sequence times")
             out.append(points)
         if p!=len(data):raise ValueError("trailing sequence")
@@ -112,6 +112,10 @@ def inspect(raw):
     return [{"sourceProperties":json.loads(k),"sourceInstances":v} for k,v in groups.items()]
 
 def clamp(v,lo,hi):return min(hi,max(lo,v))
+def distinct_times(rows):
+    # Preserve raw decoded source points; last value wins for identical rounded time in output.
+    return list({row[0]:row for row in rows}.values())
+
 def adapted(source):
     p={k:v for k,v in source.items() if not k.startswith("Flipbook")}
     p["Enabled"]=False
@@ -126,14 +130,14 @@ def adapted(source):
         if k in p:p[k]=sorted(clamp(v,lo,hi) for v in p[k])
     for k,limit in (("Acceleration",200),("SpreadAngle",180)):
         if k in p:p[k]=[clamp(v,-limit,limit) for v in p[k]]
-    p["Color"]=[[t,*(clamp(x,0,1) for x in rgb),0] for t,*rgb,e in p["Color"]]
+    p["Color"]=distinct_times([[t,*(clamp(x,0,1) for x in rgb),0] for t,*rgb,e in p["Color"]])
     for k,lo,hi in (("Size",0,20),("Transparency",0,1),("Squash",-1,1)):
         if k in p:
             out=[]
             for t,v,e in p[k]:
                 v=clamp(v,lo,hi)
                 out.append([t,v,clamp(e,0,min(v-lo,hi-v))])
-            p[k]=out
+            p[k]=distinct_times(out)
     return p
 
 def prop(parent,k,v):
@@ -170,7 +174,7 @@ def export_archive(archive,out,rights):
     if not rights:raise ValueError("explicit rights confirmation required; no automatic publication")
     if out.exists():raise ValueError("output directory exists")
     # Inspect all candidate files before creating output; never unpack paths.
-    files=[]
+    files=[];seen_hashes=set()
     with zipfile.ZipFile(archive) as z:
         candidates=[i for i in z.infolist() if not i.is_dir() and i.filename.lower().endswith(".rbxl")]
         if len(candidates)>1000 or sum(i.file_size for i in candidates)>2*1024**3:raise ValueError("archive budget")
@@ -179,7 +183,10 @@ def export_archive(archive,out,rights):
             raw=z.read(i)
             if raw.startswith(b"version https://git-lfs.github.com/spec/v1"):continue
             profiles=inspect(raw)
-            if profiles:files.append((i.filename,hashlib.sha256(raw).hexdigest(),profiles))
+            sha=hashlib.sha256(raw).hexdigest()
+            if profiles:
+                if sha in seen_hashes:raise ValueError('duplicate source bytes; extract one representative archive member')
+                seen_hashes.add(sha);files.append((i.filename,sha,profiles))
     out.mkdir(parents=True,exist_ok=False);assets=[]
     for path,sha,profiles in files:
         for row in profiles:

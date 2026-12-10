@@ -25,6 +25,7 @@ class ParticleTests(unittest.TestCase):
         p=adapted(src)
         self.assertFalse(p["Enabled"]);self.assertEqual(p["Rate"],50)
         self.assertEqual(adapted({**src,"Rate":"Infinity"})["Rate"],50)
+        self.assertEqual(adapted({**src,"Transparency":[[0,0,0],[0,.4,0],[1,1,0]]})["Transparency"],[[0,.4,0],[1,1,0]])
         self.assertEqual(p["Lifetime"],[1,8]);self.assertEqual(p["SpreadAngle"],[-180,180])
         self.assertNotIn("FlipbookLayout",p);self.assertEqual(p["Transparency"][0],[0,.5,.5])
         root=ET.fromstring(xml_asset("test",p))
