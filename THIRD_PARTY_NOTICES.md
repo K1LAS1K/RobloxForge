@@ -42,3 +42,6 @@ Five exact uploaded-source Git blobs under library/third-party/packt-game-compon
 
 ## Community Construction original-mechanic variant
 The binary map in games/restored/community-construction derives from the existing sanitized MIT Old-Open-Source-Levels map, Roblox Corporation 2020. The three original source behaviors were reviewed and rewritten; all new code is original RobloxForge MIT. Local source license and provenance manifest included. New procedural effect props and synthesized audio are original MIT assets.
+
+## FLIPFALL
+Copyright (c) 2026 Soup, MIT. Source from supdinals/flipfall-obby commit 23a4c63db3623c1d9d0bf8d4e804f03bea603bef. Six runtime scripts, local Rojo project and generated place; changed code and exclusions documented under games/external/flipfall. No external media copied.

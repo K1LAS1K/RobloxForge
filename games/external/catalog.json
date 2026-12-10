@@ -1,0 +1,13 @@
+{
+  "games": [
+    {
+      "id": "flipfall-obby",
+      "path": "games/external/flipfall/Game.rbxlx",
+      "kind": "external-game-adaptation",
+      "source": "https://github.com/supdinals/flipfall-obby/tree/23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "license": "MIT",
+      "verification": "source review; generated XML; Studio pending",
+      "sourceProject": "games/external/flipfall/default.project.json"
+    }
+  ]
+}

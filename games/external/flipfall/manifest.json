@@ -1,0 +1,72 @@
+{
+  "upstream": "supdinals/flipfall-obby",
+  "commit": "23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+  "license": "MIT",
+  "originalAuthor": "Soup",
+  "sourceFiles": [
+    {
+      "path": "LICENSE",
+      "upstreamGitBlob": "a5c5cf076755bfd6959a83728f50abdede1b5219",
+      "modified": false
+    },
+    {
+      "path": "README.md",
+      "upstreamGitBlob": "aad27ee59a2bf8d8b1ae3849b9b0e1fbbbb92059",
+      "modified": false
+    },
+    {
+      "path": "default.project.json",
+      "upstreamGitBlob": "e793f149c5a49ef2d930480ebd215ded90641f42",
+      "modified": true
+    },
+    {
+      "path": "src/shared/Config.lua",
+      "upstreamGitBlob": "af3524fb6d5e0e49e79a2cfe871d649a9a0c6447",
+      "modified": false
+    },
+    {
+      "path": "src/server/Main.server.lua",
+      "upstreamGitBlob": "3ad5254a5b37355d9942485900288494f2df1be9",
+      "modified": false
+    },
+    {
+      "path": "src/server/FlipService.lua",
+      "upstreamGitBlob": "40e86d2f678bb8eeaa9974ef54ea9eba14f92262",
+      "modified": true
+    },
+    {
+      "path": "src/server/GameService.lua",
+      "upstreamGitBlob": "dd50b3d520b20326a3bbcec389b96c8158b60b3e",
+      "modified": true
+    },
+    {
+      "path": "src/client/FlipClient.client.lua",
+      "upstreamGitBlob": "2919a26b81c8297cd7f7f0de2f673982e3e9ad64",
+      "modified": false
+    },
+    {
+      "path": "src/server/CourseBuilder.lua",
+      "upstreamGitBlob": "4b3cb8f7232eed0534cefbd140a2ed6b5fa03ce8",
+      "modified": true
+    }
+  ],
+  "excluded": [
+    "make.fun grader main.ts",
+    "package.json",
+    "PLAY.json",
+    ".makefun/owner.json",
+    ".gitignore"
+  ],
+  "review": {
+    "allSixGameScriptsRead": true,
+    "remoteRateLimit": "0.45 seconds per player, no payload",
+    "externalCodeLoading": "none observed",
+    "assetDependencies": "procedural course; no external asset IDs",
+    "studioTested": false,
+    "rojoBuildTested": false,
+    "limitations": [
+      "Humanoid ceiling locomotion, crate multiplayer contention, platform transport and course completion require Studio verification.",
+      "Proximity checks do not prevent all client movement exploits."
+    ]
+  }
+}

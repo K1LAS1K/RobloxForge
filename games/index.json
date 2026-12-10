@@ -36,15 +36,21 @@
       "catalog": "games/restored/catalog.json",
       "kind": "original-mechanic-adaptations",
       "committedPlaceCount": 1
+    },
+    {
+      "catalog": "games/external/catalog.json",
+      "kind": "external-game-adaptations",
+      "committedPlaceCount": 1
     }
   ],
-  "totalCommittedPlaces": 48,
+  "totalCommittedPlaces": 49,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
     "gameplayAdaptations": 23,
     "historicalEnvironments": 22,
-    "originalExamples": 3
+    "originalExamples": 3,
+    "externalGameAdaptations": 1
   },
   "exactSourceAliases": 26,
   "representedSourceEntries": 70,
