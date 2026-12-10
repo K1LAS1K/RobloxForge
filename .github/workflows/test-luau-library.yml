@@ -1,0 +1,23 @@
+name: Compile original modules and run pure Luau tests
+on:
+  push:
+    branches: [main]
+    paths: ['library/**','src/**','registry.json','tools/test_luau.py','.github/workflows/test-luau-library.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch and verify pinned official Luau CLI
+        run: |
+          curl --fail --location --max-time 90 --max-filesize 10000000 'https://github.com/luau-lang/luau/releases/download/0.749/luau-ubuntu.zip' -o "$RUNNER_TEMP/luau.zip"
+          echo "f568cabf32f3ab69ce164de023cc0a089027092395b03ac66ec7093570f11bc4  $RUNNER_TEMP/luau.zip" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/luau"
+          unzip -j "$RUNNER_TEMP/luau.zip" luau luau-compile -d "$RUNNER_TEMP/luau"
+          chmod +x "$RUNNER_TEMP/luau/luau" "$RUNNER_TEMP/luau/luau-compile"
+      - name: Compile and test registered original modules
+        run: python3 tools/test_luau.py --luau "$RUNNER_TEMP/luau/luau" --compiler "$RUNNER_TEMP/luau/luau-compile"

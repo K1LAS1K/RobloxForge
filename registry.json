@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.2.0",
+  "projectVersion": "0.3.0",
   "modules": [
     {
       "id": "inventory",
@@ -61,7 +61,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/combat/CombatRules.spec.luau"
+      "test": "library/combat/CombatRules.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "armor-rules",
@@ -71,7 +72,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/ArmorRules.spec.luau"
+      "test": "library/gameplay/ArmorRules.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "claim-once",
@@ -81,7 +83,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/ClaimOnce.spec.luau"
+      "test": "library/gameplay/ClaimOnce.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "grid-plan",
@@ -91,7 +94,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/GridPlan.spec.luau"
+      "test": "library/gameplay/GridPlan.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "launch-pad-rules",
@@ -111,7 +115,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/PortalRules.spec.luau"
+      "test": "library/gameplay/PortalRules.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "round-state",
@@ -121,7 +126,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/RoundState.spec.luau"
+      "test": "library/gameplay/RoundState.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "spawn-budget",
@@ -131,7 +137,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/SpawnBudget.spec.luau"
+      "test": "library/gameplay/SpawnBudget.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "storm-plan",
@@ -151,7 +158,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/WeightedLoot.spec.luau"
+      "test": "library/gameplay/WeightedLoot.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "result-session",
@@ -161,7 +169,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/security/ResultSession.spec.luau"
+      "test": "library/security/ResultSession.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "quiz-session",
@@ -171,7 +180,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/QuizSession.spec.luau"
+      "test": "library/gameplay/QuizSession.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "crafting-rules",
@@ -181,7 +191,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/CraftingRules.spec.luau"
+      "test": "library/gameplay/CraftingRules.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "quest-progress",
@@ -191,7 +202,8 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/QuestProgress.spec.luau"
+      "test": "library/gameplay/QuestProgress.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "tycoon-ledger",
@@ -201,19 +213,51 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/TycoonLedger.spec.luau"
+      "test": "library/gameplay/TycoonLedger.spec.luau",
+      "testEnvironment": "luau-cli"
+    },
+    {
+      "id": "profile-state",
+      "path": "library/persistence/ProfileState.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/ProfileState.spec.luau",
+      "testEnvironment": "luau-cli"
+    },
+    {
+      "id": "remote-budget",
+      "path": "library/security/RemoteBudget.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/RemoteBudget.spec.luau",
+      "testEnvironment": "luau-cli"
+    },
+    {
+      "id": "value-label",
+      "path": "library/ui/ValueLabel.luau",
+      "category": "ui",
+      "authority": "client",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": []
     }
   ],
   "planned": [
-    "persistence",
-    "remote-gateway",
-    "ui",
     "studio-plugin",
     "mcp-workflow",
     "production-ready-combat",
     "persistent-quests",
     "production-world-streaming",
-    "studio-integration"
+    "studio-integration",
+    "datastore-adapter",
+    "remote-dispatcher",
+    "ui-component-library"
   ],
   "note": "Root is a library, not a game. Implemented-example is not production-ready or runtime-certified. Original independent utilities have no external module dependencies; Roblox engine datatypes may be required. Some scripts are runtime bodies rather than modules and are not indexed here."
 }

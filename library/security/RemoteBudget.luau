@@ -16,7 +16,7 @@ function B.new(rate:number,burst:number,maxPlayers:number,actions:{string}):Stat
 	return {rate=rate,burst=burst,maxPlayers=maxPlayers,actions=allowed,players={},count=0}
 end
 function B.allow(s:State,userId:number,action:string,now:number):boolean
-	if not finite(userId) or userId%1~=0 or not s.actions[action] or not finite(now) then return false end
+	if not finite(userId) or userId%1~=0 or type(action)~="string" or not s.actions[action] or not finite(now) then return false end
 	local p=s.players[userId]
 	if not p then
 		if s.count>=s.maxPlayers then return false end

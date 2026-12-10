@@ -17,7 +17,7 @@ function UI.bind(value:ValueBase,label:TextLabel,formatValue:(any)->string):()->
 	local function refresh()
 		if not active then return end
 		local ok,result=pcall(formatValue,(value :: any).Value)
-		if ok and type(result)=="string" then label.Text=string.sub(result,1,500) end
+		if active and ok and type(result)=="string" then label.Text=string.sub(result,1,500) end
 	end
 	change=value:GetPropertyChangedSignal("Value"):Connect(refresh)
 	destroyedValue=value.Destroying:Connect(stop)

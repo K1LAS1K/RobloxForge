@@ -7,3 +7,6 @@ Reviewed educational code and original standalone utilities, kept separate from 
 For new game mechanics, see the knowledge base, then add reusable server/client/shared modules with contracts and tests to src/.
 
 Four additional original Packt Chapter03 examples are stored locally: Table, Vector, Instance and String. See Chapter03/README.md for context and review limitations. No imported example runs automatically.
+
+## Current module index
+[Registry](../registry.json) indexes 22 original independent modules with authority, paths, and test metadata. [Persistence](persistence/README.md), [UI](ui/README.md) and RemoteBudget in security/ are new reusable primitives. Reviewed Packt reference examples are under third-party/packt; five further files are documented in ADDITIONAL-EXAMPLES.md. CLI tests run only original explicitly selected modules; Roblox engine-dependent modules are compiled but not executed by CLI. Studio remains necessary for engine behavior.

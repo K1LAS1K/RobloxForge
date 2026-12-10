@@ -24,3 +24,6 @@ Keep independent ready-to-open place files, game-specific source, provenance and
 
 ## Full game backlog
 Use games/intake/index.json and its per-source files to track every uploaded game/place entry, not just the published examples. Never report a sampled subset as completion. Update a source row only after verifying the actual output and rights/review status. Distinguish static scan, semantic review, preserved environment, playable adaptation and runtime validation. Archive-level licensing alone does not clear embedded third-party assets.
+
+## Verification
+Use `python tools/test_luau.py --luau /path/to/luau --compiler /path/to/luau-compile` for explicitly registered original CLI test candidates and syntax checks. Do not execute imported game scripts or third-party snippets. Report CLI, structural and Studio verification separately; a compile check is not a runtime or semantic security clearance.
