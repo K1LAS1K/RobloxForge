@@ -24,7 +24,7 @@ Use this repository to build many different Roblox experiences, not to launch Ro
 3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
 4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-The library currently includes 47 standalone place files (44 source derivatives and three original examples: 22 gameplay/interaction adaptations, 22 historical environments, three original examples), 221 independently exported game-derived geometry models across five bulk packs, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
+The library currently includes 47 standalone place files (44 source derivatives and three original examples: 22 gameplay/interaction adaptations, 22 historical environments, three original examples), 1,522 independently exported game-derived geometry models across six bulk packs, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
 ## Review labels
 
@@ -50,3 +50,5 @@ The [complete game intake catalog](games/intake/README.md) tracks all 818 suppli
 
 ## One local catalog
 Use `python tools/library_catalog.py --kind asset turret`, `python tools/library_catalog.py --kind module --category security`, or `python tools/library_catalog.py --intake Nexus`. [Catalog guide](tools/LIBRARY-CATALOG.md). The tool checks actual local paths and optionally recorded hashes. [Source-matched VR backpack subset](library/third-party/nexus-vr-backpack/README.md) includes four exact historical modules and a locally adapted text-only icon. No external texture loading in the adapted icon; no VR runtime testing.
+
+[Historical binary models](assets/models/legacy-binary/README.md): 1,301 new standalone models containing 41,614 source parts from 27 historical binary places. Duplicate geometry groups are recorded separately. Studio import pending; source game coverage unchanged.

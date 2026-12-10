@@ -49,7 +49,8 @@
     "assets/models/recovered/manifest.json",
     "assets/models/ruddev/manifest.json",
     "assets/manifest.json",
-    "assets/models/creator-examples/manifest.json"
+    "assets/models/creator-examples/manifest.json",
+    "assets/models/legacy-binary/manifest.json"
   ],
   "originalExamples": {
     "catalog": "games/original/catalog.json",
