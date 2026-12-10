@@ -2,7 +2,7 @@
 
 ## Workflow
 1. Read registry.json and docs/modules.md. Only entries marked implemented exist; check verification status separately.
-2. Locate the server/shared/client boundary in default.project.json. Choose the smallest compatible modules; do not invent paths or APIs.
+2. Locate the server/shared/client boundary in the selected game's or template's project file; the root is a library, not a game. Choose the smallest compatible modules; do not invent paths or APIs.
 3. Implement game-specific composition in a separate project or example, not by hardcoding gameplay into generic modules.
 4. Treat all RemoteEvent/RemoteFunction data as hostile. Validate type, bounds, ownership, authorization, distance where applicable, and rate. Never accept client-provided currency, damage, XP or inventory state.
 5. Keep private state and write operations on the server. Replicate only required views. Clean up player state and connections on removal.
@@ -18,3 +18,6 @@ For each user-supplied source or game archive, inspect the actual contents befor
 
 ## Local-first collection policy
 Maintain actual reusable files under assets/ and library/ wherever redistribution rights and technical safety permit. Prefer offline, dependency-free implementations and examples over link lists. For game imports, inventory and parse without executing, then semantically review scripts and external dependencies; remove or replace risky components, and reconstruct static models from allowlisted geometry/property data where licensing permits. Never label a keyword scan or script removal as proof of safety. Preserve provenance and third-party notices. Do not install or execute unreviewed content; keep it outside shipped runtime. A missing license is not permission. Do not present Git LFS pointer text as a usable asset. Record exclusions and reasons. Distinguish actual local files from asset ID references, which can be private, moderated or require owner permission. Add genre-neutral metadata, versioned APIs, tests, and exact paths for both humans and agents.
+
+## Game collection policy
+Keep independent ready-to-open place files, game-specific source, provenance and verification status under games/. Keep original licensed models and other reusable assets separately under assets/, reusable systems under library/ or src/, and starting templates under templates/. Never require a consumer to open the repository root in Studio. Preserve original game content when rights and review allow; label partial restorations and gameplay rewrites honestly. Never call a reconstruction the original complete game or claim virus-free status. Prefer reviewed local payloads to links. Original scripts that cannot be safely retained may be replaced with locally authored implementations and a documented behavior comparison.

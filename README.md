@@ -1,36 +1,33 @@
 # RobloxForge
 
-AI-first, open-source Roblox game development framework for humans and AI agents.
+**A local-first Roblox development library for humans and AI agents. Not a Roblox game.**
 
-**Status: early foundation (0.1.0).** The starter modules are implemented, but Studio playtesting is still pending. Do not treat this as a production-ready game.
+Use this repository to build many different Roblox experiences, not to launch RobloxForge as an experience. It contains reusable actual files, independent games and maps, source code, engine documentation, and research indexes. You do not need Roblox Studio to browse or search the library.
 
-## Quick start
-1. Install [Roblox Studio](https://create.roblox.com/) and [Rojo](https://rojo.space/docs/).
-2. Clone this repository: `git clone https://github.com/K1LAS1K/RobloxForge.git`.
-3. Enter the repository and run `rojo build -o RobloxForge.rbxl`.
-4. Open the generated file in Studio and press Play. The server smoke test runs only in Studio; inspect Output.
-5. For live editing, run `rojo serve` and connect the Rojo Studio plugin.
+## Find what you need
 
-For AI agents: read [AGENTS.md](AGENTS.md), then [registry.json](registry.json), and use the module contracts in [docs/modules.md](docs/modules.md). Never assume a planned module exists.
+| Collection | Local entry point |
+|---|---|
+| Standalone game examples and restored games | [games/](games/README.md) |
+| Reusable models, meshes, textures, sound and animation data | [assets/](assets/README.md), [historical model pack](assets/models/legacy-pack/README.md) |
+| Reusable code and educational samples | [library/](library/README.md), [module registry](registry.json) |
+| Empty game starting points and focused demos | [templates/](templates/README.md) |
+| Official Roblox API and development guides | [Offline Creator Docs](knowledge/offline/creator-docs/README.md) |
+| Historical asset ID references | [Game indexes](knowledge/game-index/README.md) |
+| Genre recipes, review results and provenance | [Knowledge base](knowledge/README.md) |
+| Local search, import and auditing tools | [tools/](tools/README.md) |
 
-## Available now
-- Server-side inventory with capacity, integer counts, atomic add/remove and snapshots.
-- Server-side XP and level calculations.
-- Per-player/action token-bucket rate limiting.
-- Rojo starter project and Studio smoke test.
-- Machine-readable module registry and source intake policy.
+## For humans and AI
 
-## Roadmap
-See [docs/roadmap.md](docs/roadmap.md) and [docs/source-research.md](docs/source-research.md). Contributions should be original or have documented compatible licensing. The game archives are not included.
+1. Clone or download the repository.
+2. Search locally: `python tools/search_local.py inventory`, or browse the indexes above.
+3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
+4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-MIT license for original RobloxForge code. External projects and assets retain their own rights.
+The library currently includes the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
-## Developer and AI knowledge base
-Start at [knowledge/README.md](knowledge/README.md) for reviewed sources, engine guidance, game-mechanic research and community tooling. The [source registry](knowledge/sources.json) distinguishes inventory, partial static inspection and runtime validation. Research entries are not installed game modules.
+## Review labels
 
-## Self-contained asset and code library
-- [assets/](assets/README.md): actual local OBJ meshes, WAV effects, animation keyframes and native script-free Roblox models.
-- [library/](library/README.md): locally stored reviewed code, including attributed MIT examples.
-- [knowledge/asset-ids.json](knowledge/asset-ids.json): documented Roblox IDs, separate from offline files; permissions and availability must be verified.
-- [knowledge/game-development.md](knowledge/game-development.md): genre-neutral implementation recipes.
-Prefer checked-in content over external dependency links. Assets are not automatically loaded into the starter place.
+Original third-party games, sanitized geometry, and original gameplay rewrites are different categories. Do not describe any file as virus-free or production-ready merely because static review passed. Each game records what was retained, removed, rewritten and tested. Studio playtesting is pending unless explicitly recorded. Preserve per-source licenses and attribution; do not redistribute unlicensed content. See [third-party notices](THIRD_PARTY_NOTICES.md) and [intake protocol](knowledge/intake.md).
+
+MIT applies to original RobloxForge material. Vendored documentation and third-party material have their own notices.

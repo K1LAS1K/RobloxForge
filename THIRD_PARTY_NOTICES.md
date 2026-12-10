@@ -18,3 +18,6 @@ Selected exact documentation from Roblox/creator-docs under knowledge/offline/cr
 
 ## Bulk historical primitive model pack
 The generated pack under assets/models/legacy-pack (once committed) is reconstructed from the exact MIT archive Old-Open-Source-Levels, copyright (c) 2020 Roblox Corporation. Source hashes, model names and instance counts in its manifest; original license in the same directory. All original nonprimitive descendants, scripts, links and joint behavior are excluded. Geometry is adapted, not an original unmodified place. Some model groups overlap earlier hand-curated assets.
+
+## Standalone historical game adaptations
+Geometry under games/legacy and assets/models/game-restorations is adapted from the supplied MIT Old-Open-Source-Levels archive, copyright (c) 2020 Roblox Corporation. Full source license accompanies the generated files. New gameplay code is original RobloxForge MIT code. No original executable code or underlying remote media is included. See games/legacy-review.md and the generated catalog for limitations.
