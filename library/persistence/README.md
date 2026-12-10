@@ -1,0 +1,7 @@
+# Persistence primitives
+
+ProfileState is an original pure optimistic-concurrency state machine for server-owned numerical profiles. It is not a complete DataStore wrapper. A read failure or unrecognized schema returns nil; callers must not save defaults in either case. Changes are copied and a save ticket snapshots data and expected revision. A compare-and-swap UpdateAsync callback returns nil on a conflicting revision. Changes during an in-flight save remain dirty. Conflicts freeze writes until an explicit reload/reconciliation policy. Use exactly one outstanding ticket per profile, keep tickets private, and serialize completion. A failed network call can have an ambiguous outcome; do not blindly retry indefinitely or reclassify a conflicting write as success. This version has no session lock, lease, cross-server merging, shutdown scheduling, migration or purchase transaction support.
+
+Integrate through a trusted server adapter with bounded retry/backoff, DataStore request budgets, error reporting, and an isolated test store. The return from UpdateAsync must be checked against the exact ticket record; a callback returning nil is cancellation, not a successful save. No live data requests run in this library. Unit tests authored; Luau execution pending.
+
+See knowledge/security/packt-persistence-review.md and offline Creator Docs for DataStoreService, GlobalDataStore and best practices.
