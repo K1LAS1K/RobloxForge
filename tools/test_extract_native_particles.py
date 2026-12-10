@@ -14,6 +14,9 @@ class ParticleTests(unittest.TestCase):
         with self.assertRaises(ValueError):decode(data[:-1],1,21)
         with self.assertRaises(ValueError):decode(struct.pack("<ff",math.inf,2),1,23)
         with self.assertRaises(ValueError):inspect(b"not a binary")
+        encoded=((0x7f800000<<1)&0xffffffff).to_bytes(4,"big")
+        with self.assertRaises(ValueError):decode(encoded,1,4)
+        self.assertEqual(decode(encoded,1,4,True),["Infinity"])
     def test_adapt(self):
         src={"Enabled":True,"Rate":1000,"Lifetime":[1,100],"LightEmission":3,
              "SpreadAngle":[-360,360],"FlipbookLayout":2,
@@ -21,6 +24,7 @@ class ParticleTests(unittest.TestCase):
              "Transparency":[[0,.5,1],[1,1,0]]}
         p=adapted(src)
         self.assertFalse(p["Enabled"]);self.assertEqual(p["Rate"],50)
+        self.assertEqual(adapted({**src,"Rate":"Infinity"})["Rate"],50)
         self.assertEqual(p["Lifetime"],[1,8]);self.assertEqual(p["SpreadAngle"],[-180,180])
         self.assertNotIn("FlipbookLayout",p);self.assertEqual(p["Transparency"][0],[0,.5,.5])
         root=ET.fromstring(xml_asset("test",p))

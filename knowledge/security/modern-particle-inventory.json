@@ -13,7 +13,9 @@
       "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
       "emitters": 92,
       "uniqueProfiles": 55,
-      "published": null
+      "published": null,
+      "nonfiniteRateProfiles": 2,
+      "nonfiniteHandling": "Positive infinity only in Rate preserved as string Infinity, capped to 50 for exported effect; other nonfinite values rejected."
     },
     {
       "path": "DemonHunting_20240717_04.rbxl",

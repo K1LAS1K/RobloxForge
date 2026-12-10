@@ -31,15 +31,16 @@ def real(v):
     if not math.isfinite(v):raise ValueError("nonfinite property")
     return round(v,6)
 
-def floats(data,n):
+def floats(data,n,allow_infinite_rate=False):
     if len(data)!=4*n:raise ValueError("float array length")
     a=[]
     for i in range(n):
         v=int.from_bytes(bytes(data[j*n+i] for j in range(4)),"big")
-        a.append(real(struct.unpack(">f",((v>>1)|((v&1)<<31)).to_bytes(4,"big"))[0]))
+        x=struct.unpack(">f",((v>>1)|((v&1)<<31)).to_bytes(4,"big"))[0]
+        a.append("Infinity" if allow_infinite_rate and x==math.inf else real(x))
     return a
 
-def decode(data,n,typ):
+def decode(data,n,typ,allow_infinite_rate=False):
     if not 0<=n<=MAX_EMITTERS:raise ValueError("emitter count")
     if typ==1:
         out=[];p=0
@@ -52,7 +53,7 @@ def decode(data,n,typ):
     if typ==2:
         if len(data)!=n or any(v not in (0,1) for v in data):raise ValueError("bool array")
         return [bool(v) for v in data]
-    if typ==4:return floats(data,n)
+    if typ==4:return floats(data,n,allow_infinite_rate)
     if typ==18:
         if len(data)!=n*4:raise ValueError("enum array")
         return [int.from_bytes(bytes(data[j*n+i] for j in range(4)),"big") for i in range(n)]
@@ -99,7 +100,7 @@ def inspect(raw):
                 n=count
         elif classes.get(ident,("",0))[0]=="ParticleEmitter" and name in SOURCE_FIELDS:
             if name in props or b[p]!=SOURCE_FIELDS[name]:raise ValueError("property schema mismatch "+name)
-            props[name]=decode(b[p+1:],classes[ident][1],b[p])
+            props[name]=decode(b[p+1:],classes[ident][1],b[p],name=="Rate")
     if not ended or offset!=len(raw):raise ValueError("invalid end chunk")
     if n==0:return []
     if not CORE_FIELDS.issubset(props):raise ValueError("missing emitter properties")
@@ -114,6 +115,7 @@ def clamp(v,lo,hi):return min(hi,max(lo,v))
 def adapted(source):
     p={k:v for k,v in source.items() if not k.startswith("Flipbook")}
     p["Enabled"]=False
+    if p.get("Rate")=="Infinity":p["Rate"]=50
     bounds={"Rate":(0,50),"Brightness":(0,10),"Drag":(0,100),"LightEmission":(0,1),
             "LightInfluence":(0,1),"TimeScale":(0,1),"VelocityInheritance":(0,1),
             "ShapePartial":(0,1),"ZOffset":(-20,20)}
