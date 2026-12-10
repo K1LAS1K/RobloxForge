@@ -1,0 +1,41 @@
+{
+  "archive": "creator-docs-main.zip",
+  "files": [
+    {
+      "p": "content/en-us/reference/engine/classes/Instance.yaml",
+      "sha": "9c60074f89bf992bdc5abb48ab9404523a11f4c7",
+      "size": 82666
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/BasePart.yaml",
+      "sha": "bb506c1de4df5cedc6fd641070cefbf236f3c548",
+      "size": 120809
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Humanoid.yaml",
+      "sha": "553bfb93334dd7a2882489291c86830b05939b7f",
+      "size": 122229
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/UserInputService.yaml",
+      "sha": "dc270f16fbaeb0ae07feb407d6b119fed4a2fd62",
+      "size": 94922
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/GuiObject.yaml",
+      "sha": "ba25a398e8bcd90529e36751fe49f0379473b9fe",
+      "size": 67802
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/ScreenGui.yaml",
+      "sha": "f471304057121742e52b5331a82a96f7c734d47e",
+      "size": 8032
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/MarketplaceService.yaml",
+      "sha": "3675fa269d97f2342c2bfc4b3ecc23e5f19837d1",
+      "size": 89092
+    }
+  ],
+  "rejected": []
+}
