@@ -1,0 +1,41 @@
+{
+  "archive": "creator-docs-main.zip",
+  "files": [
+    {
+      "p": "content/en-us/reference/engine/classes/AnimationController.yaml",
+      "sha": "6d3ee203ee62c0ba3a3b76560e68c9bd42e9e659",
+      "size": 4703
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/AnimationTrack.yaml",
+      "sha": "664fc0b1ad3931a4d36791ed46f290605c729290",
+      "size": 28413
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Keyframe.yaml",
+      "sha": "41dbd40408b9c4c631a3b270c448fcaad214b2d6",
+      "size": 10071
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/KeyframeSequence.yaml",
+      "sha": "a83454b53a394b13fb07abbc56259af35229d835",
+      "size": 5192
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Pose.yaml",
+      "sha": "6eca2e202ebb730d9263c3d0ada19fc81655acf8",
+      "size": 6191
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Attachment.yaml",
+      "sha": "a539b21e89d550b0d839fc094702a944fce4a11f",
+      "size": 15832
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/SoundService.yaml",
+      "sha": "ce24425b6e118f952df760383f8f7dbd5596a21d",
+      "size": 22629
+    }
+  ],
+  "rejected": []
+}
