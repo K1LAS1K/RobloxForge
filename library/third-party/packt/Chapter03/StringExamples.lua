@@ -8,7 +8,7 @@ myString = "Separated\nby\nlines"
 print(myString) 
 
 
-local myString = [[This string
+myString = [[This string
 can span
 multiple lines.]] 
 

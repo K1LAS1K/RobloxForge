@@ -27,3 +27,6 @@ Priority: authoritative API documentation first, original implementations with t
 
 ## Nested archives and reusable replacements
 [Review coverage](games/review-coverage.md): 818 place entries including four nested binary places; selected dangerous external execution and debug HTTP behavior reviewed. [Packt round and loot review](security/packt-round-loot.md): original safe primitives in library/gameplay. [Offline API snapshot](offline/creator-docs/) contains 25 selected full documents, with exact source blob manifests. [Tools](../tools/README.md) includes actual binary and XML review utilities and a primitive geometry reconstruction tool.
+
+## Re-review of the seven supplied archives
+[Source rescan](security/source-rescan.md): all seven ZIP identities rechecked, 59 standalone scripts rescanned, selected code read in full. Two more historical geometry models and four educational examples are stored locally. Offline Creator Docs now contains 32 complete guides/API files, with manifests 01–05. Static results are not runtime clearance.

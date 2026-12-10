@@ -30,3 +30,6 @@ All models are static visual geometry, not the original gameplay. See knowledge/
 
 ## Automated reconstruction — team beacon color variants
 Blue, Green and Black variants: seven Parts each. All four source beacon scripts (including Red) have identical decoded source SHA-256 8a298fc72bc46144089396ac7f2ab5412fa2dc2bea7ec6a67a02db505b650a7e. The original script, BodyPosition and BodyVelocity are excluded. The new extractor builds fresh geometry-only XML, disables touch and checks finite sizes/rotations. Three local outputs passed class, part-count and no reference/source/content assertions. No Studio test yet. License unchanged.
+
+## Overhead ramp
+The first source Model named Overhead Ramp contains 25 Part descendants and seven nested Model nodes, no executable descendants. The flat overhead-ramp.rbxmx reconstructs actual positions, dimensions and rotations; near-zero precision rounded, touch disabled, no source references or scripts. Studio import pending.
