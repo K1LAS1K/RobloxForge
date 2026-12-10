@@ -1,0 +1,46 @@
+name: Recover historical built-in mesh models
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/extract_legacy_local_mesh.py','.github/workflows/vendor-legacy-local-mesh.yml']
+permissions:
+  contents: write
+concurrency:
+  group: legacy-local-mesh
+  cancel-in-progress: false
+jobs:
+  extract:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch pinned source
+        run: curl --fail --location --max-time 120 --max-filesize 15000000 'https://codeload.github.com/Roblox/Old-Open-Source-Levels/zip/ab6927b221ab4a91a5664f69b5be64b98e782e75' -o "$RUNNER_TEMP/legacy.zip"
+      - name: Extract and verify local mesh models
+        run: python3 tools/extract_legacy_local_mesh.py "$RUNNER_TEMP/legacy.zip" .
+      - name: Register collection and verify whole catalog
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('games/index.json')
+          x=json.loads(p.read_text())
+          manifest='assets/models/legacy-local-mesh/manifest.json'
+          if manifest not in x['independentAssetManifests']:
+              x['independentAssetManifests'].append(manifest)
+          p.write_text(json.dumps(x,indent=2)+'\n')
+          PY
+          python3 tools/library_catalog.py --verify-hashes --limit 1
+      - name: Commit actual models and catalog
+        run: |
+          git add -- assets/models/legacy-local-mesh/ games/index.json
+          git add -f -- assets/models/legacy-local-mesh/*/*.rbxmx
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Store historical built-in mesh model collection and verified catalog"
+          git push origin HEAD:main

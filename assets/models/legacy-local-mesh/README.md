@@ -1,0 +1,5 @@
+# Historical built-in mesh models
+
+Native script-free models reconstructed from the same exact 27 binary MIT Old Open Source Levels source places (Roblox Corporation 2020). Retains only local SpecialMesh types Head, Torso, Wedge, Sphere, Cylinder and Brick plus BlockMesh and CylinderMesh, with finite bounded positive Scale, bounded Offset and normalized VertexColor. Both MeshId and TextureId must be empty. Excludes multiple meshes on one part, unsupported shapes, external content, avatar rigs, tools, unanchored and invisible parts. Groups contain at least one allowed local mesh; plain companion parts may overlap other collections. No source scripts, constraints, original beveled details, material or texture payloads. Visual mesh bounds may differ from collision, as in the source; validate in Studio before using. Positions recentered with source origin/referents recorded. Duplicates mapped within this pack only. See manifest and original MIT notice. No Studio test.
+
+MeshType values are based on the supplied Creator Docs reference en-us/reference/engine/enums/MeshType.yaml; 5 (FileMesh) is explicitly excluded.
