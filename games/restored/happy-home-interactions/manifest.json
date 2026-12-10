@@ -1,0 +1,34 @@
+{
+  "sourcePath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+  "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
+  "basePath": "games/heritage/happy-home-in-robloxia/Game.rbxl",
+  "baseGitBlob": "976f28e6f18213204029a9ac6c93caa325affd6b",
+  "outputGitBlob": "2c532c815786a48a03a8d9ed64759290b9875b35",
+  "sourceSlots": 6,
+  "previouslyActive": [
+    0,
+    1
+  ],
+  "newlyActive": [
+    2,
+    4,
+    5
+  ],
+  "disabled": [
+    3
+  ],
+  "originalParentPaths": [
+    "Workspace/Model/houseInteriorTV/Screen",
+    "Workspace/Model/HouseDoor",
+    "Workspace/Jeep",
+    "Workspace/Jeep",
+    "Workspace/SpaceHatch",
+    "Workspace/SpaceHatch"
+  ],
+  "sourceOriginalSHA256": {
+    "vehicle": "4ae3f313e647e230fee0873758b1600658cb8278cdfb1dd3105f626140e323ba",
+    "hatch": "f4baea62c9e526be435406a994d63dd853d6c361d6001c9e967555639b9ed1d9",
+    "smash": "f13006caa4a422dcc79aeadae702a24ca164dd5f01818dec9402289819f42dd7"
+  },
+  "verification": "exact base Git blob, names, original hierarchy, empty LinkedSource and disabled layout checked; only two binary property chunks changed; Studio pending"
+}

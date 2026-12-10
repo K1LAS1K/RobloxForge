@@ -20,6 +20,17 @@
       "gitBlob": "72344eb3f26a40f26b14bf99b56257002b3c58c3",
       "verification": "binary property patch; Studio pending",
       "newUniqueSource": false
+    },
+    {
+      "id": "happy-home-interactions",
+      "path": "games/restored/happy-home-interactions/Game.rbxl",
+      "kind": "partial-original-mechanic-restoration",
+      "sourcePath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "source": "Roblox/Old-Open-Source-Levels",
+      "license": "MIT",
+      "gitBlob": "2c532c815786a48a03a8d9ed64759290b9875b35",
+      "verification": "binary property patch; Studio pending",
+      "newUniqueSource": false
     }
   ]
 }

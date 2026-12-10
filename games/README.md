@@ -99,3 +99,5 @@ Three existing binary derivatives now include original local replacements on 45 
 [MineStuff-inspired mining](external/minestuff-adaptation/README.md): independent example adapted from an unfinished upstream MIT project, not an original full port. No Studio test.
 
 [Wishing Castle regeneration restoration](restored/wishing-castle/README.md): partial restoration with five original map-reset behaviors; old tools remain disabled. No Studio test.
+
+[Happy Home interaction restoration](restored/happy-home-interactions/README.md): new partial original-mechanic variant; old map preserved.

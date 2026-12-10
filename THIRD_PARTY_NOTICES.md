@@ -63,3 +63,6 @@ Copyright 2018 Austin Reuschle, MIT; exact BasicBlocks.lua from Nimblz/MineStuff
 
 ## Wishing Castle regeneration variant
 Map derivative from supplied MIT Old-Open-Source-Levels, Roblox Corporation 2020; new regeneration code original RobloxForge MIT. No remote source or media reintroduced. License and disposition manifest accompany the binary.
+
+## Happy Home interaction restoration
+Map derivative from Roblox/Old-Open-Source-Levels, Roblox Corporation 2020 MIT. New Jeep and hatch scripts original RobloxForge MIT. Existing adapted TV and house-door sources retained. License and exact source provenance included.
