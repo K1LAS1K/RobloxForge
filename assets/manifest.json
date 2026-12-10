@@ -752,6 +752,69 @@
       "partCount": 3,
       "dependencies": [],
       "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "checkpoint-beacon-effect-prop",
+      "path": "assets/models/effect-props/checkpoint-beacon.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated native effect model; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "campfire-effect-prop",
+      "path": "assets/models/effect-props/campfire.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated native effect model; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "magic-pedestal-effect-prop",
+      "path": "assets/models/effect-props/magic-pedestal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated native effect model; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "checkpoint-chime-audio",
+      "path": "assets/audio/gameplay/checkpoint-chime.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.42,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "round-start-audio",
+      "path": "assets/audio/gameplay/round-start.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.52,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "reward-sparkle-audio",
+      "path": "assets/audio/gameplay/reward-sparkle.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.5,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
     }
   ]
 }

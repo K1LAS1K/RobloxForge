@@ -31,13 +31,18 @@
       "catalog": "games/creator-examples/catalog.json",
       "kind": "creator-associated-local-adaptations",
       "committedPlaceCount": 2
+    },
+    {
+      "catalog": "games/restored/catalog.json",
+      "kind": "original-mechanic-adaptations",
+      "committedPlaceCount": 1
     }
   ],
-  "totalCommittedPlaces": 47,
+  "totalCommittedPlaces": 48,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
-    "gameplayAdaptations": 22,
+    "gameplayAdaptations": 23,
     "historicalEnvironments": 22,
     "originalExamples": 3
   },
@@ -57,5 +62,5 @@
     "catalog": "games/original/catalog.json",
     "committedPlaceCount": 3
   },
-  "sourceDerivedPlaceCount": 44
+  "sourceDerivedPlaceCount": 45
 }

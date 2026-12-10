@@ -33,7 +33,7 @@
       "count": 779
     }
   ],
-  "notice": "44 physical derivatives represent 70 source entries including 26 exact duplicates; 748 unmapped. Creator-associated reconstructions have source-specific permission evidence and selected code identity; full original place identity and third-party asset rights not established. Studio pending.",
+  "notice": "44 physical derivatives represent 70 source entries including 26 exact duplicates; 748 unmapped. Creator-associated reconstructions have source-specific permission evidence and selected code identity; full original place identity and third-party asset rights not established. Studio pending. One additional Community Construction variant is indexed separately; unique source coverage remains 70/818.",
   "publishedKinds": {
     "gameplayAdaptations": 22,
     "historicalEnvironments": 22
@@ -41,5 +41,7 @@
   "exactSourceAliases": 26,
   "representedSourceEntries": 70,
   "additionalCreatorPermissionCandidates": 6,
-  "additionalCreatorPermissionDerivatives": 6
+  "additionalCreatorPermissionDerivatives": 6,
+  "additionalRestorationVariants": 1,
+  "totalPhysicalSourceDerivativesIncludingVariants": 45
 }

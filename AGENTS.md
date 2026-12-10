@@ -27,3 +27,6 @@ Use games/intake/index.json and its per-source files to track every uploaded gam
 
 ## Verification
 Use `python tools/test_luau.py --luau /path/to/luau --compiler /path/to/luau-compile` for explicitly registered original CLI test candidates and syntax checks. Do not execute imported game scripts or third-party snippets. Report CLI, structural and Studio verification separately; a compile check is not a runtime or semantic security clearance.
+
+## Expanded corpus review and independent gameplay kit
+Run `tools/audit_archives.py` on local authorized ZIPs to reproduce structural findings. Never interpret flags or absence of flags as malware verdicts. Use `library/gameplay-kit/README.md` and `games/restored/catalog.json` to locate independent modules and restored variants. Do not count multiple variants as new source coverage. Verify exact asset/game paths through the local catalog before copying.

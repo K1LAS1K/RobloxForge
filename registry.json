@@ -283,6 +283,63 @@
       "dependencies": [],
       "test": "library/gameplay/WavePlan.spec.luau",
       "testEnvironment": "luau-cli"
+    },
+    {
+      "id": "weighted-pool",
+      "path": "library/gameplay-kit/WeightedPool.luau",
+      "authority": "server",
+      "category": "loot",
+      "api": [
+        "new(entries)",
+        "pick(pool, unitRandom)"
+      ],
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay-kit/GameplayKit.spec.luau",
+      "testEnvironment": "luau-cli"
+    },
+    {
+      "id": "checkpoint-state",
+      "path": "library/gameplay-kit/CheckpointState.luau",
+      "authority": "server",
+      "category": "progression",
+      "api": [
+        "new(maximum,last?)",
+        "advance(progress,checkpoint)",
+        "reset(progress)"
+      ],
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay-kit/GameplayKit.spec.luau"
+    },
+    {
+      "id": "spectator-roster",
+      "path": "library/gameplay-kit/SpectatorRoster.luau",
+      "authority": "client",
+      "category": "spectator",
+      "api": [
+        "normalize(ids,selfId?)",
+        "step(ids,current,direction)"
+      ],
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay-kit/GameplayKit.spec.luau"
+    },
+    {
+      "id": "cosmetic-effects",
+      "path": "library/gameplay-kit/CosmeticEffects.luau",
+      "authority": "client",
+      "category": "effects",
+      "api": [
+        "emit(part,amount)",
+        "tracer(container,origin,target,color,lifetime)"
+      ],
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": []
     }
   ],
   "planned": [

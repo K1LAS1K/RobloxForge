@@ -13,3 +13,6 @@ All modules are server-only, dependency-free and in-memory. They do not create r
 
 ## Verification
 Open the Rojo-built place in Studio and press Play. SmokeTest checks valid and invalid inputs, independent player/action buckets, refill and snapshots. The tests have not yet been executed in Studio.
+
+## Gameplay kit (independent examples)
+The four modules in [library/gameplay-kit](../library/gameplay-kit/README.md) are separate from the server Forge framework; select server/client authority as documented. The WeightedPool, CheckpointState and SpectatorRoster pure specs run together, while CosmeticEffects requires Roblox Studio.

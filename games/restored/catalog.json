@@ -1,0 +1,15 @@
+{
+  "games": [
+    {
+      "id": "community-construction-original-mechanics",
+      "path": "games/restored/community-construction/Game.rbxl",
+      "kind": "original-mechanic-adaptation",
+      "sourcePath": "ROBLOX/Miscellaneous/Community Construction.rbxl",
+      "source": "Roblox/Old-Open-Source-Levels",
+      "license": "MIT",
+      "gitBlob": "7bd9b72e13b44c0a839c2251559f953cf7982ad6",
+      "verification": "binary property patch; Studio pending",
+      "newUniqueSource": false
+    }
+  ]
+}
