@@ -253,6 +253,8 @@ def build(archives,output):
                     b.spawn(w,(0,2,0))
                 codefile=ROOT/'games/recovered'/ident/'Gameplay.luau'
                 code=codefile.read_text() if codefile.exists() else None
+                if code and ident in {'bangla-battlegrounds','broken-pvp','demon-hunting','battle-royale-demo'}:
+                    code += '\n'+(ROOT/'library/combat/ArenaRuntime.luau').read_text(encoding='utf-8')
                 if code:
                     s,_=b.item(b.root,'ServerScriptService','ServerScriptService')
                     _,p=b.item(s,'Script','Game');b.prop(p,'bool','Disabled','false');b.prop(p,'ProtectedString','Source',code)
@@ -261,7 +263,7 @@ def build(archives,output):
                 jsonfile(path.parent/'script-review.json',scripts)
                 records.append(dict(id=ident,sourceArchive=spec['id'],sourcePath=source,sourceSHA256=sourcehash,path=path.relative_to(output).as_posix(),sha256=sha(data),scriptInstances=len(scripts),sourceClassCounts=dict(classes),classes=dict(c),excludedPrimitiveCounts=excluded,kind='gameplay-adaptation' if code else 'primitive-map-recovery',verification='fresh allowlisted XML; no original executable source; Studio pending'))
     if len(records)!=7 or sum(x['scriptInstances'] for x in records)!=357:raise ValueError('source inventory changed')
-    jsonfile(games/'catalog.json',dict(games=records,notice='Recovered primitive layouts; not full original games. Three contain new local gameplay. No Studio tests.'))
+    jsonfile(games/'catalog.json',dict(games=records,notice='Recovered primitive layouts; not full original games. All seven contain new local gameplay adaptations. No Studio tests.'))
     jsonfile(assets/'manifest.json',dict(models=models,notice='Only primitive geometry, not MeshParts, terrain, third-party external assets or full original visuals. Source licenses included.'))
     jsonfile(games/'animation-intake.json',dict(clips=animations,notice='Original keyframe clip inventory only; per-clip authorship and redistribution rights not established.'))
     print(f'{len(records)} place files, {len(models)} standalone models, {sum(x["parts"] for x in models)} model parts, {len(animations)} animation candidates, {sum(x["scriptInstances"] for x in records)} source script slots omitted')
