@@ -103,3 +103,5 @@ Three existing binary derivatives now include original local replacements on 45 
 [Happy Home interaction restoration](restored/happy-home-interactions/README.md): new partial original-mechanic variant; old map preserved.
 
 [Soccer minigame](external/soccer-minigame/README.md): original field, scoring and server-owned kick mechanic based on reviewed source concept. No Studio test.
+
+[Packt original-layout Obby](restored/packt-obby-original-layout/README.md) keeps original geometry and session-based gameplay with external integrations disabled.

@@ -33,7 +33,7 @@
       "count": 779
     }
   ],
-  "notice": "44 physical derivatives represent 70 source entries including 26 exact duplicates; 748 unmapped. Creator-associated reconstructions have source-specific permission evidence and selected code identity; full original place identity and third-party asset rights not established. Studio pending. One additional Community Construction variant is indexed separately; unique source coverage remains 70/818. Wishing Castle regeneration variant also indexed; no newly mapped source entry. Happy Home interaction variant also indexed; no new source coverage.",
+  "notice": "44 physical derivatives represent 70 source entries including 26 exact duplicates; 748 unmapped. Creator-associated reconstructions have source-specific permission evidence and selected code identity; full original place identity and third-party asset rights not established. Studio pending. One additional Community Construction variant is indexed separately; unique source coverage remains 70/818. Wishing Castle regeneration variant also indexed; no newly mapped source entry. Happy Home interaction variant also indexed; no new source coverage. Packt Obby original-layout variant indexed separately; no new unique source coverage.",
   "publishedKinds": {
     "gameplayAdaptations": 22,
     "historicalEnvironments": 22
@@ -42,6 +42,6 @@
   "representedSourceEntries": 70,
   "additionalCreatorPermissionCandidates": 6,
   "additionalCreatorPermissionDerivatives": 6,
-  "additionalRestorationVariants": 3,
-  "totalPhysicalSourceDerivativesIncludingVariants": 47
+  "additionalRestorationVariants": 4,
+  "totalPhysicalSourceDerivativesIncludingVariants": 48
 }

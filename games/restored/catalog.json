@@ -31,6 +31,17 @@
       "gitBlob": "2c532c815786a48a03a8d9ed64759290b9875b35",
       "verification": "binary property patch; Studio pending",
       "newUniqueSource": false
+    },
+    {
+      "id": "packt-obby-original-layout",
+      "path": "games/restored/packt-obby-original-layout/Game.rbxl",
+      "kind": "original-layout-adaptation",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "source": "PacktPublishing/Coding-Roblox-Games-Made-Easy",
+      "license": "MIT",
+      "gitBlob": "cd64d06d19f0b95cb2b5c9daa65083889884f210",
+      "verification": "binary property patch; Studio pending",
+      "newUniqueSource": false
     }
   ]
 }

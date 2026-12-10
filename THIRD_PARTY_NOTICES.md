@@ -72,3 +72,6 @@ Copyright (c) 2023 Anoj Ganesh, MIT. Two exact inactive goal script references f
 
 ## Source sound configuration presets
 Native Sound settings adapted from two Roblox Corporation 2020 MIT Old-Open-Source-Levels places and two Packt 2020 MIT demo places. Local licenses, exact source hashes, source indices and original settings included. No audio bytes or active external SoundId included.
+
+## Packt Obby original-layout restoration
+Copyright Packt 2020 MIT. Uploaded binary matches upstream commit 7ef4d2e2d9a44807fba4c2fa4017fcaff1899250, Chapter05/ObbyDemo.rbxl. Original hierarchy and native properties preserved except documented chunks; replacement Luau original MIT; external media not active.

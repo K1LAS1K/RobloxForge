@@ -1,0 +1,40 @@
+{
+  "upstream": "PacktPublishing/Coding-Roblox-Games-Made-Easy",
+  "commit": "7ef4d2e2d9a44807fba4c2fa4017fcaff1899250",
+  "sourcePath": "Chapter05/ObbyDemo.rbxl",
+  "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+  "sourceGitBlob": "9451b3df0cae1a797ac19c440ed58c7e4c984e18",
+  "outputGitBlob": "cd64d06d19f0b95cb2b5c9daa65083889884f210",
+  "originalScriptSlots": 9,
+  "originalHierarchyPreserved": true,
+  "changedChunks": [
+    "HttpService.HttpEnabled",
+    "LocalScript.Disabled",
+    "LocalScript.Source",
+    "ModuleScript.Source",
+    "ParticleEmitter.Texture",
+    "Script.Disabled",
+    "Script.Source",
+    "Sound.SoundId"
+  ],
+  "clearedMedia": {
+    "SoundId": 7,
+    "Texture": 1
+  },
+  "replacedScripts": [
+    "ServerHandler",
+    "LocalHandler"
+  ],
+  "disabled": [
+    "ToolHandler"
+  ],
+  "stubbedModules": [
+    "Effects",
+    "Data",
+    "Physics",
+    "PartFunctions",
+    "Initialize",
+    "Monetization"
+  ],
+  "verification": "uploaded source Git blob, slot names, empty links, property-only patch; Studio pending"
+}
