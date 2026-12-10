@@ -139,7 +139,7 @@ def prop(parent,k,v):
         node=ET.SubElement(parent,"Vector3" if k=="Acceleration" else "Vector2",name=k)
         for axis,x in zip("XYZ",v):ET.SubElement(node,axis).text=str(x)
         return
-    if k=="Color" or k in SEQUENCES:
+    if k=="Color" or (k in SEQUENCES and isinstance(v,list)):
         tag="ColorSequence" if k=="Color" else "NumberSequence"
         value=" ".join(str(x) for row in v for x in row)+" "
     elif k in RANGES:tag="NumberRange";value=" ".join(map(str,v))
