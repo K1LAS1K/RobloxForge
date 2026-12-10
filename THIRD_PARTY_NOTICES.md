@@ -97,3 +97,6 @@ Copyright (c) 2020 Lucien Greathouse, MIT. Three exact model blobs from jballe/r
 Desert Bus standalone adaptation embeds the three reviewed source model Item trees from the pinned MIT demo. Runtime and simulation code are original RobloxForge MIT; no upstream runtime or dependency copied.
 
 Eight more exact Packt references from the same pinned MIT archive were added, including original Windows-1252 PlayerServiceExamples bytes. See the twelve-file manifest. Inactive reference format only.
+
+## Modern native Beam/Trail settings
+MIT Dewan Mukto, from supplied RobloxGames maps BrokenPVPgame and DemonHunting; local license and exact source hashes, class indices, decoded property values, and adaptation decisions included. No texture media or source scripts copied.

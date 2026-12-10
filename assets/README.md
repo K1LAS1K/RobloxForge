@@ -43,3 +43,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Packt Obby native parts](models/packt-obby-parts/README.md): 9 script-free native gameplay geometry presets and layout, actual source metadata preserved.
 
 [Desert Bus models](models/desert-bus/README.md): three exact upstream models, no scripts or remote media.
+
+[Modern Beam and Trail effects](models/modern-beams-trails/README.md): 29 native source-derived profiles; 74 source instances, exact curves and local preview attachments.

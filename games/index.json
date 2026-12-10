@@ -73,7 +73,8 @@
     "assets/models/coastal-worldgen/manifest.json",
     "assets/models/brick-building/manifest.json",
     "assets/models/packt-obby-parts/manifest.json",
-    "assets/models/desert-bus/manifest.json"
+    "assets/models/desert-bus/manifest.json",
+    "assets/models/modern-beams-trails/manifest.json"
   ],
   "originalExamples": {
     "catalog": "games/original/catalog.json",

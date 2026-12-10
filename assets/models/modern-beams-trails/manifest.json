@@ -1,0 +1,3697 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "RobloxGames-main.zip",
+  "assets": [
+    {
+      "id": "pvp-beam-0",
+      "path": "assets/models/modern-beams-trails/pvp-beam-0.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        41,
+        42,
+        45,
+        47,
+        48,
+        52,
+        53,
+        54
+      ],
+      "sourceName": "MuzzleFlash",
+      "originalTextureReference": "rbxassetid://872910628",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.839216,
+            0.670588,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0.917647,
+            0.435294,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": false,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 5,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 1,
+        "Width1": 1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.839216,
+            0.670588,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0.917647,
+            0.435294,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": false,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 5,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 1,
+        "Width1": 1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-6",
+      "path": "assets/models/modern-beams-trails/pvp-beam-6.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        6
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://3867967806",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 0,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 0,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-7",
+      "path": "assets/models/modern-beams-trails/pvp-beam-7.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        7
+      ],
+      "sourceName": "Beam1",
+      "originalTextureReference": "rbxassetid://1287002748",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-8",
+      "path": "assets/models/modern-beams-trails/pvp-beam-8.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        8,
+        12
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://2463944225",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.796078,
+            0.270588,
+            0
+          ],
+          [
+            0.707155,
+            1,
+            0.798884,
+            0.280833,
+            0
+          ],
+          [
+            1,
+            1,
+            0.964706,
+            0.886275,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.888604,
+            0.907104,
+            0
+          ],
+          [
+            0.983355,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.796078,
+            0.270588,
+            0
+          ],
+          [
+            0.707155,
+            1,
+            0.798884,
+            0.280833,
+            0
+          ],
+          [
+            1,
+            1,
+            0.964706,
+            0.886275,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.888604,
+            0.907104,
+            0
+          ],
+          [
+            0.983355,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-9",
+      "path": "assets/models/modern-beams-trails/pvp-beam-9.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        9,
+        13
+      ],
+      "sourceName": "Beam1",
+      "originalTextureReference": "rbxassetid://1287002748",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.169014,
+            0.95082,
+            0
+          ],
+          [
+            0.523688,
+            0.765027,
+            0
+          ],
+          [
+            0.786172,
+            0.431694,
+            0
+          ],
+          [
+            0.987196,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.169014,
+            0.95082,
+            0
+          ],
+          [
+            0.523688,
+            0.765027,
+            0
+          ],
+          [
+            0.786172,
+            0.431694,
+            0
+          ],
+          [
+            0.987196,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-10",
+      "path": "assets/models/modern-beams-trails/pvp-beam-10.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        10
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://2463944225",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0.964706,
+            0.886275,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 0.5,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.051216,
+            0.748634,
+            0
+          ],
+          [
+            0.126761,
+            1,
+            0
+          ],
+          [
+            0.193342,
+            0.442623,
+            0
+          ],
+          [
+            0.25096,
+            1,
+            0
+          ],
+          [
+            0.353393,
+            0.251366,
+            0
+          ],
+          [
+            0.418694,
+            1,
+            0
+          ],
+          [
+            0.471191,
+            0.147541,
+            0
+          ],
+          [
+            0.537772,
+            0.857924,
+            0
+          ],
+          [
+            0.653009,
+            0,
+            0
+          ],
+          [
+            0.717029,
+            1,
+            0
+          ],
+          [
+            0.814341,
+            0,
+            0
+          ],
+          [
+            0.896287,
+            1,
+            0
+          ],
+          [
+            0.992318,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.25,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0.964706,
+            0.886275,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 0.5,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.051216,
+            0.748634,
+            0
+          ],
+          [
+            0.126761,
+            1,
+            0
+          ],
+          [
+            0.193342,
+            0.442623,
+            0
+          ],
+          [
+            0.25096,
+            1,
+            0
+          ],
+          [
+            0.353393,
+            0.251366,
+            0
+          ],
+          [
+            0.418694,
+            1,
+            0
+          ],
+          [
+            0.471191,
+            0.147541,
+            0
+          ],
+          [
+            0.537772,
+            0.857924,
+            0
+          ],
+          [
+            0.653009,
+            0,
+            0
+          ],
+          [
+            0.717029,
+            1,
+            0
+          ],
+          [
+            0.814341,
+            0,
+            0
+          ],
+          [
+            0.896287,
+            1,
+            0
+          ],
+          [
+            0.992318,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.25,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-11",
+      "path": "assets/models/modern-beams-trails/pvp-beam-11.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        11
+      ],
+      "sourceName": "Beam1",
+      "originalTextureReference": "rbxassetid://1287002748",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0.862745,
+            0.862745,
+            0.862745,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.085787,
+            0.754098,
+            0
+          ],
+          [
+            0.262484,
+            0.551913,
+            0
+          ],
+          [
+            0.604353,
+            0.431694,
+            0
+          ],
+          [
+            0.889885,
+            0.431694,
+            0
+          ],
+          [
+            0.991037,
+            0.284153,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.25,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0.862745,
+            0.862745,
+            0.862745,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.085787,
+            0.754098,
+            0
+          ],
+          [
+            0.262484,
+            0.551913,
+            0
+          ],
+          [
+            0.604353,
+            0.431694,
+            0
+          ],
+          [
+            0.889885,
+            0.431694,
+            0
+          ],
+          [
+            0.991037,
+            0.284153,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.25,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-14",
+      "path": "assets/models/modern-beams-trails/pvp-beam-14.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        14,
+        24
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://1286995910",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.921569,
+            0.560784,
+            0
+          ],
+          [
+            1,
+            1,
+            0.921569,
+            0.560784,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.921569,
+            0.560784,
+            0
+          ],
+          [
+            1,
+            1,
+            0.921569,
+            0.560784,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-15",
+      "path": "assets/models/modern-beams-trails/pvp-beam-15.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        15,
+        17,
+        25
+      ],
+      "sourceName": "Beam1",
+      "originalTextureReference": "rbxassetid://1287002748",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-16",
+      "path": "assets/models/modern-beams-trails/pvp-beam-16.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        16
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://2463944225",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.498039,
+            0.917647,
+            1,
+            0
+          ],
+          [
+            1,
+            0.498039,
+            0.917647,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.498039,
+            0.917647,
+            1,
+            0
+          ],
+          [
+            1,
+            0.498039,
+            0.917647,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-18",
+      "path": "assets/models/modern-beams-trails/pvp-beam-18.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        18
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://2463944225",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.639216,
+            0.639216,
+            0.639216,
+            0
+          ],
+          [
+            1,
+            0.34902,
+            0.34902,
+            0.34902,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 2,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.639216,
+            0.639216,
+            0.639216,
+            0
+          ],
+          [
+            1,
+            0.34902,
+            0.34902,
+            0.34902,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 2,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-19",
+      "path": "assets/models/modern-beams-trails/pvp-beam-19.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        19
+      ],
+      "sourceName": "Beam1",
+      "originalTextureReference": "rbxassetid://2463944225",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 3,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0.966445,
+            0.826612,
+            0
+          ],
+          [
+            1,
+            0.97731,
+            0.951751,
+            0.782223,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 50,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.02,
+            0,
+            0
+          ],
+          [
+            0.98,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 3,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-20",
+      "path": "assets/models/modern-beams-trails/pvp-beam-20.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        20
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://1286995910",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-21",
+      "path": "assets/models/modern-beams-trails/pvp-beam-21.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        21
+      ],
+      "sourceName": "Beam1",
+      "originalTextureReference": "rbxassetid://1287002748",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0.498039,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0.498039,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-22",
+      "path": "assets/models/modern-beams-trails/pvp-beam-22.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        22
+      ],
+      "sourceName": "Beam0",
+      "originalTextureReference": "rbxassetid://1286995910",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.25,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-23",
+      "path": "assets/models/modern-beams-trails/pvp-beam-23.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        23
+      ],
+      "sourceName": "Beam1",
+      "originalTextureReference": "rbxassetid://1287002748",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0.498039,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            0.498039,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": true,
+        "LightEmission": 1,
+        "LightInfluence": 0.5,
+        "Segments": 50,
+        "TextureLength": 0.1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 0.1,
+        "Width1": 0.1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-32",
+      "path": "assets/models/modern-beams-trails/pvp-beam-32.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        43,
+        44,
+        46
+      ],
+      "sourceName": "MuzzleFlash",
+      "originalTextureReference": "rbxassetid://872910628",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.839216,
+            0,
+            0,
+            0
+          ],
+          [
+            0.475874,
+            0.639216,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": false,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 5,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 1,
+        "Width1": 1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.839216,
+            0,
+            0,
+            0
+          ],
+          [
+            0.475874,
+            0.639216,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": false,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 5,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 1,
+        "Width1": 1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-beam-49",
+      "path": "assets/models/modern-beams-trails/pvp-beam-49.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Beam",
+      "sourceClassIndices": [
+        49,
+        50,
+        51,
+        55,
+        56,
+        57
+      ],
+      "sourceName": "MuzzleFlash",
+      "originalTextureReference": "rbxassetid://872910628",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0.746114,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0.917647,
+            0.435294,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": false,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 5,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 1,
+        "Width1": 1,
+        "ZOffset": 0
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0.746114,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0.917647,
+            0.435294,
+            0
+          ]
+        ],
+        "CurveSize0": 0,
+        "CurveSize1": 0,
+        "Enabled": false,
+        "FaceCamera": false,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Segments": 5,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "TextureSpeed": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "Width0": 1,
+        "Width1": 1,
+        "ZOffset": 0
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-trail-0",
+      "path": "assets/models/modern-beams-trails/pvp-trail-0.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        0,
+        2,
+        4
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "Enabled": true,
+        "FaceCamera": false,
+        "Lifetime": 2,
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            1,
+            0.5,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 2,
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            1,
+            0.5,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "pvp-trail-1",
+      "path": "assets/models/modern-beams-trails/pvp-trail-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        1,
+        3,
+        5
+      ],
+      "sourceName": "TireTrail",
+      "originalTextureReference": "",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "Enabled": true,
+        "FaceCamera": false,
+        "Lifetime": 15,
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0,
+        "TextureLength": 1,
+        "TextureMode": 1,
+        "Transparency": [
+          [
+            0,
+            0.7,
+            0
+          ],
+          [
+            0.8,
+            0.7,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 5,
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0,
+        "TextureLength": 1,
+        "TextureMode": 1,
+        "Transparency": [
+          [
+            0,
+            0.7,
+            0
+          ],
+          [
+            0.8,
+            0.7,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-0",
+      "path": "assets/models/modern-beams-trails/demon-trail-0.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        0
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://2443461141",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0.666667,
+            0,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.035,
+        "LightEmission": 0.7,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0,
+        "TextureLength": 0.5,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0.694604,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0.666667,
+            0,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.035,
+        "LightEmission": 0.7,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0,
+        "TextureLength": 0.5,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0.694604,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-1",
+      "path": "assets/models/modern-beams-trails/demon-trail-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        1
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.2,
+        "LightEmission": 0.4,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.275,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": false,
+        "Lifetime": 0.2,
+        "LightEmission": 0.4,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.5,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.275,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-2",
+      "path": "assets/models/modern-beams-trails/demon-trail-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        2
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://4519882005",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0.776471,
+            0.776471,
+            0.776471,
+            0
+          ]
+        ],
+        "Enabled": true,
+        "FaceCamera": true,
+        "Lifetime": 0.25,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0.776471,
+            0.776471,
+            0.776471,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.25,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-3",
+      "path": "assets/models/modern-beams-trails/demon-trail-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        3,
+        4
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://4519882005",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.670588,
+            0.670588,
+            0.670588,
+            0
+          ],
+          [
+            1,
+            0.658824,
+            0.658824,
+            0.658824,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.670588,
+            0.670588,
+            0.670588,
+            0
+          ],
+          [
+            1,
+            0.658824,
+            0.658824,
+            0.658824,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-5",
+      "path": "assets/models/modern-beams-trails/demon-trail-5.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        5
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://4519882005",
+      "sourceProperties": {
+        "Brightness": 0.1,
+        "Color": [
+          [
+            0,
+            0.776471,
+            0.776471,
+            0.776471,
+            0
+          ],
+          [
+            1,
+            0.776471,
+            0.776471,
+            0.776471,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 0.1,
+        "Color": [
+          [
+            0,
+            0.776471,
+            0.776471,
+            0.776471,
+            0
+          ],
+          [
+            1,
+            0.776471,
+            0.776471,
+            0.776471,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-6",
+      "path": "assets/models/modern-beams-trails/demon-trail-6.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        6
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://4519882005",
+      "sourceProperties": {
+        "Brightness": 10,
+        "Color": [
+          [
+            0,
+            0.419608,
+            0.003922,
+            1,
+            0
+          ],
+          [
+            1,
+            0.419608,
+            0.003922,
+            1,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 10,
+        "Color": [
+          [
+            0,
+            0.419608,
+            0.003922,
+            1,
+            0
+          ],
+          [
+            1,
+            0.419608,
+            0.003922,
+            1,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-7",
+      "path": "assets/models/modern-beams-trails/demon-trail-7.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        7
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://4519882005",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.47451,
+            0.443137,
+            0.494118,
+            0
+          ],
+          [
+            1,
+            0.47451,
+            0.443137,
+            0.494118,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.47451,
+            0.443137,
+            0.494118,
+            0
+          ],
+          [
+            1,
+            0.47451,
+            0.443137,
+            0.494118,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-8",
+      "path": "assets/models/modern-beams-trails/demon-trail-8.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        8
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://4519882005",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 0.5,
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-trail-9",
+      "path": "assets/models/modern-beams-trails/demon-trail-9.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourceArchive": "RobloxGames-main.zip",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Trail",
+      "sourceClassIndices": [
+        9
+      ],
+      "sourceName": "Trail",
+      "originalTextureReference": "rbxassetid://4519882005",
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.670588,
+            0.670588,
+            0.670588,
+            0
+          ],
+          [
+            1,
+            0.658824,
+            0.658824,
+            0.658824,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 1.5,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          [
+            0,
+            0.670588,
+            0.670588,
+            0.670588,
+            0
+          ],
+          [
+            1,
+            0.658824,
+            0.658824,
+            0.658824,
+            0
+          ]
+        ],
+        "Enabled": false,
+        "FaceCamera": true,
+        "Lifetime": 1.5,
+        "LightEmission": 1,
+        "LightInfluence": 1,
+        "MaxLength": 0,
+        "MinLength": 0.1,
+        "TextureLength": 1,
+        "TextureMode": 0,
+        "Transparency": [
+          [
+            0,
+            0.6875,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "WidthScale": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0.19375,
+            0
+          ]
+        ]
+      },
+      "verification": "binary native property and sequence decode; local attachments and blank texture; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "sourceInstances": 74,
+  "uniqueProfiles": 29,
+  "notice": "All 58 Beam and 16 Trail source settings inspected across two maps; grouped by exact decoded native properties rounded to six decimals. Source attachment geometry replaced with local 2-stud preview anchor; all disabled, remote textures blank; one lifetime capped 15 to 5 seconds. Some source beams have completely transparent sequences; preserved intentionally. Original texture IDs provenance only. No source scripts or original media bytes."
+}
