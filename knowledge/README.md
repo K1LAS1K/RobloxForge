@@ -30,3 +30,6 @@ Priority: authoritative API documentation first, original implementations with t
 
 ## Re-review of the seven supplied archives
 [Source rescan](security/source-rescan.md): all seven ZIP identities rechecked, 59 standalone scripts rescanned, selected code read in full. Two more historical geometry models and four educational examples are stored locally. Offline Creator Docs now contains 32 complete guides/API files, with manifests 01–05. Static results are not runtime clearance.
+
+## Documentation expansion
+46 full selected official documents are stored in the repository after manifest 07. The exact uploaded snapshot contains 2,269 English .md/.yaml documents (1,039 Markdown and 1,230 YAML) plus two licenses. The tested bulk importer in tools/import_creator_docs.py materializes these locally from the supplied archive. The remaining documents have not been pushed. See the media review below.
