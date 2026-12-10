@@ -27,3 +27,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Packt particles](models/packt-particles/README.md) and [original procedural particle textures](textures/procedural-particles/README.md): six native effect configurations and three local PNG files. Original remote media excluded.
 
 [FLIPFALL parts](models/flipfall/README.md) (ten static source-derived props) and [original R6 clips](animations/ORIGINAL-R6.md) (three new authored sequences). Source and original licenses documented separately.
+
+[Original obby audio](audio/obby-kit/README.md): five local PCM WAV cues with source reference provenance.

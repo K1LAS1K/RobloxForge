@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "obby-coin",
+      "path": "assets/audio/obby-kit/coin.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bits": 16,
+      "frames": 2880,
+      "durationSeconds": 0.18,
+      "gitBlob": "bf7512fe1f0aede3c1afae525a8012d8c57b2edd",
+      "verification": "generated PCM; Studio upload/playback pending",
+      "dependencies": []
+    },
+    {
+      "id": "obby-checkpoint",
+      "path": "assets/audio/obby-kit/checkpoint.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bits": 16,
+      "frames": 4160,
+      "durationSeconds": 0.26,
+      "gitBlob": "aba0d837e135dc05d7e520ee562642990907f761",
+      "verification": "generated PCM; Studio upload/playback pending",
+      "dependencies": []
+    },
+    {
+      "id": "obby-gravity-flip",
+      "path": "assets/audio/obby-kit/gravity-flip.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bits": 16,
+      "frames": 4000,
+      "durationSeconds": 0.25,
+      "gitBlob": "1d9b6b14d9726511944f8a6159fc7f2fdb773162",
+      "verification": "generated PCM; Studio upload/playback pending",
+      "dependencies": []
+    },
+    {
+      "id": "obby-platform",
+      "path": "assets/audio/obby-kit/platform.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bits": 16,
+      "frames": 2880,
+      "durationSeconds": 0.18,
+      "gitBlob": "0868be4b060c7f229843708d0303690726a9b657",
+      "verification": "generated PCM; Studio upload/playback pending",
+      "dependencies": []
+    },
+    {
+      "id": "obby-finish",
+      "path": "assets/audio/obby-kit/finish.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bits": 16,
+      "frames": 5760,
+      "durationSeconds": 0.36,
+      "gitBlob": "20e735f85b44055635ce9e007dde383e32eed35c",
+      "verification": "generated PCM; Studio upload/playback pending",
+      "dependencies": []
+    }
+  ],
+  "sourceReview": {
+    "archive": "Coding-Roblox-Games-Made-Easy-main.zip",
+    "sourcePath": "Chapter05/ObbyDemo.rbxl",
+    "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+    "soundReferences": [
+      {
+        "name": "Next Stage",
+        "instances": 2,
+        "externalId": "1836989284",
+        "replacement": "checkpoint.wav"
+      },
+      {
+        "name": "coin",
+        "instances": 5,
+        "externalId": "4481540947",
+        "replacement": "coin.wav"
+      }
+    ],
+    "note": "External audio bytes not embedded; original cues independently synthesized, not reproductions."
+  }
+}

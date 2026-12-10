@@ -69,3 +69,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Packt particle presets](assets/models/packt-particles/README.md): six source-derived models representing 12 effect instances, plus three original replacement PNG textures. External texture IDs are not shipped as active references.
 
 [FLIPFALL course props](assets/models/flipfall/README.md) add ten standalone source-shaped parts. Three [original R6 animation clips](assets/animations/ORIGINAL-R6.md) add jump preparation, landing and idle. Static generation only; no Studio test.
+
+[Original obby audio kit](assets/audio/obby-kit/README.md): five independently synthesized WAV cues; no remote audio copied.
