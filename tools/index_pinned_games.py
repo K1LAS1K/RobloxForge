@@ -74,9 +74,16 @@ def main():
     parser.add_argument("--fetch-pinned",action="store_true")
     args = parser.parse_args()
     args.archives.mkdir(parents=True,exist_ok=True)
+    failures = []
     for spec in SOURCES:
         big=spec["id"]=="uncopylocked-library"
         if (args.group=="small" and big) or (args.group=="large" and not big): continue
-        run(spec,args.archives,args.output,args.fetch_pinned)
+        try:
+            run(spec,args.archives,args.output,args.fetch_pinned)
+        except Exception as exc:
+            failures.append({"source":spec["id"],"error":str(exc)})
+            print(f"{spec['id']}: failed verification or indexing: {exc}",flush=True)
+    dump(args.output/f"import-{args.group}-failures.json",failures)
+    if failures: raise SystemExit(1)
 
 if __name__ == "__main__": main()

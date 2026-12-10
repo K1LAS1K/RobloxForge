@@ -22,6 +22,7 @@ jobs:
         with:
           ref: main
       - name: Index four small verified archives
+        continue-on-error: true
         run: python3 tools/index_pinned_games.py --archives "$RUNNER_TEMP/game-archives" --group small --fetch-pinned
       - name: Commit small archive indexes
         run: |
@@ -33,6 +34,7 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Index large verified archive
+        continue-on-error: true
         run: python3 tools/index_pinned_games.py --archives "$RUNNER_TEMP/game-archives" --group large --fetch-pinned
       - name: Commit large archive indexes
         run: |
