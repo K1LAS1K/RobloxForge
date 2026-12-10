@@ -1,0 +1,1069 @@
+{
+  "models": [
+    {
+      "path": "assets/models/ruddev/menu/menu-ground-+0-+0-01.rbxmx",
+      "sourceFile": "Main Menu.rbxl",
+      "sourceSHA256": "16ebc465a5b77a8cd9780679abc0314d59cad921e89103ff418d5196d161bc36",
+      "group": "Ground",
+      "parts": 1,
+      "sha256": "dcf02720d0039fce52e09254c1c56d00f4cda9284d704411e2f12e6f2cbce4b1"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-lobby-+0-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Lobby",
+      "parts": 840,
+      "sha256": "abbc7c2ea03f3ded5985f34249a59fd582b2953293355a65918f18b544f275e2"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--6--5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "e6c31004c1d98abc5574bf4737a2e608ebed8af15700c1d7fe456e94e2d9d1fe"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--6--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "43bd710d412e719c9ab3e9a2554a0e0811ada2ff092706c03f2dbc8f7782e140"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--6--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "b5ebac491a6fb6b54b605507e1758b463e40f1b72f6e4457201595e5614fb011"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--6-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "bdbccd95155de0441d984df919945fb6b522e8f8c81c15d711724ae8f398b6e7"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--6-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "6d80b9563642cce1c22a5b6fdca18f721e4d32f763ce8b8e142dbbbbd9902f87"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--6-+4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "baba57d3fbebed9ab13e691d6ada2edecd08c46c5b3330d3c8ec8a2326866efe"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--5--6-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "c8fbf9296b18ec9f70422dcfef39752d8e8e81003f8336d5a2e284dd911b02b4"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--5-+5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "d9693a7fff60fe3de73186958fa32efcb173b430dc55850d4ba69502e5c1e570"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4--6-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "0e95bbb5763b5107cbf5f933c92beeb03d75558409a4dd3cccd8c285f4187e9e"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 141,
+      "sha256": "aa41d0a7bf16201eb9153588ab1b2837a1d3ab92b309e56d85e7cdb6996d194e"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 89,
+      "sha256": "a0d3af6f3e0e673fb592321577665dca5d9ae106608c407770b0c15da20d490e"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 54,
+      "sha256": "1946b04073d0826cab403abb5aa73d5dcbf38cc696ecf69c8668960258e8549f"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4--1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 54,
+      "sha256": "5a85465aef0aeb9d8923da4146933cb541fcf29e23d1c077f4ccc66729e6a28a"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 25,
+      "sha256": "93f0a5b32e412650ca0024b71384f3e72026b288334d89623cc5d48428b7cce7"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 34,
+      "sha256": "9a8b49553c25705639dd992f21f21d28cad36ead08b58dd2f9279ba553f481ab"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 49,
+      "sha256": "6d849f154f3698bbc029c11dadb34a2b5ee9d0845ffa7cf9ec444ffda644d3a9"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 45,
+      "sha256": "eb14f06adb49a4fa1e0511573398280a68df573b96a931dd37d992d4f5d3cc94"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--4-+5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "538de91f0af402b8a1c53c5e8d67b2f185db8156a0cb92f769113830fc4ece08"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3--5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 38,
+      "sha256": "00654a51064012e0e08ba2cff0f081d08ea4c03d2d18c34fdddf782a49d200b8"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 352,
+      "sha256": "1dbe8331376ca496f15975cb785eea8f7112932ed8143b90c195d3ed5b3a10b3"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 135,
+      "sha256": "8afc137a25fc44e8f2dcaf4abe6f1613e8cdfe8cb7dde72a9a933fdfdb3c0ba7"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 159,
+      "sha256": "74ee5e8a0cfb1034758388d71bb2fb20ad64dc645f29f207b6cf0fb990fa136e"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3--1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 433,
+      "sha256": "8b9cdeb691c24d5bb01bacd10e6ae087e80c28d813e2025d1ac5d052def33b6a"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 246,
+      "sha256": "34adc5638ce3044aeeb3081cf14030b076d44e134cb46868d1b2842f426ee1ca"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 223,
+      "sha256": "0abf47f362f46f3c644f7c966949bebf48923b66c81f8e133376ec94f8008dce"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1249,
+      "sha256": "cb439dbd5e07b3b3b7bfcc597f7177bbf840f6d19c1dd4bd5f9d5efdb465e934"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 673,
+      "sha256": "422f5b5ef10a41fd810bd9a11e03b08766fc1dda4c2cbd334c5fde3f1b1a1211"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--3-+4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 33,
+      "sha256": "5962fc5f794694947d7497520557388845e96b803fe1d37fecd2881e8be429cc"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2--6-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "5028f57f05a09547309aa5d504a0ab4d11fdc0885dfd8d82ec168ae45173c004"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2--5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 227,
+      "sha256": "b0ccd22ca3b83a9e10348de67abf356ad7f2fcc8f38faf3a5ed99159186d14f8"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 531,
+      "sha256": "0cdb75c8379bd86d97de4663dcebdae5ef2a7c245a42248acc5967f4094227cf"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 33,
+      "sha256": "8e660b6b5e09bd5a2be0630dc624eddbec6334786bd00fbbaa54dd53b957bd28"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 464,
+      "sha256": "f3e3fd7f79ade9e8288d9c10c826a242e7cfbcea0db751fd57d627ffb8c7db6a"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2--1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 287,
+      "sha256": "e90506bfbb1ebffaacfbb22606e8aa81f0f800380dcf877a539cff1a2d5f845a"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 967,
+      "sha256": "f90c7109d8c5353d9ca7393eeb4d149a5b2f7f05e9dae6796667ef6d5d1efcda"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 745,
+      "sha256": "7b66f5298460881ecb3d034ec42f0970b734635522e5a922a09ec963f275f4b0"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1054,
+      "sha256": "6a40b95fd70d0abbacb23677317a13d1654ed65466fb1cf3f7b52623ee88c888"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 59,
+      "sha256": "cf090e4db1a486c36670026a88f5c7f83b26cda2dbff61db5e1086b84624e313"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2-+4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 30,
+      "sha256": "b2e491a7bb0ce50433f7e4f5d76f19a210047e9f29b88bc96166cf3d86ccb107"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--2-+5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "6095040807b3bc123b1e60d886bed987c5974444fb55a816b5acfaa8a1d1bbdb"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1--5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 4,
+      "sha256": "f3dd2cf649ea438469d3eecaad9c4a3ba8625c4b63bd567003c0dfcdcd13199c"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 281,
+      "sha256": "0f6804ea4058d4e6366da64d3b16ff6447ccae45c10d7c1315b541ed24198ab8"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 47,
+      "sha256": "1d5661bd1e220fb0f6a76422270b9a8f9024cd39f512ac6470d222d2f8f921dc"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "b881a1cdff80f130c271a233a5b2ef44ba6b980bc80b682388b6f0f1129b427b"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1--2-02.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "1e33a4c410429b3c269829f335300c1bd652a9bf4fc0722e317233f3ed2f6a4b"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1--2-03.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 526,
+      "sha256": "4c138a830c2131d14e6a1994bbeeee323531c22819a17706a05c00d9165cf150"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1--1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 378,
+      "sha256": "5049f2052214c70704ec58828eaa153ef655c0b3e5a2ba57402634e8e6fdbfbd"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1168,
+      "sha256": "7debe1ee582b6f1670da388366952a3fbd3cdb952ca3a19fab115097bb41f1ff"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 984,
+      "sha256": "84bd7c43ea3ee468d66b85f75d6142a795010e71ba3f600f3001d71a0ceb529c"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "88d01912275ee0f5bc7875e0af27459f8fb523317ee20478bb32c81c15a2481d"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1-+2-02.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "64866599df7e6a3d111d256c7b3831105171758b3b914a240f735759c9d1fd07"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1-+2-03.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1914,
+      "sha256": "e14d9527df1a9708ece1a015bd2da7466a815fcc7d852d048fc00a3d4ab356ad"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 458,
+      "sha256": "23c3c05fae878222e2032f701a567a8e1ff8e9f0417020725c922826106b1b73"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map--1-+4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 28,
+      "sha256": "0f802c952baf896354fcf6ad0a5f9d2f54034fd551e974da860b84ba82911ffd"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0--6-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "53fea8b9ccea83101cf7207aeac4dd508c414a74d0f9e0ecd2c8a4b28a6364c2"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0--5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 11,
+      "sha256": "a4feb1023547f1fa94775222f66a4293dfd3a3ba717a35c19c478017c5d35f90"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1295,
+      "sha256": "d48f61fb9ccb8459b9fec2cf21bf5bdfc566a55913f0cb09606623b0f284f29e"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 57,
+      "sha256": "290fc5e282daad20bc8ad52dd2bb7a003d8ec2124488999454359d9c1a102285"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 541,
+      "sha256": "efaa7bb45841a23db035fa39d9a06699f461e5a3f145a3e8bfda5af2f586c2d1"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0--1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1156,
+      "sha256": "23e6ed8e6d0b1617a202e412a424fa4d852e4e78c3649540bbbdc4fab326e8e3"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1672,
+      "sha256": "0d5b8132a4f0405bdf5eea930b5ddc9da5f6d4435d027ef32968d5d30ddaaf87"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1133,
+      "sha256": "4d763d3c890e6c902e968402ae6e7b6b492612513096cd607de8052a6ce37f35"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1920,
+      "sha256": "ed8fd53a3c6793fbdbee3d9ff2c0bf3d1432fbac6e3e851b08a0bef2eaa83010"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 881,
+      "sha256": "d367b460d006d8144e9aba6b8765a65609590975a06ad7db1a6d7bef051ccd79"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0-+4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 36,
+      "sha256": "885e3db46a4b3ac20a073bb7016988f8d9ffecd9575eea3a0985ef89d140307a"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+0-+5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "f2d9c57a7527c28c5aec85136c5dd1fd81a9898c2bfe43a8498dfb42e3d85de1"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 59,
+      "sha256": "cc49d352c0dac8060d0fcf33e53d4315a9964e8046faf0b793d7c564b1a78b0b"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1042,
+      "sha256": "2989d4ba1c814a5c543822d71c8d521a592bff1f8929dfe0a602d152cee0e323"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 663,
+      "sha256": "303a3acbe12a562ecab618e710d266533afc741c39ae7c749594a29c1fb45e39"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1--1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 471,
+      "sha256": "014bca8e38aa84fcb5f70227b74551d85d3c5b8e3d3cde7653e94877a0f1d481"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 710,
+      "sha256": "ef9496ccf1ba0875105061ea090b0d865b0f224f6f524680d8d5ad913f203301"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "841716ef23b4d9458f8e781514f66e511c8c1df322868c6cc4a7e542b002d202"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1-+1-02.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 631,
+      "sha256": "2cf4702da7907735beef8f3fca9a1c8c5cc1ebaa9a79f0b70691643b6fddad16"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1137,
+      "sha256": "e5e2eabb7829d44ad9a44137817b2c6aa0c2ba9be3c2de9ad7f189b813647fc2"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 437,
+      "sha256": "dacdc7fd0628bea268a553001217a559b263fcced4710c0bd62c5b93f2dfbb28"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+1-+4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 9,
+      "sha256": "9abb69eccf41170a1076cc37b7ba1e197dd20f8599e594efcf8704c4abfef343"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2--6-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "bbee4fdfc6177b732b58481c187bfff2768111640c6fd66cbb644160d9499711"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "024c0d95b9a4cd03272b6306b5edde47241a7afcd7fe42778fad0acaacce811e"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2--4-02.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 141,
+      "sha256": "f98e2b72b82afb4c11a17f38b029350af62f8544f35f898046a800d16043dd54"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1594,
+      "sha256": "b2a8245b078c3ab1c374dfd29a7e65f3240d0415a6e1bd482a8a31476de672b4"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1417,
+      "sha256": "1784897fee006849b43322a9060db6cf9f10240edd12cef60e37bd0c5db6dfb5"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2--1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1344,
+      "sha256": "dbaabc4d5d743bdb66388638bfb4f822bd5e66b74e7091cb7b90111804ae4837"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1721,
+      "sha256": "230616da909b93739fee1d3cfebf09d7c17376c07b4ad9e76b8ac54e9c8d41e8"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 247,
+      "sha256": "869ac55ac41c51f74297a9534ef3c54dccd834adc5df42cc42bf284fb6361244"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1222,
+      "sha256": "56000d4c25652c0193a27c239480462299872c87d5fe89d1226521d6597d9be7"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 43,
+      "sha256": "af63ec943cf0167d6fd85545f697d2f085054073be981dc5565e4a16ee2004cc"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+2-+5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "6d8badb19d8eb64236d0e65fe9fa8d8144e92cf166216894f4379c27c0e9f38e"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "b4beb683be93ec02e0ca87f95c4fe0af0a04ad77dd317aab31bc35aac5aeef56"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-02.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "f2a5a9732714071aa1a5f3b8c8396e18174c8721e8718327e0e004fde54682d4"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-03.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "81f9036c83805f1b2497604b79d6d27afff467e435d04a298cc8f664b50b4ea3"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-04.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "3e0365243156a6a557da26bca8254f4f0a82e36b5eddb1c1113d7e60cc119d84"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-05.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "b5436ac5348baacc3d243b1c190fcbd2d108ae3e9347163c52cd7ea3969f901b"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-06.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "13c98a1fc3352c47940166f7299ade75788a97c3247ebe0c02bef1533c9e6c29"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-07.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "09dfb093bd1c23ad963bf3a2ffc15fa1cd0c489596b8138be8d778fcadd7f878"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--4-08.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 774,
+      "sha256": "011857ea2f7ef02b7ca8f0a8da5718c7a2b7853f73d8d0e58f8c8880e1939107"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "db4625d96d4e6c1da6d5b48f4eb46ff6c06069962306d3a3f24ca2285d016a37"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--3-02.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 2500,
+      "sha256": "b208100be1eacffae53d8b9c543b3c6ee548f4333f722baf924ba20d2d5f9979"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--3-03.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 398,
+      "sha256": "bb81f4088985746fbf1fb4eef294577d6d4834e39946e210d55133091d6716f4"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 35,
+      "sha256": "e6469dc21c6e929b3efcf9d1f131267e2296eb1bc5b7871dd37eb05a7481c842"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3-+1-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 27,
+      "sha256": "73d8edb59171e56ed0bbd639f6ed6f63beb57ef85426f01ae7814e54b8391121"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 47,
+      "sha256": "855c09b3aaf6975bb8d35a22ec6cae343128b3443e74f6f083846d3674fb49cb"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+3-+3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 5,
+      "sha256": "5d0dda496fec4b9af68fe056940ee4427dffa32c10fb3adf36e78df24ed4b229"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+4--6-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "9c31dbc8f6b1008a47c32ade2a6f74c1ebefcfdbf240df88810f60d4dc1ac7f8"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+4--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 667,
+      "sha256": "eb7fb55200fde03a15da07af765fc5052edcc22f4d25d5f4db71e575ea17de1f"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+4--3-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 304,
+      "sha256": "c04bcad1baab3b8626f9f61bb77e8a89a019a883b0e98edd1e9028710593f259"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+4-+5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "decb98ac4c9ae41db343b2a44a1c485ddb1499f9df40411670f41b2c2b1586aa"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+5--5-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "74722536794ff92dc40c218a32a40b701f60012531eb770c1ee55f7dd5f86360"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+5--4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "756463a8fba58b036dbc7e9f3243bceb1f4848f5a985e71a54891d57003a3a5c"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+5--2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "bb5021c51e44b116d33025fec80f2dfb0a8e993894a7b26a826faea19868179c"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+5-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "74470baf657733b65928082e81f0f08240965affa51fd9911893eafe5263fc29"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+5-+2-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "ff5da2bc0ecbd9ec94742b43751cb1a8f6608a68af10f86c1f67b5dfc4764c5d"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-map-+5-+4-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Map",
+      "parts": 1,
+      "sha256": "846d8ce0ec6fd8166b4ffd37086e772194c4e5bfd302a4c3f4acf5ca2838e74d"
+    },
+    {
+      "path": "assets/models/ruddev/main/main-ocean-+0-+0-01.rbxmx",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "group": "Ocean",
+      "parts": 288,
+      "sha256": "e31ab7c8890fce28a47b80cdea34bba32c7c0bad9ba92d9e6b715c206a051fd0"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-ground-+0-+0-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Ground",
+      "parts": 45,
+      "sha256": "e58e965dfae232bf22d45bd2f87a89551a4de3a4bd083b08bfbb36c917caeacc"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-jumppad-+0-+0-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "JumpPad",
+      "parts": 25,
+      "sha256": "d541d41a61adf0c801d118b90f60259641ed40bfce9f6c2e3181b29e1c44bd67"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model--1--1-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 870,
+      "sha256": "f0896289118b915ff3dccf11c9a706ce4da142619608f354fc7a51e03b939146"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model--1-+0-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 2500,
+      "sha256": "255a1720396cc47b5b39fd384c08970155a767e0787e8bbdca9200ed10fc6e47"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model--1-+0-02.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 2500,
+      "sha256": "fdf8cfaeb2a0f6089dfcfd6945d05f666a951864e0bcfc791b382652df1fa84a"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model--1-+0-03.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 2500,
+      "sha256": "09d99baaa7e70e6b8b78cff88e015951b57e6b1185b0cbef62949488778e9ac3"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model--1-+0-04.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 233,
+      "sha256": "c6d25cbbe1caa4da081391f3f1fb77b8d8cdd7048c5ff06e8b6c41d1ddd01459"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+0--1-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 528,
+      "sha256": "02a3bda6e8a7fda032074889fcf9eb80dfb4d3d140bc2aaa62ecabf65b66d9ff"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+0-+0-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 605,
+      "sha256": "b5e3c19a3cc5e997543335acb1bef92be7d8c521da0c916f8374ab3961f528b4"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+0-+1-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 10,
+      "sha256": "949bc4e7eeed00db3400d4f036f7e8196d6a6cfe12aa0f9f2f94f5aa75b8f71b"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+1--1-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 105,
+      "sha256": "038bb934a3c1e5188558054372fa6b6a2fd062ee39f12f082c1348b035b43ab6"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+1-+0-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 444,
+      "sha256": "b5b8594233ad17fc2b66eec054baa6564963639813f383cdd8c623c0259cc31f"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+1-+1-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 8,
+      "sha256": "dca312adb8bd968227b596259dbdc48eb1aeb8f2aeb7ab690c3f7215ada52aa1"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+2--1-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 6,
+      "sha256": "bab88f8814ffd45fa5375ce10854787fba0816f67beae5e6c39418c7ca1091d3"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+2-+0-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 90,
+      "sha256": "41b78a36d27b012926752a51f9b7b134a8c367b2bcb9800f0aa2479cbf223d2d"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-model-+2-+1-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Model",
+      "parts": 1,
+      "sha256": "5e98b856758c09facaa2440890b7f50994ad7dcb802f7215cc43f5bb8f0216af"
+    },
+    {
+      "path": "assets/models/ruddev/test/test-watchtower-+0-+0-01.rbxmx",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "group": "Watchtower",
+      "parts": 166,
+      "sha256": "cd1a6b406748c684b7f740c7153d53cd1baa9ddbd45482fa7a7797c6a3fb682b"
+    },
+    {
+      "path": "assets/models/ruddev/animation/animation-ground-+0-+0-01.rbxmx",
+      "sourceFile": "RBR Animation.rbxl",
+      "sourceSHA256": "0fd0195be7f9a530c2996f67201a1a06c63255654757e6a21c99d6662d3695a8",
+      "group": "Ground",
+      "parts": 1,
+      "sha256": "5d5c0d430c8b39b833eac82ae016334467208da2a5dee4c88df03251e52f183f"
+    }
+  ],
+  "notice": "Selected anchored primitive geometry only; no external meshes, terrain, original executable source, original clips or audio. Source permission and limitations in games/ruddev/README.md."
+}

@@ -1,0 +1,30 @@
+<roblox version="4"><Item class="Workspace" referent="RBX1"><Properties><string name="Name">Workspace</string></Properties><Item class="Folder" referent="RBX2"><Properties><string name="Name">Ground</string></Properties><Item class="Part" referent="RBX3"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4284702562</Color3uint8><Vector3 name="size"><X>512</X><Y>20</Y><Z>512</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item></Item><Item class="SpawnLocation" referent="RBX4"><Properties><string name="Name">RecoverySpawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0</float><Color3uint8 name="Color3uint8">4283474040</Color3uint8><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>3</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX6"><Properties><string name="Name">Game</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original offline menu/preview example on the retained baseplate. No purchases, data or teleport calls.
+local Players=game:GetService("Players")
+local colors={Color3.fromRGB(60,160,240),Color3.fromRGB(230,100,80),Color3.fromRGB(100,210,145)}
+local platform=Instance.new("Part");platform.Name="Preview";platform.Anchored=true;platform.Size=Vector3.new(8,1,8);platform.Position=Vector3.new(0,0.5,12);platform.Color=colors[1];platform.Parent=workspace
+local preview=Instance.new("Part");preview.Name="LocalPreview";preview.Anchored=true;preview.CanCollide=false;preview.Size=Vector3.new(3,5,2);preview.Position=Vector3.new(0,3.5,12);preview.Color=colors[1];preview.Parent=workspace
+local last={}
+local function show(p,t)
+	local pg=p:FindFirstChildOfClass("PlayerGui");if not pg then return end
+	local g=pg:FindFirstChild("LocalMenu")
+	if not g then
+		g=Instance.new("ScreenGui");g.Name="LocalMenu";g.ResetOnSpawn=false
+		local l=Instance.new("TextLabel");l.Name="Status";l.Size=UDim2.new(0.85,0,0,60);l.Position=UDim2.new(0.075,0,0,8);l.TextScaled=true;l.TextWrapped=true;l.BackgroundColor3=Color3.fromRGB(25,32,48);l.TextColor3=Color3.new(1,1,1);l.Parent=g;g.Parent=pg
+	end
+	g.Status.Text=t
+end
+for i,color in ipairs(colors) do
+	local pad=Instance.new("Part");pad.Name="PreviewChoice"..i;pad.Anchored=true;pad.Size=Vector3.new(5,1,5);pad.Position=Vector3.new((i-2)*8,0.5,0);pad.Color=color;pad.Parent=workspace
+	local prompt=Instance.new("ProximityPrompt");prompt.ActionText="Preview color";prompt.MaxActivationDistance=10;prompt.Parent=pad
+	prompt.Triggered:Connect(function(p)
+		local c=p.Character;local r=c and c:FindFirstChild("HumanoidRootPart");local h=c and c:FindFirstChildOfClass("Humanoid")
+		if not r or not h or h.Health&lt;=0 or (r.Position-pad.Position).Magnitude&gt;12 or (last[p] or 0)&gt;os.clock() then return end
+		last[p]=os.clock()+0.5;preview.Color=color;show(p,"Local preview selected. Main and Test are separate place files in this collection.")
+	end)
+end
+local function setup(p)
+	task.spawn(function() if p:WaitForChild("PlayerGui",10) then show(p,"Offline lobby | Walk to a colored pad and choose a preview. No account or purchases.") end end)
+end
+Players.PlayerAdded:Connect(setup);for _,p in Players:GetPlayers() do setup(p) end
+Players.PlayerRemoving:Connect(function(p) last[p]=nil end)
+</ProtectedString></Properties></Item></Item></roblox>

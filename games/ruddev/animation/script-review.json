@@ -1,0 +1,26 @@
+[
+  {
+    "className": "ModuleScript",
+    "name": "Config",
+    "sourceSHA256": "842ad9e5b42ff11f4ef064b49c5160cd64ed6cf42c37b44a457dc7143b310b16",
+    "sourceBytes": 261,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Config",
+    "sourceSHA256": "337099b42b18eb9805dec11ecd35a2b2e2d9fd6f349cb2e1244b1d997f3fe253",
+    "sourceBytes": 258,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Config",
+    "sourceSHA256": "337099b42b18eb9805dec11ecd35a2b2e2d9fd6f349cb2e1244b1d997f3fe253",
+    "sourceBytes": 258,
+    "signals": [],
+    "disposition": "not transferred"
+  }
+]

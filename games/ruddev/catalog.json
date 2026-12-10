@@ -1,0 +1,124 @@
+{
+  "games": [
+    {
+      "id": "ruddev-menu",
+      "sourceFile": "Main Menu.rbxl",
+      "sourceSHA256": "16ebc465a5b77a8cd9780679abc0314d59cad921e89103ff418d5196d161bc36",
+      "path": "games/ruddev/menu/Game.rbxlx",
+      "sha256": "a82c26f3c02ddc5e41d3e5a0c772a265883ea2bf2f21535fa4fe0100a9da2238",
+      "parts": 1,
+      "classes": {
+        "Workspace": 1,
+        "Folder": 1,
+        "Part": 1,
+        "SpawnLocation": 1,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "scriptInstances": 71,
+      "selectedGroups": [
+        "Ground"
+      ],
+      "kind": "gameplay-adaptation",
+      "originalKeyframeSequences": 0,
+      "excludedPrimitiveCounts": {
+        "non-map hierarchy": 28,
+        "outside selected map": 134
+      },
+      "verification": "exact input bytes, selected primitive reconstruction, embedded new local code, no Studio runtime test"
+    },
+    {
+      "id": "ruddev-main",
+      "sourceFile": "Main Game.rbxl",
+      "sourceSHA256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "path": "games/ruddev/main/Game.rbxlx",
+      "sha256": "f82357b5551ff1e0aa37458a3ebb16856da34bb5cf8e468532a0a1e7f46c4196",
+      "parts": 76716,
+      "classes": {
+        "Workspace": 1,
+        "Folder": 3,
+        "CornerWedgePart": 276,
+        "Part": 65947,
+        "SpawnLocation": 60,
+        "WedgePart": 10433,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "scriptInstances": 174,
+      "selectedGroups": [
+        "Lobby",
+        "Map",
+        "Ocean"
+      ],
+      "kind": "gameplay-adaptation",
+      "originalKeyframeSequences": 0,
+      "excludedPrimitiveCounts": {
+        "non-map hierarchy": 23,
+        "outside selected map": 134
+      },
+      "verification": "exact input bytes, selected primitive reconstruction, embedded new local code, no Studio runtime test"
+    },
+    {
+      "id": "ruddev-test",
+      "sourceFile": "Test Zone.rbxl",
+      "sourceSHA256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "path": "games/ruddev/test/Game.rbxlx",
+      "sha256": "e47abb0f80ea2ce4341d14c939771a18daba3cd7ac50fcfb0d59296250cc794a",
+      "parts": 10636,
+      "classes": {
+        "Workspace": 1,
+        "Folder": 4,
+        "CornerWedgePart": 43,
+        "Part": 9400,
+        "WedgePart": 1192,
+        "SpawnLocation": 2,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "scriptInstances": 198,
+      "selectedGroups": [
+        "Ground",
+        "JumpPad",
+        "Model",
+        "Watchtower"
+      ],
+      "kind": "gameplay-adaptation",
+      "originalKeyframeSequences": 0,
+      "excludedPrimitiveCounts": {
+        "non-map hierarchy": 68,
+        "unanchored": 4,
+        "outside selected map": 125
+      },
+      "verification": "exact input bytes, selected primitive reconstruction, embedded new local code, no Studio runtime test"
+    },
+    {
+      "id": "ruddev-animation",
+      "sourceFile": "RBR Animation.rbxl",
+      "sourceSHA256": "0fd0195be7f9a530c2996f67201a1a06c63255654757e6a21c99d6662d3695a8",
+      "path": "games/ruddev/animation/Game.rbxlx",
+      "sha256": "0364b4268fa9e1c1e26ce96227b505e4419beebef95495552309533c87f03fce",
+      "parts": 1,
+      "classes": {
+        "Workspace": 1,
+        "Folder": 1,
+        "Part": 1,
+        "SpawnLocation": 1,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "scriptInstances": 3,
+      "selectedGroups": [
+        "Ground"
+      ],
+      "kind": "gameplay-adaptation",
+      "originalKeyframeSequences": 1,
+      "excludedPrimitiveCounts": {
+        "non-map hierarchy": 12
+      },
+      "verification": "exact input bytes, selected primitive reconstruction, embedded new local code, no Studio runtime test"
+    }
+  ],
+  "sourceZipSHA256": "ed1dfa77baa0b182ff1327181d9d23d42faef4efd59d5843d04b04184b62df26",
+  "permission": "Creator public release 2019-08-29; embedded MIT notice found in menu and main; exact direct creator snapshot identity not independently confirmed; original external media and animation not shipped.",
+  "notice": "Original gameplay is not restored in full. Main/test use an authored arena above recovered geometry. Menu/animation use original baseplate plus new local demo code. Studio pending."
+}
