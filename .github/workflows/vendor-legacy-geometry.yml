@@ -1,0 +1,48 @@
+name: Vendor licensed historical geometry
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-legacy-geometry.yml'
+      - 'tools/bulk_geometry.py'
+permissions:
+  contents: write
+concurrency:
+  group: vendor-legacy-geometry
+  cancel-in-progress: false
+jobs:
+  vendor:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Download pinned MIT archive
+        run: curl --fail --location --retry 2 --max-time 120 --max-filesize 15000000 'https://codeload.github.com/Roblox/Old-Open-Source-Levels/zip/ab6927b221ab4a91a5664f69b5be64b98e782e75' -o "$RUNNER_TEMP/legacy.zip"
+      - name: Extract and validate primitive models
+        run: |
+          python3 tools/bulk_geometry.py "$RUNNER_TEMP/legacy.zip" "$RUNNER_TEMP/model-pack"
+          python3 - <<'PY'
+          import hashlib,json,os,pathlib,shutil
+          pack=pathlib.Path(os.environ["RUNNER_TEMP"])/"model-pack"
+          data=json.loads((pack/"manifest.json").read_text())
+          assert len(data["models"])==62
+          assert sum(x["partCount"] for x in data["models"])==4568
+          assert len(data["duplicateCandidates"])==16
+          assert not data["skippedCandidates"]
+          for x in data["models"]:
+              assert hashlib.sha256((pack/x["path"]).read_bytes()).hexdigest()==x["sha256"]
+          destination=pathlib.Path("assets/models/legacy-pack")
+          shutil.copytree(pack,destination,dirs_exist_ok=True)
+          PY
+      - name: Commit actual model files
+        run: |
+          git add -- assets/models/legacy-pack/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Vendor 62 reconstructed licensed historical models"
+          git push origin HEAD:main

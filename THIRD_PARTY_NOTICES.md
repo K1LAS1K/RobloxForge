@@ -15,3 +15,6 @@ The models under assets/models/legacy-crossroads/ are reconstructed from Model/P
 
 ## Offline Creator Docs
 Selected exact documentation from Roblox/creator-docs under knowledge/offline/creator-docs. CC BY 4.0 documentation, MIT code, full local licenses. Attribution: Roblox Corporation and contributors; upstream URL and archive-matched Git blob identifiers recorded in local manifests. Some referenced media not included. Additional Crossroads geometry under the same MIT notice.
+
+## Bulk historical primitive model pack
+The generated pack under assets/models/legacy-pack (once committed) is reconstructed from the exact MIT archive Old-Open-Source-Levels, copyright (c) 2020 Roblox Corporation. Source hashes, model names and instance counts in its manifest; original license in the same directory. All original nonprimitive descendants, scripts, links and joint behavior are excluded. Geometry is adapted, not an original unmodified place. Some model groups overlap earlier hand-curated assets.
