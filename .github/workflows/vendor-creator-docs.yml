@@ -1,0 +1,37 @@
+name: Vendor pinned Creator Docs
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-creator-docs.yml'
+      - 'tools/import_pinned_creator_docs.py'
+permissions:
+  contents: write
+concurrency:
+  group: vendor-creator-docs
+  cancel-in-progress: false
+jobs:
+  vendor:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Download pinned documentation archive
+        run: |
+          curl --fail --location --retry 2 --max-time 180 --max-filesize 40000000 'https://codeload.github.com/Roblox/creator-docs/zip/58e4f6c07df84e8235cca0f73fb869ca1661d618' -o "$RUNNER_TEMP/creator-docs.zip"
+      - name: Verify and vendor text only
+        run: |
+          python3 tools/import_pinned_creator_docs.py "$RUNNER_TEMP/creator-docs.zip"
+          python3 tools/import_pinned_creator_docs.py "$RUNNER_TEMP/creator-docs.zip" --apply
+          python3 tools/verify_offline.py
+      - name: Commit only verified documentation
+        run: |
+          git add -- knowledge/offline/creator-docs/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Vendor pinned verified Creator Docs text snapshot"
+          git push origin HEAD:main
