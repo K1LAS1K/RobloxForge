@@ -77,3 +77,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [MineStuff-inspired finite mining game](games/external/minestuff-adaptation/README.md) adds a standalone 720-block bounded mining example; upstream unfinished code reviewed, exact BasicBlocks dictionary preserved separately. [Sparse voxel grid](library/voxel/README.md) is an independent original module. Total 50 physical places; 30 modules. Studio pending.
 
 [Wishing Castle regeneration variant](games/restored/wishing-castle/README.md): original map derivative with five periodic structure resets restored; 11 source script slots reviewed, two linked sources and legacy tools remain inactive. Total 51 physical places; 70/818 source entries still mapped, no new unique archive coverage.
+
+[Embedded animation inventory](knowledge/security/embedded-animation-inventory.md): 28 actual source animation trees inventoried by path and frame/pose count; individual rights not cleared. A local opt-in native animation extractor supports authorized binary sources without executing code or resolving external assets.

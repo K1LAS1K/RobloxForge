@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "archive": "RobloxGames-main.zip",
+  "rows": [
+    {
+      "file": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sha256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "sequenceIndex": 0,
+      "path": "ServerStorage/RBX_ANIMSAVES/Rig/Imported Animation Clip",
+      "keyframes": 44,
+      "poses": 302,
+      "durationSeconds": 0.7167,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 0,
+      "path": "ServerStorage/RBX_ANIMSAVES/Rig/IdleAnim",
+      "keyframes": 2,
+      "poses": 12,
+      "durationSeconds": 0.6,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 1,
+      "path": "ServerStorage/RBX_ANIMSAVES/Rig/GunFire",
+      "keyframes": 3,
+      "poses": 15,
+      "durationSeconds": 0.2,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 2,
+      "path": "ServerStorage/RBX_ANIMSAVES/Scythe Animations/Scythe_Idle",
+      "keyframes": 3,
+      "poses": 21,
+      "durationSeconds": 3,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 3,
+      "path": "ServerStorage/RBX_ANIMSAVES/Scythe Animations/ScytheAttack_2",
+      "keyframes": 28,
+      "poses": 224,
+      "durationSeconds": 0.45,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 4,
+      "path": "ServerStorage/RBX_ANIMSAVES/Scythe Animations/Automatic Save",
+      "keyframes": 34,
+      "poses": 268,
+      "durationSeconds": 1,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 5,
+      "path": "ServerStorage/RBX_ANIMSAVES/Scythe Animations/ScytheAttack_4",
+      "keyframes": 31,
+      "poses": 248,
+      "durationSeconds": 0.5,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 6,
+      "path": "ServerStorage/RBX_ANIMSAVES/Scythe Animations/ScytheAttack_3",
+      "keyframes": 17,
+      "poses": 136,
+      "durationSeconds": 0.4833,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 7,
+      "path": "ServerStorage/RBX_ANIMSAVES/Scythe Animations/ScytheAttack_1",
+      "keyframes": 31,
+      "poses": 248,
+      "durationSeconds": 0.5,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 8,
+      "path": "ServerStorage/RBX_ANIMSAVES/Animation/SwordIdle",
+      "keyframes": 6,
+      "poses": 28,
+      "durationSeconds": 2,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 9,
+      "path": "ServerStorage/RBX_ANIMSAVES/Animation/Bonus2/SwordSwing4/SpinAttack",
+      "keyframes": 9,
+      "poses": 38,
+      "durationSeconds": 0.8,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 10,
+      "path": "ServerStorage/RBX_ANIMSAVES/Animation/SwordSwing2/SwingDown",
+      "keyframes": 9,
+      "poses": 35,
+      "durationSeconds": 0.5,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 11,
+      "path": "ServerStorage/RBX_ANIMSAVES/Animation/Bonus/SwordSwing3/SwingRight",
+      "keyframes": 8,
+      "poses": 28,
+      "durationSeconds": 0.7,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 12,
+      "path": "ServerStorage/RBX_ANIMSAVES/Animation/SwordSwing1/SwingLeft",
+      "keyframes": 9,
+      "poses": 32,
+      "durationSeconds": 0.5,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 13,
+      "path": "ServerStorage/RBX_ANIMSAVES/Animation/Automatic Save",
+      "keyframes": 2,
+      "poses": 7,
+      "durationSeconds": 0.8,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 14,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/HeavySlice2",
+      "keyframes": 6,
+      "poses": 48,
+      "durationSeconds": 0.6167,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 15,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/Sword Walk",
+      "keyframes": 7,
+      "poses": 31,
+      "durationSeconds": 1,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 16,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/SheathingSword",
+      "keyframes": 20,
+      "poses": 76,
+      "durationSeconds": 0.8,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 17,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/UnsheathingSword",
+      "keyframes": 32,
+      "poses": 94,
+      "durationSeconds": 0.9333,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 18,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/Sword Idle",
+      "keyframes": 3,
+      "poses": 21,
+      "durationSeconds": 4,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 19,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/Attack1",
+      "keyframes": 18,
+      "poses": 118,
+      "durationSeconds": 0.2833,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 20,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/Attack2",
+      "keyframes": 13,
+      "poses": 93,
+      "durationSeconds": 0.2667,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 21,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/Attack3",
+      "keyframes": 18,
+      "poses": 120,
+      "durationSeconds": 0.2833,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 22,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/Attack4",
+      "keyframes": 18,
+      "poses": 127,
+      "durationSeconds": 0.2833,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 23,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/Attack5",
+      "keyframes": 7,
+      "poses": 45,
+      "durationSeconds": 0.4667,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 24,
+      "path": "ServerStorage/RBX_ANIMSAVES/Genshin dummy/HeavySlice1",
+      "keyframes": 60,
+      "poses": 409,
+      "durationSeconds": 0.9833,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "DemonHunting_20240717_04.rbxl",
+      "sha256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sequenceIndex": 25,
+      "path": "ReplicatedStorage/Souls/Martyr/AnimSaves/Automatic Save",
+      "keyframes": 1,
+      "poses": 3,
+      "durationSeconds": 0,
+      "redistribution": "not cleared; local authorized extraction only"
+    },
+    {
+      "file": "SaveHer.rbxl",
+      "sha256": "aff737c1fd19da4819ecc8602186ace4e7a99ad7dc9330d2d321e127201db280",
+      "sequenceIndex": 0,
+      "path": "ServerStorage/RBX_ANIMSAVES/Dummy/Idles",
+      "keyframes": 200,
+      "poses": 1400,
+      "durationSeconds": 3.3167,
+      "redistribution": "not cleared; local authorized extraction only"
+    }
+  ],
+  "notice": "Native KeyframeSequence instance hierarchy decoded from supplied binaries. Durations rounded to four decimals. Some sequences explicitly imported or grouped under third-party-themed rigs; archive MIT does not establish individual animation rights. No original animation bytes included."
+}

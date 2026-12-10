@@ -30,3 +30,5 @@ Use `python tools/test_luau.py --luau /path/to/luau --compiler /path/to/luau-com
 
 ## Expanded corpus review and independent gameplay kit
 Run `tools/audit_archives.py` on local authorized ZIPs to reproduce structural findings. Never interpret flags or absence of flags as malware verdicts. Use `library/gameplay-kit/README.md` and `games/restored/catalog.json` to locate independent modules and restored variants. Do not count multiple variants as new source coverage. Verify exact asset/game paths through the local catalog before copying.
+
+For native animation reuse, consult knowledge/security/embedded-animation-inventory.json. A KeyframeSequence can be local data rather than an AnimationId, but imported or third-party-themed sequences require individual rights review. Use tools/extract_native_animation.py only for authorized files; don't publish its output without clearance.

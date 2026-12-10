@@ -1,0 +1,3 @@
+# Embedded native animation inventory
+28 actual KeyframeSequence trees from the supplied RobloxGames binaries, with 639 keyframes and 4227 poses. See [machine-readable inventory](embedded-animation-inventory.json) for source paths, exact source hashes, sequence indices and approximate durations.
+Some paths explicitly identify imported animations, third-party-themed rigs, or autosaves. Individual media rights have not been established. These original keyframes are not redistributed here. The local tool `tools/extract_native_animation.py` is available for users who own or have permission to extract the particular animation. It never runs game scripts. Unsupported orientation encodings, unexpected descendants and invalid transforms are rejected. Studio import not tested.
