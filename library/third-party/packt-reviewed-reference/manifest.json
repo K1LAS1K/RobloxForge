@@ -1,0 +1,28 @@
+{
+  "source": "PacktPublishing/Coding-Roblox-Games-Made-Easy",
+  "commit": "7ef4d2e2d9a44807fba4c2fa4017fcaff1899250",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "Chapter03/EventAndMethodExamples.lua",
+      "gitBlob": "7c277597979bc75f2eeba40af59b9031c2a24357",
+      "review": "Legacy BodyForce, touch callbacks; context-specific."
+    },
+    {
+      "path": "Chapter03/FunctionExamples.lua",
+      "gitBlob": "84619da6f123e9f39b0e0b09649e18539ab2567a",
+      "review": "Random supply, recursion, varargs, endless timer."
+    },
+    {
+      "path": "Chapter03/LoopExamples.lua",
+      "gitBlob": "d27c4a20261e340c18af877a23c7655864c4efe9",
+      "review": "Anchors all parts, contains endless loop."
+    },
+    {
+      "path": "Chapter04/BodyMoverExamples.lua",
+      "gitBlob": "eb2e3e57840c9b72dcd18ab0ec590fc599fe8979",
+      "review": "Deprecated body movers, unlimited forces, original non-UTF8 bytes."
+    }
+  ],
+  "classification": "inactive exact references; not runtime code"
+}

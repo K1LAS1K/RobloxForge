@@ -19,3 +19,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Sparse voxel grid](voxel/README.md) — bounded pure data structure with negative coordinates and allocation-free reads; CLI spec included.
 
 [SoccerMatch](gameplay/SoccerMatch.luau): pure round-token guarded scoring, win state and restart module with CLI spec.
+
+[Reviewed Packt references](third-party/packt-reviewed-reference/README.md): four additional exact uploaded source examples, inactive format with review notes.

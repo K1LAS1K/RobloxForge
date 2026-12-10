@@ -84,3 +84,6 @@ Copyright (c) 2026 KirillMelchagov, MIT. Source from KirillMelchagov/coastal-wor
 
 ## Brick Building Game geometry kit
 Copyright 2019 voximity, MIT; pinned commit a354fd561196e18714031bab060428f5d377e6bd. Exact three source references and local license accompany generated geometry. External textures and absent Fence1 excluded; unknown-provenance compression code not copied.
+
+## Additional Packt learning references
+Four exact uploaded MIT files (Packt 2020) from pinned upstream commit 7ef4d2e2d9a44807fba4c2fa4017fcaff1899250. License and source manifest in library/third-party/packt-reviewed-reference; no execution.
