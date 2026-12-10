@@ -49,3 +49,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Bangla particles](models/bangla-particles/README.md): 15 disabled reusable ParticleEmitter files with original numeric curves and bounded rates.
 
 [pvp particles](models/pvp-particles/README.md): 55 disabled native source particle presets.
+
+[demon particles](models/demon-particles/README.md): 326 disabled native source particle presets.

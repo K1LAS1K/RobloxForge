@@ -106,3 +106,6 @@ MIT Dewan Mukto, supplied RobloxGames archive. Native settings from 27 ParticleE
 
 ## BrokenPVPgame_20240713_01.rbxl particle profiles
 MIT Dewan Mukto, supplied archive. 92 emitter instances grouped into 55 native settings profiles. Exact source hashes, local license and original references included; no texture media copied.
+
+## DemonHunting_20240717_04.rbxl particle profiles
+MIT Dewan Mukto, supplied archive. 572 emitter instances grouped into 326 native settings profiles. Exact source hashes, local license and original references included; no texture media copied.

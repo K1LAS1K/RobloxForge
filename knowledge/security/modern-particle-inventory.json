@@ -23,10 +23,12 @@
       "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
       "emitters": 572,
       "uniqueProfiles": 326,
-      "published": null
+      "published": "assets/models/demon-particles/manifest.json",
+      "sourceGitBlob": "070cb2484f7238b64a2c53559a504bd8e651e885",
+      "duplicateSequenceTimeProfiles": 2
     }
   ],
   "totalEmitters": 691,
   "totalProfiles": 396,
-  "notice": "70 of 396 profiles committed; DemonHunting 326 pending."
+  "notice": "All 691 source instances represented in 396 committed native setting profiles across three games; no source texture media included."
 }
