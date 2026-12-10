@@ -45,3 +45,6 @@ The binary map in games/restored/community-construction derives from the existin
 
 ## FLIPFALL
 Copyright (c) 2026 Soup, MIT. Source from supdinals/flipfall-obby commit 23a4c63db3623c1d9d0bf8d4e804f03bea603bef. Six runtime scripts, local Rojo project and generated place; changed code and exclusions documented under games/external/flipfall. No external media copied.
+
+## Historical native effect settings
+18 standalone models in assets/models/legacy-effects adapt 172 native effect instances from four uploaded MIT Old-Open-Source-Levels places, Roblox Corporation 2020. Full license, per-source SHA-256, class indices and extracted settings included. Parent parts newly authored; no script or external media copied.

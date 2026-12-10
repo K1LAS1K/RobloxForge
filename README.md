@@ -63,3 +63,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 
 ## New external game: FLIPFALL
 [FLIPFALL](games/external/flipfall/README.md) includes all six game scripts, the Rojo project and a generated standalone XML place. Original MIT course generation with bounded flip requests and sequential checkpoint fixes. Runtime pending. Local catalog: 49 physical places; original 818-entry intake coverage unchanged.
+
+[Historical native effects](assets/models/legacy-effects/README.md): 18 source-derived reusable models from 172 source effect instances (four licensed legacy games). Exact source SHA-256 and class indices preserved; no third-party texture or script copied.

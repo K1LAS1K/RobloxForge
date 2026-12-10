@@ -1,0 +1,637 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "Old-Open-Source-Levels-master.zip",
+  "sourceInstances": 172,
+  "uniquePerSourceConfigs": 18,
+  "notice": "Source floats rounded to seven decimal places; heat_xml/size_xml/opacity_xml/riseVelocity_xml mapped to current property names. Parent is a newly authored invisible Part, not original geometry. Disabled source presets remain disabled. No copied code, opaque properties or asset URLs.",
+  "assets": [
+    {
+      "id": "base-wars-fire-1",
+      "path": "assets/models/legacy-effects/base-wars-fire-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Base Wars FPS.rbxl",
+      "sourceSHA256": "fa76abc991dc0268d2f519b01e3281ee5f0b130681fb5b45eeafc30a0fc17fbe",
+      "sourceClass": "Fire",
+      "sourceClassIndices": [
+        0
+      ],
+      "sourceProperties": {
+        "Color": [
+          1,
+          0.5019608,
+          0
+        ],
+        "Enabled": false,
+        "SecondaryColor": [
+          1,
+          0,
+          0
+        ],
+        "Heat": 25,
+        "Size": 7
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "base-wars-fire-2",
+      "path": "assets/models/legacy-effects/base-wars-fire-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Base Wars FPS.rbxl",
+      "sourceSHA256": "fa76abc991dc0268d2f519b01e3281ee5f0b130681fb5b45eeafc30a0fc17fbe",
+      "sourceClass": "Fire",
+      "sourceClassIndices": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.145098,
+          0.145098,
+          0.1647059
+        ],
+        "Enabled": false,
+        "SecondaryColor": [
+          0,
+          0,
+          0
+        ],
+        "Heat": 0,
+        "Size": 2
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "base-wars-fire-3",
+      "path": "assets/models/legacy-effects/base-wars-fire-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Base Wars FPS.rbxl",
+      "sourceSHA256": "fa76abc991dc0268d2f519b01e3281ee5f0b130681fb5b45eeafc30a0fc17fbe",
+      "sourceClass": "Fire",
+      "sourceClassIndices": [
+        4
+      ],
+      "sourceProperties": {
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Enabled": false,
+        "SecondaryColor": [
+          0,
+          0,
+          0
+        ],
+        "Heat": 0,
+        "Size": 2
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "base-wars-smoke-4",
+      "path": "assets/models/legacy-effects/base-wars-smoke-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Base Wars FPS.rbxl",
+      "sourceSHA256": "fa76abc991dc0268d2f519b01e3281ee5f0b130681fb5b45eeafc30a0fc17fbe",
+      "sourceClass": "Smoke",
+      "sourceClassIndices": [
+        0
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "Enabled": true,
+        "Opacity": 0.5,
+        "RiseVelocity": 1,
+        "Size": 5
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "base-wars-smoke-5",
+      "path": "assets/models/legacy-effects/base-wars-smoke-5.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Base Wars FPS.rbxl",
+      "sourceSHA256": "fa76abc991dc0268d2f519b01e3281ee5f0b130681fb5b45eeafc30a0fc17fbe",
+      "sourceClass": "Smoke",
+      "sourceClassIndices": [
+        1
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.5019608,
+          0.5019608,
+          0.5019608
+        ],
+        "Enabled": false,
+        "Opacity": 0.1,
+        "RiseVelocity": 3,
+        "Size": 0.5
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "roblox-battle-pointlight-1",
+      "path": "assets/models/legacy-effects/roblox-battle-pointlight-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "sourceClass": "PointLight",
+      "sourceClassIndices": [
+        0,
+        2,
+        6,
+        7,
+        8,
+        9
+      ],
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.2196079,
+          1,
+          0.7411765
+        ],
+        "Enabled": true,
+        "Range": 25,
+        "Shadows": false
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "roblox-battle-pointlight-2",
+      "path": "assets/models/legacy-effects/roblox-battle-pointlight-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "sourceClass": "PointLight",
+      "sourceClassIndices": [
+        1,
+        5
+      ],
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          1,
+          0.7843138
+        ],
+        "Enabled": true,
+        "Range": 40,
+        "Shadows": false
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "roblox-battle-pointlight-3",
+      "path": "assets/models/legacy-effects/roblox-battle-pointlight-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "sourceClass": "PointLight",
+      "sourceClassIndices": [
+        3,
+        4
+      ],
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.2196079,
+          1,
+          0.7411765
+        ],
+        "Enabled": true,
+        "Range": 35,
+        "Shadows": false
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "roblox-battle-spotlight-4",
+      "path": "assets/models/legacy-effects/roblox-battle-spotlight-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "sourceClass": "SpotLight",
+      "sourceClassIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ],
+      "sourceProperties": {
+        "Angle": 180,
+        "Brightness": 0.25,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Enabled": true,
+        "Face": 5,
+        "Range": 60,
+        "Shadows": false
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "roblox-battle-spotlight-5",
+      "path": "assets/models/legacy-effects/roblox-battle-spotlight-5.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "sourceClass": "SpotLight",
+      "sourceClassIndices": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "sourceProperties": {
+        "Angle": 180,
+        "Brightness": 0.5,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Enabled": true,
+        "Face": 5,
+        "Range": 60,
+        "Shadows": false
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "roblox-battle-spotlight-6",
+      "path": "assets/models/legacy-effects/roblox-battle-spotlight-6.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+      "sourceClass": "SpotLight",
+      "sourceClassIndices": [
+        124,
+        125,
+        126,
+        127
+      ],
+      "sourceProperties": {
+        "Angle": 90,
+        "Brightness": 4,
+        "Color": [
+          1,
+          0,
+          0
+        ],
+        "Enabled": false,
+        "Face": 5,
+        "Range": 30,
+        "Shadows": false
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-fire-1",
+      "path": "assets/models/legacy-effects/ro-quake-fire-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "sourceClass": "Fire",
+      "sourceClassIndices": [
+        0,
+        1,
+        2
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.6,
+          0.8,
+          1
+        ],
+        "Enabled": true,
+        "SecondaryColor": [
+          0,
+          0.4,
+          0.8
+        ],
+        "Heat": 10,
+        "Size": 10
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-sparkles-2",
+      "path": "assets/models/legacy-effects/ro-quake-sparkles-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "sourceClass": "Sparkles",
+      "sourceClassIndices": [
+        0,
+        1,
+        2
+      ],
+      "sourceProperties": {
+        "Enabled": true,
+        "SparkleColor": [
+          0.2,
+          0.4,
+          1
+        ]
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ro-quake-sparkles-3",
+      "path": "assets/models/legacy-effects/ro-quake-sparkles-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "sourceClass": "Sparkles",
+      "sourceClassIndices": [
+        3
+      ],
+      "sourceProperties": {
+        "Enabled": true,
+        "SparkleColor": [
+          0.2,
+          0.6,
+          1
+        ]
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "happy-home-fire-1",
+      "path": "assets/models/legacy-effects/happy-home-fire-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
+      "sourceClass": "Fire",
+      "sourceClassIndices": [
+        0
+      ],
+      "sourceProperties": {
+        "Color": [
+          1,
+          0.5019608,
+          0
+        ],
+        "Enabled": true,
+        "SecondaryColor": [
+          1,
+          0,
+          0
+        ],
+        "Heat": 9,
+        "Size": 4
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "happy-home-fire-2",
+      "path": "assets/models/legacy-effects/happy-home-fire-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
+      "sourceClass": "Fire",
+      "sourceClassIndices": [
+        1
+      ],
+      "sourceProperties": {
+        "Color": [
+          1,
+          0.5019608,
+          0
+        ],
+        "Enabled": false,
+        "SecondaryColor": [
+          1,
+          0,
+          0
+        ],
+        "Heat": 25,
+        "Size": 7
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "happy-home-smoke-3",
+      "path": "assets/models/legacy-effects/happy-home-smoke-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
+      "sourceClass": "Smoke",
+      "sourceClassIndices": [
+        0
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.2,
+          0.2,
+          0.2
+        ],
+        "Enabled": false,
+        "Opacity": 0.5,
+        "RiseVelocity": 1,
+        "Size": 5
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "happy-home-smoke-4",
+      "path": "assets/models/legacy-effects/happy-home-smoke-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
+      "sourceClass": "Smoke",
+      "sourceClassIndices": [
+        1
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.5019608,
+          0.5019608,
+          0.5019608
+        ],
+        "Enabled": false,
+        "Opacity": 0.1,
+        "RiseVelocity": 3,
+        "Size": 0.5
+      },
+      "verification": "source property decode; generated XML; Studio pending",
+      "dependencies": []
+    }
+  ]
+}
