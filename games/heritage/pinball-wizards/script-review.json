@@ -49,7 +49,7 @@
     "signals": [
       "legacy_physics"
     ],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-flipper.luau"
   },
   {
     "class": "Script",
@@ -61,7 +61,7 @@
     "signals": [
       "legacy_physics"
     ],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-flipper.luau"
   },
   {
     "class": "Script",
@@ -73,7 +73,7 @@
     "signals": [
       "legacy_physics"
     ],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-flipper.luau"
   },
   {
     "class": "Script",
@@ -83,7 +83,7 @@
     "sourceBytes": 746,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-launch.luau"
   },
   {
     "class": "Script",
@@ -93,7 +93,7 @@
     "sourceBytes": 465,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -103,7 +103,7 @@
     "sourceBytes": 461,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -113,7 +113,7 @@
     "sourceBytes": 380,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -123,7 +123,7 @@
     "sourceBytes": 379,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -133,7 +133,7 @@
     "sourceBytes": 376,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -143,7 +143,7 @@
     "sourceBytes": 374,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -223,7 +223,7 @@
     "sourceBytes": 218,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-score.luau"
   },
   {
     "class": "Script",
@@ -233,7 +233,7 @@
     "sourceBytes": 465,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -243,7 +243,7 @@
     "sourceBytes": 465,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -253,7 +253,7 @@
     "sourceBytes": 465,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -263,7 +263,7 @@
     "sourceBytes": 465,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",
@@ -273,7 +273,7 @@
     "sourceBytes": 465,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: pinball-bumper.luau"
   },
   {
     "class": "Script",

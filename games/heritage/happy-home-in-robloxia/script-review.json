@@ -7,7 +7,7 @@
     "sourceBytes": 1345,
     "externalLinkedSource": false,
     "signals": [],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: television.luau"
   },
   {
     "class": "Script",
@@ -19,7 +19,7 @@
     "signals": [
       "legacy_physics"
     ],
-    "decision": "source cleared and disabled"
+    "decision": "replaced reviewed local interaction: house-door.luau"
   },
   {
     "class": "Script",

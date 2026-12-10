@@ -1165,7 +1165,7 @@
     },
     {
       "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
-      "outputSHA256": "ac3b1cc8c95a5a6e5bee7ec81c866a7e56133319b02bb0acccfb3d97e96df624",
+      "outputSHA256": "bebc66d2b8caa9f8076fb2a809c714e5e727bb12dc6514a599725b94d1840b98",
       "classes": {
         "AssetService": 1,
         "BadgeService": 1,
@@ -1224,7 +1224,7 @@
       },
       "scriptInstances": 6,
       "originalSourcesCleared": 6,
-      "replacementScripts": 0,
+      "replacementScripts": 2,
       "removedStringReferences": {
         "Decal.Texture": 77,
         "SpecialMesh.MeshId": 2,
@@ -1236,7 +1236,7 @@
       "id": "happy-home-in-robloxia",
       "sourcePath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
       "path": "games/heritage/happy-home-in-robloxia/Game.rbxl",
-      "kind": "inert-historical-environment",
+      "kind": "interaction-adaptation",
       "verification": "binary structural verification; Studio pending"
     },
     {
@@ -1429,7 +1429,7 @@
     },
     {
       "sourceSHA256": "f598d3b74e0d66d8c1fdb600d2f3894c21600209596c985b198edef2f384709b",
-      "outputSHA256": "13556b28610b170de02ec41ed17d2343e391ef74724d683648c59da70f4e3736",
+      "outputSHA256": "22acdc1e53a1c48d02cd9da3d811764db3230e1e1f7151e781e436809f98d786",
       "classes": {
         "AssetService": 1,
         "BadgeService": 1,
@@ -1481,7 +1481,7 @@
       },
       "scriptInstances": 32,
       "originalSourcesCleared": 32,
-      "replacementScripts": 0,
+      "replacementScripts": 16,
       "removedStringReferences": {
         "Decal.Texture": 7,
         "LocalScript.LinkedSource": 3,
@@ -1502,7 +1502,7 @@
       "id": "pinball-wizards",
       "sourcePath": "ROBLOX/Shedletsky/Pinball Wizards.rbxl",
       "path": "games/heritage/pinball-wizards/Game.rbxl",
-      "kind": "inert-historical-environment",
+      "kind": "interaction-adaptation",
       "verification": "binary structural verification; Studio pending"
     },
     {
@@ -1582,7 +1582,7 @@
     },
     {
       "sourceSHA256": "2db62c25c8c832eef5bc9cbde1b9f59ef79d9d4e8262a7da50af196826f5ffea",
-      "outputSHA256": "4813517fbb0bcca64ff10472390a847374ea99a82f4a0fd69714c7f8baaf71c5",
+      "outputSHA256": "48ac4af803bf543e20a6c671f073ca73ca52d78f10734858984527136a5b1cc3",
       "classes": {
         "AssetService": 1,
         "BadgeService": 1,
@@ -1630,7 +1630,7 @@
       },
       "scriptInstances": 42,
       "originalSourcesCleared": 42,
-      "replacementScripts": 0,
+      "replacementScripts": 27,
       "removedStringReferences": {
         "Decal.Texture": 10,
         "LocalScript.LinkedSource": 1,
@@ -1648,7 +1648,7 @@
       "id": "sword-fight-in-the-dark",
       "sourcePath": "ROBLOX/Shedletsky/Sword Fight in the Dark.rbxl",
       "path": "games/heritage/sword-fight-in-the-dark/Game.rbxl",
-      "kind": "inert-historical-environment",
+      "kind": "interaction-adaptation",
       "verification": "binary structural verification; Studio pending"
     },
     {
@@ -1715,5 +1715,5 @@
       "verification": "binary structural verification; Studio pending"
     }
   ],
-  "notice": "24 historical place derivatives; 22 environments with inert scripts, 2 construction adaptations. No original source retained, no runtime verification."
+  "notice": "24 historical place derivatives; 19 inert-script environments, 2 construction adaptations and 3 interaction adaptations. No original source retained, no runtime verification."
 }
