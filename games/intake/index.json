@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "totalPlaceEntries": 818,
   "distinctGames": "not deduplicated",
-  "publishedDerivatives": 7,
-  "unpublishedEntries": 811,
+  "publishedDerivatives": 31,
+  "unpublishedEntries": 787,
   "archiveLicenseCandidates": 38,
   "archiveLicenseUnconfirmed": 780,
   "sourceCatalogs": [
@@ -33,5 +33,9 @@
       "count": 779
     }
   ],
-  "notice": "Counts include historical duplicates and separate places; archive-level MIT is not proof of all asset rights. Static parsing is not semantic or runtime clearance."
+  "notice": "Counts include historical duplicates and separate places; all 31 Old Open Source Levels entries have a source-derived place file, but most are environments, not restored games. Archive-level MIT does not clear all embedded third-party assets. Static checks are not runtime clearance.",
+  "publishedKinds": {
+    "gameplayAdaptations": 6,
+    "historicalEnvironments": 25
+  }
 }

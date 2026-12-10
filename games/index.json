@@ -11,9 +11,18 @@
       "catalog": "games/preserved/catalog.json",
       "kind": "preserved-historical-environments",
       "committedPlaceCount": 3
+    },
+    {
+      "catalog": "games/heritage/catalog.json",
+      "kind": "historical-binary-derivatives",
+      "committedPlaceCount": 24
     }
   ],
-  "totalCommittedPlaces": 7,
+  "totalCommittedPlaces": 31,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
-  "independentAssets": "assets/models/game-restorations/manifest.json"
+  "independentAssets": "assets/models/game-restorations/manifest.json",
+  "classification": {
+    "gameplayAdaptations": 6,
+    "historicalEnvironments": 25
+  }
 }

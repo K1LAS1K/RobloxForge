@@ -31,4 +31,34 @@ Future full restorations should retain audited original code when rights and saf
 All seven place files were verified in the committed Git tree. None have been opened or playtested in Studio. The three preserved places are historical environments, not necessarily complete gameplay experiences.
 
 ## Entire uploaded collection
-[All 818 source place entries](intake/README.md) now have individual intake records and release status. Seven actual published derivatives are only the first subset; 811 entries remain unpublished. 38 entries have archive-level MIT license evidence, including the seven published derivatives. The other 780 have no confirmed blanket redistribution license.
+[All 818 source place entries](intake/README.md) now have individual intake records and release status. 31 actual published derivatives are only the first subset; 787 entries remain unpublished. 38 entries have archive-level MIT license evidence, including the 31 published derivatives. The other 780 have no confirmed blanket redistribution license.
+
+## Historical batch: 24 additional place files
+See [heritage](heritage/README.md) and [catalog](heritage/catalog.json). These preserve the actual binary map hierarchy and unrelated chunks. Two construction adaptations have a new server script; 22 are inert-script environments. The entire 31-entry Old Open Source Levels source archive is represented by a derivative now, not by fully restored original gameplay. All 24 place payloads and 24 source-disposition ledgers verified in Git. No Studio tests.
+
+| Place | File | Classification |
+|---|---|---|
+| Builderman's Vacation Sim! Relax to Survive! | [Game.rbxl](heritage/builderman-s-vacation-sim-relax-to-survive/Game.rbxl) | inert-historical-environment |
+| Castle Warfare | [Game.rbxl](heritage/castle-warfare/Game.rbxl) | inert-historical-environment |
+| Chaos Canyon | [Game.rbxl](heritage/chaos-canyon/Game.rbxl) | inert-historical-environment |
+| Elemental Lake | [Game.rbxl](heritage/elemental-lake/Game.rbxl) | inert-historical-environment |
+| Emerald Forest | [Game.rbxl](heritage/emerald-forest/Game.rbxl) | inert-historical-environment |
+| Four Towers Bridge Battle | [Game.rbxl](heritage/four-towers-bridge-battle/Game.rbxl) | inert-historical-environment |
+| Martian Invasion | [Game.rbxl](heritage/martian-invasion/Game.rbxl) | inert-historical-environment |
+| Ninjas vs. Samurai Pagoda Battle | [Game.rbxl](heritage/ninjas-vs-samurai-pagoda-battle/Game.rbxl) | inert-historical-environment |
+| Roblox HQ 2.0 | [Game.rbxl](heritage/roblox-hq-2-0/Game.rbxl) | inert-historical-environment |
+| Wishing Castle | [Game.rbxl](heritage/wishing-castle/Game.rbxl) | inert-historical-environment |
+| ROBLOX Base Wars FPS | [Game.rbxl](heritage/roblox-base-wars-fps/Game.rbxl) | inert-historical-environment |
+| ROBLOX Battle | [Game.rbxl](heritage/roblox-battle/Game.rbxl) | inert-historical-environment |
+| Ro-Quake DM17 - The Longest Yard | [Game.rbxl](heritage/ro-quake-dm17-the-longest-yard/Game.rbxl) | inert-historical-environment |
+| Building with Friends | [Game.rbxl](heritage/building-with-friends/Game.rbxl) | construction-adaptation |
+| Community Construction | [Game.rbxl](heritage/community-construction/Game.rbxl) | construction-adaptation |
+| Glass Houses | [Game.rbxl](heritage/glass-houses/Game.rbxl) | inert-historical-environment |
+| Happy Home in Robloxia | [Game.rbxl](heritage/happy-home-in-robloxia/Game.rbxl) | inert-historical-environment |
+| ROBLOX World Headquarters | [Game.rbxl](heritage/roblox-world-headquarters/Game.rbxl) | inert-historical-environment |
+| Rocket Arena | [Game.rbxl](heritage/rocket-arena/Game.rbxl) | inert-historical-environment |
+| Haunted Mansion | [Game.rbxl](heritage/haunted-mansion/Game.rbxl) | inert-historical-environment |
+| Pinball Wizards | [Game.rbxl](heritage/pinball-wizards/Game.rbxl) | inert-historical-environment |
+| Rocket Fight Advanced | [Game.rbxl](heritage/rocket-fight-advanced/Game.rbxl) | inert-historical-environment |
+| Sword Fight in the Dark | [Game.rbxl](heritage/sword-fight-in-the-dark/Game.rbxl) | inert-historical-environment |
+| Timmy and the Killbots | [Game.rbxl](heritage/timmy-and-the-killbots/Game.rbxl) | inert-historical-environment |

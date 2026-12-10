@@ -8,10 +8,14 @@
       "distinctAssetIDs": 72,
       "scriptInstances": 248,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/builderman-s-vacation-sim-relax-to-survive/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/builderman-s-vacation-sim-relax-to-survive/script-review.json",
+        "sourceSHA256": "9ca1a1b8f3b317b90dc5d89e799130512b203c258b4810104b30d6eceb42280a",
+        "outputSHA256": "ea4efb8f9e7d71bc9a9065563a99f6b896125a3563d05213354b0fe1e4138e44"
       }
     },
     {
@@ -21,10 +25,14 @@
       "distinctAssetIDs": 6,
       "scriptInstances": 41,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/castle-warfare/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/castle-warfare/script-review.json",
+        "sourceSHA256": "d3ac92b8dc7b9fd3c9fb2c7c2fb3747d59e259af476b50da55d00bef0d2b9053",
+        "outputSHA256": "465164d28629438144872f6c6f66ba616771c6bea901dfc9c09cad99a74ee769"
       }
     },
     {
@@ -34,10 +42,14 @@
       "distinctAssetIDs": 4,
       "scriptInstances": 48,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/chaos-canyon/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/chaos-canyon/script-review.json",
+        "sourceSHA256": "7178b3d3c930d45e18f2309037aa153ca717a088f8ce70e3863abe786116ce6f",
+        "outputSHA256": "cf66a5c64bba2009fcbbe977c5109d8f7c8f815318426c9a48052029012f9f27"
       }
     },
     {
@@ -47,10 +59,14 @@
       "distinctAssetIDs": 3,
       "scriptInstances": 216,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/elemental-lake/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/elemental-lake/script-review.json",
+        "sourceSHA256": "13d8b1949df2991ed5ab5439ec3add9c4fb8c65278f82c5e8fec1daf0a363983",
+        "outputSHA256": "5ecdaded683e5009a8a26a1b48b58274657bf0fca5dc529a1e88b850b714e881"
       }
     },
     {
@@ -60,10 +76,14 @@
       "distinctAssetIDs": 4,
       "scriptInstances": 29,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/emerald-forest/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/emerald-forest/script-review.json",
+        "sourceSHA256": "a65ff6dc86934a5610675333e3df02840f7d652214eb924f0d5b6864df63f6ed",
+        "outputSHA256": "48996cce16709711ec34949a4eaa3399f8309a8dca660de73ad4c5c872377a4a"
       }
     },
     {
@@ -73,10 +93,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 31,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/four-towers-bridge-battle/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/four-towers-bridge-battle/script-review.json",
+        "sourceSHA256": "a882299baab80978b6a081ae82dc0026dda48ea59b08a1d2aa0d934136bb01f7",
+        "outputSHA256": "f46c97896e0aca46a6561a3a140d7a47bf5908442f32f9a59ed15e33ea9fc648"
       }
     },
     {
@@ -86,10 +110,14 @@
       "distinctAssetIDs": 5,
       "scriptInstances": 256,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/martian-invasion/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/martian-invasion/script-review.json",
+        "sourceSHA256": "44cdda80ef199e9fd051a9472cec9c470343cb89af6ab08b0bf2b051f2288c4c",
+        "outputSHA256": "bb8b1cc7dd3b90d2a29b14911286d23f86944da92da59fa049d84b19ef814f9b"
       }
     },
     {
@@ -99,10 +127,14 @@
       "distinctAssetIDs": 2,
       "scriptInstances": 24,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/ninjas-vs-samurai-pagoda-battle/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/ninjas-vs-samurai-pagoda-battle/script-review.json",
+        "sourceSHA256": "dd88fe9e06f6900e312481f012ff763f2c30b581dfb35d92a6848c38cc7d2f2a",
+        "outputSHA256": "0af6b0b08adf9d16021151aa224b2b487439244d7ed2e1125ee203c3f6242184"
       }
     },
     {
@@ -112,10 +144,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 6,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/roblox-hq-2-0/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/roblox-hq-2-0/script-review.json",
+        "sourceSHA256": "265afe622969ca39d45c365798974c8eeb5dbce75e384101134280e6ab0afaed",
+        "outputSHA256": "a4f841cb6e28b8bb5b5dbb512f2a48fc75d8251b59f82260bbf1e6a270881030"
       }
     },
     {
@@ -125,10 +161,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 11,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/wishing-castle/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/wishing-castle/script-review.json",
+        "sourceSHA256": "3e024fdca22140ed2da5c477d25397ad7e845c70d7229fc599bbb730ffb41e6f",
+        "outputSHA256": "70105cf8182cf3bf7217f98ada7973197359138281c0ea9a37b3ea5632c137ce"
       }
     },
     {
@@ -138,10 +178,14 @@
       "distinctAssetIDs": 102,
       "scriptInstances": 57,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/roblox-base-wars-fps/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/roblox-base-wars-fps/script-review.json",
+        "sourceSHA256": "fa76abc991dc0268d2f519b01e3281ee5f0b130681fb5b45eeafc30a0fc17fbe",
+        "outputSHA256": "83a72fd9d5e42b45649d888f7a306dd478f09c20c692ccf17794a6fa4831c255"
       }
     },
     {
@@ -151,10 +195,14 @@
       "distinctAssetIDs": 160,
       "scriptInstances": 126,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/roblox-battle/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/roblox-battle/script-review.json",
+        "sourceSHA256": "c35dec81de9e305b4443fea86cb98fcb4c89c4bdabf0bdec05bdfd0f2602490f",
+        "outputSHA256": "7f6f66047c58f645cb1a70068b6edb9eba85a83f54f50f0429f925be4cd7061a"
       }
     },
     {
@@ -164,10 +212,14 @@
       "distinctAssetIDs": 87,
       "scriptInstances": 75,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/ro-quake-dm17-the-longest-yard/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/ro-quake-dm17-the-longest-yard/script-review.json",
+        "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+        "outputSHA256": "949601451684eba3417a2b0aa919b2cc6d1fa6d268044e404de394e7ea50be17"
       }
     },
     {
@@ -177,10 +229,14 @@
       "distinctAssetIDs": 15,
       "scriptInstances": 6,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "construction-adaptation",
+        "path": "games/heritage/building-with-friends/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/building-with-friends/script-review.json",
+        "sourceSHA256": "c55b01b76125ce6bbda7b4813d30d592f08a453215008e34fc3604352a841d4e",
+        "outputSHA256": "1e43574ccd76691c55aa09b7dd46c0372af67bbf1ee0abd1130d4cdb80f0c680"
       }
     },
     {
@@ -190,10 +246,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 3,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "construction-adaptation",
+        "path": "games/heritage/community-construction/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/community-construction/script-review.json",
+        "sourceSHA256": "1b5c73cf2d2958f483ff32c8639d48548c265b256339ff5a8031178253dd55ff",
+        "outputSHA256": "7602d6c52392b3777e74c317a7a75e30b781292590fb1fd1587cf7dcb192a0a3"
       }
     },
     {
@@ -217,10 +277,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 46,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/glass-houses/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/glass-houses/script-review.json",
+        "sourceSHA256": "204113cf5a1b52f844d92b8d67a491a7dd51f9ca09fb766ff97c432526db3101",
+        "outputSHA256": "057c12dc5b3b0ad39fd56c36e3ab3036b3151f32a6034904dff245ccc378ab10"
       }
     },
     {
@@ -230,10 +294,14 @@
       "distinctAssetIDs": 4,
       "scriptInstances": 6,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/happy-home-in-robloxia/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/happy-home-in-robloxia/script-review.json",
+        "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
+        "outputSHA256": "ac3b1cc8c95a5a6e5bee7ec81c866a7e56133319b02bb0acccfb3d97e96df624"
       }
     },
     {
@@ -243,10 +311,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 22,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/roblox-world-headquarters/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/roblox-world-headquarters/script-review.json",
+        "sourceSHA256": "692b8cdfefde27a4d44c4606d3638776c58521c8236a51827c7e99bde23e9b48",
+        "outputSHA256": "2df8171d09af6ddf49e07ca29fbb05418ab30bf8af53ca0edbbd3dd194a34d00"
       }
     },
     {
@@ -256,10 +328,14 @@
       "distinctAssetIDs": 12,
       "scriptInstances": 15,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/rocket-arena/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/rocket-arena/script-review.json",
+        "sourceSHA256": "90ab441a9151a89c5d2e6dc15d318748a4ee19bf04f0d42eb10381e22731c637",
+        "outputSHA256": "5ec2fe4c9885339a6b34e73a4c87ed5fd3ad198911713082d74ab7fae9502336"
       }
     },
     {
@@ -297,10 +373,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 16,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/haunted-mansion/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/haunted-mansion/script-review.json",
+        "sourceSHA256": "aa62032f243096418c63d802819d73db0f3ed2fed59a0b95b63f9f19de193f06",
+        "outputSHA256": "a35f75693cb4fa06928e34f68fe1a355db4890da8151e68d63f015d21eab06a9"
       }
     },
     {
@@ -310,10 +390,14 @@
       "distinctAssetIDs": 1,
       "scriptInstances": 32,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/pinball-wizards/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/pinball-wizards/script-review.json",
+        "sourceSHA256": "f598d3b74e0d66d8c1fdb600d2f3894c21600209596c985b198edef2f384709b",
+        "outputSHA256": "13556b28610b170de02ec41ed17d2343e391ef74724d683648c59da70f4e3736"
       }
     },
     {
@@ -323,10 +407,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 81,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/rocket-fight-advanced/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/rocket-fight-advanced/script-review.json",
+        "sourceSHA256": "1f509e492cd1d4a37e4d30f4c51b9984f5bdf4036111c0c076ee47cf4a41922a",
+        "outputSHA256": "69444accefb0f82a04c6b9a5693a4ca2d67166c78be3960f23c3ba2fe4c0c59d"
       }
     },
     {
@@ -336,10 +424,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 42,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/sword-fight-in-the-dark/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/sword-fight-in-the-dark/script-review.json",
+        "sourceSHA256": "2db62c25c8c832eef5bc9cbde1b9f59ef79d9d4e8262a7da50af196826f5ffea",
+        "outputSHA256": "4813517fbb0bcca64ff10472390a847374ea99a82f4a0fd69714c7f8baaf71c5"
       }
     },
     {
@@ -349,10 +441,14 @@
       "distinctAssetIDs": 0,
       "scriptInstances": 15,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "original source strings inventoried and removed; linked sources and asset string properties cleared; structural checks passed; only the two construction games have newly authored gameplay",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "inert-historical-environment",
+        "path": "games/heritage/timmy-and-the-killbots/Game.rbxl",
+        "studio": "not tested",
+        "scriptReview": "games/heritage/timmy-and-the-killbots/script-review.json",
+        "sourceSHA256": "d3691b2ae98428a1f529e612d18dd99c00f14fb63df58fc7f8bc7bf632175236",
+        "outputSHA256": "ea33888a4ce51ce1ab210177358146ee48ad5f070a0e0728044eafebc4eb7a40"
       }
     },
     {

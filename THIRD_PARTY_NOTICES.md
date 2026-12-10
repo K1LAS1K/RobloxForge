@@ -24,3 +24,6 @@ Geometry under games/legacy and assets/models/game-restorations is adapted from 
 
 ## Preserved original binary places
 The games/preserved collection is derived from the same MIT historical level archive (Roblox Corporation 2020). Original source license accompanies the generated places. Media references are cleared and some mesh and script properties changed; original hierarchy and unrelated binary chunks are preserved. See games/preserved/README.md and catalog.json.
+
+## Historical preservation batch
+24 additional binary derivatives in games/heritage retain original historical map hierarchies and unrelated binary chunks from MIT Old-Open-Source-Levels (Roblox Corporation 2020). Script bodies and linked source are cleared; two selected source slots replaced with original construction workshop logic. String asset references and opaque StringValue contents removed, FileMesh fallback changes recorded. Per-game source/license/hash/disposition ledgers included. No runtime certification, no underlying remote media redistributed.
