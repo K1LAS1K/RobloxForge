@@ -584,6 +584,94 @@
       "partCount": 12,
       "verification": "generated static geometry; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "dash-whoosh",
+      "path": "assets/audio/dash-whoosh.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "durationSeconds": 0.34,
+      "verification": "PCM WAV header validated during generation; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "shield-break",
+      "path": "assets/audio/shield-break.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "durationSeconds": 0.38,
+      "verification": "PCM WAV header validated during generation; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "armor-pickup",
+      "path": "assets/audio/armor-pickup.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "durationSeconds": 0.46,
+      "verification": "PCM WAV header validated during generation; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "zone-warning",
+      "path": "assets/audio/zone-warning.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized",
+      "sampleRate": 16000,
+      "channels": 1,
+      "bitsPerSample": 16,
+      "durationSeconds": 0.65,
+      "verification": "PCM WAV header validated during generation; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "r6-wave",
+      "path": "assets/animations/r6-wave.rbxmx",
+      "type": "animation",
+      "license": "MIT",
+      "origin": "original keyframe sequence; no source clip reused",
+      "rig": "R6",
+      "durationSeconds": 1.15,
+      "keyframes": 6,
+      "verification": "generated native XML; Studio import/playback pending",
+      "dependencies": []
+    },
+    {
+      "id": "r6-ready",
+      "path": "assets/animations/r6-ready.rbxmx",
+      "type": "animation",
+      "license": "MIT",
+      "origin": "original keyframe sequence; no source clip reused",
+      "rig": "R6",
+      "durationSeconds": 1,
+      "keyframes": 3,
+      "verification": "generated native XML; Studio import/playback pending",
+      "dependencies": []
+    },
+    {
+      "id": "r6-celebrate",
+      "path": "assets/animations/r6-celebrate.rbxmx",
+      "type": "animation",
+      "license": "MIT",
+      "origin": "original keyframe sequence; no source clip reused",
+      "rig": "R6",
+      "durationSeconds": 1.1,
+      "keyframes": 5,
+      "verification": "generated native XML; Studio import/playback pending",
+      "dependencies": []
     }
   ]
 }
