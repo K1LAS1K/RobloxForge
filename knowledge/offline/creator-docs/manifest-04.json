@@ -1,0 +1,41 @@
+{
+  "archive": "creator-docs-main.zip",
+  "files": [
+    {
+      "p": "content/en-us/reference/engine/classes/ProximityPrompt.yaml",
+      "sha": "cf44d1073b2c65aa0ee8e25f6db23be2297edc50",
+      "size": 20449
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Tool.yaml",
+      "sha": "7d9bc07fadd6a5168264394085f911aa74ff85d4",
+      "size": 14249
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/ParticleEmitter.yaml",
+      "sha": "518780d4c671e2b6847a887ed6b8925a3583600f",
+      "size": 41089
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Sound.yaml",
+      "sha": "b158c8e20779cdb8ee74b30111c8bef86f7bb4d7",
+      "size": 33039
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Animator.yaml",
+      "sha": "2636616ab7e232768313eea99a627f4157be8d27",
+      "size": 12050
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Animation.yaml",
+      "sha": "b1d4960391fc4e7f540d6b27dd185de9e37aa970",
+      "size": 3509
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Lighting.yaml",
+      "sha": "fc509a18a24df2ec3dba86513010cab73e45fb05",
+      "size": 29096
+    }
+  ],
+  "rejected": []
+}
