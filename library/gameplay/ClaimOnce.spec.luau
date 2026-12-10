@@ -1,0 +1,8 @@
+local Claim = require("./ClaimOnce")
+local state = Claim.new()
+assert(not Claim.tryClaim(state, 0/0))
+assert(not Claim.tryClaim(state, 1.5))
+assert(Claim.tryClaim(state, 123))
+assert(not Claim.tryClaim(state, 456))
+assert(state.userId == 123)
+print("ClaimOnce passed")

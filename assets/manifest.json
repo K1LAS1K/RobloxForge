@@ -386,6 +386,45 @@
       "removedClasses": [],
       "verification": "reconstructed from inspected XML; script and external-reference free by construction; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "brick-wall",
+      "path": "assets/textures/brick-wall.png",
+      "type": "texture",
+      "license": "MIT",
+      "origin": "original procedurally generated",
+      "dimensions": [
+        32,
+        32
+      ],
+      "verification": "PNG generated with CRC/Adler checksums; external decoder/Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "metal-panel",
+      "path": "assets/textures/metal-panel.png",
+      "type": "texture",
+      "license": "MIT",
+      "origin": "original procedurally generated",
+      "dimensions": [
+        32,
+        32
+      ],
+      "verification": "PNG generated with CRC/Adler checksums; external decoder/Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "grass-tile",
+      "path": "assets/textures/grass-tile.png",
+      "type": "texture",
+      "license": "MIT",
+      "origin": "original procedurally generated",
+      "dimensions": [
+        32,
+        32
+      ],
+      "verification": "PNG generated with CRC/Adler checksums; external decoder/Studio import pending",
+      "dependencies": []
     }
   ]
 }

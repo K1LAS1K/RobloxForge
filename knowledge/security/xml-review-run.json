@@ -1,0 +1,17 @@
+{
+  "source": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+  "archiveSHA256": "b21a9cf2d05105a303c76d2b4499232a1b556c973fe847475780f3d413a5bccc",
+  "tool": "tools/review_xml.py",
+  "scriptInstances": 48,
+  "distinctInstanceClasses": 45,
+  "signals": {
+    "legacy_physics": 6,
+    "numeric_require": 0,
+    "dynamic_eval": 0,
+    "http": 0,
+    "asset_loader": 0
+  },
+  "syntheticNumericRequireCheck": "passed",
+  "runtime": "not tested",
+  "warning": "Counts use this XML tool's patterns and all three script classes; historical report counts differ. Absence of a match is not proof of safety."
+}
