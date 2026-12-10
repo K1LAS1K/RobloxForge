@@ -95,3 +95,5 @@ Packt 2020 MIT, exact uploaded Chapter05 binary hash and instance refs in assets
 Copyright (c) 2020 Lucien Greathouse, MIT. Three exact model blobs from jballe/roblox-demo-desert-bus-2077 at 4d432f1d03ebf7778cc41dd146a39c6a74d5c03e; source license and hashes retained. No upstream script or dependency copied in this kit.
 
 Desert Bus standalone adaptation embeds the three reviewed source model Item trees from the pinned MIT demo. Runtime and simulation code are original RobloxForge MIT; no upstream runtime or dependency copied.
+
+Eight more exact Packt references from the same pinned MIT archive were added, including original Windows-1252 PlayerServiceExamples bytes. See the twelve-file manifest. Inactive reference format only.

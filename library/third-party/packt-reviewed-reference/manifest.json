@@ -22,6 +22,46 @@
       "path": "Chapter04/BodyMoverExamples.lua",
       "gitBlob": "eb2e3e57840c9b72dcd18ab0ec590fc599fe8979",
       "review": "Deprecated body movers, unlimited forces, original non-UTF8 bytes."
+    },
+    {
+      "path": "Chapter04/ModuleExamples.lua",
+      "gitBlob": "6a262119a09de044171656fd04dbecf10e97d857",
+      "review": "Separate ModuleScript/Script fragments, top-level returns; not a standalone module."
+    },
+    {
+      "path": "Chapter04/OtherServiceExamples.lua",
+      "gitBlob": "cec72a72e580887205aeb95461de790a692ead05",
+      "review": "Mixed UI, input and deprecated collision API; assumes a player variable."
+    },
+    {
+      "path": "Chapter04/PlayerServiceExamples.lua",
+      "gitBlob": "5accb1416d2a3b7a29f98baaddff1dd42a24b701",
+      "review": "Join/leave, leaderstats, client LocalPlayer, walk speed. Mixed contexts, original CP1252 bytes supplied directly from archive."
+    },
+    {
+      "path": "Chapter04/RemoteExamples.lua",
+      "gitBlob": "82f6784c005d804ebbf6f0b220263187df17ecae",
+      "review": "Remote/bindable syntax; InvokeClient may stall; camera value is client-controlled."
+    },
+    {
+      "path": "Chapter05/Client/ToolHandler.lua",
+      "gitBlob": "dc41ca909bb77fc4644b8a1fe1f14f07ccb30cec",
+      "review": "Client-side jump power, stale character and fixed reset; use server-owned replacement."
+    },
+    {
+      "path": "Chapter05/Server/Physics.lua",
+      "gitBlob": "ede59743504f88eac3c020e169d62b53a7e1940f",
+      "review": "Deprecated collision API and no handling for later accessories."
+    },
+    {
+      "path": "Chapter06/Server/GameRunner.lua",
+      "gitBlob": "fdae9c15667bf4d347fa4b8a6bdd9a4323691acb",
+      "review": "Round lifecycle; insufficient spawn handling, stale roster, unbounded waits."
+    },
+    {
+      "path": "Chapter06/Server/Loot.lua",
+      "gitBlob": "3a0fad013714e4de64206432b3267f13ec7c52a5",
+      "review": "Loot model conversion; empty pool, duplicate claims and no server distance validation."
     }
   ],
   "classification": "inactive exact references; not runtime code"
