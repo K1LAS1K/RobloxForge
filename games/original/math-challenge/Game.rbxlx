@@ -1,13 +1,13 @@
 <roblox version="4"><Item class="Workspace" referent="RBX8"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Floor</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>80</X><Y>2</Y><Z>60</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282798946</Color3uint8><token name="shape">1</token></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283606658</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="Folder" referent="RBX7"><Properties><string name="Name">AnswerPads</string></Properties><Item class="Part" referent="RBX3"><Properties><string name="Name">Answer1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>10</X><Y>1</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>-24</X><Y>0.5</Y><Z>12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282158305</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Answer2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>10</X><Y>1</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>-8</X><Y>0.5</Y><Z>12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283543676</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Answer3</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>10</X><Y>1</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>8</X><Y>0.5</Y><Z>12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4292254010</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Answer4</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>10</X><Y>1</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>24</X><Y>0.5</Y><Z>12</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288966874</Color3uint8><token name="shape">1</token></Properties></Item></Item></Item><Item class="ServerScriptService" referent="RBX10"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX9"><Properties><string name="Name">Game</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original, server-owned, session-local arithmetic game. No Roblox service dependencies.
 local Quiz={}
-export type Question={id:number,a:number,b:number,choices:{number},answerIndex:number,started:number,deadline:number}
-export type State={serial:number,score:number,correct:number,attempted:number,streak:number,nextIssue:number,question:Question?}
+type Question={id:number,a:number,b:number,choices:{number},answerIndex:number,started:number,deadline:number}
+type QuizSessionState={serial:number,score:number,correct:number,attempted:number,streak:number,nextIssue:number,question:Question?}
 local function finite(v:any):boolean return type(v)=="number" and v==v and math.abs(v)&lt;math.huge end
 local function integer(v:any,lo:number,hi:number):boolean return finite(v) and v%1==0 and v&gt;=lo and v&lt;=hi end
-function Quiz.new():State
+function Quiz.new():QuizSessionState
 	return {serial=0,score=0,correct=0,attempted=0,streak=0,nextIssue=0,question=nil}
 end
-function Quiz.issue(s:State,now:number,draw:(number,number)-&gt;number):Question?
+function Quiz.issue(s:QuizSessionState,now:number,draw:(number,number)-&gt;number):Question?
 	if not finite(now) or now&lt;s.nextIssue or s.question or s.serial&gt;=1000000 then return nil end
 	local max=math.min(40,6+math.floor(s.correct/5)*4)
 	local a,b=draw(1,max),draw(1,max)
@@ -24,7 +24,7 @@ function Quiz.issue(s:State,now:number,draw:(number,number)-&gt;number):Question
 	s.question=q
 	return q
 end
-function Quiz.submit(s:State,id:number,index:number,now:number):(boolean,string,number)
+function Quiz.submit(s:QuizSessionState,id:number,index:number,now:number):(boolean,string,number)
 	local q=s.question
 	if not q or id~=q.id or not integer(index,1,4) or not finite(now) or now&lt;q.started then return false,"invalid",0 end
 	-- Consume exactly once, including a late answer; no yielding between writes.
@@ -36,7 +36,7 @@ function Quiz.submit(s:State,id:number,index:number,now:number):(boolean,string,
 	s.score=math.min(100000000,s.score+points)
 	return true,"correct",points
 end
-function Quiz.expire(s:State,now:number):boolean
+function Quiz.expire(s:QuizSessionState,now:number):boolean
 	local q=s.question
 	if not q or not finite(now) or now&lt;=q.deadline then return false end
 	s.question=nil;s.streak=0;s.attempted+=1;s.nextIssue=now+1

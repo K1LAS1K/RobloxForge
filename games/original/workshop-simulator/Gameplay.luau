@@ -17,9 +17,14 @@ local function setup(p)
 end
 Players.PlayerAdded:Connect(setup);for _,p in Players:GetPlayers() do setup(p) end
 Players.PlayerRemoving:Connect(function(p) states[p]=nil end)
+local function hasRoom(bag)
+	local total=0
+	for _,n in bag do total+=n end
+	return total<100
+end
 local actions={
-	Wood=function(s) if (s.bag.wood or 0)<30 then s.bag.wood=(s.bag.wood or 0)+1;return "Wood +1" end;return "Wood full" end,
-	Ore=function(s) if (s.bag.ore or 0)<30 then s.bag.ore=(s.bag.ore or 0)+1;return "Ore +1" end;return "Ore full" end,
+	Wood=function(s) if (s.bag.wood or 0)<30 and hasRoom(s.bag) then s.bag.wood=(s.bag.wood or 0)+1;return "Wood +1" end;return "Wood full" end,
+	Ore=function(s) if (s.bag.ore or 0)<30 and hasRoom(s.bag) then s.bag.ore=(s.bag.ore or 0)+1;return "Ore +1" end;return "Ore full" end,
 	Craft=function(s)
 		local bag,reason=Craft.apply(s.bag,recipe,1,100)
 		if not bag then return reason end

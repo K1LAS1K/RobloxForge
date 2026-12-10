@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.1.0",
+  "projectVersion": "0.2.0",
   "modules": [
     {
       "id": "inventory",
@@ -43,19 +43,177 @@
         "allow(userId, action)",
         "clear(userId)"
       ]
+    },
+    {
+      "id": "prop-sampler",
+      "path": "library/animation/PropSampler.luau",
+      "authority": "shared",
+      "category": "animation",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": []
+    },
+    {
+      "id": "combat-rules",
+      "path": "library/combat/CombatRules.luau",
+      "authority": "server",
+      "category": "combat",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/CombatRules.spec.luau"
+    },
+    {
+      "id": "armor-rules",
+      "path": "library/gameplay/ArmorRules.luau",
+      "authority": "server",
+      "category": "combat",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/ArmorRules.spec.luau"
+    },
+    {
+      "id": "claim-once",
+      "path": "library/gameplay/ClaimOnce.luau",
+      "authority": "server",
+      "category": "quests",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/ClaimOnce.spec.luau"
+    },
+    {
+      "id": "grid-plan",
+      "path": "library/gameplay/GridPlan.luau",
+      "authority": "server",
+      "category": "world-generation",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/GridPlan.spec.luau"
+    },
+    {
+      "id": "launch-pad-rules",
+      "path": "library/gameplay/LaunchPadRules.luau",
+      "authority": "server",
+      "category": "movement",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/LaunchPadRules.spec.luau"
+    },
+    {
+      "id": "portal-rules",
+      "path": "library/gameplay/PortalRules.luau",
+      "authority": "server",
+      "category": "movement",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/PortalRules.spec.luau"
+    },
+    {
+      "id": "round-state",
+      "path": "library/gameplay/RoundState.luau",
+      "authority": "server",
+      "category": "rounds",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/RoundState.spec.luau"
+    },
+    {
+      "id": "spawn-budget",
+      "path": "library/gameplay/SpawnBudget.luau",
+      "authority": "server",
+      "category": "npc",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/SpawnBudget.spec.luau"
+    },
+    {
+      "id": "storm-plan",
+      "path": "library/gameplay/StormPlan.luau",
+      "authority": "server",
+      "category": "rounds",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/StormPlan.spec.luau"
+    },
+    {
+      "id": "weighted-loot",
+      "path": "library/gameplay/WeightedLoot.luau",
+      "authority": "server",
+      "category": "loot",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/WeightedLoot.spec.luau"
+    },
+    {
+      "id": "result-session",
+      "path": "library/security/ResultSession.luau",
+      "authority": "server",
+      "category": "security",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/ResultSession.spec.luau"
+    },
+    {
+      "id": "quiz-session",
+      "path": "library/gameplay/QuizSession.luau",
+      "authority": "server",
+      "category": "education",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/QuizSession.spec.luau"
+    },
+    {
+      "id": "crafting-rules",
+      "path": "library/gameplay/CraftingRules.luau",
+      "authority": "server",
+      "category": "crafting",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/CraftingRules.spec.luau"
+    },
+    {
+      "id": "quest-progress",
+      "path": "library/gameplay/QuestProgress.luau",
+      "authority": "server",
+      "category": "quests",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/QuestProgress.spec.luau"
+    },
+    {
+      "id": "tycoon-ledger",
+      "path": "library/gameplay/TycoonLedger.luau",
+      "authority": "server",
+      "category": "economy",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/TycoonLedger.spec.luau"
     }
   ],
   "planned": [
     "persistence",
     "remote-gateway",
-    "combat",
-    "quests",
-    "crafting",
-    "world-generation",
     "ui",
-    "game-templates",
-    "cli",
     "studio-plugin",
-    "mcp-workflow"
-  ]
+    "mcp-workflow",
+    "production-ready-combat",
+    "persistent-quests",
+    "production-world-streaming",
+    "studio-integration"
+  ],
+  "note": "Root is a library, not a game. Implemented-example is not production-ready or runtime-certified. Original independent utilities have no external module dependencies; Roblox engine datatypes may be required. Some scripts are runtime bodies rather than modules and are not indexed here."
 }

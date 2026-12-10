@@ -12,7 +12,7 @@ def main():
     args = parser.parse_args()
     terms = [q.casefold() for q in args.query]
     matches = []
-    for base in ("knowledge", "library", "assets", "src"):
+    for base in ("knowledge", "library", "assets", "src", "games", "templates", "tools"):
         for p in (ROOT / base).rglob("*"):
             if not p.is_file() or p.suffix.lower() not in {".json", ".md", ".yaml", ".lua", ".luau", ".rbxmx", ".obj"}:
                 continue
