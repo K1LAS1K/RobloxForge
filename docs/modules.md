@@ -1,0 +1,15 @@
+# Module contracts
+
+All modules are server-only, dependency-free and in-memory. They do not create remotes or persist state. Import from ServerScriptService.Forge.
+
+## Inventory
+`Inventory.new(capacity)` accepts an integer 1..1e9. Call `inv:add(id, amount)`, `inv:remove(id, amount)`, and `inv:snapshot()`. Item IDs are 1–64 alphanumeric/underscore/hyphen characters. Mutations return true, or false and an error code (invalid_input, capacity, insufficient). Failed operations leave state unchanged; snapshots are detached. The game must validate item IDs against its own catalog and authorize grants.
+
+## Progression
+`levelForXP(xp)` returns floor(xp/100)+1. `grant(xp, amount)` returns new XP and level, clamped to 1e9 XP. Inputs must be nonnegative integers <=1e9; invalid values raise errors. Award amounts must originate from server logic, not client requests.
+
+## RateLimiter
+`new(rate, burst, clock?)` creates a limiter; rate is tokens/second, burst is maximum token count (>=1). `allow(userId, action)` consumes one token if possible. Use only server-defined bounded action identifiers. `clear(userId)` must be called on PlayerRemoving. This is a traffic control, not authorization or exploit prevention on its own.
+
+## Verification
+Open the Rojo-built place in Studio and press Play. SmokeTest checks valid and invalid inputs, independent player/action buckets, refill and snapshots. The tests have not yet been executed in Studio.

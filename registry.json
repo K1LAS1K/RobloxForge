@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "projectVersion": "0.1.0",
+  "modules": [
+    {
+      "id": "inventory",
+      "path": "src/server/Forge/Inventory.luau",
+      "instance": "ServerScriptService.Forge.Inventory",
+      "authority": "server",
+      "status": "implemented",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "api": [
+        "new(capacity)",
+        "add(itemId, amount)",
+        "remove(itemId, amount)",
+        "snapshot()"
+      ]
+    },
+    {
+      "id": "progression",
+      "path": "src/server/Forge/Progression.luau",
+      "instance": "ServerScriptService.Forge.Progression",
+      "authority": "server",
+      "status": "implemented",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "api": [
+        "levelForXP(xp)",
+        "grant(xp, amount)"
+      ]
+    },
+    {
+      "id": "rate-limiter",
+      "path": "src/server/Forge/RateLimiter.luau",
+      "instance": "ServerScriptService.Forge.RateLimiter",
+      "authority": "server",
+      "status": "implemented",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "api": [
+        "new(rate, burst, clock?)",
+        "allow(userId, action)",
+        "clear(userId)"
+      ]
+    }
+  ],
+  "planned": [
+    "persistence",
+    "remote-gateway",
+    "combat",
+    "quests",
+    "crafting",
+    "world-generation",
+    "ui",
+    "game-templates",
+    "cli",
+    "studio-plugin",
+    "mcp-workflow"
+  ]
+}

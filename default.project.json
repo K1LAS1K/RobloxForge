@@ -1,0 +1,38 @@
+{
+  "name": "RobloxForge",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$path": "src/server"
+    },
+    "Workspace": {
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            128,
+            2,
+            128
+          ],
+          "Position": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Position": [
+            0,
+            1,
+            0
+          ]
+        }
+      }
+    }
+  }
+}
