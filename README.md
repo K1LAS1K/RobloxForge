@@ -85,3 +85,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Soccer minigame](games/external/soccer-minigame/README.md): complete newly authored field/match adaptation of an MIT script collection, two exact inactive source references and independent tested-candidate score state. Total 53 physical places, 31 modules; Studio pending.
 
 [Source sound presets](assets/sound-presets/legacy/README.md) and [Packt presets](assets/sound-presets/packt/README.md): 73 native Sound configurations derived from 142 source instances, with empty SoundId. Not original audio media.
+
+[Deduplicated source review queue](tools/review_queue.py) joins the full 818-entry audit with intake: 789 unique file hashes, 29 duplicate aliases. [Scriptless source candidates](knowledge/security/scriptless-source-candidates.json) records 25 reread large-archive entries, 24 currently unmapped. Rights review still required.

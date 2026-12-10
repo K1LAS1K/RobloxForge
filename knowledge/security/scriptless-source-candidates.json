@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "archive": "Biggest_Uncopylocked_Roblox_Games_Library-main.zip",
+  "sourceEntries": 818,
+  "uniqueSHA256": 789,
+  "duplicateGroups": 29,
+  "duplicateAliases": 29,
+  "crossArchiveDuplicateGroups": 26,
+  "scriptlessEntries": 26,
+  "unmappedInThisList": 24,
+  "rows": [
+    {
+      "id": "uncopylocked-library:0015",
+      "path": "2006/brickmason - Pirate Ship.rbxlx",
+      "sha256": "4d55005edb5fe600889c96b5b37703f820b4f858ba9f267df47b38804889c3f0",
+      "instances": 1065,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0017",
+      "path": "2006/crasher - Sandy Place.rbxlx",
+      "sha256": "5b16b82df0b1c0b5979ca612ea9932ce5382c590c105576023104dd189f3d652",
+      "instances": 15,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0018",
+      "path": "2006/david.baszucki - Brickyard v3.rbxlx",
+      "sha256": "1c4dac5b848ba5cb5124d87576ce9c4fb1a37bf2085c6979a305af11754d9ae6",
+      "instances": 159,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0019",
+      "path": "2006/david.baszucki - Bulding Room.rbxlx",
+      "sha256": "1b85d7f54caf9d2d12bde39ecad4a0770ebfd8bb3aa2d3ce904138f46b647c8a",
+      "instances": 283,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0020",
+      "path": "2006/david.baszucki - Classic Place.rbxlx",
+      "sha256": "7bb6103b61b641f8a370e4bed835dd2eb71c38410037a3e5f46313b83fd3a43b",
+      "instances": 1367,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0022",
+      "path": "2006/nathans - room environment blue.rbxlx",
+      "sha256": "992199147b7f36fb478cdfb03dd98bfee02bd5367fca0f5606bd5b5b6d5342ec",
+      "instances": 68,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0032",
+      "path": "2007/Pyromouse - Pyromouse's Room.rbxl",
+      "sha256": "6c108dacd99eb3c2a8b9c42ff51d4a87f4e926813661b64cfd230a91a8c2d6ba",
+      "instances": 10384,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0034",
+      "path": "2007/Roblox - Empty Baseplate.rbxlx",
+      "sha256": "195e0f4e254a46e4eeaa1fd129507e0dd97847c020c8b120ee70004aea6bf2f5",
+      "instances": 21,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": true,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0036",
+      "path": "2007/Roblox - Happy Home in Robloxia.rbxl",
+      "sha256": "6b24be6e819578b1d464dc78e722df660017e60e7aa621ecbdb13c5808132624",
+      "instances": 4492,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0049",
+      "path": "2007/amnon - room_environment_blue.rbxlx",
+      "sha256": "f6c8b6e4e801a9d1cf9d936a7f83baa6f339ec0ebcd2621c7eb8d45b9fae1222",
+      "instances": 238,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0097",
+      "path": "2008/Jardicel - Eagles Castle.rbxl",
+      "sha256": "504bf08c305773c579dbb2fa751cf1cbf93a38bfdcfac7afd24e3520d05506ee",
+      "instances": 11782,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "release": {
+        "kind": "exact-source-alias",
+        "path": "games/preserved/eagles-castle/Game.rbxl",
+        "canonicalSource": "old-levels:0029",
+        "canonicalKind": "preserved-environment",
+        "studio": "not tested"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0118",
+      "path": "2008/Shedletsky - Crazy Car Wars.rbxlx",
+      "sha256": "0ed9ea41645b8e633baecd8c23eee2c5293964d3a369d1471b78679ce052a0ef",
+      "instances": 805,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0158",
+      "path": "2008/dudedude - dudedude's Place.rbxl",
+      "sha256": "8128b6228b5e6bf18962b16b1bfc539fc3be10c5b743a6276152b124fb4c1b4a",
+      "instances": 504,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0171",
+      "path": "2008/matt - Matt's tower of doom (dramatic music...).rbxlx",
+      "sha256": "3936a5eeb00fe94ea6ec8e060f65ceeba91107549d976975b20b3da4d148456d",
+      "instances": 116,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0204",
+      "path": "2009/Anaminus - happy john.rbxlx",
+      "sha256": "8609cd2e101752c29b9b184a14219a2db2cd2c734b6527422ec6b8eead0c44f5",
+      "instances": 38304,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0281",
+      "path": "2009/RobloxEmptyBaseplate - Empty Baseplate.rbxlx",
+      "sha256": "a920d15d558bdaac760d83625e2c702d06bdb0a133644cf287973e7954a0a13d",
+      "instances": 11,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0323",
+      "path": "2009/qwertystranger - Village.rbxl",
+      "sha256": "5484481d3373fd5f6e39bd50c4e5644d1f759d8e2f89bf04c91c284ccf618340",
+      "instances": 19337,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0346",
+      "path": "2010/EveMeshes - EveMeshes's Place.rbxlx",
+      "sha256": "91c52c9a5d5198afee02778a86bf38b5d894c24743e8626c3ebff0d185fee789",
+      "instances": 36,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0360",
+      "path": "2010/Player - Classic Happy Home In Robloxia.rbxlx",
+      "sha256": "c115d092d7cc286e1d704a24189742e5b5de3dfe82ce1fce016b301820b8cdbd",
+      "instances": 2020,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0436",
+      "path": "2011/qwertystranger - Library.rbxl",
+      "sha256": "d71ba8cac557e7cd7feebb65cfdf4935bcbf433c0eb3cabf5963f6a3fd655c30",
+      "instances": 570,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0547",
+      "path": "2015/BADGRAPHIX Creations (BADGRAPHIX) - Twinleaf Town.rbxl",
+      "sha256": "3c1a8f880116d51e28b37ef96acbb4e1e34c6f2cac1047a2ef8b2e7c3d0f787d",
+      "instances": 980,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0571",
+      "path": "2015/UristMcSparks - Base for Lesson 4.rbxl",
+      "sha256": "71f4435d7e59a550c6ac6dff83bd2b4aa01644357c18e9d55de575a71adeab1a",
+      "instances": 92,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0681",
+      "path": "2019/zboys - gm_fuel.rbxl",
+      "sha256": "321bb3b7be113e795b47d823e371cbc77b874f3cd32d079baf235567196af94f",
+      "instances": 795,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0711",
+      "path": "2021/TheNexusAvenger - Innovation Inc Uranium Refinery V3 (Unreleased).rbxl",
+      "sha256": "c4ce066b122d82121034ba947b7873a108a2495353cc61248d20d87778ba45c2",
+      "instances": 8537,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    },
+    {
+      "id": "uncopylocked-library:0767",
+      "path": "Unknown/(2017-2019) dave.rbxl",
+      "sha256": "951a04a357f73e93aedfae14327dbdbc86e4b9950dd3fa2ef4922e1330e213aa",
+      "instances": 9994,
+      "scriptSlots": 0,
+      "linkedSources": 0,
+      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      },
+      "normalizedXML": false,
+      "review": "source reopened and exact hash and absence of script classes confirmed; opaque media and rights still need review"
+    }
+  ],
+  "notice": "25 scriptless files from the large archive reread. One (Eagles Castle) also exists in the MIT archive. Scriptless does not mean safe or licensed. No additional publication authorized by this inventory."
+}
