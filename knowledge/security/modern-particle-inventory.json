@@ -1,0 +1,29 @@
+{
+  "archive": "RobloxGames-main.zip",
+  "sourceGames": [
+    {
+      "path": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "emitters": 27,
+      "uniqueProfiles": 15,
+      "published": "assets/models/bangla-particles/manifest.json"
+    },
+    {
+      "path": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "emitters": 92,
+      "uniqueProfiles": 55,
+      "published": null
+    },
+    {
+      "path": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "emitters": 572,
+      "uniqueProfiles": 326,
+      "published": null
+    }
+  ],
+  "totalEmitters": 691,
+  "totalProfiles": 396,
+  "notice": "Local source parser scan grouped decoded numeric/native settings excluding name and texture. Counts not unique source textures, not a security verdict. Fifteen Bangla profiles committed; remaining 381 not yet published."
+}

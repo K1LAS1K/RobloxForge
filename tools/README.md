@@ -37,3 +37,6 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 
 ## Native source asset checks
 `python -m unittest discover -s tools -p test_native_source_packs.py` validates the 86 brick and nine Packt Obby models: XML class/property allowlist, counts, finite positive dimensions, proper rotation matrices, non-touchable parts, unique source dimensions, five original gameplay folder names and exact Git hashes of seven inactive references. No game execution or Studio import is implied.
+
+## Native ParticleEmitter extraction
+`python tools/extract_native_particles.py RobloxGames-main.zip output-particles --confirm-rights` reads original binary native settings, deduplicates profiles, creates standalone local `.rbxmx` previews and records all source indices and hashes. No source scripts, remote requests or textures, all emitters disabled and emission bounds enforced. Output is local only, requires rights confirmation; never automatically publish. The earlier local scan found 691 instances and 396 profiles across the three modern source games. The committed generalized extractor has synthetic CI tests; full archive runtime verification pending.
