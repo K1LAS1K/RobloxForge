@@ -45,3 +45,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Desert Bus models](models/desert-bus/README.md): three exact upstream models, no scripts or remote media.
 
 [Modern Beam and Trail effects](models/modern-beams-trails/README.md): 29 native source-derived profiles; 74 source instances, exact curves and local preview attachments.
+
+[Bangla particles](models/bangla-particles/README.md): 15 disabled reusable ParticleEmitter files with original numeric curves and bounded rates.

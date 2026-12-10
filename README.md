@@ -105,3 +105,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Desert Bus standalone game](games/external/desert-bus-adaptation/README.md): three exact source models embedded in a newly authored finite multiplayer driving adaptation. 55 places, 32 modules; Studio pending.
 
 [Modern Beam/Trail presets](assets/models/modern-beams-trails/README.md): 29 source-native effect profiles from all 74 Beam/Trail objects in two supplied maps, local attachments and blank media references.
+
+[BanglaBattlegrounds particles](assets/models/bangla-particles/README.md): 15 native profiles from all 27 original emitters, no source media or scripts.

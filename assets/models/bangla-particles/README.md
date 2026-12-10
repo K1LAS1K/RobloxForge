@@ -1,0 +1,2 @@
+# BanglaBattlegrounds native particles
+15 standalone source-derived ParticleEmitter profiles covering all 27 source instances. Source names, exact archive game SHA-256, original and adapted settings, source class indices and texture IDs in manifest. Each is a disabled emitter on an invisible noncolliding anchor, with no active external texture or script. Rates, light factors and spread are bounded; flipbook settings omitted. Supply your own authorized texture, attach emitter to your own part, and enable only as needed. Studio rendering pending.

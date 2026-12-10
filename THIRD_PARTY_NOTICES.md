@@ -100,3 +100,6 @@ Eight more exact Packt references from the same pinned MIT archive were added, i
 
 ## Modern native Beam/Trail settings
 MIT Dewan Mukto, from supplied RobloxGames maps BrokenPVPgame and DemonHunting; local license and exact source hashes, class indices, decoded property values, and adaptation decisions included. No texture media or source scripts copied.
+
+## BanglaBattlegrounds particles
+MIT Dewan Mukto, supplied RobloxGames archive. Native settings from 27 ParticleEmitter source instances, 15 grouped profiles, exact source SHA256 and decisions in manifest. Source textures not redistributed.
