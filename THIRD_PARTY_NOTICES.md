@@ -90,3 +90,6 @@ Four exact uploaded MIT files (Packt 2020) from pinned upstream commit 7ef4d2e2d
 
 ## Packt Obby independent source parts
 Packt 2020 MIT, exact uploaded Chapter05 binary hash and instance refs in assets/models/packt-obby-parts. Native property subsets reconstructed, source scripts and purchase/media references omitted. License included.
+
+## Desert Bus 2077
+Copyright (c) 2020 Lucien Greathouse, MIT. Three exact model blobs from jballe/roblox-demo-desert-bus-2077 at 4d432f1d03ebf7778cc41dd146a39c6a74d5c03e; source license and hashes retained. No upstream script or dependency copied in this kit.

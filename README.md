@@ -99,3 +99,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Brick Building geometry kit](assets/models/brick-building/README.md): 86 standard source-dimension brick models, 168 parts and 49 palette entries; native wedges, rounds, plates and corner pieces. No external textures.
 
 [Packt Obby independent parts](assets/models/packt-obby-parts/README.md): 9 native files from actual source geometry and gameplay values, including Spring Potion and the ten-pad layout.
+
+[Desert Bus exact native models](assets/models/desert-bus/README.md): original bus, lobby and road segment, three byte-identical MIT source model files with local welds and lights.

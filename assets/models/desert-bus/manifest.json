@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "upstream": "jballe/roblox-demo-desert-bus-2077",
+  "commit": "4d432f1d03ebf7778cc41dd146a39c6a74d5c03e",
+  "assets": [
+    {
+      "id": "desert-bus-vehicle",
+      "path": "assets/models/desert-bus/Bus.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "jballe/roblox-demo-desert-bus-2077@4d432f1d03ebf7778cc41dd146a39c6a74d5c03e",
+      "sourcePath": "models/Bus.rbxmx",
+      "sourceGitBlob": "84d6beb8edaec83b92a1e3aca413be3b3683bdb3",
+      "exactSource": true,
+      "classCounts": {
+        "Model": 1,
+        "Part": 18,
+        "Weld": 47,
+        "SurfaceLight": 4,
+        "Seat": 9
+      },
+      "verification": "exact Git blob; class allowlist; no scripts, media, opaque attributes or external refs; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "desert-bus-lobby",
+      "path": "assets/models/desert-bus/Lobby.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "jballe/roblox-demo-desert-bus-2077@4d432f1d03ebf7778cc41dd146a39c6a74d5c03e",
+      "sourcePath": "models/Lobby.rbxmx",
+      "sourceGitBlob": "a508befdc5a319bc70f407a6c513839272db3dd6",
+      "exactSource": true,
+      "classCounts": {
+        "Model": 1,
+        "Part": 1,
+        "SpawnLocation": 1
+      },
+      "verification": "exact Git blob; class allowlist; no scripts, media, opaque attributes or external refs; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "desert-bus-road-segment",
+      "path": "assets/models/desert-bus/RoadSegment.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "jballe/roblox-demo-desert-bus-2077@4d432f1d03ebf7778cc41dd146a39c6a74d5c03e",
+      "sourcePath": "models/RoadSegment.rbxmx",
+      "sourceGitBlob": "1bd07237553a695862d8dd97397fa00a3983fe0b",
+      "exactSource": true,
+      "classCounts": {
+        "Model": 1,
+        "Part": 10
+      },
+      "verification": "exact Git blob; class allowlist; no scripts, media, opaque attributes or external refs; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "notice": "All three original model files copied byte-for-byte after static inspection. Original native weld/seat/light structure preserved. Full upstream game requires external Roact and t submodules; not imported here."
+}

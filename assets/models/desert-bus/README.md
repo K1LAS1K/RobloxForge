@@ -1,0 +1,2 @@
+# Desert Bus 2077 exact native models
+Three original MIT model files from the pinned upstream demo. Bus has 18 Parts, nine Seats, 47 Welds and four SurfaceLights; lobby has its original floor and SpawnLocation; road segment has ten Parts. All references are local to each model, no scripts, external Content or nonempty binary metadata. Exact Git blob identity verified. Open via Studio Insert from File. The bus has an anchored body and ordinary Seat, not a VehicleSeat; it needs a controller. This is a model pack, not the full upstream game. Studio compatibility pending.

@@ -72,7 +72,8 @@
     "assets/ui/packt-battle-royale/manifest.json",
     "assets/models/coastal-worldgen/manifest.json",
     "assets/models/brick-building/manifest.json",
-    "assets/models/packt-obby-parts/manifest.json"
+    "assets/models/packt-obby-parts/manifest.json",
+    "assets/models/desert-bus/manifest.json"
   ],
   "originalExamples": {
     "catalog": "games/original/catalog.json",
