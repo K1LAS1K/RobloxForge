@@ -31,3 +31,6 @@ Install lxml in an isolated Python environment and ensure native liblz4/libzstd 
 
 ## Deduplicated review queue
 Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptless --limit 25 --output review-queue.json` after the complete local archive audit. Strictly joins all intake entries, checks recorded hashes, groups exact SHA-256 aliases, and separates mapped, scriptless-rights-first, unreadable and script-review cases. Does not approve or publish anything. See knowledge/security/scriptless-source-candidates.json for the actual reread 25 large-archive candidates. The entire source corpus contains 818 files, 789 unique hashes and 29 duplicate aliases. Unit test included; full join against local audit not yet run on the committed tool.
+
+## Binary restoration verification
+`python tools/verify_restoration.py` checks the committed Packt Obby binary against exact source files, active/disabled slots, all linked sources, HTTP and cleared media, original part count and Git blob. Add `--archive /path/to/Coding-Roblox-Games-Made-Easy-main.zip` to verify uploaded source identity and require exactly the eight declared changes while preserving every other raw chunk and the header. This compares serialized data only and does not prove runtime compatibility or complete security. CI runs output verification and synthetic property-change tests.

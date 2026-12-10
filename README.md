@@ -91,3 +91,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Packt Obby original-layout restoration](games/restored/packt-obby-original-layout/README.md): actual uploaded binary hierarchy preserved, nine embedded scripts inspected, local replacement mechanics; 54 place files. No Studio runtime test.
 
 [Packt Battle Royale UI pack](assets/ui/packt-battle-royale/README.md): eight actual source UI nodes split into four independent native GUI assets (full, HUD, spectator, mobile variant). No executable scripts.
+
+[Binary restoration verifier](tools/verify_restoration.py): offline source/payload integrity checks with exact allowed changed properties; CI verifies committed Packt Obby data without running Roblox scripts.
