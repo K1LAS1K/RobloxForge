@@ -1,0 +1,70 @@
+{
+  "review": "static scan plus selected manual source review",
+  "places": [
+    {
+      "file": "Main Menu.rbxl",
+      "sha256": "16ebc465a5b77a8cd9780679abc0314d59cad921e89103ff418d5196d161bc36",
+      "scriptInstances": 71,
+      "readableNonempty": 71,
+      "signals": {
+        "network": 16,
+        "legacy_physics": 2,
+        "http": 2,
+        "data": 2
+      }
+    },
+    {
+      "file": "Main Game.rbxl",
+      "sha256": "ce8b755888feff190d645c2596b370f30856c4dab5d6a36635986b40d6204fb6",
+      "scriptInstances": 174,
+      "readableNonempty": 174,
+      "signals": {
+        "network": 30,
+        "legacy_physics": 2,
+        "http": 2,
+        "data": 2
+      }
+    },
+    {
+      "file": "Test Zone.rbxl",
+      "sha256": "16edfb1f3e51e5498a4abed7781e5480ae128d269a3d7bd8f804adbb02a030a2",
+      "scriptInstances": 198,
+      "readableNonempty": 198,
+      "signals": {
+        "network": 32,
+        "dynamic_eval": 1,
+        "http": 3,
+        "asset_loader": 1,
+        "legacy_physics": 4,
+        "data": 2
+      }
+    },
+    {
+      "file": "RBR Animation.rbxl",
+      "sha256": "0fd0195be7f9a530c2996f67201a1a06c63255654757e6a21c99d6662d3695a8",
+      "scriptInstances": 3,
+      "readableNonempty": 3,
+      "signals": {}
+    }
+  ],
+  "riskRecords": [
+    {
+      "place": "Test Zone.rbxl",
+      "class": "LocalScript",
+      "name": "test",
+      "sourceSHA256": "74d268c5194d1aaad6f0e0d4a9e131b6c0fd590299bd71a23603c4d789b0cb6d",
+      "disposition": "exclude entire script; dynamic external execution"
+    },
+    {
+      "places": [
+        "Main Game.rbxl",
+        "Test Zone.rbxl"
+      ],
+      "class": "Script",
+      "name": "DebugScript",
+      "sourceSHA256": "4a5730323f980f2cbc194f54b2cb35f4d9e2e8ae26ffa224557f8350872b9d11",
+      "disposition": "exclude remote and external IP lookup"
+    }
+  ],
+  "runtime": "not run"
+}
