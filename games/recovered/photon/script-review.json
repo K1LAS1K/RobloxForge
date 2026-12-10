@@ -1,0 +1,106 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "Outliner",
+    "sourceSHA256": "dc02d756d6a5cffcfb1f1f460890d58528f5124fcf957aeea09976c540a60bba",
+    "sourceBytes": 2195,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Camera",
+    "sourceSHA256": "68959166509a740cb529939203dfab323ac3943979073c3c72f3841423ae316f",
+    "sourceBytes": 1758,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RandomBeep",
+    "sourceSHA256": "3a3ff0bac816b1086aa70c2bf1ccbe1fa630622d0cc68fed9e98504fe1f1b37d",
+    "sourceBytes": 1549,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RandomScarySound",
+    "sourceSHA256": "71320568c77a080fee9876a8d9a619bd24dbb3723808a15e1b511d934e64f01c",
+    "sourceBytes": 1507,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BGM",
+    "sourceSHA256": "1aed59ab94c393d8fcb4af9ebc2c84dcf9bb90e7005f31a463834431baaecaf6",
+    "sourceBytes": 560,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "DisableNames",
+    "sourceSHA256": "f46acbe46d175a6b18b8ce57268e5789b58baad01d6725e6adbe892330a43848",
+    "sourceBytes": 983,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SpawnBlocks",
+    "sourceSHA256": "29b484ea3a593b6d4ae0c4e20adb2fbf8fc9964c667ef2042c8f970590c36de8",
+    "sourceBytes": 3445,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Welcome",
+    "sourceSHA256": "54fde7aa90752501a64427cc6222b1004c64d78d2bf0e039f537fb5dd3edab0c",
+    "sourceBytes": 2245,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Death",
+    "sourceSHA256": "f4b72cb851d6812acf75500c460ca3b79e6b650763b632d1a647d6b4819aa967",
+    "sourceBytes": 969,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Lasers",
+    "sourceSHA256": "34f4df7e3d8ea8ac462668bbb79b08b364d51166aa192167860b2c65be3a4433",
+    "sourceBytes": 3381,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "OutlineLight",
+    "sourceSHA256": "eeae9e850b5c333c815a8d07e58a6249c4d2e4ba38bf4a1dddba463add673ad7",
+    "sourceBytes": 1590,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "RotateEye",
+    "sourceSHA256": "0f1f4b36d43f77ee32170dfc315210abfb992d7ed40bc6bcae7f613af9ec551c",
+    "sourceBytes": 2015,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Blocks",
+    "sourceSHA256": "29b484ea3a593b6d4ae0c4e20adb2fbf8fc9964c667ef2042c8f970590c36de8",
+    "sourceBytes": 3445,
+    "signals": [],
+    "disposition": "not transferred"
+  }
+]

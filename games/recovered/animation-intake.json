@@ -1,0 +1,229 @@
+{
+  "clips": [
+    {
+      "source": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "name": "Imported Animation Clip",
+      "sourceReferent": 680,
+      "keyframes": 44,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "IdleAnim",
+      "sourceReferent": 15343,
+      "keyframes": 2,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "GunFire",
+      "sourceReferent": 15359,
+      "keyframes": 3,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Scythe_Idle",
+      "sourceReferent": 15379,
+      "keyframes": 3,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "ScytheAttack_2",
+      "sourceReferent": 15404,
+      "keyframes": 28,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Automatic Save",
+      "sourceReferent": 15936,
+      "keyframes": 34,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "ScytheAttack_4",
+      "sourceReferent": 16239,
+      "keyframes": 31,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "ScytheAttack_3",
+      "sourceReferent": 16519,
+      "keyframes": 17,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "ScytheAttack_1",
+      "sourceReferent": 16673,
+      "keyframes": 31,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "SwordIdle",
+      "sourceReferent": 17250,
+      "keyframes": 6,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Bonus2_SwordSwing4_SpinAttack",
+      "sourceReferent": 17285,
+      "keyframes": 9,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "SwordSwing2_SwingDown",
+      "sourceReferent": 17333,
+      "keyframes": 9,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Bonus_SwordSwing3_SwingRight",
+      "sourceReferent": 17378,
+      "keyframes": 8,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "SwordSwing1_SwingLeft",
+      "sourceReferent": 17415,
+      "keyframes": 9,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Automatic Save",
+      "sourceReferent": 17457,
+      "keyframes": 2,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "HeavySlice2",
+      "sourceReferent": 17468,
+      "keyframes": 6,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Sword Walk",
+      "sourceReferent": 17523,
+      "keyframes": 7,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "SheathingSword",
+      "sourceReferent": 17562,
+      "keyframes": 20,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "UnsheathingSword",
+      "sourceReferent": 17718,
+      "keyframes": 32,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Sword Idle",
+      "sourceReferent": 17924,
+      "keyframes": 3,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Attack1",
+      "sourceReferent": 17949,
+      "keyframes": 18,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Attack2",
+      "sourceReferent": 18086,
+      "keyframes": 13,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Attack3",
+      "sourceReferent": 18193,
+      "keyframes": 18,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Attack4",
+      "sourceReferent": 18332,
+      "keyframes": 18,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Attack5",
+      "sourceReferent": 18478,
+      "keyframes": 7,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "HeavySlice1",
+      "sourceReferent": 18531,
+      "keyframes": 60,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "name": "Automatic Save",
+      "sourceReferent": 30646,
+      "keyframes": 1,
+      "disposition": "rights review pending; actual poses not published"
+    },
+    {
+      "source": "SaveHer.rbxl",
+      "sourceSHA256": "aff737c1fd19da4819ecc8602186ace4e7a99ad7dc9330d2d321e127201db280",
+      "name": "Idles",
+      "sourceReferent": 188,
+      "keyframes": 200,
+      "disposition": "rights review pending; actual poses not published"
+    }
+  ],
+  "notice": "Original keyframe clip inventory only; per-clip authorship and redistribution rights not established."
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "LocalHandler",
+    "sourceSHA256": "a4653e202dcfc7aadc5cf20d1f922746e3c694bf8035183afcbea184e9071ab7",
+    "sourceBytes": 149,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ToolHandler",
+    "sourceSHA256": "bd7a21f8540b90f9286e429b3d38011911b35703b011d701cd3ff24abd17f215",
+    "sourceBytes": 606,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Effects",
+    "sourceSHA256": "fcdaf5ed877f59b465e26f1d0b34169b7a976c5facff4ffb4490973e4060117d",
+    "sourceBytes": 1559,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Data",
+    "sourceSHA256": "74995b729582874efd3357d5921084967871d639c779e9ac56c344b3d2ee9622",
+    "sourceBytes": 2992,
+    "signals": [
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Physics",
+    "sourceSHA256": "e6b96d553e0af42e015b9494a462cfd634497c75a6ee6c9fc41140c344cce741",
+    "sourceBytes": 522,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PartFunctions",
+    "sourceSHA256": "5126fb54583764b5d44d3e1f90d94f13c5415f9a13eae93f676990f24db4ae5a",
+    "sourceBytes": 3939,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Initialize",
+    "sourceSHA256": "e1b05aab1f28cfd2a853ab1621450ac9e8cf13a90ede473c7d3e81eb5e35e2e1",
+    "sourceBytes": 1175,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Monetization",
+    "sourceSHA256": "963676da998c7b95f80d82012f76df98c303fbd268a1874d06db1e82ea4c2bb0",
+    "sourceBytes": 2028,
+    "signals": [
+      "asset_loader",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerHandler",
+    "sourceSHA256": "a4653e202dcfc7aadc5cf20d1f922746e3c694bf8035183afcbea184e9071ab7",
+    "sourceBytes": 149,
+    "signals": [],
+    "disposition": "not transferred"
+  }
+]

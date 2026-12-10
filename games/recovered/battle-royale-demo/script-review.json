@@ -1,0 +1,181 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "LocalHandler",
+    "sourceSHA256": "44948b1a2dcc751cd267edd2ab67f93c961ddda9bedeb1366be025d41f3e4194",
+    "sourceBytes": 148,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "UIHandler",
+    "sourceSHA256": "44948b1a2dcc751cd267edd2ab67f93c961ddda9bedeb1366be025d41f3e4194",
+    "sourceBytes": 148,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ToolHandler",
+    "sourceSHA256": "06df8c5898fbe81cf063ace408a7b916d5f88d56e73df4332fc78166b5b10b7f",
+    "sourceBytes": 2428,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ToolHandler",
+    "sourceSHA256": "06df8c5898fbe81cf063ace408a7b916d5f88d56e73df4332fc78166b5b10b7f",
+    "sourceBytes": 2428,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ToolHandler",
+    "sourceSHA256": "06df8c5898fbe81cf063ace408a7b916d5f88d56e73df4332fc78166b5b10b7f",
+    "sourceBytes": 2428,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ToolHandler",
+    "sourceSHA256": "222e0d5d24edfa7d9e381be7ecf4a3f8b7d65631e89ed1cfe70c5751d8c3bf6f",
+    "sourceBytes": 2486,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Replication",
+    "sourceSHA256": "aa557fa562c80757fe6c7cb28dd90b15f2ea5328979e44d5d392c43a1427dbad",
+    "sourceBytes": 743,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Display",
+    "sourceSHA256": "0951e0c117fe4fd48246daab4423c83c70b9a1915fcd87d003fc3481632c5495",
+    "sourceBytes": 605,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Spectate",
+    "sourceSHA256": "da77546cca01f8e9fd8e081779207748bba199801532d500cdfc648026a382de",
+    "sourceBytes": 2416,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Data",
+    "sourceSHA256": "c3a12acf13acd3917c76d0a411b064d5772dcd496ebb99f8e6da6e1dce70e202",
+    "sourceBytes": 3117,
+    "signals": [
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "GameRunner",
+    "sourceSHA256": "17ed4a37dda1791d2d10615d16f8281cf93fc2ede82fc0d1cd18f12967dc4406",
+    "sourceBytes": 3444,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Weapons",
+    "sourceSHA256": "4595614e67cc2b9fa06133ec36bf87d671668eacb3b789dbb35b43b9eb526c6a",
+    "sourceBytes": 2341,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Loot",
+    "sourceSHA256": "45df1e7b8bed3a333500d7126594a21405f07e66554dcd339c54e56686f64fbd",
+    "sourceBytes": 1890,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Monetization",
+    "sourceSHA256": "963676da998c7b95f80d82012f76df98c303fbd268a1874d06db1e82ea4c2bb0",
+    "sourceBytes": 2028,
+    "signals": [
+      "asset_loader",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Settings",
+    "sourceSHA256": "8ea0023bd2a70711d13dac60de1a2c873980721b414e5c340fad203c5cc95002",
+    "sourceBytes": 275,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Settings",
+    "sourceSHA256": "221571deb2c70492553b70f57b4d6e39f755542fba700fa0a02ee2f3dae558e0",
+    "sourceBytes": 290,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Settings",
+    "sourceSHA256": "b80345cf763097cac9d82d54e1e75b33874924a704895d71621081b794686993",
+    "sourceBytes": 275,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Settings",
+    "sourceSHA256": "3f3d9b3d55893d202779c51dbee20f5658f69d1d1a494c17d663d6ff11a6531c",
+    "sourceBytes": 274,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "GunHandler",
+    "sourceSHA256": "1e7c916241ea1e7d014e0a272fc7b3b6ceea6493bf6dc5b806d11634334e4fb2",
+    "sourceBytes": 33,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerHandler",
+    "sourceSHA256": "44948b1a2dcc751cd267edd2ab67f93c961ddda9bedeb1366be025d41f3e4194",
+    "sourceBytes": 148,
+    "signals": [],
+    "disposition": "not transferred"
+  }
+]

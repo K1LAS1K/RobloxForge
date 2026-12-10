@@ -1,0 +1,36 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "DisableControls",
+    "sourceSHA256": "ede7358d4f47660f5be4fd70e801d38455aa3b1646155b368bf2293ac2be8a95",
+    "sourceBytes": 958,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DialogScript",
+    "sourceSHA256": "da9c1d15ec534e12a2bf808c082d9fd58615efd4afe5d70dd4830a1ba1e4a07c",
+    "sourceBytes": 5366,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "AnimScript",
+    "sourceSHA256": "cd86013bf3af93b6074127a794d0e1c04f5c1b8f17841a06b25d5a09266e2509",
+    "sourceBytes": 372,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Timeboard",
+    "sourceSHA256": "18e7ae545ac2e4b676ec6b62c129d32bcb5a511b774771a42f8d07c0d74b247b",
+    "sourceBytes": 4349,
+    "signals": [
+      "data"
+    ],
+    "disposition": "not transferred"
+  }
+]

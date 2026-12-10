@@ -1,0 +1,131 @@
+{
+  "models": [
+    {
+      "path": "assets/models/recovered/roblox-games/bangla-battlegrounds-workspace.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "selection": "anchored primitive workspace geometry",
+      "parts": 64,
+      "sha256": "fded7b250d53728ba3fc8b418ab104b33802dea51a85db4d1b92d6cb569a3f92"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-workspace.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "anchored primitive workspace geometry",
+      "parts": 117,
+      "sha256": "d358a9cfa638330d2ebf7f2b963ffd857c5bd6d72d26f0cfe024bb2c55fee391"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-citymap00.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "ReplicatedStorage.Maps.CityMap00",
+      "parts": 7032,
+      "sha256": "68e7f753db58ba7014a9f3971a090b39018c3ed2b3a450861e8af08d2af802da"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-citymap01.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "ReplicatedStorage.Maps.CityMap01",
+      "parts": 114,
+      "sha256": "06c976cf0145279a630e5fff90204d4c889085972ad71bdfe7494b154ed4eb2f"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-citymap02.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "ReplicatedStorage.Maps.CityMap02",
+      "parts": 6983,
+      "sha256": "88ae54dd4ce2a9eb8ea3d544bfa8e209600592f690b0a07df5174ae6ec8c2069"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-citymap03.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "ReplicatedStorage.Maps.CityMap03",
+      "parts": 2908,
+      "sha256": "0057ede0c8efafbc0a805fce6047fe4315515b19ff62da8e407966d614bd4c52"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-testmap00.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "ReplicatedStorage.Maps.TestMap00",
+      "parts": 31,
+      "sha256": "4021a55033a451a929cf76cf1e7bb19b81aa67dd025292ebf5881a51ba2aa686"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-warmap00.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "ReplicatedStorage.Maps.WarMap00",
+      "parts": 6561,
+      "sha256": "f20627431113ba24a918db13553569dd52d796b5cd942b7272c5aaff3b554acc"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/broken-pvp-warmap01.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "selection": "ReplicatedStorage.Maps.WarMap01",
+      "parts": 1533,
+      "sha256": "3d843e46098c743425469605a356c389fc8cc9afc1561df9d6b94d4ce3fbfc23"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/demon-hunting-workspace.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "selection": "anchored primitive workspace geometry",
+      "parts": 2485,
+      "sha256": "5a0317f2bfb051c6de62208e79be5a533a78dbdab13f6edd46e036e7ab480ca3"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/photon-workspace.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "Photon_2.rbxl",
+      "sourceSHA256": "8aca6855722f82486ea71f0d98bc613697b69a99c8f33274c14f65a0953999eb",
+      "selection": "anchored primitive workspace geometry",
+      "parts": 2,
+      "sha256": "b0991f5d7973e461b1b5adbc6230ab5fe129887afcd66a33400041902b64d671"
+    },
+    {
+      "path": "assets/models/recovered/roblox-games/save-her-workspace.rbxmx",
+      "sourceArchive": "roblox-games",
+      "source": "SaveHer.rbxl",
+      "sourceSHA256": "aff737c1fd19da4819ecc8602186ace4e7a99ad7dc9330d2d321e127201db280",
+      "selection": "anchored primitive workspace geometry",
+      "parts": 9,
+      "sha256": "f099b8e231692399039686415a286442fa310573fbed761d1dbded11a4f34ae8"
+    },
+    {
+      "path": "assets/models/recovered/packt-examples/obby-demo-workspace.rbxmx",
+      "sourceArchive": "packt-examples",
+      "source": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "selection": "anchored primitive workspace geometry",
+      "parts": 14,
+      "sha256": "b18f00aca45b108058410e571babf7482d896ade6a09da6f68e314c69e422f7f"
+    },
+    {
+      "path": "assets/models/recovered/packt-examples/battle-royale-demo-workspace.rbxmx",
+      "sourceArchive": "packt-examples",
+      "source": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "selection": "anchored primitive workspace geometry",
+      "parts": 18,
+      "sha256": "7acd72c5424da4c219c70a436301a5c612e9c06037ec86b6c8829ff2ad69bc7e"
+    }
+  ],
+  "notice": "Only primitive geometry, not MeshParts, terrain, third-party external assets or full original visuals. Source licenses included."
+}

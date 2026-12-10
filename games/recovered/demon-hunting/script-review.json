@@ -1,0 +1,1064 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "IdleWalkRun",
+    "sourceSHA256": "507d033bfc16fcda46dc60d7dae2a6ea810a1314cbb0e87a5ceab4d6c0fef27f",
+    "sourceBytes": 2619,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Souls",
+    "sourceSHA256": "d7835fcb3ab2f156a5595d98168f9f964ae26a2abb527ac8f257396ebf453a5e",
+    "sourceBytes": 368,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Codes",
+    "sourceSHA256": "634e751168d2038b8839897908ddba21ddeaa179d42eaaa402197014bfb3513c",
+    "sourceBytes": 377,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Stats",
+    "sourceSHA256": "3d7d901632df05f45c82a7b2a6720b8ac20d494b8e61a4356d6119916904efb4",
+    "sourceBytes": 2881,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RedeemCodeClient",
+    "sourceSHA256": "bd6fa5273b5d6d7f64909d16662566d1ea94bc89974a6969c6a383c9431dfeef",
+    "sourceBytes": 671,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LoadingScript",
+    "sourceSHA256": "677119a3f657a6f4cf56d38e72ce6068298298efdf4da0d300084c5fe013c641",
+    "sourceBytes": 2345,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Souls",
+    "sourceSHA256": "1872d84ea9a04fdec8d7683973bdac15d2afff3e38b45b2999fd79f85e169d4e",
+    "sourceBytes": 3187,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SoulsTemp",
+    "sourceSHA256": "651974dec8085c8ae3476b724aeea2df87be9299e65364b379daf25b3e5eee3a",
+    "sourceBytes": 238,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RelayToRemote",
+    "sourceSHA256": "7d66d427031bb62f56e592184c9b09736e9b98e6d0923e5c5472dfbc1d7896ea",
+    "sourceBytes": 357,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Swords",
+    "sourceSHA256": "83f01a2a86196855ad3874c210bb54fb945c3f7205846faea6b8ae1623ab0a9c",
+    "sourceBytes": 5846,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LocalSounds",
+    "sourceSHA256": "0a0077bdeebc3bbbd50d8cbb0e306552c961d902743b5ba4d206c46add3aada0",
+    "sourceBytes": 407,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LevelScript",
+    "sourceSHA256": "4efc3c93d5a9f07a970aa55e08e9247b454266febb8fd357039e0f746ccb5adb",
+    "sourceBytes": 1875,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "HealthScript",
+    "sourceSHA256": "edaba41c111a145978dbd65ac1edf59cb27805259edaaf6e09cf6641083f97fd",
+    "sourceBytes": 2642,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "EnergyScript",
+    "sourceSHA256": "8bbab395972e372041bc29b2500727bf51aaa94f812927aae073635f104fa6af",
+    "sourceBytes": 2591,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "4cac7704ec9e58fa3eab99fe281d8cf4dcaa071383b887d19a7caff524cdc97a",
+    "sourceBytes": 3087,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PunchScript",
+    "sourceSHA256": "6428eda83a42e2ef9f03380b1d8a279752d4044b14f48188fae2d75c25476ae6",
+    "sourceBytes": 3151,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "b01c7a7bf42043598109f927c67d91bf5c0bca61b10edb57940266404d3bcebb",
+    "sourceBytes": 3040,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "b717ea6e375c90d559e0ef4fcddfbff7f18d35f73a46030faeadc19a1b7fc7d8",
+    "sourceBytes": 3045,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "4f5a4bd1d4c3e22940506e643c430dc2258e7737de085174b071b8eb1d86244b",
+    "sourceBytes": 3042,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "b01c7a7bf42043598109f927c67d91bf5c0bca61b10edb57940266404d3bcebb",
+    "sourceBytes": 3040,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "KatanaScript",
+    "sourceSHA256": "ce572222a1103f2ff21945c045b003c45f2c195cf4a855d3f5f148dcb7095132",
+    "sourceBytes": 3061,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "KatanaScript",
+    "sourceSHA256": "26975061e1bbb9568f7395e64977ff6d6c4a5dd3d5dcfd1fb9b920264542bb14",
+    "sourceBytes": 3090,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "KatanaScript",
+    "sourceSHA256": "4606c058a5dca8644556700bc928335953e57ad30176ecee1e84179ebeff2065",
+    "sourceBytes": 3085,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "KatanaScript",
+    "sourceSHA256": "4606c058a5dca8644556700bc928335953e57ad30176ecee1e84179ebeff2065",
+    "sourceBytes": 3085,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "KatanaScript",
+    "sourceSHA256": "4606c058a5dca8644556700bc928335953e57ad30176ecee1e84179ebeff2065",
+    "sourceBytes": 3085,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SpearScript",
+    "sourceSHA256": "32602b139ea9c0ad0f67163e6cc104dc1e65a9f76ecf6804d03a3ca043d0b340",
+    "sourceBytes": 3041,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SpearScript",
+    "sourceSHA256": "32602b139ea9c0ad0f67163e6cc104dc1e65a9f76ecf6804d03a3ca043d0b340",
+    "sourceBytes": 3041,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SpearScript",
+    "sourceSHA256": "32602b139ea9c0ad0f67163e6cc104dc1e65a9f76ecf6804d03a3ca043d0b340",
+    "sourceBytes": 3041,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SpearScript",
+    "sourceSHA256": "dbb041a11c0aa8ad5cfc5b89eb0fab094cf8d72b337da3795dc70dec200b175f",
+    "sourceBytes": 3043,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SpearScript",
+    "sourceSHA256": "32602b139ea9c0ad0f67163e6cc104dc1e65a9f76ecf6804d03a3ca043d0b340",
+    "sourceBytes": 3041,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "GunScript",
+    "sourceSHA256": "fcaa30753564e9759ef63d42ff256461b36ad9a993ece9687c7e1e1f35906ef0",
+    "sourceBytes": 3017,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "aa45cc0a3e9610732688c5ba33317943373d3986c49622cf4dd2673348cd4a39",
+    "sourceBytes": 3091,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "3cdcbdbb9ee0f62787c4266b41693fd00d4f5994e45522ec902b0ef795e24229",
+    "sourceBytes": 3092,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "68c3aebac83545626b6d7b3d94c3a2a817212204c6af8621dc371cb0b99f4d76",
+    "sourceBytes": 3092,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "fc19d74e574272956aed501081f9cb60ec558cdb38a90f1ca446f42b5af2e494",
+    "sourceBytes": 3093,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "88b831f80b51feee7b22d920f0cfe584d4cef0c86312fba8b41dd3402e146be9",
+    "sourceBytes": 3093,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "f45a0ec8c897f98c72b7146e99614d16def89ea227fc9fbab1b7eed04173acc3",
+    "sourceBytes": 3094,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "7dc7c61b4ee63d4a204de0993b77374a33a57abd0f6be2133239eb2cb84fe64b",
+    "sourceBytes": 3096,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "BladeScript",
+    "sourceSHA256": "663575c881c19eb181c4f323d083b5e651901013adcacc884f7b64b1096cc6d5",
+    "sourceBytes": 3096,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "80ea29439e3c5d11bc428bd255e39135f5ec0411f1c668d8c9362c618aee3617",
+    "sourceBytes": 3206,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "8a9842c7313f6101f206a20f057e3994028065ae84125253283b4b8619588c63",
+    "sourceBytes": 3165,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "80fbceefb11c36dfbef1eb26c342ba40043eef2c15d44f5e5ddbef7fd56c5fab",
+    "sourceBytes": 3185,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "5ccac909b21f91cfcc3e2a5aae49032d4a02c67f00d2cf4717b5547b795ed3bc",
+    "sourceBytes": 3212,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "f8b8f0d0807e753aeb655d3e917aa25025b49e456f2094c2677d30d32ae489a2",
+    "sourceBytes": 3190,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "1f87283fc2c509334d824fe66005bdee7fde87a47dce6e7bab16feabf2546485",
+    "sourceBytes": 3188,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SwordScript",
+    "sourceSHA256": "e5b7434b788186c3946d00dadca5ef7ab3e762a84c6a05f9123420df25148a3d",
+    "sourceBytes": 3187,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PunchScript",
+    "sourceSHA256": "6428eda83a42e2ef9f03380b1d8a279752d4044b14f48188fae2d75c25476ae6",
+    "sourceBytes": 3151,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "90925ecac65f91e7ecd84aece3f1455cfbaad4d96f12da62ab282d398085fc6b",
+    "sourceBytes": 1516,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "6106cc0e37acf54c057fe813d2922d8411a2be2f5ee73584cce20a86fcd83dc2",
+    "sourceBytes": 1522,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "c3c4f8f097d53aa79e6302574d45e024f45f9450e2cfe5815879576799470f66",
+    "sourceBytes": 1518,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "ed6707e80dac6fdf99308656219fcb5a6c5dfa65e0f5c07e782eb41d4ea735bd",
+    "sourceBytes": 1520,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "90925ecac65f91e7ecd84aece3f1455cfbaad4d96f12da62ab282d398085fc6b",
+    "sourceBytes": 1516,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "90925ecac65f91e7ecd84aece3f1455cfbaad4d96f12da62ab282d398085fc6b",
+    "sourceBytes": 1516,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "c3c4f8f097d53aa79e6302574d45e024f45f9450e2cfe5815879576799470f66",
+    "sourceBytes": 1518,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "90925ecac65f91e7ecd84aece3f1455cfbaad4d96f12da62ab282d398085fc6b",
+    "sourceBytes": 1516,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "c3c4f8f097d53aa79e6302574d45e024f45f9450e2cfe5815879576799470f66",
+    "sourceBytes": 1518,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "DummyScript",
+    "sourceSHA256": "ed6707e80dac6fdf99308656219fcb5a6c5dfa65e0f5c07e782eb41d4ea735bd",
+    "sourceBytes": 1520,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCTalk",
+    "sourceSHA256": "9c9f05ee7cde8336aebbadbe4a05980d07068cd0635c57780f7afa1e27fe0933",
+    "sourceBytes": 1579,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "PromptScript",
+    "sourceSHA256": "5e85b45df8ea0b981f3481cc33c136b7a81bf7c08e8211c916c077647c4743af",
+    "sourceBytes": 808,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "TrashPromptScript",
+    "sourceSHA256": "4b3012dc11aa1659d418648d4582ea9289c6c578bcfdb0302c5e55469ff4d77f",
+    "sourceBytes": 2180,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "b003b1a5716180b5f475a70b6f5a7e6919720da3c8ab9d359be0f5dda6bf9d53",
+    "sourceBytes": 390,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "cf4e56bff442e0767453f7e8557a41b1204ecadea3cdf55f8dab9e0b8c644819",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "73bd651735e0e0a9012953695c8248b402067fdceabc66aa9fad1b392e413540",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCScript",
+    "sourceSHA256": "e47c96a0190fe3556c4bdcbf3428f7eece356982188a15626e78f9491e42773a",
+    "sourceBytes": 2725,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCScript",
+    "sourceSHA256": "d2e4f388939263f3d4ce4c67aa3c6dc888edd841efafb29035eae816a165bb41",
+    "sourceBytes": 3559,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCScript",
+    "sourceSHA256": "4f5d55c95c65775cfcc8b781c5eb42f62496eed2ee24c575ad4b89aaa44439d9",
+    "sourceBytes": 3132,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCScript",
+    "sourceSHA256": "bddf98ab526e9a34a0b03e2474b698ad22a43cb3c8bacb6acd11a66dfd298ade",
+    "sourceBytes": 3522,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "_Scene Tools",
+    "sourceSHA256": "3477105c109f91dfcc788270e237243f8133c94c17f3456f8ad78c876d012078",
+    "sourceBytes": 13373,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "CombatHandler",
+    "sourceSHA256": "0acfa4cc70849384027a9e70259bd46e5211da801501b3db0285e74aecc1047f",
+    "sourceBytes": 7318,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "CurrencyData",
+    "sourceSHA256": "fed2a494bc8233b6263b4ab2f8eeb593e115fac76f16a45ba6236edd130b91c9",
+    "sourceBytes": 3175,
+    "signals": [
+      "network",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "GivePlayer",
+    "sourceSHA256": "e56bba80572c3e2a74af15703bc0082fee6d8ba779f1a3b73e63fd3b3df7ee07",
+    "sourceBytes": 921,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "InventoryData",
+    "sourceSHA256": "06ab7147329f48fe9408dd87c43d4bf327b03d4004caf41b3da26edf002906ac",
+    "sourceBytes": 4199,
+    "signals": [
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "RedeemCodes",
+    "sourceSHA256": "8a6919b48cbcc75e02817c16a814f808186496a4f1642ad6cde8bda7a639ddbe",
+    "sourceBytes": 3031,
+    "signals": [
+      "network",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "LevelingSystem",
+    "sourceSHA256": "e854bc24b78021dd3841e2ec3c71275ffffdcb5e55130ad34f47531626e00deb",
+    "sourceBytes": 6977,
+    "signals": [
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "PlayerStatsData",
+    "sourceSHA256": "454c3ea5cd768366baa939d94c705be92666ea6999a919c3e8ef73a023dc87f7",
+    "sourceBytes": 3867,
+    "signals": [
+      "network",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NOTES",
+    "sourceSHA256": "f189257613214896f70ff9740eba513e4305782be747300ce4e754c391873b80",
+    "sourceBytes": 8916,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "46bf9266292b81e8d0ff6cd15351430c3cf2f25b416ee9f3ed69ea6b1f524c4a",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "a6d8776518bcfd3b39fc7cbae4c4d4c86e44d96dd21d8de16f703080b1524221",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "1002bdf06c16fc92c4a3d5badb6a904cadfd1dc78306ba60058852117e149990",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "b003b1a5716180b5f475a70b6f5a7e6919720da3c8ab9d359be0f5dda6bf9d53",
+    "sourceBytes": 390,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "7b4a8834ce5a7472a456032bd4f4adb6cfe9b4b5b48c1fd954829d1a6edea5c1",
+    "sourceBytes": 390,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "b003b1a5716180b5f475a70b6f5a7e6919720da3c8ab9d359be0f5dda6bf9d53",
+    "sourceBytes": 390,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "f5272d083563a27f84522cc2a72f5f7fbfbc5dcbb7d11a9b2f8422828474e2fe",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "9768b56db0fde213213f4bf5ea9fbfa205200ada092a813673026759f86e856f",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "3c304bdecb3e6edf9566eb80cba2b5c2a3f1c85b738e3c31b51176dfed08a036",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "b5c3bdea055a215b72ecf0775b93a91bc9e5bc9ed384fda732258349b44e5195",
+    "sourceBytes": 392,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "a13ab4602a7cc861621f072e066a1dc04e2ef061462ea495e032b0223b3f8cd4",
+    "sourceBytes": 393,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "cf4e56bff442e0767453f7e8557a41b1204ecadea3cdf55f8dab9e0b8c644819",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "73bd651735e0e0a9012953695c8248b402067fdceabc66aa9fad1b392e413540",
+    "sourceBytes": 363,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "FloatingScript",
+    "sourceSHA256": "4ab9beed7ce3d5ef7cb41e8c87410d733c11daf727a1164eef0195720d597828",
+    "sourceBytes": 533,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "FloatingScript",
+    "sourceSHA256": "4ab9beed7ce3d5ef7cb41e8c87410d733c11daf727a1164eef0195720d597828",
+    "sourceBytes": 533,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "FloatingScript",
+    "sourceSHA256": "4ab9beed7ce3d5ef7cb41e8c87410d733c11daf727a1164eef0195720d597828",
+    "sourceBytes": 533,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "FloatingScript",
+    "sourceSHA256": "4ab9beed7ce3d5ef7cb41e8c87410d733c11daf727a1164eef0195720d597828",
+    "sourceBytes": 533,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCTalk",
+    "sourceSHA256": "ff12446c574caac67b597b3ab6ca3f5eaa958355bee3b1796599b44c5bbb8197",
+    "sourceBytes": 1417,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "PlayerNearby",
+    "sourceSHA256": "e79882f76f133f7ae882f64110a9abdbd10e1e89f47b084bc9c03f96550855f7",
+    "sourceBytes": 4273,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "PlayerNearby",
+    "sourceSHA256": "70053d1fa01aa767a176aed0b64a882ae6cbc8df7c07104514ed5d45cd31c834",
+    "sourceBytes": 4271,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "PlayerNearby",
+    "sourceSHA256": "f84e2833ea4a1702fc5116d43c0e8c6b1a085a3ebbff16d31833f8ab66869e54",
+    "sourceBytes": 4264,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "PlayerNearby",
+    "sourceSHA256": "f57085c48d248ec4a7b32ac9f6cf6038817cd713526aa730df69a05ad51fc7f1",
+    "sourceBytes": 4271,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCTalk",
+    "sourceSHA256": "2ee9edcfea88aea1edfe4d8db3a3c435271028f388f5aa99b772489c3206915b",
+    "sourceBytes": 1546,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "CoinScript",
+    "sourceSHA256": "7760802d4f3dbc527e2105988faa61c89817563bbd299cb09db07afce0494c7f",
+    "sourceBytes": 765,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "CoinScript",
+    "sourceSHA256": "7760802d4f3dbc527e2105988faa61c89817563bbd299cb09db07afce0494c7f",
+    "sourceBytes": 765,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "CoinScript",
+    "sourceSHA256": "7760802d4f3dbc527e2105988faa61c89817563bbd299cb09db07afce0494c7f",
+    "sourceBytes": 765,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "CoinScript",
+    "sourceSHA256": "7760802d4f3dbc527e2105988faa61c89817563bbd299cb09db07afce0494c7f",
+    "sourceBytes": 765,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ShowBalance",
+    "sourceSHA256": "d7105e75a50a24ed6e478a4a5313ae1329d81c938e2413585bbf419f2fa79f3d",
+    "sourceBytes": 1163,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "GunScriptHandler",
+    "sourceSHA256": "211f8b26b6933e14c6c5263e343d014895b8034549b365f8e518eb3490a83dfa",
+    "sourceBytes": 7889,
+    "signals": [
+      "network",
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "4d49999c6f3bb31bc58c931c554422b5b77eee19bc51e2152c9391c28e53d5da",
+    "sourceBytes": 730,
+    "signals": [],
+    "disposition": "not transferred"
+  }
+]

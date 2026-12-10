@@ -1,0 +1,50 @@
+<roblox version="4"><Item class="Workspace" referent="RBX1"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX2"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4284177243</Color3uint8><Vector3 name="size"><X>2048</X><Y>16</Y><Z>2048</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-8</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="SpawnLocation" referent="RBX3"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>12</X><Y>1</Y><Z>12</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX4"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX5"><Properties><string name="Name">Game</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original bounded laser survival variant; no remote assets or client authority.
+local Players=game:GetService("Players")
+local rng=Random.new()
+local hazards={}
+local lastSpawn=0
+local lastScore=0
+local function score(p)
+	local f=p:FindFirstChild("leaderstats")
+	if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+	local v=f:FindFirstChild("Survival")
+	if not v then v=Instance.new("IntValue");v.Name="Survival";v.Parent=f end
+	return v
+end
+while task.wait(0.1) do
+	local now=os.clock()
+	if now-lastSpawn&gt;=1.8 and #hazards&lt;8 then
+		lastSpawn=now
+		local axis=rng:NextInteger(1,2)
+		local coord=rng:NextNumber(-40,40)
+		local p=Instance.new("Part")
+		p.Name="LaserWarning";p.Anchored=true;p.CanCollide=false;p.CanTouch=false;p.CanQuery=false
+		p.Size=if axis==1 then Vector3.new(2,5,90) else Vector3.new(90,5,2)
+		p.Position=if axis==1 then Vector3.new(coord,2.5,0) else Vector3.new(0,2.5,coord)
+		p.Color=Color3.fromRGB(255,180,50);p.Material=Enum.Material.Neon;p.Transparency=0.7;p.Parent=workspace
+		table.insert(hazards,{part=p,born=now,hit={}})
+	end
+	for i=#hazards,1,-1 do
+		local d=hazards[i]
+		local age=now-d.born
+		if age&gt;=2.3 then d.part:Destroy();table.remove(hazards,i)
+		elseif age&gt;=1.5 then
+			d.part.Name="Laser";d.part.Color=Color3.fromRGB(255,30,60);d.part.Transparency=0.2
+			for _,pl in Players:GetPlayers() do
+				local c=pl.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+				if h and r and not d.hit[pl] then
+					local v=d.part.CFrame:PointToObjectSpace(r.Position);local half=d.part.Size/2+Vector3.new(1,2,1)
+					if math.abs(v.X)&lt;=half.X and math.abs(v.Y)&lt;=half.Y and math.abs(v.Z)&lt;=half.Z then d.hit[pl]=true;h:TakeDamage(25) end
+				end
+			end
+		end
+	end
+	if now-lastScore&gt;=1 then
+		lastScore=now
+		for _,pl in Players:GetPlayers() do
+			local c=pl.Character;local h=c and c:FindFirstChildOfClass("Humanoid")
+			if h and h.Health&gt;0 then score(pl).Value+=1 end
+		end
+	end
+end
+</ProtectedString></Properties></Item></Item></roblox>

@@ -1,0 +1,236 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "d448e840e459ed7b984efe7dd0ad54650e3e4e820256e61aa6331976c44cd9ec",
+    "sourceBytes": 15615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "_WindShake",
+    "sourceSHA256": "9d592493a6de3de309bd731a18254f3fd61ce01fbd21a05ee61deaaa90e639aa",
+    "sourceBytes": 301,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "CameraHandler",
+    "sourceSHA256": "fc6ef8d8ee09563bb95f70b8413850d778f057f2df32b32209e5439b478f77d1",
+    "sourceBytes": 2385,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PunchMoves",
+    "sourceSHA256": "5d2eeee8a7d8a3e08d65a261ba9264fa667051a909affd8c093cb68e26e1ef4a",
+    "sourceBytes": 5380,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "StickMoves",
+    "sourceSHA256": "9ea4de5b360e5b4d45aaa260a9381169058ff24ca09bbf6fcbd2e8e11b099235",
+    "sourceBytes": 4372,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "AxeMoves",
+    "sourceSHA256": "7e7c68f117840ed3fa8c5bc4aa5a18ebc2ff59bca48930f4dc7b854e43d96b0e",
+    "sourceBytes": 3470,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ChairMoves",
+    "sourceSHA256": "0a7d9ccc4450a6d3a6a4b44f912340bff341bf23fd32d4560ce408ccdf7fc61e",
+    "sourceBytes": 3437,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "JharuMoves",
+    "sourceSHA256": "33c2b098bb7bfb1c7c48e0da1469afa0175db90b5eb85db8fbbaea99e7fafe68",
+    "sourceBytes": 4757,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Manager",
+    "sourceSHA256": "469829a51a90f07ba272b1d3a91c1b19db5cf806189716cfdfa44f78f3fc5d3b",
+    "sourceBytes": 12214,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "WalkRunHandler",
+    "sourceSHA256": "bd13c622eea3bd8d528c1485cfcc336adad079e4f6532685fd3e4e5597d2d4ec",
+    "sourceBytes": 6769,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "WindShake",
+    "sourceSHA256": "e07dd5acb79d1b204d70fd0d47a44b90cd5eb5a8c97d1ae819253ca8175cc454",
+    "sourceBytes": 10587,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Settings",
+    "sourceSHA256": "ef93019e978653686a8a8984127a3b3ff098ba5389cd65511411773d0aae61db",
+    "sourceBytes": 2521,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "VectorMap",
+    "sourceSHA256": "bfedc2fff67a80adf8b45e71faecd84f79184e79dc1a042957cc0c9977a28ec4",
+    "sourceBytes": 6822,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Health",
+    "sourceSHA256": "2f649c539b045453f14af92665881cbf16d7a50723b4dbce241b56c9b68d63d0",
+    "sourceBytes": 702,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCTalk",
+    "sourceSHA256": "78d3996d7dfe8fb237d9acfe30e245392f34dfaad28cf1dd29e3853768c44119",
+    "sourceBytes": 949,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Health",
+    "sourceSHA256": "2f649c539b045453f14af92665881cbf16d7a50723b4dbce241b56c9b68d63d0",
+    "sourceBytes": 702,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCTalk",
+    "sourceSHA256": "274ba8be3f726bbe3ec133fe7bc56462864b65fda6417dd1c8d340a83dfd37ba",
+    "sourceBytes": 787,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCBehavior",
+    "sourceSHA256": "c9204000045d575fc43d33c1e7b3c1e052a7e6e12b99d428ebe76ea6a97eccc1",
+    "sourceBytes": 6763,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Health",
+    "sourceSHA256": "796c4f31f5a839dc32cee3e4f8c201702eec5d61651e055624184ce562ab0852",
+    "sourceBytes": 703,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NPCTalk",
+    "sourceSHA256": "b670ab35dae0669a09bf40a810bd41ca23314e98346fd432ea68525413c5029f",
+    "sourceBytes": 722,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "TeleportScript",
+    "sourceSHA256": "a8b9674faf5d6af6e109e7d5158ddabfd8b3984ac6a546cb20de3a1cdfdd48b5",
+    "sourceBytes": 476,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ToolSelectHandler",
+    "sourceSHA256": "8987ce82cd9b51b5c4f3c63e12183571c97c1f24413a9122e45920386255ea0a",
+    "sourceBytes": 589,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "CombatHandler",
+    "sourceSHA256": "fc1305d1f2d88525caf139aeafb750d927950bac78cbb2ba49a4848c767a8833",
+    "sourceBytes": 2846,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "StarterCombat",
+    "sourceSHA256": "febe0dc3d955258a69a623728979c574f9126c97b3d0cb6e4ce29dc655bc7caa",
+    "sourceBytes": 7602,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "_Scene Tools",
+    "sourceSHA256": "3477105c109f91dfcc788270e237243f8133c94c17f3456f8ad78c876d012078",
+    "sourceBytes": 13373,
+    "signals": [],
+    "disposition": "not transferred"
+  }
+]
