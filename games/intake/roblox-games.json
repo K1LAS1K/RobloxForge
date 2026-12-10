@@ -8,14 +8,14 @@
       "distinctAssetIDs": 121,
       "scriptInstances": 27,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
+      "review": "Source strings inventoried; selected handlers manually reviewed; original executable code omitted; newly written gameplay and recovered geometry; structural validation passed; Studio pending.",
       "release": {
-        "kind": "primitive-map-recovery",
+        "kind": "gameplay-adaptation",
         "path": "games/recovered/bangla-battlegrounds/Game.rbxlx",
         "studio": "not tested",
         "scriptReview": "games/recovered/bangla-battlegrounds/script-review.json",
         "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
-        "outputSHA256": "c0063d79a5ed62e4964565afa00bd5a2e4e659060de28a2d26507289b6767785"
+        "outputSHA256": "1cc65527b097e4be20672f451edc69e1d69bf8e6457086425171212ff3154486"
       }
     },
     {
@@ -25,14 +25,14 @@
       "distinctAssetIDs": 1974,
       "scriptInstances": 163,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
+      "review": "Source strings inventoried; selected handlers manually reviewed; original executable code omitted; newly written gameplay and recovered geometry; structural validation passed; Studio pending.",
       "release": {
-        "kind": "primitive-map-recovery",
+        "kind": "gameplay-adaptation",
         "path": "games/recovered/broken-pvp/Game.rbxlx",
         "studio": "not tested",
         "scriptReview": "games/recovered/broken-pvp/script-review.json",
         "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
-        "outputSHA256": "e4f33d4ba6e155a96f40b9921f03c9e9b7c1e306b484396d1227eb2a6fb92ef2"
+        "outputSHA256": "ed9f1ea20090b4912fd051a2f453550f4dfb38061fc1fa21f25c21a75d509ded"
       }
     },
     {
@@ -42,14 +42,14 @@
       "distinctAssetIDs": 2190,
       "scriptInstances": 121,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
+      "review": "Source strings inventoried; selected handlers manually reviewed; original executable code omitted; newly written gameplay and recovered geometry; structural validation passed; Studio pending.",
       "release": {
-        "kind": "primitive-map-recovery",
+        "kind": "gameplay-adaptation",
         "path": "games/recovered/demon-hunting/Game.rbxlx",
         "studio": "not tested",
         "scriptReview": "games/recovered/demon-hunting/script-review.json",
         "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
-        "outputSHA256": "f9617ebc4d08604cf88cfd3c0825231127e47fc5f72808e79482c2ac76462ea4"
+        "outputSHA256": "f89b18f05e113523945553302bf63d59b1a755ea67c5ea464b7a1430a0723f00"
       }
     },
     {
@@ -59,7 +59,7 @@
       "distinctAssetIDs": 10,
       "scriptInstances": 13,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
+      "review": "Source strings inventoried; selected handlers manually reviewed; original executable code omitted; newly written gameplay and recovered geometry; structural validation passed; Studio pending.",
       "release": {
         "kind": "gameplay-adaptation",
         "path": "games/recovered/photon/Game.rbxlx",
@@ -76,7 +76,7 @@
       "distinctAssetIDs": 33,
       "scriptInstances": 4,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
+      "review": "Source strings inventoried; selected handlers manually reviewed; original executable code omitted; newly written gameplay and recovered geometry; structural validation passed; Studio pending.",
       "release": {
         "kind": "gameplay-adaptation",
         "path": "games/recovered/save-her/Game.rbxlx",

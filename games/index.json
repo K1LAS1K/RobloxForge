@@ -19,7 +19,7 @@
     },
     {
       "catalog": "games/recovered/catalog.json",
-      "kind": "modern-primitive-recoveries-and-adaptations",
+      "kind": "modern-gameplay-adaptations",
       "committedPlaceCount": 7
     }
   ],
@@ -27,8 +27,9 @@
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
-    "gameplayAdaptations": 9,
-    "historicalEnvironments": 25,
-    "primitiveMapRecoveries": 4
-  }
+    "gameplayAdaptations": 13,
+    "historicalEnvironments": 25
+  },
+  "exactSourceAliases": 26,
+  "representedSourceEntries": 64
 }

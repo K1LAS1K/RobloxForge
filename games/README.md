@@ -75,3 +75,6 @@ See [heritage](heritage/README.md) and [catalog](heritage/catalog.json). These p
 | save-her | [Game.rbxlx](recovered/save-her/Game.rbxlx) | gameplay-adaptation |
 | obby-demo | [Game.rbxlx](recovered/obby-demo/Game.rbxlx) | gameplay-adaptation |
 | battle-royale-demo | [Game.rbxlx](recovered/battle-royale-demo/Game.rbxlx) | primitive-map-recovery |
+
+## Current game coverage
+All seven modern recovery files now have new local gameplay (including four authored combat/round arenas). There are 13 gameplay adaptations and 25 historical environments, 38 physical files in total. The [exact duplicate ledger](intake/exact-duplicates.json) links another 26 source entries to existing files without duplicating binaries. All 64 represented source entries are accounted for; 754 are still unmapped. The four new combat arenas are intentionally separate bounded platforms within the respective recovered place files, not full restorations of the original battle maps. Studio testing pending.

@@ -26,3 +26,6 @@ Machine-readable totals: [index.json](index.json). Individual release paths are 
 
 ## Modern source recovery update
 All five RobloxGames and both Packt source place entries now have derivatives. The actual seven new .rbxlx files and 14 independent .rbxmx models are committed; 357 original script slots inventoried and not copied. Three new gameplay adaptations (Obby, Photon, Save Her), four primitive map recoveries. All 38 archive-level MIT candidates are represented by a derivative; underlying external asset and animation rights are not assumed. No Studio tests. See [recovered collection](../recovered/README.md).
+
+## Exact source duplicates and combat restoration
+26 of the 779 historical archive entries are byte-for-byte duplicates of previously processed MIT old-levels files (SHA-256 matched directly from supplied ZIPs). See [exact duplicate ledger](exact-duplicates.json). They map to the existing reviewed derivatives; no redundant binary payload. **38 physical place files represent 64 of 818 source entries, leaving 754 unmapped.** All seven modern recoveries now contain independently authored gameplay; across the repo 13 adaptations and 25 environments. No Studio tests or complete original gameplay restoration. These totals supersede earlier progress counts above.

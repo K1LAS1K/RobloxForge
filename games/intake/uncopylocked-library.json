@@ -114,12 +114,16 @@
       "path": "2006/Roblox - Rocket Arena.rbxl",
       "assetReferenceOccurrences": 12,
       "distinctAssetIDs": 12,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/rocket-arena/Game.rbxl",
+        "canonicalSource": "old-levels:0020",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "90ab441a9151a89c5d2e6dc15d318748a4ee19bf04f0d42eb10381e22731c637"
     },
     {
       "id": "uncopylocked-library:0011",
@@ -390,12 +394,16 @@
       "path": "2007/Roblox - Community Construction.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/community-construction/Game.rbxl",
+        "canonicalSource": "old-levels:0015",
+        "canonicalKind": "construction-adaptation",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "1b5c73cf2d2958f483ff32c8639d48548c265b256339ff5a8031178253dd55ff"
     },
     {
       "id": "uncopylocked-library:0034",
@@ -414,12 +422,16 @@
       "path": "2007/Roblox - Glass Houses.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/glass-houses/Game.rbxl",
+        "canonicalSource": "old-levels:0017",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "204113cf5a1b52f844d92b8d67a491a7dd51f9ca09fb766ff97c432526db3101"
     },
     {
       "id": "uncopylocked-library:0036",
@@ -474,12 +486,16 @@
       "path": "2007/Shedletsky - Haunted Mansion.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/haunted-mansion/Game.rbxl",
+        "canonicalSource": "old-levels:0023",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "aa62032f243096418c63d802819d73db0f3ed2fed59a0b95b63f9f19de193f06"
     },
     {
       "id": "uncopylocked-library:0041",
@@ -498,12 +514,16 @@
       "path": "2007/Shedletsky - Pinball Wizards.rbxl",
       "assetReferenceOccurrences": 1,
       "distinctAssetIDs": 1,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/pinball-wizards/Game.rbxl",
+        "canonicalSource": "old-levels:0024",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "f598d3b74e0d66d8c1fdb600d2f3894c21600209596c985b198edef2f384709b"
     },
     {
       "id": "uncopylocked-library:0043",
@@ -882,24 +902,32 @@
       "path": "2008/Builderman - Castle Warfare.rbxl",
       "assetReferenceOccurrences": 8,
       "distinctAssetIDs": 6,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/castle-warfare/Game.rbxl",
+        "canonicalSource": "old-levels:0002",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "d3ac92b8dc7b9fd3c9fb2c7c2fb3747d59e259af476b50da55d00bef0d2b9053"
     },
     {
       "id": "uncopylocked-library:0075",
       "path": "2008/Builderman - Emerald Forest.rbxl",
       "assetReferenceOccurrences": 30,
       "distinctAssetIDs": 4,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/emerald-forest/Game.rbxl",
+        "canonicalSource": "old-levels:0005",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "a65ff6dc86934a5610675333e3df02840f7d652214eb924f0d5b6864df63f6ed"
     },
     {
       "id": "uncopylocked-library:0076",
@@ -1158,12 +1186,16 @@
       "path": "2008/Jardicel - Eagles Castle.rbxl",
       "assetReferenceOccurrences": 84,
       "distinctAssetIDs": 1,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/preserved/eagles-castle/Game.rbxl",
+        "canonicalSource": "old-levels:0029",
+        "canonicalKind": "preserved-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "504bf08c305773c579dbb2fa751cf1cbf93a38bfdcfac7afd24e3520d05506ee"
     },
     {
       "id": "uncopylocked-library:0098",
@@ -1374,12 +1406,16 @@
       "path": "2008/Roblox - ROBLOX World Headquarters.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/roblox-world-headquarters/Game.rbxl",
+        "canonicalSource": "old-levels:0019",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "692b8cdfefde27a4d44c4606d3638776c58521c8236a51827c7e99bde23e9b48"
     },
     {
       "id": "uncopylocked-library:0116",
@@ -1422,12 +1458,16 @@
       "path": "2008/Shedletsky - Rocket Fight Advanced.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/rocket-fight-advanced/Game.rbxl",
+        "canonicalSource": "old-levels:0025",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "1f509e492cd1d4a37e4d30f4c51b9984f5bdf4036111c0c076ee47cf4a41922a"
     },
     {
       "id": "uncopylocked-library:0120",
@@ -1782,84 +1822,112 @@
       "path": "2008/builderman - Builderman's Vacation Sim! Relax to Survive!.rbxl",
       "assetReferenceOccurrences": 164,
       "distinctAssetIDs": 72,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/builderman-s-vacation-sim-relax-to-survive/Game.rbxl",
+        "canonicalSource": "old-levels:0001",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "9ca1a1b8f3b317b90dc5d89e799130512b203c258b4810104b30d6eceb42280a"
     },
     {
       "id": "uncopylocked-library:0150",
       "path": "2008/builderman - Elemental Lake.rbxl",
       "assetReferenceOccurrences": 10,
       "distinctAssetIDs": 3,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/elemental-lake/Game.rbxl",
+        "canonicalSource": "old-levels:0004",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "13d8b1949df2991ed5ab5439ec3add9c4fb8c65278f82c5e8fec1daf0a363983"
     },
     {
       "id": "uncopylocked-library:0151",
       "path": "2008/builderman - Four Towers Bridge Battle.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/four-towers-bridge-battle/Game.rbxl",
+        "canonicalSource": "old-levels:0006",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "a882299baab80978b6a081ae82dc0026dda48ea59b08a1d2aa0d934136bb01f7"
     },
     {
       "id": "uncopylocked-library:0152",
       "path": "2008/builderman - Ninjas vs. Samurai Pagoda Battle.rbxl",
       "assetReferenceOccurrences": 3,
       "distinctAssetIDs": 2,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/ninjas-vs-samurai-pagoda-battle/Game.rbxl",
+        "canonicalSource": "old-levels:0008",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "dd88fe9e06f6900e312481f012ff763f2c30b581dfb35d92a6848c38cc7d2f2a"
     },
     {
       "id": "uncopylocked-library:0153",
       "path": "2008/builderman - Roblox HQ 2.0.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/roblox-hq-2-0/Game.rbxl",
+        "canonicalSource": "old-levels:0009",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "265afe622969ca39d45c365798974c8eeb5dbce75e384101134280e6ab0afaed"
     },
     {
       "id": "uncopylocked-library:0154",
       "path": "2008/builderman - Wishing Castle.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/wishing-castle/Game.rbxl",
+        "canonicalSource": "old-levels:0010",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "3e024fdca22140ed2da5c477d25397ad7e845c70d7229fc599bbb730ffb41e6f"
     },
     {
       "id": "uncopylocked-library:0155",
       "path": "2008/builderman Martian Invasion.rbxl",
       "assetReferenceOccurrences": 12,
       "distinctAssetIDs": 5,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/martian-invasion/Game.rbxl",
+        "canonicalSource": "old-levels:0007",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "44cdda80ef199e9fd051a9472cec9c470343cb89af6ab08b0bf2b051f2288c4c"
     },
     {
       "id": "uncopylocked-library:0156",
@@ -3342,12 +3410,16 @@
       "path": "2009/Roblox - Building with Friends.rbxl",
       "assetReferenceOccurrences": 15,
       "distinctAssetIDs": 15,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/building-with-friends/Game.rbxl",
+        "canonicalSource": "old-levels:0014",
+        "canonicalKind": "construction-adaptation",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "c55b01b76125ce6bbda7b4813d30d592f08a453215008e34fc3604352a841d4e"
     },
     {
       "id": "uncopylocked-library:0280",
@@ -4962,12 +5034,16 @@
       "path": "2011/Roblox - Crossroads (2011 update).rbxl",
       "assetReferenceOccurrences": 4,
       "distinctAssetIDs": 4,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/legacy/crossroads-arena/Game.rbxlx",
+        "canonicalSource": "old-levels:0016",
+        "canonicalKind": "gameplay-adaptation",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
     },
     {
       "id": "uncopylocked-library:0415",
@@ -5010,12 +5086,16 @@
       "path": "2011/Shedletsky - Timmy and the Killbots.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/timmy-and-the-killbots/Game.rbxl",
+        "canonicalSource": "old-levels:0027",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "d3691b2ae98428a1f529e612d18dd99c00f14fb63df58fc7f8bc7bf632175236"
     },
     {
       "id": "uncopylocked-library:0419",
@@ -5466,24 +5546,32 @@
       "path": "2012/Roblox - Happy Home in Robloxia.rbxl",
       "assetReferenceOccurrences": 9,
       "distinctAssetIDs": 4,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/happy-home-in-robloxia/Game.rbxl",
+        "canonicalSource": "old-levels:0018",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1"
     },
     {
       "id": "uncopylocked-library:0457",
       "path": "2012/Shedletsky - Sword Fight in the Dark.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/sword-fight-in-the-dark/Game.rbxl",
+        "canonicalSource": "old-levels:0026",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "2db62c25c8c832eef5bc9cbde1b9f59ef79d9d4e8262a7da50af196826f5ffea"
     },
     {
       "id": "uncopylocked-library:0458",
@@ -5550,12 +5638,16 @@
       "path": "2012/dm17 - Ro-Quake DM17 - The Longest Yard.rbxl",
       "assetReferenceOccurrences": 271,
       "distinctAssetIDs": 87,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/heritage/ro-quake-dm17-the-longest-yard/Game.rbxl",
+        "canonicalSource": "old-levels:0013",
+        "canonicalKind": "inert-historical-environment",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d"
     },
     {
       "id": "uncopylocked-library:0464",
@@ -9270,36 +9362,48 @@
       "path": "Unreleased/Shedletsky - Astroland.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/legacy/astroland/Game.rbxlx",
+        "canonicalSource": "old-levels:0021",
+        "canonicalKind": "gameplay-adaptation",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "6e298441cb39fdffa8d6876187a03d779824a4728f2054f3cd64b148c0301364"
     },
     {
       "id": "uncopylocked-library:0774",
       "path": "Unreleased/Shedletsky - Dodge Stuff.rbxl",
       "assetReferenceOccurrences": 0,
       "distinctAssetIDs": 0,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/legacy/dodge-stuff/Game.rbxlx",
+        "canonicalSource": "old-levels:0022",
+        "canonicalKind": "gameplay-adaptation",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "bea405bfa1fb05c2f11ed6a8199f7ebfb3ee6c2d4c4433412c4352c8a2fa230d"
     },
     {
       "id": "uncopylocked-library:0775",
       "path": "Unreleased/Shedletsky - Zombie Murder - Random Level Gen.rbxl",
       "assetReferenceOccurrences": 47,
       "distinctAssetIDs": 29,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Exact byte duplicate of a file in MIT Old Open Source Levels archive; individual asset rights still not universally cleared.",
+      "review": "SHA-256 identical source bytes verified from supplied archives; reuse the corresponding existing derivative and its review status.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "exact-source-alias",
+        "path": "games/legacy/zombie-murder/Game.rbxlx",
+        "canonicalSource": "old-levels:0028",
+        "canonicalKind": "gameplay-adaptation",
+        "studio": "not tested"
+      },
+      "sourceSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
     },
     {
       "id": "uncopylocked-library:nested-1",

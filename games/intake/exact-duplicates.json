@@ -1,0 +1,214 @@
+{
+  "method": "Compare place size and ZIP CRC32 to select candidates, then SHA-256 of decompressed place bytes across the large archive and all 38 MIT source places. No source executed. Equality is source identity, not proof of safety or universal asset rights.",
+  "count": 26,
+  "aliases": [
+    {
+      "sourceEntry": "uncopylocked-library:0010",
+      "path": "2006/Roblox - Rocket Arena.rbxl",
+      "sourceSHA256": "90ab441a9151a89c5d2e6dc15d318748a4ee19bf04f0d42eb10381e22731c637",
+      "canonicalEntry": "old-levels:0020",
+      "canonicalPath": "ROBLOX/Miscellaneous/Rocket Arena.rbxl",
+      "derivative": "games/heritage/rocket-arena/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0033",
+      "path": "2007/Roblox - Community Construction.rbxl",
+      "sourceSHA256": "1b5c73cf2d2958f483ff32c8639d48548c265b256339ff5a8031178253dd55ff",
+      "canonicalEntry": "old-levels:0015",
+      "canonicalPath": "ROBLOX/Miscellaneous/Community Construction.rbxl",
+      "derivative": "games/heritage/community-construction/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0035",
+      "path": "2007/Roblox - Glass Houses.rbxl",
+      "sourceSHA256": "204113cf5a1b52f844d92b8d67a491a7dd51f9ca09fb766ff97c432526db3101",
+      "canonicalEntry": "old-levels:0017",
+      "canonicalPath": "ROBLOX/Miscellaneous/Glass Houses.rbxl",
+      "derivative": "games/heritage/glass-houses/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0040",
+      "path": "2007/Shedletsky - Haunted Mansion.rbxl",
+      "sourceSHA256": "aa62032f243096418c63d802819d73db0f3ed2fed59a0b95b63f9f19de193f06",
+      "canonicalEntry": "old-levels:0023",
+      "canonicalPath": "ROBLOX/Shedletsky/Haunted Mansion.rbxl",
+      "derivative": "games/heritage/haunted-mansion/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0042",
+      "path": "2007/Shedletsky - Pinball Wizards.rbxl",
+      "sourceSHA256": "f598d3b74e0d66d8c1fdb600d2f3894c21600209596c985b198edef2f384709b",
+      "canonicalEntry": "old-levels:0024",
+      "canonicalPath": "ROBLOX/Shedletsky/Pinball Wizards.rbxl",
+      "derivative": "games/heritage/pinball-wizards/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0074",
+      "path": "2008/Builderman - Castle Warfare.rbxl",
+      "sourceSHA256": "d3ac92b8dc7b9fd3c9fb2c7c2fb3747d59e259af476b50da55d00bef0d2b9053",
+      "canonicalEntry": "old-levels:0002",
+      "canonicalPath": "ROBLOX/Community-created/Castle Warfare.rbxl",
+      "derivative": "games/heritage/castle-warfare/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0075",
+      "path": "2008/Builderman - Emerald Forest.rbxl",
+      "sourceSHA256": "a65ff6dc86934a5610675333e3df02840f7d652214eb924f0d5b6864df63f6ed",
+      "canonicalEntry": "old-levels:0005",
+      "canonicalPath": "ROBLOX/Community-created/Emerald Forest.rbxl",
+      "derivative": "games/heritage/emerald-forest/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0097",
+      "path": "2008/Jardicel - Eagles Castle.rbxl",
+      "sourceSHA256": "504bf08c305773c579dbb2fa751cf1cbf93a38bfdcfac7afd24e3520d05506ee",
+      "canonicalEntry": "old-levels:0029",
+      "canonicalPath": "Users/Jardicel/Eagles Castle.rbxl",
+      "derivative": "games/preserved/eagles-castle/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0115",
+      "path": "2008/Roblox - ROBLOX World Headquarters.rbxl",
+      "sourceSHA256": "692b8cdfefde27a4d44c4606d3638776c58521c8236a51827c7e99bde23e9b48",
+      "canonicalEntry": "old-levels:0019",
+      "canonicalPath": "ROBLOX/Miscellaneous/ROBLOX World Headquarters.rbxl",
+      "derivative": "games/heritage/roblox-world-headquarters/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0119",
+      "path": "2008/Shedletsky - Rocket Fight Advanced.rbxl",
+      "sourceSHA256": "1f509e492cd1d4a37e4d30f4c51b9984f5bdf4036111c0c076ee47cf4a41922a",
+      "canonicalEntry": "old-levels:0025",
+      "canonicalPath": "ROBLOX/Shedletsky/Rocket Fight Advanced.rbxl",
+      "derivative": "games/heritage/rocket-fight-advanced/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0149",
+      "path": "2008/builderman - Builderman's Vacation Sim! Relax to Survive!.rbxl",
+      "sourceSHA256": "9ca1a1b8f3b317b90dc5d89e799130512b203c258b4810104b30d6eceb42280a",
+      "canonicalEntry": "old-levels:0001",
+      "canonicalPath": "ROBLOX/Community-created/Builderman's Vacation Sim! Relax to Survive!.rbxl",
+      "derivative": "games/heritage/builderman-s-vacation-sim-relax-to-survive/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0150",
+      "path": "2008/builderman - Elemental Lake.rbxl",
+      "sourceSHA256": "13d8b1949df2991ed5ab5439ec3add9c4fb8c65278f82c5e8fec1daf0a363983",
+      "canonicalEntry": "old-levels:0004",
+      "canonicalPath": "ROBLOX/Community-created/Elemental Lake.rbxl",
+      "derivative": "games/heritage/elemental-lake/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0151",
+      "path": "2008/builderman - Four Towers Bridge Battle.rbxl",
+      "sourceSHA256": "a882299baab80978b6a081ae82dc0026dda48ea59b08a1d2aa0d934136bb01f7",
+      "canonicalEntry": "old-levels:0006",
+      "canonicalPath": "ROBLOX/Community-created/Four Towers Bridge Battle.rbxl",
+      "derivative": "games/heritage/four-towers-bridge-battle/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0152",
+      "path": "2008/builderman - Ninjas vs. Samurai Pagoda Battle.rbxl",
+      "sourceSHA256": "dd88fe9e06f6900e312481f012ff763f2c30b581dfb35d92a6848c38cc7d2f2a",
+      "canonicalEntry": "old-levels:0008",
+      "canonicalPath": "ROBLOX/Community-created/Ninjas vs. Samurai Pagoda Battle.rbxl",
+      "derivative": "games/heritage/ninjas-vs-samurai-pagoda-battle/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0153",
+      "path": "2008/builderman - Roblox HQ 2.0.rbxl",
+      "sourceSHA256": "265afe622969ca39d45c365798974c8eeb5dbce75e384101134280e6ab0afaed",
+      "canonicalEntry": "old-levels:0009",
+      "canonicalPath": "ROBLOX/Community-created/Roblox HQ 2.0.rbxl",
+      "derivative": "games/heritage/roblox-hq-2-0/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0154",
+      "path": "2008/builderman - Wishing Castle.rbxl",
+      "sourceSHA256": "3e024fdca22140ed2da5c477d25397ad7e845c70d7229fc599bbb730ffb41e6f",
+      "canonicalEntry": "old-levels:0010",
+      "canonicalPath": "ROBLOX/Community-created/Wishing Castle.rbxl",
+      "derivative": "games/heritage/wishing-castle/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0155",
+      "path": "2008/builderman Martian Invasion.rbxl",
+      "sourceSHA256": "44cdda80ef199e9fd051a9472cec9c470343cb89af6ab08b0bf2b051f2288c4c",
+      "canonicalEntry": "old-levels:0007",
+      "canonicalPath": "ROBLOX/Community-created/Martian Invasion.rbxl",
+      "derivative": "games/heritage/martian-invasion/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0279",
+      "path": "2009/Roblox - Building with Friends.rbxl",
+      "sourceSHA256": "c55b01b76125ce6bbda7b4813d30d592f08a453215008e34fc3604352a841d4e",
+      "canonicalEntry": "old-levels:0014",
+      "canonicalPath": "ROBLOX/Miscellaneous/Building with Friends.rbxl",
+      "derivative": "games/heritage/building-with-friends/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0414",
+      "path": "2011/Roblox - Crossroads (2011 update).rbxl",
+      "sourceSHA256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf",
+      "canonicalEntry": "old-levels:0016",
+      "canonicalPath": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "derivative": "games/legacy/crossroads-arena/Game.rbxlx"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0418",
+      "path": "2011/Shedletsky - Timmy and the Killbots.rbxl",
+      "sourceSHA256": "d3691b2ae98428a1f529e612d18dd99c00f14fb63df58fc7f8bc7bf632175236",
+      "canonicalEntry": "old-levels:0027",
+      "canonicalPath": "ROBLOX/Shedletsky/Timmy and the Killbots.rbxl",
+      "derivative": "games/heritage/timmy-and-the-killbots/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0456",
+      "path": "2012/Roblox - Happy Home in Robloxia.rbxl",
+      "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1",
+      "canonicalEntry": "old-levels:0018",
+      "canonicalPath": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "derivative": "games/heritage/happy-home-in-robloxia/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0457",
+      "path": "2012/Shedletsky - Sword Fight in the Dark.rbxl",
+      "sourceSHA256": "2db62c25c8c832eef5bc9cbde1b9f59ef79d9d4e8262a7da50af196826f5ffea",
+      "canonicalEntry": "old-levels:0026",
+      "canonicalPath": "ROBLOX/Shedletsky/Sword Fight in the Dark.rbxl",
+      "derivative": "games/heritage/sword-fight-in-the-dark/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0463",
+      "path": "2012/dm17 - Ro-Quake DM17 - The Longest Yard.rbxl",
+      "sourceSHA256": "5a74b1cb189183f7b119157fb1c878128f6b19e5d63be66da4779001bfb2398d",
+      "canonicalEntry": "old-levels:0013",
+      "canonicalPath": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "derivative": "games/heritage/ro-quake-dm17-the-longest-yard/Game.rbxl"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0773",
+      "path": "Unreleased/Shedletsky - Astroland.rbxl",
+      "sourceSHA256": "6e298441cb39fdffa8d6876187a03d779824a4728f2054f3cd64b148c0301364",
+      "canonicalEntry": "old-levels:0021",
+      "canonicalPath": "ROBLOX/Shedletsky/Astroland.rbxl",
+      "derivative": "games/legacy/astroland/Game.rbxlx"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0774",
+      "path": "Unreleased/Shedletsky - Dodge Stuff.rbxl",
+      "sourceSHA256": "bea405bfa1fb05c2f11ed6a8199f7ebfb3ee6c2d4c4433412c4352c8a2fa230d",
+      "canonicalEntry": "old-levels:0022",
+      "canonicalPath": "ROBLOX/Shedletsky/Dodge Stuff.rbxl",
+      "derivative": "games/legacy/dodge-stuff/Game.rbxlx"
+    },
+    {
+      "sourceEntry": "uncopylocked-library:0775",
+      "path": "Unreleased/Shedletsky - Zombie Murder - Random Level Gen.rbxl",
+      "sourceSHA256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc",
+      "canonicalEntry": "old-levels:0028",
+      "canonicalPath": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+      "derivative": "games/legacy/zombie-murder/Game.rbxlx"
+    }
+  ]
+}

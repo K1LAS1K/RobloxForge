@@ -3,7 +3,7 @@
   "totalPlaceEntries": 818,
   "distinctGames": "not deduplicated",
   "publishedDerivatives": 38,
-  "unpublishedEntries": 780,
+  "unpublishedEntries": 754,
   "archiveLicenseCandidates": 38,
   "archiveLicenseUnconfirmed": 780,
   "sourceCatalogs": [
@@ -33,10 +33,11 @@
       "count": 779
     }
   ],
-  "notice": "38 source-derived place files published; 780 source entries remain unpublished. All entries with archive-level MIT license evidence have a derivative, not full original game restoration or individual external asset rights clearance. Static checks are not runtime clearance.",
+  "notice": "38 physical source-derived place files represent 64 source entries including 26 SHA-256 verified exact duplicate aliases. 754 entries have no mapped derivative. Archive-level MIT and exact duplicate identity do not clear all third-party assets; no Studio runtime clearance.",
   "publishedKinds": {
-    "gameplayAdaptations": 9,
-    "historicalEnvironments": 25,
-    "primitiveMapRecoveries": 4
-  }
+    "gameplayAdaptations": 13,
+    "historicalEnvironments": 25
+  },
+  "exactSourceAliases": 26,
+  "representedSourceEntries": 64
 }

@@ -8,7 +8,7 @@
       "distinctAssetIDs": 3,
       "scriptInstances": 9,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
+      "review": "Source strings inventoried; selected handlers manually reviewed; original executable code omitted; newly written gameplay and recovered geometry; structural validation passed; Studio pending.",
       "release": {
         "kind": "gameplay-adaptation",
         "path": "games/recovered/obby-demo/Game.rbxlx",
@@ -25,14 +25,14 @@
       "distinctAssetIDs": 33,
       "scriptInstances": 20,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
+      "review": "Source strings inventoried; selected handlers manually reviewed; original executable code omitted; newly written gameplay and recovered geometry; structural validation passed; Studio pending.",
       "release": {
-        "kind": "primitive-map-recovery",
+        "kind": "gameplay-adaptation",
         "path": "games/recovered/battle-royale-demo/Game.rbxlx",
         "studio": "not tested",
         "scriptReview": "games/recovered/battle-royale-demo/script-review.json",
         "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
-        "outputSHA256": "4f8a5b045f8555a10fa520a32e7711ef48c40b6cddd82c996b32b8a88de37157"
+        "outputSHA256": "1738adbce457f8442157f3b1ab6bf3c86b618da46a8cc453aaf6c80e049bbfaa"
       }
     }
   ]
