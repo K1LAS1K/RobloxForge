@@ -1,0 +1,21 @@
+{
+  "upstream": "anojganesh/Roblox-minigames",
+  "commit": "9a0b8cae458cdd6d6175049bab9f661f436fa078",
+  "license": "MIT",
+  "exactReferenceBlobs": {
+    "LICENSE": "2e1ace32e4cf6bc08fd8fba3837a61b4d8f30613",
+    "blueGoalScript.lua": "eb8bda77a93eefc35a75c987a3d0db84842bf4f8",
+    "redGoalScript.lua": "d0783ca3040eff2434db2f7d218633dcb8d8b5a0"
+  },
+  "reviewedScripts": 6,
+  "excluded": [
+    "client push request",
+    "client animation/SFX dependencies",
+    "original stale-player kick handler"
+  ],
+  "gameplay": "original adaptation, no original place provided",
+  "studioTested": false,
+  "modules": [
+    "library/gameplay/SoccerMatch.luau"
+  ]
+}

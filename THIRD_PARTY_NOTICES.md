@@ -66,3 +66,6 @@ Map derivative from supplied MIT Old-Open-Source-Levels, Roblox Corporation 2020
 
 ## Happy Home interaction restoration
 Map derivative from Roblox/Old-Open-Source-Levels, Roblox Corporation 2020 MIT. New Jeep and hatch scripts original RobloxForge MIT. Existing adapted TV and house-door sources retained. License and exact source provenance included.
+
+## Roblox-minigames
+Copyright (c) 2023 Anoj Ganesh, MIT. Two exact inactive goal script references from commit 9a0b8cae458cdd6d6175049bab9f661f436fa078; local license included. Original RobloxForge arena and match code, no original game map or media copied.

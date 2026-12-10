@@ -17,6 +17,15 @@
       "license": "MIT",
       "verification": "generated XML; Studio pending",
       "note": "Independent finite mining adaptation, not original complete game"
+    },
+    {
+      "id": "soccer-minigame",
+      "path": "games/external/soccer-minigame/Game.rbxlx",
+      "kind": "external-game-adaptation",
+      "source": "https://github.com/anojganesh/Roblox-minigames/tree/9a0b8cae458cdd6d6175049bab9f661f436fa078",
+      "license": "MIT",
+      "verification": "generated XML; Studio pending",
+      "note": "original arena and gameplay, upstream reference only"
     }
   ]
 }

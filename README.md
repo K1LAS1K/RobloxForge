@@ -81,3 +81,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Embedded animation inventory](knowledge/security/embedded-animation-inventory.md): 28 actual source animation trees inventoried by path and frame/pose count; individual rights not cleared. A local opt-in native animation extractor supports authorized binary sources without executing code or resolving external assets.
 
 [Happy Home interaction restoration](games/restored/happy-home-interactions/README.md): six original slots reviewed, Jeep cosmetic feedback and both SpaceHatches restored alongside existing TV/door adaptations. Destructive vehicle script inactive. 52 physical places; Studio pending.
+
+[Soccer minigame](games/external/soccer-minigame/README.md): complete newly authored field/match adaptation of an MIT script collection, two exact inactive source references and independent tested-candidate score state. Total 53 physical places, 31 modules; Studio pending.

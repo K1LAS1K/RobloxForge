@@ -357,6 +357,22 @@
         "set(world,x,y,z,id)",
         "chunkCount(world)"
       ]
+    },
+    {
+      "id": "soccer-match",
+      "path": "library/gameplay/SoccerMatch.luau",
+      "category": "sports",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/SoccerMatch.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(target)",
+        "goal(state,team,round)",
+        "restart(state)"
+      ]
     }
   ],
   "planned": [

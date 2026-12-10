@@ -101,3 +101,5 @@ Three existing binary derivatives now include original local replacements on 45 
 [Wishing Castle regeneration restoration](restored/wishing-castle/README.md): partial restoration with five original map-reset behaviors; old tools remain disabled. No Studio test.
 
 [Happy Home interaction restoration](restored/happy-home-interactions/README.md): new partial original-mechanic variant; old map preserved.
+
+[Soccer minigame](external/soccer-minigame/README.md): original field, scoring and server-owned kick mechanic based on reviewed source concept. No Studio test.

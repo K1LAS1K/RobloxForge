@@ -17,3 +17,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Gameplay kit](gameplay-kit/README.md): four independent modules and a pure Luau test candidate. [Packt game components](third-party/packt-game-components/README.md): five exact uploaded-source-matched reference files, not runtime dependencies.
 
 [Sparse voxel grid](voxel/README.md) — bounded pure data structure with negative coordinates and allocation-free reads; CLI spec included.
+
+[SoccerMatch](gameplay/SoccerMatch.luau): pure round-token guarded scoring, win state and restart module with CLI spec.
