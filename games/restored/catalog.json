@@ -17,8 +17,8 @@
       "kind": "partial-original-mechanic-restoration",
       "sourcePath": "ROBLOX/Community-created/Wishing Castle.rbxl",
       "license": "MIT",
-      "gitBlob": "72344eb3f26a40f26b14bf99b56257002b3c58c3",
-      "verification": "binary property patch; Studio pending",
+      "gitBlob": "1d5e221458db76ea9c902214d5c02cec676c3c4f",
+      "verification": "source hierarchy confirmed; lowercase statues target fixed; binary source-only patch; Studio pending",
       "newUniqueSource": false
     },
     {

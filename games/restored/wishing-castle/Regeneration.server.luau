@@ -1,7 +1,7 @@
 -- Wishing Castle: local replacements for original regeneration mechanics.
 -- Original RobloxForge MIT. No external linked source or old admin model reset.
 local Players = game:GetService("Players")
-local targets = {{"Statues",320},{"Wall4",315},{"Wall3",310},{"Wall1",300},{"Wall2",305}}
+local targets = {{"statues",320},{"Wall4",315},{"Wall3",310},{"Wall1",300},{"Wall2",305}}
 local records = {}
 for _, entry in ipairs(targets) do
     local object = workspace:FindFirstChild(entry[1])

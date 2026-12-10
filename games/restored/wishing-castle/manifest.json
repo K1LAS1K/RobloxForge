@@ -3,13 +3,13 @@
   "sourceSHA256": "3e024fdca22140ed2da5c477d25397ad7e845c70d7229fc599bbb730ffb41e6f",
   "basePath": "games/heritage/wishing-castle/Game.rbxl",
   "baseGitBlob": "a710c5d6544fde26028096de71e6035505dd08de",
-  "outputGitBlob": "72344eb3f26a40f26b14bf99b56257002b3c58c3",
+  "outputGitBlob": "1d5e221458db76ea9c902214d5c02cec676c3c4f",
   "originalScriptSlots": 11,
   "originalNonemptySources": 9,
   "originalExternalLinkedSources": 2,
   "replacedScriptSlots": 1,
   "restoredMechanics": [
-    "Statues reset at 320 seconds",
+    "statues reset at 320 seconds",
     "Wall4 at 315",
     "Wall3 at 310",
     "Wall1 at 300",
@@ -20,6 +20,25 @@
     "legacy rocket launcher",
     "linked timebomb planting and original bomb explosion"
   ],
-  "notes": "Only Script.Source and Script.Disabled chunks modified from sanitized derivative; all links remain empty, all other chunks copied. Original source has Statues/statues naming ambiguity; missing targets skipped. Studio pending.",
-  "kind": "partial original-mechanic restoration"
+  "notes": "Original source hierarchy inspected: lower-case statues is an actual Workspace Model, old source targets capitalized Statues. Corrected restored script; only Script.Source chunk changed from previous output, all 11 linked sources empty. Studio pending.",
+  "kind": "partial original-mechanic restoration",
+  "previousOutputGitBlob": "72344eb3f26a40f26b14bf99b56257002b3c58c3",
+  "sourceTargetVerification": {
+    "workspaceModelNames": [
+      "statues",
+      "Wall4",
+      "Wall3",
+      "Wall2",
+      "Wall1"
+    ],
+    "sourceReferents": [
+      7,
+      252,
+      2276,
+      4126,
+      6275
+    ],
+    "originalScriptTarget": "Statues",
+    "correctedTarget": "statues"
+  }
 }
