@@ -30,3 +30,6 @@ The games/preserved collection is derived from the same MIT historical level arc
 
 ## Modern game recovery files
 Geometry under games/recovered and assets/models/recovered derives from RobloxGames (MIT, Dewan Mukto 2024; source README explicitly offers reuse of scripts/models/UI) and Coding-Roblox-Games-Made-Easy (MIT, Packt 2020). Original source license notices are included in both collections. New local gameplay code is original RobloxForge code. No original executable source, external mesh/texture content, terrain, or animation payloads copied in this batch. Obvious external asset-pack groups excluded; individual underlying rights are not automatically cleared. See per-file hashes and limitations in the manifests.
+
+## Ruddev source-associated reconstruction
+Copyright 2019 Rudimentality; original MIT notice embedded in supplied Main Menu and Main Game and reproduced in games/ruddev and assets/models/ruddev. Creator public permission: https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548. The nested supplied ZIP is hash-pinned, exact direct creator snapshot identity unconfirmed. Selected primitive geometry only, no original executable source, licensed sound, original animation, external meshes or cosmetics. Newly authored local gameplay and generated R6/WAV assets are RobloxForge MIT originals.

@@ -16,3 +16,6 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Bulk historical geometry](models/legacy-pack/README.md) contains 62 actual model files. [Game restoration assets](models/game-restorations/README.md) contains reusable source geometry separately from standalone game files (seven actual model files committed). All original script behavior is excluded. Each pack has its own license and manifest; root asset manifest does not enumerate every bulk-pack item.
 
 [Modern primitive map models](models/recovered/README.md): 14 actual files with 27,871 primitive parts, including seven stored Broken PvP map layouts; external MeshParts and original source scripts omitted. Separate manifest and source licenses.
+
+## Ruddev geometry and original media
+[133 independent model shards](models/ruddev/README.md) preserve 87,354 source primitive parts from four associated place files, with creator notice and provenance. [Four original WAV sound effects](audio/ORIGINAL-COMBAT.md) and [three original native R6 keyframe sequences](animations/ORIGINAL-R6.md) are stored locally; they are not copied source-game media. Studio import/playback and listening checks pending.

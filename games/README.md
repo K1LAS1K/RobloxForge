@@ -81,3 +81,6 @@ All seven modern recovery files now have new local gameplay (including four auth
 
 ## Historical interaction restoration (latest)
 Three existing binary derivatives now include original local replacements on 45 exact reviewed source slots: Pinball Wizards (16), Sword Fight in the Dark (27), and Happy Home in Robloxia (2). The original maps are preserved, with source and media redactions documented earlier. See [interaction code](heritage/interactions/README.md) and [review](../knowledge/security/legacy-interaction-review.md). Current physical total: 38, comprising 16 gameplay/interaction adaptations and 22 environments, representing 64 of 818 source entries. No Studio tests. Creator-specific release evidence for four nested Ruddev places has been recorded, not yet imported.
+
+## Current coverage: Ruddev collection
+[Four source-associated recoveries](ruddev/README.md) are now committed. Main/test retain selected source primitive map groups plus separate original combat arenas; menu/animation retain only original baseplates with local demo logic. 133 reusable models under [assets/models/ruddev](../assets/models/ruddev/README.md). Current totals: 42 physical places, 20 gameplay/interaction adaptations, 22 historical environments, 68 source entries represented including 26 duplicates; 750 remain unmapped. No Studio runtime testing.

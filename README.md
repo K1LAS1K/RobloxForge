@@ -24,7 +24,7 @@ Use this repository to build many different Roblox experiences, not to launch Ro
 3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
 4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-The library currently includes 38 standalone place files (16 gameplay/interaction adaptations and 22 historical environments), seven independently exported game-derived geometry models, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
+The library currently includes 42 standalone place files (20 gameplay/interaction adaptations and 22 historical environments), 216 independently exported game-derived geometry models across the four bulk packs, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
 ## Review labels
 
@@ -32,8 +32,10 @@ Original third-party games, sanitized geometry, and original gameplay rewrites a
 
 MIT applies to original RobloxForge material. Vendored documentation and third-party material have their own notices.
 
-The [complete game intake catalog](games/intake/README.md) tracks all 818 supplied place entries individually, including release status and rights blockers. The 38 available derivatives are not the entire supplied collection. All 38 source entries with archive-level MIT evidence have a derivative; 26 exact SHA-256 source duplicates additionally map to existing derivatives; 754 entries remain unmapped pending rights and review. Original gameplay restoration and runtime verification remain incomplete.
+The [complete game intake catalog](games/intake/README.md) tracks all 818 supplied place entries individually, including release status and rights blockers. The 42 available derivatives represent 68 of 818 source entries, including 26 exact source duplicates. All 38 archive-level MIT entries have a derivative, plus four Ruddev source-associated adaptations supported by creator release evidence. 750 entries remain unmapped pending rights and review. Original gameplay restoration and runtime verification remain incomplete.
 
 [Reusable combat examples](library/combat/README.md) include server-owned hit validation and bounded combat/round runtime. Four source-derived game files now contain these independently authored combat arenas, not complete original gameplay ports.
 
 [Historical interactions](games/heritage/interactions/README.md) provides separately reusable pinball, platform, heal, sword, television and door scripts, embedded in three source-derived historical places.
+
+[Ruddev source-associated recovery](games/ruddev/README.md): four local place files, 133 standalone model shards, 87,354 retained primitive parts. [Original R6 clips](assets/animations/ORIGINAL-R6.md) and [original sound effects](assets/audio/ORIGINAL-COMBAT.md) are separate local files. No original licensed Ruddev audio or animation copied.

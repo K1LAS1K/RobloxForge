@@ -32,3 +32,6 @@ All five RobloxGames and both Packt source place entries now have derivatives. T
 
 ## Latest review update
 Three existing historical environments now have local interaction gameplay: 16 gameplay/interaction adaptations and 22 environments across 38 physical derivatives. 64 source entries represented; 754 unmapped. [Additional creator permission evidence](../../knowledge/security/large-archive-rights.md) covers the four nested Ruddev places with audio and animation exclusions; exact snapshot provenance and recovery are pending. Miner's Haven is a text pointer, not a place in the supplied archive. No newly imported place from the large archive in this pass.
+
+## Current update: four Ruddev source-associated files
+The four nested entries now map to actual committed .rbxlx place derivatives. Exact supplied source hashes and embedded MIT notices checked; creator's release allows modification/republication but licensed audio and original animation excluded. Snapshot identity vs original creator download remains unconfirmed. 42 physical files cover 68 source entries including aliases; 750 unmapped. See [current machine-readable totals](index.json) and [Ruddev collection](../ruddev/README.md).
