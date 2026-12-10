@@ -27,8 +27,8 @@
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
-    "gameplayAdaptations": 13,
-    "historicalEnvironments": 25
+    "gameplayAdaptations": 16,
+    "historicalEnvironments": 22
   },
   "exactSourceAliases": 26,
   "representedSourceEntries": 64

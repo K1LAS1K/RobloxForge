@@ -520,7 +520,7 @@
         "kind": "exact-source-alias",
         "path": "games/heritage/pinball-wizards/Game.rbxl",
         "canonicalSource": "old-levels:0024",
-        "canonicalKind": "inert-historical-environment",
+        "canonicalKind": "interaction-adaptation",
         "studio": "not tested"
       },
       "sourceSHA256": "f598d3b74e0d66d8c1fdb600d2f3894c21600209596c985b198edef2f384709b"
@@ -5552,7 +5552,7 @@
         "kind": "exact-source-alias",
         "path": "games/heritage/happy-home-in-robloxia/Game.rbxl",
         "canonicalSource": "old-levels:0018",
-        "canonicalKind": "inert-historical-environment",
+        "canonicalKind": "interaction-adaptation",
         "studio": "not tested"
       },
       "sourceSHA256": "07dfe978deb68e5200308ad1882d15530aa16ac8f02e87e2bd3977339b4c25d1"
@@ -5568,7 +5568,7 @@
         "kind": "exact-source-alias",
         "path": "games/heritage/sword-fight-in-the-dark/Game.rbxl",
         "canonicalSource": "old-levels:0026",
-        "canonicalKind": "inert-historical-environment",
+        "canonicalKind": "interaction-adaptation",
         "studio": "not tested"
       },
       "sourceSHA256": "2db62c25c8c832eef5bc9cbde1b9f59ef79d9d4e8262a7da50af196826f5ffea"
@@ -9416,12 +9416,13 @@
         "http": 2,
         "data": 2
       },
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "rights": "Creator's 2019-08-29 public release explicitly permits republication/modification of four linked places; licensed audio excluded; animation constraints apply. Exact supplied snapshot provenance and embedded third-party rights not yet verified.",
       "review": "static scan and selected external-call manual review",
       "release": {
         "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "blocker": "Verify supplied snapshot provenance; remove risky code and restricted media; structural and runtime review pending."
+      },
+      "rightsEvidence": "https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548"
     },
     {
       "id": "uncopylocked-library:nested-2",
@@ -9434,12 +9435,13 @@
         "http": 2,
         "data": 2
       },
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "rights": "Creator's 2019-08-29 public release explicitly permits republication/modification of four linked places; licensed audio excluded; animation constraints apply. Exact supplied snapshot provenance and embedded third-party rights not yet verified.",
       "review": "static scan and selected external-call manual review",
       "release": {
         "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "blocker": "Verify supplied snapshot provenance; remove risky code and restricted media; structural and runtime review pending."
+      },
+      "rightsEvidence": "https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548"
     },
     {
       "id": "uncopylocked-library:nested-3",
@@ -9454,12 +9456,13 @@
         "legacy_physics": 4,
         "data": 2
       },
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "rights": "Creator's 2019-08-29 public release explicitly permits republication/modification of four linked places; licensed audio excluded; animation constraints apply. Exact supplied snapshot provenance and embedded third-party rights not yet verified.",
       "review": "static scan and selected external-call manual review",
       "release": {
         "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "blocker": "Verify supplied snapshot provenance; remove risky code and restricted media; structural and runtime review pending."
+      },
+      "rightsEvidence": "https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548"
     },
     {
       "id": "uncopylocked-library:nested-4",
@@ -9467,12 +9470,13 @@
       "sourceSHA256": "0fd0195be7f9a530c2996f67201a1a06c63255654757e6a21c99d6662d3695a8",
       "scriptInstances": 3,
       "signals": {},
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
+      "rights": "Creator's 2019-08-29 public release explicitly permits republication/modification of four linked places; licensed audio excluded; animation constraints apply. Exact supplied snapshot provenance and embedded third-party rights not yet verified.",
       "review": "static scan and selected external-call manual review",
       "release": {
         "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "blocker": "Verify supplied snapshot provenance; remove risky code and restricted media; structural and runtime review pending."
+      },
+      "rightsEvidence": "https://devforum.roblox.com/t/os-game-ruddevs-battle-royale-open-sourced/340548"
     }
   ]
 }

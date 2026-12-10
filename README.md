@@ -24,7 +24,7 @@ Use this repository to build many different Roblox experiences, not to launch Ro
 3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
 4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-The library currently includes 38 standalone place files (13 gameplay adaptations and 25 historical environments), seven independently exported game-derived geometry models, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
+The library currently includes 38 standalone place files (16 gameplay/interaction adaptations and 22 historical environments), seven independently exported game-derived geometry models, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
 ## Review labels
 
@@ -35,3 +35,5 @@ MIT applies to original RobloxForge material. Vendored documentation and third-p
 The [complete game intake catalog](games/intake/README.md) tracks all 818 supplied place entries individually, including release status and rights blockers. The 38 available derivatives are not the entire supplied collection. All 38 source entries with archive-level MIT evidence have a derivative; 26 exact SHA-256 source duplicates additionally map to existing derivatives; 754 entries remain unmapped pending rights and review. Original gameplay restoration and runtime verification remain incomplete.
 
 [Reusable combat examples](library/combat/README.md) include server-owned hit validation and bounded combat/round runtime. Four source-derived game files now contain these independently authored combat arenas, not complete original gameplay ports.
+
+[Historical interactions](games/heritage/interactions/README.md) provides separately reusable pinball, platform, heal, sword, television and door scripts, embedded in three source-derived historical places.

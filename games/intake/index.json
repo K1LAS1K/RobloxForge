@@ -33,11 +33,12 @@
       "count": 779
     }
   ],
-  "notice": "38 physical source-derived place files represent 64 source entries including 26 SHA-256 verified exact duplicate aliases. 754 entries have no mapped derivative. Archive-level MIT and exact duplicate identity do not clear all third-party assets; no Studio runtime clearance.",
+  "notice": "38 physical derivatives represent 64 source entries including 26 exact duplicates; 754 unmapped. Four nested Ruddev places have positive creator release evidence, with audio/animation exceptions and snapshot provenance pending. No runtime clearance.",
   "publishedKinds": {
-    "gameplayAdaptations": 13,
-    "historicalEnvironments": 25
+    "gameplayAdaptations": 16,
+    "historicalEnvironments": 22
   },
   "exactSourceAliases": 26,
-  "representedSourceEntries": 64
+  "representedSourceEntries": 64,
+  "additionalCreatorPermissionCandidates": 4
 }

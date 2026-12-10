@@ -29,3 +29,6 @@ All five RobloxGames and both Packt source place entries now have derivatives. T
 
 ## Exact source duplicates and combat restoration
 26 of the 779 historical archive entries are byte-for-byte duplicates of previously processed MIT old-levels files (SHA-256 matched directly from supplied ZIPs). See [exact duplicate ledger](exact-duplicates.json). They map to the existing reviewed derivatives; no redundant binary payload. **38 physical place files represent 64 of 818 source entries, leaving 754 unmapped.** All seven modern recoveries now contain independently authored gameplay; across the repo 13 adaptations and 25 environments. No Studio tests or complete original gameplay restoration. These totals supersede earlier progress counts above.
+
+## Latest review update
+Three existing historical environments now have local interaction gameplay: 16 gameplay/interaction adaptations and 22 environments across 38 physical derivatives. 64 source entries represented; 754 unmapped. [Additional creator permission evidence](../../knowledge/security/large-archive-rights.md) covers the four nested Ruddev places with audio and animation exclusions; exact snapshot provenance and recovery are pending. Miner's Haven is a text pointer, not a place in the supplied archive. No newly imported place from the large archive in this pass.
