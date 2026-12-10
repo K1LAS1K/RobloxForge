@@ -24,7 +24,7 @@ Use this repository to build many different Roblox experiences, not to launch Ro
 3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
 4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-The library currently includes the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
+The library currently includes seven standalone place files (four gameplay adaptations and three preserved historical environments), seven independently exported game-derived geometry models, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
 ## Review labels
 

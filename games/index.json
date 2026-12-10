@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "rootIsGame": false,
+  "collections": [
+    {
+      "catalog": "games/catalog.json",
+      "kind": "gameplay-adaptations",
+      "committedPlaceCount": 4
+    },
+    {
+      "catalog": "games/preserved/catalog.json",
+      "kind": "preserved-historical-environments",
+      "committedPlaceCount": 3
+    }
+  ],
+  "totalCommittedPlaces": 7,
+  "verification": "Git tree and generation checks passed; no Studio runtime testing",
+  "independentAssets": "assets/models/game-restorations/manifest.json"
+}
