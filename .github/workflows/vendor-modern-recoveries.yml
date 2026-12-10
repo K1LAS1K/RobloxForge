@@ -1,0 +1,39 @@
+name: Recover reviewed modern primitive maps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-modern-recoveries.yml'
+      - 'tools/recover_modern_games.py'
+      - 'games/recovered/**/Gameplay.luau'
+permissions:
+  contents: write
+concurrency:
+  group: modern-game-recoveries
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch exact source archives
+        run: |
+          mkdir -p "$RUNNER_TEMP/recovery-archives"
+          curl --fail --location --max-time 120 --max-filesize 30000000 'https://codeload.github.com/dwmk/RobloxGames/zip/46e6241c607f1b7dea8b41380f7041055e86c9bc' -o "$RUNNER_TEMP/recovery-archives/RobloxGames-main.zip"
+          curl --fail --location --max-time 120 --max-filesize 15000000 'https://codeload.github.com/PacktPublishing/Coding-Roblox-Games-Made-Easy/zip/7ef4d2e2d9a44807fba4c2fa4017fcaff1899250' -o "$RUNNER_TEMP/recovery-archives/Coding-Roblox-Games-Made-Easy-main.zip"
+      - name: Recover and validate
+        run: python3 tools/recover_modern_games.py "$RUNNER_TEMP/recovery-archives" .
+      - name: Commit actual game and model files
+        run: |
+          git add -- games/recovered/ assets/models/recovered/
+          git add -f -- games/recovered/*/Game.rbxlx assets/models/recovered/*/*.rbxmx
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Store seven source-derived maps, three local gameplay adaptations and independent models"
+          git push origin HEAD:main

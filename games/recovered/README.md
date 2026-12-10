@@ -1,0 +1,19 @@
+# RobloxGames and Packt source-derived recoveries
+
+The uploaded RobloxGames archive has MIT notice (Dewan Mukto, 2024), and its README explicitly offers scripts, models and UI for reuse. Packt's educational source archive has MIT notice (2020). Both original notices accompany this collection. Individual embedded external or third-party assets are not automatically cleared.
+
+The seven exact source files are parsed without running them. The recovery uses fresh XML instances and only anchored primitive map geometry, including original positions, rotations, size, RGB, collision and transparency. MeshParts, terrain, dynamic physics, character rigs, arbitrary source strings, GUI, original code, externally referenced assets and obvious third-party asset-pack groups are excluded. For Broken PvP, seven stored primitive map layouts are additionally extracted from ReplicatedStorage.Maps; they are not restored complete meshes or ready PvP levels.
+
+Obby Demo, Photon and Save Her receive separately authored gameplay adaptations. The other four are geometry-only environments, not playable ports of the original combat or battle royale systems. The output structure and exact new code are checked; Studio runtime pending. Source per-script hashes and static signals are recorded in individual script-review.json files. See catalog.json for committed paths. No claim of universal malware clearance.
+
+## Selected source review
+
+- Bangla Battlegrounds CombatHandler: action names are allowlisted, but each remote invocation can run a yielding multi-hit sequence without per-player rate/cooldown checks; repeated touching parts can multiply damage. ToolSelectHandler has some ownership checks but assumes a valid character and client argument instance. Do not keep the original handlers as production code.
+- Demon Hunting CombatHandler: client supplies damage, hit range, animation table and effect/sound names; GivePlayer clones tools from ReplicatedStorage based on client-supplied tool name without an entitlement check. Replace with server-owned move and item catalogs, bounded range and cooldown, and authorization.
+- Broken PvP RaiseSkeletons: uses InsertService:LoadAsset for an external NPC template and retains code from that model; ownership and cooldown checks are present but external payload is not reviewed. Use a local reviewed model. No remote asset loading retained.
+- Photon: Lasers estimates hits from distance to the center of a very long beam, creates a task per beam, and moves it only once before decay. New version uses a bounded visible warning, active laser window and one damage application per player per hazard. Original camera, sound and block scripts omitted.
+- Save Her: source DialogScript performs yielding per-player typewriter effects in a sequential loop; the event connection after the infinite loop is unreachable. Timeboard returns default values after a failed read and later uses SetAsync. New dialogue is short, optional and session-local; no persistence or external sound, no original NPC.
+- Packt Obby: source PartFunctions uses damage, stage and reward values stored on individual parts; damage debounce is shared between players, reward tags use random IDs, badges/purchases trigger on touch. Source Data retries load recursively without a bound. New adaptation retains actual local numeric values, uses per-player damage debounce, sequential checkpoints, one reward per part per session, and no transactions or persistent writes.
+- Packt Battle Royale: earlier manual review covers GameRunner, Loot, Spectate and Weapons. Original round and weapon code is not retained; primitive map only.
+
+The 28 actual KeyframeSequence instances are inventoried but not redistributed because individual animation authorship is unclear (including a clip explicitly named Imported Animation Clip and several Automatic Save clips). The animation-intake file is a reference, not actual animation payload.
