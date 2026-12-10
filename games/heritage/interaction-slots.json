@@ -1,0 +1,129 @@
+{
+  "Sword Fight in the Dark": {
+    "6c350b19ec03dbd27648989eb8f2f0dcb5e3c193d8faa1fe71d0fe89a61e3c83": {
+      "name": "PlateScript",
+      "parentClass": "Part",
+      "parentName": "PhantomPlate",
+      "file": "phantom-plate.luau",
+      "count": 24
+    },
+    "d3dc29588a67cc599bc311111e29bf777f8289fa7f6a15d9115d2d93b628d7e5": {
+      "name": "HealPadScript",
+      "parentClass": "Model",
+      "parentName": "HealPad",
+      "file": "heal-pad.luau",
+      "count": 2
+    },
+    "11124b5a970437a17012e613e6ef9f717ff6949bfdbf7f3b97dfb4c576e6c72e": {
+      "name": "LeaderboardV3",
+      "parentClass": "Workspace",
+      "parentName": "Workspace",
+      "file": "sword-server.luau",
+      "count": 1
+    }
+  },
+  "Pinball Wizards": {
+    "6dc341bcac98fdc02097f986ca99c47abb5fd7ac6c1859fd874cb604119675e6": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-launch.luau",
+      "count": 1
+    },
+    "0f8f966f7138f37a0f7b53e06c2cc0603b49d23b5eeae503baef3085aad860b3": {
+      "name": "MindTheScore",
+      "parentClass": "Workspace",
+      "parentName": "Workspace",
+      "file": "pinball-score.luau",
+      "count": 1
+    },
+    "f30a9e2200fa35fb524475a8851fcca9f4e0f0bb4ed564f2dcf1317201379cb9": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-bumper.luau",
+      "count": 6,
+      "prefix": "local POINTS=1; local UP=false"
+    },
+    "7560589bddf77e05bb6666e1a6434aafa083e0190f7ddae54ee4e803b4088003": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-bumper.luau",
+      "count": 1,
+      "prefix": "local POINTS=1; local UP=false"
+    },
+    "842a1e10660c2d189086220cc8197696ceda0ce343ee987edc4d2dd4fd1fe9ee": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-bumper.luau",
+      "count": 1,
+      "prefix": "local POINTS=10; local UP=true"
+    },
+    "e572344d3fd22c143cd848219d76fe9377eff655b943d0ecf45072a5b6273e44": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-bumper.luau",
+      "count": 1,
+      "prefix": "local POINTS=100; local UP=true"
+    },
+    "6c5f00321c1cc243c3c8e09e892695ca8b9a7bc5c2cd0bd5880b99a883ce9b6f": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-bumper.luau",
+      "count": 1,
+      "prefix": "local POINTS=50; local UP=true"
+    },
+    "2525ac208e5058a39f2cfba991031726e58a4f2a860bc29eb0f5b4d9fd1e037f": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-bumper.luau",
+      "count": 1,
+      "prefix": "local POINTS=25; local UP=true"
+    },
+    "4c4a117103c678c92ed60a1df3453ad08358c3640da26cc453a93b9160db6838": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-flipper.luau",
+      "count": 1,
+      "prefix": "local TARGET=\"RightFlipper\""
+    },
+    "e6c48e2bb73e02d6bf889922226a8b9b2b718868a260c8c19ef85299478020c9": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-flipper.luau",
+      "count": 1,
+      "prefix": "local TARGET=\"LeftFlipper\""
+    },
+    "01ef5ce609d68b0ca9fea5def78cd6be45c55b03840345c7d20f9dfe97c0c2a5": {
+      "name": "Script",
+      "parentClass": "Part",
+      "parentName": "Smooth Block Model",
+      "file": "pinball-flipper.luau",
+      "count": 1,
+      "prefix": "local TARGET=\"Launcher\""
+    }
+  },
+  "Happy Home in Robloxia": {
+    "8a7aa987135b833d2d46d8f378af84ba4308065ce56165fa9a9f542faccf4087": {
+      "name": "TVScript",
+      "parentClass": "Part",
+      "parentName": "Screen",
+      "file": "television.luau",
+      "count": 1
+    },
+    "8862a3ea6a31ceeba589a82c905bd74c08fce28b77a0aae7d92ba39f192b3cb5": {
+      "name": "Script",
+      "parentClass": "Model",
+      "parentName": "HouseDoor",
+      "file": "house-door.luau",
+      "count": 1
+    }
+  }
+}

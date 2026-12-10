@@ -7,6 +7,8 @@ on:
       - '.github/workflows/vendor-heritage-batch.yml'
       - 'tools/preserve_legacy_batch.py'
       - 'games/heritage/construction-workshop.luau'
+      - 'games/heritage/interaction-slots.json'
+      - 'games/heritage/interactions/**'
 permissions:
   contents: write
 concurrency:

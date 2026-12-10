@@ -22,6 +22,8 @@ REPLACEMENTS={
  'Building with Friends':'cdaf981fba24979c0594115af4f1be4560943e2ea0f3783e69b3087dff40ac56',
  'Community Construction':'5eb3fc89cd4d321c643029920ac0208319a27254ae3bf6ea1d010e5fe9662521',
 }
+# Exact source hashes and expected script placement/count from renewed review.
+INTERACTIONS=json.loads((ROOT/'games/heritage/interaction-slots.json').read_text(encoding='utf-8'))
 def sha(raw):return hashlib.sha256(raw).hexdigest()
 def parse(raw):
     if not raw.startswith(b'<roblox!\x89\xff\r\n\x1a\n') or len(raw)<32:raise ValueError('invalid header')
@@ -80,6 +82,13 @@ def hierarchy(chunks,classes):
 def sanitize(raw,title):
     chunks,classes=parse(raw);props=props_of(chunks,classes)
     class_refs,ref_classes,parents=hierarchy(chunks,classes)
+    ref_names={}
+    for i,(cls,count) in classes.items():
+        _,nb,np,nt,nn=props[i,b'Name']
+        if nt!=1:raise ValueError('name encoding')
+        ref_names.update(zip(class_refs[i],strings(nb,np,nn)))
+    slot_specs=INTERACTIONS.get(title,{})
+    matched=collections.Counter()
     edits={};removed=collections.Counter();records=[];mesh_indices={};enabled={}
     replacement=(ROOT/'games/heritage/construction-workshop.luau').read_bytes()
     for i,(cls,count) in classes.items():
@@ -103,11 +112,20 @@ def sanitize(raw,title):
                 if cls!='Script' or names[k]!=b'Leaderboard' or ref_classes.get(parents.get(ref))!='Workspace' or links[k]:raise ValueError('replacement slot mismatch')
                 out=replacement;disabled[k]=0;enabled[i,k]=sha(out)
                 decision='original source replaced with local workshop'
+            elif sha(v) in slot_specs:
+                key=sha(v);spec=slot_specs[key];ref=class_refs[i][k];parent=parents.get(ref)
+                if cls!='Script' or names[k].decode('utf8')!=spec['name'] or ref_classes.get(parent)!=spec['parentClass'] or (spec.get('parentName') and ref_names.get(parent)!=spec['parentName'].encode()) or links[k]:
+                    raise ValueError('interaction slot mismatch')
+                out=(ROOT/'games/heritage/interactions'/spec['file']).read_bytes()
+                if 'prefix' in spec:out=spec['prefix'].encode()+b'\n'+out
+                disabled[k]=0;enabled[i,k]=sha(out);matched[key]+=1
+                decision='replaced reviewed local interaction: '+spec['file']
             records.append({'class':cls,'name':names[k].decode('utf8','replace'),'index':k,'sourceSHA256':sha(v),'sourceBytes':len(v),'externalLinkedSource':bool(links[k]),'signals':flags,'decision':decision})
             values[k]=out
         edits[srcidx]=b[:p]+encode(values)
         edits[didx]=db[:dp]+disabled
-    if len(enabled)!=(1 if title in REPLACEMENTS else 0):raise ValueError('replacement count')
+    if dict(matched)!={key:spec['count'] for key,spec in slot_specs.items()}:raise ValueError('interaction slot counts')
+    if len(enabled)!=(1 if title in REPLACEMENTS else 0)+sum(matched.values()):raise ValueError('replacement count')
     for (i,name),(idx,b,p,t,n) in props.items():
         cls=classes[i][0]
         if name in CONTENT or name==b'LinkedSource' or (cls=='StringValue' and name==b'Value'):
@@ -170,11 +188,11 @@ def main():
             out,record=sanitize(raw,title)
             ident=re.sub(r'[^a-z0-9]+','-',title.lower()).strip('-')
             target=dst/ident/'Game.rbxl';target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(out)
-            record.update(id=ident,sourcePath=path,path=target.relative_to(a.output).as_posix(),kind='construction-adaptation' if title in REPLACEMENTS else 'inert-historical-environment',verification='binary structural verification; Studio pending')
+            record.update(id=ident,sourcePath=path,path=target.relative_to(a.output).as_posix(),kind='construction-adaptation' if title in REPLACEMENTS else 'interaction-adaptation' if title in INTERACTIONS else 'inert-historical-environment',verification='binary structural verification; Studio pending')
             scripts=record.pop('scripts')
             (target.parent/'script-review.json').write_text(json.dumps(scripts,indent=2)+'\n')
             records.append(record)
     if len(records)!=24 or sum(r['scriptInstances'] for r in records)!=1452:raise ValueError('unexpected total')
-    (dst/'catalog.json').write_text(json.dumps({'games':records,'notice':'24 historical place derivatives; 22 environments with inert scripts, 2 construction adaptations. No original source retained, no runtime verification.'},indent=2)+'\n')
+    (dst/'catalog.json').write_text(json.dumps({'games':records,'notice':'24 historical place derivatives; 19 inert-script environments, 2 construction adaptations and 3 interaction adaptations. No original source retained, no runtime verification.'},indent=2)+'\n')
     print(f'{len(records)} places; {sum(x["scriptInstances"] for x in records)} source slots cleared; {sum(x["replacementScripts"] for x in records)} new scripts; {sum(sum(x["removedStringReferences"].values()) for x in records)} string refs removed')
 if __name__=='__main__':main()
