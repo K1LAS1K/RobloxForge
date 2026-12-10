@@ -1,0 +1,36 @@
+name: Preserve remaining historical MIT places
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-heritage-batch.yml'
+      - 'tools/preserve_legacy_batch.py'
+      - 'games/heritage/construction-workshop.luau'
+permissions:
+  contents: write
+concurrency:
+  group: legacy-heritage-batch
+  cancel-in-progress: false
+jobs:
+  preserve:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Download verified MIT archive
+        run: curl --fail --location --max-time 120 --max-filesize 15000000 'https://codeload.github.com/Roblox/Old-Open-Source-Levels/zip/ab6927b221ab4a91a5664f69b5be64b98e782e75' -o "$RUNNER_TEMP/legacy.zip"
+      - name: Preserve and validate
+        run: python3 tools/preserve_legacy_batch.py "$RUNNER_TEMP/legacy.zip" .
+      - name: Commit actual place files
+        run: |
+          git add -- games/heritage/
+          git add -f -- games/heritage/*/Game.rbxl
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Store 24 historical binary place derivatives with source dispositions"
+          git push origin HEAD:main
