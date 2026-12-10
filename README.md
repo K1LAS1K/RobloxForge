@@ -67,3 +67,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Historical native effects](assets/models/legacy-effects/README.md): 18 source-derived reusable models from 172 source effect instances (four licensed legacy games). Exact source SHA-256 and class indices preserved; no third-party texture or script copied.
 
 [Packt particle presets](assets/models/packt-particles/README.md): six source-derived models representing 12 effect instances, plus three original replacement PNG textures. External texture IDs are not shipped as active references.
+
+[FLIPFALL course props](assets/models/flipfall/README.md) add ten standalone source-shaped parts. Three [original R6 animation clips](assets/animations/ORIGINAL-R6.md) add jump preparation, landing and idle. Static generation only; no Studio test.

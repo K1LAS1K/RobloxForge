@@ -1,0 +1,2 @@
+# FLIPFALL standalone course props
+Ten reusable static native parts from the MIT source course, dimensions and palette matching the source. All are placed at a local origin, anchored and script-free; no kill, moving, checkpoint or flip behavior is attached. Crate deliberately anchored. Material defaults to engine default. Add desired gameplay using the separately shipped game modules. Source license and manifest accompany models. Studio import pending.

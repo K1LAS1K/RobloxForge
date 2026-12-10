@@ -854,6 +854,39 @@
       "gitBlob": "1fa69a04150a83fbc528e1cd80089b4a03a5045a",
       "verification": "PNG generated; Studio upload pending",
       "dependencies": []
+    },
+    {
+      "id": "r6-jump-prep",
+      "path": "assets/animations/r6-jump-prep.rbxmx",
+      "type": "animation",
+      "license": "MIT",
+      "origin": "original R6 authored sequence",
+      "durationSeconds": 0.55,
+      "loop": false,
+      "verification": "generated native R6 keyframes; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "r6-land",
+      "path": "assets/animations/r6-land.rbxmx",
+      "type": "animation",
+      "license": "MIT",
+      "origin": "original R6 authored sequence",
+      "durationSeconds": 0.45,
+      "loop": false,
+      "verification": "generated native R6 keyframes; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "r6-idle-breathe",
+      "path": "assets/animations/r6-idle-breathe.rbxmx",
+      "type": "animation",
+      "license": "MIT",
+      "origin": "original R6 authored sequence",
+      "durationSeconds": 2.4,
+      "loop": true,
+      "verification": "generated native R6 keyframes; Studio pending",
+      "dependencies": []
     }
   ]
 }

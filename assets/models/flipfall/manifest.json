@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "flipfall-step",
+      "path": "assets/models/flipfall/step.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "Step",
+      "dimensions": [
+        10,
+        1,
+        10
+      ],
+      "color": [
+        52,
+        56,
+        84
+      ],
+      "note": "plain obstacle step",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-ceiling-slab",
+      "path": "assets/models/flipfall/ceiling-slab.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "CeilingSlab",
+      "dimensions": [
+        18,
+        2,
+        74
+      ],
+      "color": [
+        38,
+        34,
+        66
+      ],
+      "note": "long overhead traversal slab",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-hanging-ledge",
+      "path": "assets/models/flipfall/hanging-ledge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "HangLedge",
+      "dimensions": [
+        10,
+        2,
+        10
+      ],
+      "color": [
+        52,
+        56,
+        84
+      ],
+      "note": "ceiling traversal ledge",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-lava-island",
+      "path": "assets/models/flipfall/lava-island.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "LavaIsland",
+      "dimensions": [
+        9,
+        1,
+        9
+      ],
+      "color": [
+        52,
+        56,
+        84
+      ],
+      "note": "safe island geometry",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-moving-platform",
+      "path": "assets/models/flipfall/moving-platform.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "MovingPlatform",
+      "dimensions": [
+        12,
+        1,
+        12
+      ],
+      "color": [
+        255,
+        0,
+        170
+      ],
+      "note": "moving-platform geometry only",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-checkpoint-pad",
+      "path": "assets/models/flipfall/checkpoint-pad.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "Checkpoint",
+      "dimensions": [
+        8,
+        1,
+        8
+      ],
+      "color": [
+        0,
+        255,
+        200
+      ],
+      "note": "checkpoint geometry only",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-flip-pad",
+      "path": "assets/models/flipfall/flip-pad.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "FlipPad",
+      "dimensions": [
+        7,
+        1,
+        7
+      ],
+      "color": [
+        170,
+        0,
+        255
+      ],
+      "note": "gravity switch geometry only",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-crate",
+      "path": "assets/models/flipfall/crate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "Crate",
+      "dimensions": [
+        3.4,
+        3.4,
+        3.4
+      ],
+      "color": [
+        255,
+        170,
+        0
+      ],
+      "note": "crate shape; anchored for library import",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-kill-bar",
+      "path": "assets/models/flipfall/kill-bar.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "GauntletBar",
+      "dimensions": [
+        16,
+        2,
+        2
+      ],
+      "color": [
+        255,
+        40,
+        60
+      ],
+      "note": "hazard geometry only",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "flipfall-finish-pad",
+      "path": "assets/models/flipfall/finish-pad.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "supdinals/flipfall-obby@23a4c63db3623c1d9d0bf8d4e804f03bea603bef",
+      "sourcePath": "src/server/CourseBuilder.lua",
+      "sourceName": "FinishPad",
+      "dimensions": [
+        12,
+        1,
+        12
+      ],
+      "color": [
+        255,
+        215,
+        0
+      ],
+      "note": "finish geometry only",
+      "verification": "source dimensions and color checked; generated static XML; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "notice": "Source dimensions and color retained; position normalized, materials not copied, all props anchored, no attributes/scripts or runtime behavior."
+}

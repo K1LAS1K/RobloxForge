@@ -51,3 +51,6 @@ Copyright (c) 2026 Soup, MIT. Source from supdinals/flipfall-obby commit 23a4c63
 
 ## Packt native particle configuration adaptations
 Copyright (c) 2020 Packt, MIT. Six models in assets/models/packt-particles adapt native settings from 12 instances in the uploaded Chapter05 ObbyDemo and Chapter06 BattleRoyaleDemo. External texture content excluded. Local provenance, source settings, adapted settings and license accompany files. The replacement PNGs are original RobloxForge MIT assets.
+
+## FLIPFALL course components
+Ten independent native parts under assets/models/flipfall are adapted from the MIT course geometry and palette by Soup, upstream commit 23a4c63db3623c1d9d0bf8d4e804f03bea603bef. Source license and provenance included. The three new R6 clips are original RobloxForge MIT works, not source-game animations.
