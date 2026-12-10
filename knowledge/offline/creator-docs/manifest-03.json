@@ -1,0 +1,36 @@
+{
+  "archive": "creator-docs-main.zip",
+  "files": [
+    {
+      "p": "content/en-us/cloud-services/data-stores/best-practices.md",
+      "sha": "02bf9ef94abc17c85715f7209665f4385423fe77",
+      "size": 9833
+    },
+    {
+      "p": "content/en-us/studio/testing-modes.md",
+      "sha": "bf3d93b8a8d1e4f81550926c679acab0295fea46",
+      "size": 23110
+    },
+    {
+      "p": "content/en-us/performance-optimization/design.md",
+      "sha": "5ee29650885e34a05dda38e4cc420c6a025cdf3e",
+      "size": 7449
+    },
+    {
+      "p": "content/en-us/workspace/streaming/index.md",
+      "sha": "f2b98376647fdfeb413ec08022e22e985e9f4040",
+      "size": 23986
+    },
+    {
+      "p": "content/en-us/characters/pathfinding.md",
+      "sha": "4d14cd9526ec9b4956186a9c05bf6c32bcf40d42",
+      "size": 25583
+    },
+    {
+      "p": "content/en-us/animation/using.md",
+      "sha": "59bc1a39eb6e2b4913008452e8330ba36db7ef99",
+      "size": 23615
+    }
+  ],
+  "rejected": []
+}
