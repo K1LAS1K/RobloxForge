@@ -71,3 +71,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [FLIPFALL course props](assets/models/flipfall/README.md) add ten standalone source-shaped parts. Three [original R6 animation clips](assets/animations/ORIGINAL-R6.md) add jump preparation, landing and idle. Static generation only; no Studio test.
 
 [Original obby audio kit](assets/audio/obby-kit/README.md): five independently synthesized WAV cues; no remote audio copied.
+
+[Modern native lighting](assets/models/modern-lighting/README.md): 60 source-derived presets covering 975 effect instances across all five RobloxGames places. No remote assets.

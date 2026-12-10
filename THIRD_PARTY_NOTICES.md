@@ -54,3 +54,6 @@ Copyright (c) 2020 Packt, MIT. Six models in assets/models/packt-particles adapt
 
 ## FLIPFALL course components
 Ten independent native parts under assets/models/flipfall are adapted from the MIT course geometry and palette by Soup, upstream commit 23a4c63db3623c1d9d0bf8d4e804f03bea603bef. Source license and provenance included. The three new R6 clips are original RobloxForge MIT works, not source-game animations.
+
+## Modern native lighting configurations
+Copyright (c) 2024 Dewan Mukto, MIT. Native property configurations adapted from the five supplied RobloxGames place files; license and provenance in assets/models/modern-lighting. No third-party media copied.

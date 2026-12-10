@@ -1,0 +1,2197 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "RobloxGames-main.zip",
+  "sourceInstances": 975,
+  "uniqueConfigurations": 60,
+  "clampedConfigurations": 3,
+  "assets": [
+    {
+      "id": "bangla-atmosphere-1",
+      "path": "assets/models/modern-lighting/bangla-atmosphere-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "sourceClass": "Atmosphere",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Color": [
+          0.635294,
+          1,
+          1
+        ],
+        "Decay": [
+          0.211765,
+          0.352941,
+          0.4
+        ],
+        "Density": 0.263,
+        "Glare": 1.28,
+        "Haze": 1.19,
+        "Offset": 0
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.635294,
+          1,
+          1
+        ],
+        "Decay": [
+          0.211765,
+          0.352941,
+          0.4
+        ],
+        "Density": 0.263,
+        "Glare": 1.28,
+        "Haze": 1.19,
+        "Offset": 0
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "bangla-bloomeffect-2",
+      "path": "assets/models/modern-lighting/bangla-bloomeffect-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "sourceClass": "BloomEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 2,
+        "Size": 21,
+        "Threshold": 1.744
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 2,
+        "Size": 21,
+        "Threshold": 1.744
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "bangla-colorcorrectioneffect-3",
+      "path": "assets/models/modern-lighting/bangla-colorcorrectioneffect-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "sourceClass": "ColorCorrectionEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Brightness": 0.08,
+        "Contrast": 0.08,
+        "Saturation": 0.7,
+        "TintColor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Brightness": 0.08,
+        "Contrast": 0.08,
+        "Saturation": 0.7,
+        "TintColor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "bangla-pointlight-4",
+      "path": "assets/models/modern-lighting/bangla-pointlight-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.992157,
+          0.6,
+          0.266667
+        ],
+        "Range": 10,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.992157,
+          0.6,
+          0.266667
+        ],
+        "Range": 10,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "bangla-pointlight-5",
+      "path": "assets/models/modern-lighting/bangla-pointlight-5.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BanglaBattlegrounds_20240706_01.rbxl",
+      "sourceSHA256": "268eb1a09c3bcbc99217ec04161f10cb703be44810f7131e2d94ca051605ca36",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 2,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.992157,
+          0.572549,
+          0.223529
+        ],
+        "Range": 8,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.992157,
+          0.572549,
+          0.223529
+        ],
+        "Range": 8,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-atmosphere-1",
+      "path": "assets/models/modern-lighting/broken-atmosphere-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Atmosphere",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Color": [
+          0.7843,
+          0.6667,
+          0.4235
+        ],
+        "Decay": [
+          0.3608,
+          0.2353,
+          0.0549
+        ],
+        "Density": 0.202,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 0
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.7843,
+          0.6667,
+          0.4235
+        ],
+        "Decay": [
+          0.3608,
+          0.2353,
+          0.0549
+        ],
+        "Density": 0.202,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 0
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-bloomeffect-2",
+      "path": "assets/models/modern-lighting/broken-bloomeffect-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "BloomEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 1,
+        "Size": 56,
+        "Threshold": 2.733
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 1,
+        "Size": 56,
+        "Threshold": 2.733
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-colorcorrectioneffect-3",
+      "path": "assets/models/modern-lighting/broken-colorcorrectioneffect-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "ColorCorrectionEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Brightness": 0.05,
+        "Contrast": 0.1,
+        "Saturation": 0.15,
+        "TintColor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Brightness": 0.05,
+        "Contrast": 0.1,
+        "Saturation": 0.15,
+        "TintColor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-sunrayseffect-4",
+      "path": "assets/models/modern-lighting/broken-sunrayseffect-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SunRaysEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 0.088,
+        "Spread": 1
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 0.088,
+        "Spread": 1
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-pointlight-5",
+      "path": "assets/models/modern-lighting/broken-pointlight-5.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Brightness": 0.7,
+        "Color": [
+          1,
+          0.819608,
+          0.392157
+        ],
+        "Range": 30,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 0.7,
+        "Color": [
+          1,
+          0.819608,
+          0.392157
+        ],
+        "Range": 30,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-pointlight-6",
+      "path": "assets/models/modern-lighting/broken-pointlight-6.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 1,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Brightness": 0.7,
+        "Color": [
+          1,
+          0.819608,
+          0.392157
+        ],
+        "Range": 8,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 0.7,
+        "Color": [
+          1,
+          0.819608,
+          0.392157
+        ],
+        "Range": 8,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-pointlight-7",
+      "path": "assets/models/modern-lighting/broken-pointlight-7.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 4,
+      "sourceEquivalentInstances": 544,
+      "sourceProperties": {
+        "Brightness": 0.4,
+        "Color": [
+          1,
+          0.937255,
+          0.670588
+        ],
+        "Range": 25,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 0.4,
+        "Color": [
+          1,
+          0.937255,
+          0.670588
+        ],
+        "Range": 25,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-pointlight-8",
+      "path": "assets/models/modern-lighting/broken-pointlight-8.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 548,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Brightness": 99,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Range": 3,
+        "Shadows": true,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Brightness": 10,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Range": 3,
+        "Shadows": true,
+        "Enabled": false
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-pointlight-9",
+      "path": "assets/models/modern-lighting/broken-pointlight-9.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 550,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 3.28,
+        "Color": [
+          0,
+          1,
+          0
+        ],
+        "Range": 6,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 3.28,
+        "Color": [
+          0,
+          1,
+          0
+        ],
+        "Range": 6,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-pointlight-10",
+      "path": "assets/models/modern-lighting/broken-pointlight-10.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 551,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0.333333,
+          0
+        ],
+        "Range": 6,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0.333333,
+          0
+        ],
+        "Range": 6,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-spotlight-11",
+      "path": "assets/models/modern-lighting/broken-spotlight-11.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 97,
+      "sourceProperties": {
+        "Angle": 80,
+        "Brightness": 2,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 0,
+        "Range": 55,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 80,
+        "Brightness": 2,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 0,
+        "Range": 55,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-spotlight-12",
+      "path": "assets/models/modern-lighting/broken-spotlight-12.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 1,
+      "sourceEquivalentInstances": 97,
+      "sourceProperties": {
+        "Angle": 80,
+        "Brightness": 2,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 3,
+        "Range": 55,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 80,
+        "Brightness": 2,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 3,
+        "Range": 55,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-spotlight-13",
+      "path": "assets/models/modern-lighting/broken-spotlight-13.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 160,
+      "sourceEquivalentInstances": 18,
+      "sourceProperties": {
+        "Angle": 80,
+        "Brightness": 5,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 2,
+        "Range": 60,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 80,
+        "Brightness": 5,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 2,
+        "Range": 60,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-spotlight-14",
+      "path": "assets/models/modern-lighting/broken-spotlight-14.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 161,
+      "sourceEquivalentInstances": 18,
+      "sourceProperties": {
+        "Angle": 80,
+        "Brightness": 5,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 5,
+        "Range": 60,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 80,
+        "Brightness": 5,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 5,
+        "Range": 60,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-spotlight-15",
+      "path": "assets/models/modern-lighting/broken-spotlight-15.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 230,
+      "sourceEquivalentInstances": 56,
+      "sourceProperties": {
+        "Angle": 65,
+        "Brightness": 1.5,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 4,
+        "Range": 30,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 65,
+        "Brightness": 1.5,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Face": 4,
+        "Range": 30,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-surfacelight-16",
+      "path": "assets/models/modern-lighting/broken-surfacelight-16.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SurfaceLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Angle": 90,
+        "Brightness": 1,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 4,
+        "Range": 15,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 90,
+        "Brightness": 1,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 4,
+        "Range": 15,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-surfacelight-17",
+      "path": "assets/models/modern-lighting/broken-surfacelight-17.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "SurfaceLight",
+      "firstSourceClassIndex": 1,
+      "sourceEquivalentInstances": 12,
+      "sourceProperties": {
+        "Angle": 45,
+        "Brightness": 2,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 4,
+        "Range": 27,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 45,
+        "Brightness": 2,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 4,
+        "Range": 27,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "broken-fire-18",
+      "path": "assets/models/modern-lighting/broken-fire-18.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "BrokenPVPgame_20240713_01.rbxl",
+      "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
+      "sourceClass": "Fire",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Color": [
+          0.4,
+          0,
+          0.4
+        ],
+        "SecondaryColor": [
+          1,
+          0,
+          0
+        ],
+        "Heat": 20,
+        "Size": 2,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.4,
+          0,
+          0.4
+        ],
+        "SecondaryColor": [
+          1,
+          0,
+          0
+        ],
+        "Heat": 20,
+        "Size": 2,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-atmosphere-1",
+      "path": "assets/models/modern-lighting/demon-atmosphere-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Atmosphere",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Color": [
+          0.780392,
+          0.666667,
+          0.419608
+        ],
+        "Decay": [
+          0.360784,
+          0.270588,
+          0.05098
+        ],
+        "Density": 0.3,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 0
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.780392,
+          0.666667,
+          0.419608
+        ],
+        "Decay": [
+          0.360784,
+          0.270588,
+          0.05098
+        ],
+        "Density": 0.3,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 0
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-bloomeffect-2",
+      "path": "assets/models/modern-lighting/demon-bloomeffect-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "BloomEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 0.65,
+        "Size": 32,
+        "Threshold": 0.893
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 0.65,
+        "Size": 32,
+        "Threshold": 0.893
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-colorcorrectioneffect-3",
+      "path": "assets/models/modern-lighting/demon-colorcorrectioneffect-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "ColorCorrectionEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Brightness": 0.05,
+        "Contrast": 0.1,
+        "Saturation": 0.15,
+        "TintColor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Brightness": 0.05,
+        "Contrast": 0.1,
+        "Saturation": 0.15,
+        "TintColor": [
+          1,
+          1,
+          1
+        ]
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-sunrayseffect-4",
+      "path": "assets/models/modern-lighting/demon-sunrayseffect-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "SunRaysEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 0.087,
+        "Spread": 1
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 0.087,
+        "Spread": 1
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-5",
+      "path": "assets/models/modern-lighting/demon-pointlight-5.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 17,
+      "sourceProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.839216,
+          0.690196,
+          0.509804
+        ],
+        "Range": 18,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.839216,
+          0.690196,
+          0.509804
+        ],
+        "Range": 18,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-6",
+      "path": "assets/models/modern-lighting/demon-pointlight-6.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 15,
+      "sourceEquivalentInstances": 5,
+      "sourceProperties": {
+        "Brightness": 1.12,
+        "Color": [
+          1,
+          0.788235,
+          0.541176
+        ],
+        "Range": 36,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1.12,
+        "Color": [
+          1,
+          0.788235,
+          0.541176
+        ],
+        "Range": 36,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-7",
+      "path": "assets/models/modern-lighting/demon-pointlight-7.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 19,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 1.12,
+        "Color": [
+          1,
+          0.788235,
+          0.541176
+        ],
+        "Range": 18,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1.12,
+        "Color": [
+          1,
+          0.788235,
+          0.541176
+        ],
+        "Range": 18,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-8",
+      "path": "assets/models/modern-lighting/demon-pointlight-8.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 20,
+      "sourceEquivalentInstances": 6,
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.839216,
+          0.690196,
+          0.509804
+        ],
+        "Range": 9,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.839216,
+          0.690196,
+          0.509804
+        ],
+        "Range": 9,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-9",
+      "path": "assets/models/modern-lighting/demon-pointlight-9.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 28,
+      "sourceEquivalentInstances": 36,
+      "sourceProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.839216,
+          0.690196,
+          0.509804
+        ],
+        "Range": 10,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.839216,
+          0.690196,
+          0.509804
+        ],
+        "Range": 10,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-10",
+      "path": "assets/models/modern-lighting/demon-pointlight-10.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 65,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Range": 18,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Range": 18,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-11",
+      "path": "assets/models/modern-lighting/demon-pointlight-11.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 66,
+      "sourceEquivalentInstances": 3,
+      "sourceProperties": {
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Range": 27,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Range": 27,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-12",
+      "path": "assets/models/modern-lighting/demon-pointlight-12.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 69,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Range": 45,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Range": 45,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-13",
+      "path": "assets/models/modern-lighting/demon-pointlight-13.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 71,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 0.25,
+        "Color": [
+          1,
+          0.945098,
+          0.627451
+        ],
+        "Range": 5,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 0.25,
+        "Color": [
+          1,
+          0.945098,
+          0.627451
+        ],
+        "Range": 5,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-14",
+      "path": "assets/models/modern-lighting/demon-pointlight-14.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 72,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0.65098,
+          0.341176
+        ],
+        "Range": 5,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0.65098,
+          0.341176
+        ],
+        "Range": 5,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-15",
+      "path": "assets/models/modern-lighting/demon-pointlight-15.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 73,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 0.5,
+        "Color": [
+          1,
+          0.65098,
+          0.341176
+        ],
+        "Range": 12,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 0.5,
+        "Color": [
+          1,
+          0.65098,
+          0.341176
+        ],
+        "Range": 12,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-16",
+      "path": "assets/models/modern-lighting/demon-pointlight-16.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 74,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0,
+          0
+        ],
+        "Range": 8,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0,
+          0
+        ],
+        "Range": 8,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-17",
+      "path": "assets/models/modern-lighting/demon-pointlight-17.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 75,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.992157,
+          0.6,
+          0.266667
+        ],
+        "Range": 10,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 2,
+        "Color": [
+          0.992157,
+          0.6,
+          0.266667
+        ],
+        "Range": 10,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-18",
+      "path": "assets/models/modern-lighting/demon-pointlight-18.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 76,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0,
+          0
+        ],
+        "Range": 15,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          1,
+          0,
+          0
+        ],
+        "Range": 15,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-19",
+      "path": "assets/models/modern-lighting/demon-pointlight-19.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 77,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 10,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Range": 9,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 10,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Range": 9,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-20",
+      "path": "assets/models/modern-lighting/demon-pointlight-20.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 78,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.992157,
+          0.572549,
+          0.223529
+        ],
+        "Range": 8,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 1,
+        "Color": [
+          0.992157,
+          0.572549,
+          0.223529
+        ],
+        "Range": 8,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-pointlight-21",
+      "path": "assets/models/modern-lighting/demon-pointlight-21.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "PointLight",
+      "firstSourceClassIndex": 79,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Brightness": 7,
+        "Color": [
+          1,
+          0,
+          0
+        ],
+        "Range": 5,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Brightness": 7,
+        "Color": [
+          1,
+          0,
+          0
+        ],
+        "Range": 5,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-spotlight-22",
+      "path": "assets/models/modern-lighting/demon-spotlight-22.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 4,
+      "sourceProperties": {
+        "Angle": 160,
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Face": 1,
+        "Range": 60,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 160,
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Face": 1,
+        "Range": 60,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-spotlight-23",
+      "path": "assets/models/modern-lighting/demon-spotlight-23.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 4,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Angle": 180,
+        "Brightness": 6,
+        "Color": [
+          -3,
+          -4,
+          6
+        ],
+        "Face": 1,
+        "Range": 6,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 180,
+        "Brightness": 6,
+        "Color": [
+          0,
+          0,
+          1
+        ],
+        "Face": 1,
+        "Range": 6,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-spotlight-24",
+      "path": "assets/models/modern-lighting/demon-spotlight-24.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "SpotLight",
+      "firstSourceClassIndex": 5,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Angle": 180,
+        "Brightness": 6,
+        "Color": [
+          4,
+          -1,
+          5
+        ],
+        "Face": 4,
+        "Range": 6,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 180,
+        "Brightness": 6,
+        "Color": [
+          1,
+          0,
+          1
+        ],
+        "Face": 4,
+        "Range": 6,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-surfacelight-25",
+      "path": "assets/models/modern-lighting/demon-surfacelight-25.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "SurfaceLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 3,
+      "sourceProperties": {
+        "Angle": 90,
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Face": 4,
+        "Range": 60,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 90,
+        "Brightness": 10,
+        "Color": [
+          0.952941,
+          0.521569,
+          0.141176
+        ],
+        "Face": 4,
+        "Range": 60,
+        "Shadows": true,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-surfacelight-26",
+      "path": "assets/models/modern-lighting/demon-surfacelight-26.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "SurfaceLight",
+      "firstSourceClassIndex": 3,
+      "sourceEquivalentInstances": 6,
+      "sourceProperties": {
+        "Angle": 90,
+        "Brightness": 1,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 1,
+        "Range": 16,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 90,
+        "Brightness": 1,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 1,
+        "Range": 16,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-fire-27",
+      "path": "assets/models/modern-lighting/demon-fire-27.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Fire",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Color": [
+          0.847059,
+          0.443137,
+          0.211765
+        ],
+        "SecondaryColor": [
+          0.545098,
+          0.313726,
+          0.215686
+        ],
+        "Heat": 5,
+        "Size": 4.5,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.847059,
+          0.443137,
+          0.211765
+        ],
+        "SecondaryColor": [
+          0.545098,
+          0.313726,
+          0.215686
+        ],
+        "Heat": 5,
+        "Size": 4.5,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-fire-28",
+      "path": "assets/models/modern-lighting/demon-fire-28.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Fire",
+      "firstSourceClassIndex": 1,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Color": [
+          0,
+          0,
+          0
+        ],
+        "SecondaryColor": [
+          0,
+          0,
+          0
+        ],
+        "Heat": 1,
+        "Size": 3,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Color": [
+          0,
+          0,
+          0
+        ],
+        "SecondaryColor": [
+          0,
+          0,
+          0
+        ],
+        "Heat": 1,
+        "Size": 3,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "demon-smoke-29",
+      "path": "assets/models/modern-lighting/demon-smoke-29.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "DemonHunting_20240717_04.rbxl",
+      "sourceSHA256": "c1eb7a9926658d3316da11f51059e9465a659e38a33a1a968b822a8ea5bf083f",
+      "sourceClass": "Smoke",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 2,
+      "sourceProperties": {
+        "Color": [
+          0,
+          0,
+          0
+        ],
+        "Opacity": 0.1,
+        "RiseVelocity": 1,
+        "Size": 0.1,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Color": [
+          0,
+          0,
+          0
+        ],
+        "Opacity": 0.1,
+        "RiseVelocity": 1,
+        "Size": 0.1,
+        "Enabled": false
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "photon-atmosphere-1",
+      "path": "assets/models/modern-lighting/photon-atmosphere-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Photon_2.rbxl",
+      "sourceSHA256": "8aca6855722f82486ea71f0d98bc613697b69a99c8f33274c14f65a0953999eb",
+      "sourceClass": "Atmosphere",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Color": [
+          0.466667,
+          0.521569,
+          0.780392
+        ],
+        "Decay": [
+          0,
+          0,
+          0
+        ],
+        "Density": 0.263,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 1
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.466667,
+          0.521569,
+          0.780392
+        ],
+        "Decay": [
+          0,
+          0,
+          0
+        ],
+        "Density": 0.263,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 1
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "photon-bloomeffect-2",
+      "path": "assets/models/modern-lighting/photon-bloomeffect-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Photon_2.rbxl",
+      "sourceSHA256": "8aca6855722f82486ea71f0d98bc613697b69a99c8f33274c14f65a0953999eb",
+      "sourceClass": "BloomEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 1,
+        "Size": 33,
+        "Threshold": 2.291
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 1,
+        "Size": 33,
+        "Threshold": 2.291
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "photon-colorcorrectioneffect-3",
+      "path": "assets/models/modern-lighting/photon-colorcorrectioneffect-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Photon_2.rbxl",
+      "sourceSHA256": "8aca6855722f82486ea71f0d98bc613697b69a99c8f33274c14f65a0953999eb",
+      "sourceClass": "ColorCorrectionEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Brightness": 0.1,
+        "Contrast": 0.2,
+        "Saturation": 0.2,
+        "TintColor": [
+          0.831373,
+          0.854902,
+          1
+        ]
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Brightness": 0.1,
+        "Contrast": 0.2,
+        "Saturation": 0.2,
+        "TintColor": [
+          0.831373,
+          0.854902,
+          1
+        ]
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "photon-sunrayseffect-4",
+      "path": "assets/models/modern-lighting/photon-sunrayseffect-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Photon_2.rbxl",
+      "sourceSHA256": "8aca6855722f82486ea71f0d98bc613697b69a99c8f33274c14f65a0953999eb",
+      "sourceClass": "SunRaysEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 0.001,
+        "Spread": 0.136
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 0.001,
+        "Spread": 0.136
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "save-her-atmosphere-1",
+      "path": "assets/models/modern-lighting/save-her-atmosphere-1.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "SaveHer.rbxl",
+      "sourceSHA256": "aff737c1fd19da4819ecc8602186ace4e7a99ad7dc9330d2d321e127201db280",
+      "sourceClass": "Atmosphere",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Color": [
+          0,
+          0,
+          0
+        ],
+        "Decay": [
+          0,
+          0,
+          0
+        ],
+        "Density": 0.6,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 0
+      },
+      "adaptedProperties": {
+        "Color": [
+          0,
+          0,
+          0
+        ],
+        "Decay": [
+          0,
+          0,
+          0
+        ],
+        "Density": 0.6,
+        "Glare": 0,
+        "Haze": 0,
+        "Offset": 0
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "save-her-bloomeffect-2",
+      "path": "assets/models/modern-lighting/save-her-bloomeffect-2.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "SaveHer.rbxl",
+      "sourceSHA256": "aff737c1fd19da4819ecc8602186ace4e7a99ad7dc9330d2d321e127201db280",
+      "sourceClass": "BloomEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 1,
+        "Size": 24,
+        "Threshold": 2
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 1,
+        "Size": 24,
+        "Threshold": 2
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "save-her-sunrayseffect-3",
+      "path": "assets/models/modern-lighting/save-her-sunrayseffect-3.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "SaveHer.rbxl",
+      "sourceSHA256": "aff737c1fd19da4819ecc8602186ace4e7a99ad7dc9330d2d321e127201db280",
+      "sourceClass": "SunRaysEffect",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Enabled": true,
+        "Intensity": 0.25,
+        "Spread": 1
+      },
+      "adaptedProperties": {
+        "Enabled": true,
+        "Intensity": 0.25,
+        "Spread": 1
+      },
+      "placement": "Lighting",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "save-her-surfacelight-4",
+      "path": "assets/models/modern-lighting/save-her-surfacelight-4.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "SaveHer.rbxl",
+      "sourceSHA256": "aff737c1fd19da4819ecc8602186ace4e7a99ad7dc9330d2d321e127201db280",
+      "sourceClass": "SurfaceLight",
+      "firstSourceClassIndex": 0,
+      "sourceEquivalentInstances": 1,
+      "sourceProperties": {
+        "Angle": 90,
+        "Brightness": 5,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 4,
+        "Range": 16,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "adaptedProperties": {
+        "Angle": 90,
+        "Brightness": 5,
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "Face": 4,
+        "Range": 16,
+        "Shadows": false,
+        "Enabled": true
+      },
+      "placement": "BasePart",
+      "verification": "decoded native properties; Studio pending",
+      "dependencies": []
+    }
+  ]
+}

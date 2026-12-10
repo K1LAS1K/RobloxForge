@@ -29,3 +29,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [FLIPFALL parts](models/flipfall/README.md) (ten static source-derived props) and [original R6 clips](animations/ORIGINAL-R6.md) (three new authored sequences). Source and original licenses documented separately.
 
 [Original obby audio](audio/obby-kit/README.md): five local PCM WAV cues with source reference provenance.
+
+[Modern native lighting](models/modern-lighting/README.md): 60 atmosphere, lighting and native effect presets with exact source hashes and original/adapted settings.

@@ -1,0 +1,1 @@
+<roblox version="4"><Item class="ColorCorrectionEffect" referent="RBX2"><Properties><string name="Name">photon-colorcorrectioneffect-3</string><bool name="Enabled">true</bool><float name="Brightness">0.1</float><float name="Contrast">0.2</float><float name="Saturation">0.2</float><Color3 name="TintColor"><R>0.831373</R><G>0.854902</G><B>1</B></Color3></Properties></Item></roblox>

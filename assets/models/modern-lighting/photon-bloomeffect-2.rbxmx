@@ -1,0 +1,1 @@
+<roblox version="4"><Item class="BloomEffect" referent="RBX2"><Properties><string name="Name">photon-bloomeffect-2</string><bool name="Enabled">true</bool><float name="Intensity">1</float><float name="Size">33</float><float name="Threshold">2.291</float></Properties></Item></roblox>
