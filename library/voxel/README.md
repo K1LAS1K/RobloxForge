@@ -1,0 +1,2 @@
+# Sparse voxel grid
+Original MIT Luau, pure data. `new(size, limit, defaultId)`, `get(world,x,y,z)`, `set(world,x,y,z,id)`, `chunkCount(world)`. Negative coordinates work; reads allocate nothing; default writes remove empty chunks. Integer coordinates bounded to ±1,000,000, chunk size 1–32, chunk count 1–4096. Caller still owns visibility, permission, distance, rates and memory budget. Pure CLI spec included. No runtime test yet.

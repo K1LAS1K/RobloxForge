@@ -1,0 +1,22 @@
+{
+  "upstream": "Nimblz/MineStuff",
+  "commit": "7403aace5131b3edce09f6f6f6798d0a4ee14b5f",
+  "license": "MIT",
+  "exactReference": {
+    "path": "source/BasicBlocks.lua",
+    "upstreamPath": "src/common/module/BlockDictionary/BasicBlocks.lua",
+    "gitBlob": "ef68cd506018e7fe6e419d46c74143b75f76d984"
+  },
+  "classification": "independent adaptation of unfinished source concept",
+  "sourceReview": {
+    "runtimeScriptsRead": 10,
+    "excluded": "original binary and framework dependency closure; original game incomplete",
+    "findings": [
+      "client rasterizer stub",
+      "chunk reads create tables",
+      "unchecked remote coordinates",
+      "unfinished mining permission"
+    ]
+  },
+  "verification": "generated XML and source; Studio pending"
+}

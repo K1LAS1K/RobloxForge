@@ -73,3 +73,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Original obby audio kit](assets/audio/obby-kit/README.md): five independently synthesized WAV cues; no remote audio copied.
 
 [Modern native lighting](assets/models/modern-lighting/README.md): 60 source-derived presets covering 975 effect instances across all five RobloxGames places. No remote assets.
+
+[MineStuff-inspired finite mining game](games/external/minestuff-adaptation/README.md) adds a standalone 720-block bounded mining example; upstream unfinished code reviewed, exact BasicBlocks dictionary preserved separately. [Sparse voxel grid](library/voxel/README.md) is an independent original module. Total 50 physical places; 30 modules. Studio pending.

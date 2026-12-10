@@ -8,6 +8,15 @@
       "license": "MIT",
       "verification": "source review; generated XML; Studio pending",
       "sourceProject": "games/external/flipfall/default.project.json"
+    },
+    {
+      "id": "minestuff-adaptation",
+      "path": "games/external/minestuff-adaptation/Game.rbxlx",
+      "kind": "external-game-adaptation",
+      "source": "https://github.com/Nimblz/MineStuff/tree/7403aace5131b3edce09f6f6f6798d0a4ee14b5f",
+      "license": "MIT",
+      "verification": "generated XML; Studio pending",
+      "note": "Independent finite mining adaptation, not original complete game"
     }
   ]
 }

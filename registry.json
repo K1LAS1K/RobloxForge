@@ -340,6 +340,23 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": []
+    },
+    {
+      "id": "sparse-voxel-grid",
+      "path": "library/voxel/SparseVoxelGrid.luau",
+      "category": "world-generation",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/voxel/SparseVoxelGrid.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(size,limit,defaultId)",
+        "get(world,x,y,z)",
+        "set(world,x,y,z,id)",
+        "chunkCount(world)"
+      ]
     }
   ],
   "planned": [

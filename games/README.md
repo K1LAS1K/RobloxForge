@@ -95,3 +95,5 @@ Three existing binary derivatives now include original local replacements on 45 
 [Community Construction](restored/community-construction/README.md): additional binary place preserving the sanitized map with modern versions of all three original script behaviors. The earlier workshop version remains available. One additional physical adaptation, no new source coverage; no Studio playtest.
 
 [External games — FLIPFALL](external/flipfall/README.md): full procedural gravity obby source adaptation with direct XML place. Separate from supplied archive intake; not Studio-tested.
+
+[MineStuff-inspired mining](external/minestuff-adaptation/README.md): independent example adapted from an unfinished upstream MIT project, not an original full port. No Studio test.

@@ -1,0 +1,85 @@
+<roblox version="4"><Item class="Workspace" referent="RBX3"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><Vector3 name="size"><X>100</X><Y>1</Y><Z>110</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-0.5</Y><Z>35</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282007370</Color3uint8></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">MineSpawn</string><bool name="Anchored">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>10</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282823820</Color3uint8><bool name="Neutral">true</bool></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX4"><Properties><string name="Name">Gameplay</string><ProtectedString name="Source">-- MineStuff-inspired finite mining demo. Original RobloxForge MIT code.
+local Players = game:GetService("Players")
+local map = Instance.new("Folder")
+map.Name = "MineBlocks"
+map.Parent = workspace
+local size = 3
+local maxBlocks = 12*12*5
+local live = 0
+local cycle = 0
+local nextMine = {}
+local rng = Random.new(741)
+local palette = {
+    {name="Stone",value=1,color=Color3.fromRGB(100,104,112)},
+    {name="Copper",value=3,color=Color3.fromRGB(181,114,69)},
+    {name="Crystal",value=8,color=Color3.fromRGB(55,191,219)},
+}
+local function playerStats(player)
+    if player:FindFirstChild("leaderstats") then return end
+    local folder=Instance.new("Folder")
+    folder.Name="leaderstats"
+    local score=Instance.new("IntValue")
+    score.Name="Ore"
+    score.Parent=folder
+    folder.Parent=player
+end
+Players.PlayerAdded:Connect(playerStats)
+Players.PlayerRemoving:Connect(function(player) nextMine[player]=nil end)
+for _,player in Players:GetPlayers() do playerStats(player) end
+local function spawnBlock(x,y,z)
+    if live&gt;=maxBlocks then return end
+    local roll=rng:NextInteger(1,100)
+    local ore=palette[if roll&lt;=6 then 3 elseif roll&lt;=26 then 2 else 1]
+    local p=Instance.new("Part")
+    p.Name=ore.name
+    p.Size=Vector3.new(size,size,size)
+    p.Position=Vector3.new(x*size,y*size+2,z*size+32)
+    p.Anchored=true
+    p.Color=ore.color
+    p.Material=Enum.Material.Slate
+    p.Parent=map
+    live+=1
+    local detector=Instance.new("ClickDetector")
+    detector.MaxActivationDistance=14
+    detector.Parent=p
+    local claimed=false
+    detector.MouseClick:Connect(function(player)
+        if claimed or p.Parent~=map then return end
+        local char=player.Character
+        local root=char and char:FindFirstChild("HumanoidRootPart")
+        local hum=char and char:FindFirstChildOfClass("Humanoid")
+        local stats=player:FindFirstChild("leaderstats")
+        local score=stats and stats:FindFirstChild("Ore")
+        if not root or not hum or hum.Health&lt;=0 or not score or not score:IsA("IntValue") then return end
+        local offset=p.Position-root.Position
+        if offset.Magnitude&gt;14 or offset.Magnitude&lt;.01 then return end
+        local params=RaycastParams.new()
+        params.FilterType=Enum.RaycastFilterType.Exclude
+        params.FilterDescendantsInstances={char}
+        local hit=workspace:Raycast(root.Position,offset,params)
+        if not hit or hit.Instance~=p then return end
+        local now=os.clock()
+        if now&lt;(nextMine[player] or 0) then return end
+        nextMine[player]=now+.25
+        claimed=true
+        score.Value=math.min(1000000000,score.Value+ore.value)
+        live-=1
+        p:Destroy()
+    end)
+end
+local function fill()
+    cycle+=1
+    map:ClearAllChildren()
+    live=0
+    for y=0,4 do
+        for x=-6,5 do
+            for z=0,11 do spawnBlock(x,y,z) end
+        end
+    end
+end
+fill()
+while true do
+    task.wait(5)
+    if live==0 then fill() end
+end
+</ProtectedString><bool name="Disabled">false</bool></Properties></Item></Item></roblox>

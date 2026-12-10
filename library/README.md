@@ -15,3 +15,5 @@ Four additional original Packt Chapter03 examples are stored locally: Table, Vec
 StoreAdapter connects ProfileState to a caller-provided DataStore-compatible object with bounded read retries, revision-aware writes and freeze on ambiguous outcomes. RemoteRouter bounds and validates flat payloads, using RemoteBudget; WavePlan schedules deterministic enemy waves. All three have CLI mock or pure specs. See persistence/ADAPTER.md and security/REMOTE-ROUTER.md. Registry: 25 modules. No live Roblox services tested.
 
 [Gameplay kit](gameplay-kit/README.md): four independent modules and a pure Luau test candidate. [Packt game components](third-party/packt-game-components/README.md): five exact uploaded-source-matched reference files, not runtime dependencies.
+
+[Sparse voxel grid](voxel/README.md) — bounded pure data structure with negative coordinates and allocation-free reads; CLI spec included.
