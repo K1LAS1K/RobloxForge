@@ -35,3 +35,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Historical Sound settings](sound-presets/legacy/README.md) and [Packt Sound settings](sound-presets/packt/README.md): 73 source-derived reusable presets. Original media references recorded as provenance, not active dependencies.
 
 [Battle Royale UI](ui/packt-battle-royale/README.md): source-derived HUD and spectator layouts, four script-free `.rbxmx` files.
+
+[Coastal Worldgen models](models/coastal-worldgen/README.md): 27 reusable nature, creature, furniture and structure props derived from pinned MIT source formulas.

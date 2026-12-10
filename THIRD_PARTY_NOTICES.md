@@ -78,3 +78,6 @@ Copyright Packt 2020 MIT. Uploaded binary matches upstream commit 7ef4d2e2d9a448
 
 ## Packt Battle Royale UI
 MIT Packt 2020, native layout properties extracted from Chapter06/BattleRoyaleDemo.rbxl, exact source SHA-256 and eight original node references in manifest. Local license; script-free, no media copied.
+
+## Coastal Worldgen source props
+Copyright (c) 2026 KirillMelchagov, MIT. Source from KirillMelchagov/coastal-worldgen commit 7793a1b9ab168e9d54b8f2c579af7f2b18b48a26. Reviewed prop, creature, prize and XML builder sources preserved as inactive exact .txt references. Local native primitive models adapt the geometry only; no upstream gameplay or media copied. License included.

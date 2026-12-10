@@ -93,3 +93,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Packt Battle Royale UI pack](assets/ui/packt-battle-royale/README.md): eight actual source UI nodes split into four independent native GUI assets (full, HUD, spectator, mobile variant). No executable scripts.
 
 [Binary restoration verifier](tools/verify_restoration.py): offline source/payload integrity checks with exact allowed changed properties; CI verifies committed Packt Obby data without running Roblox scripts.
+
+[Coastal Worldgen prop kit](assets/models/coastal-worldgen/README.md): 27 independent source-shaped models, 118 parts and 13 lights; trees, wildlife, shop, landmarks and collectibles, no scripts or remote assets. MIT pinned source.

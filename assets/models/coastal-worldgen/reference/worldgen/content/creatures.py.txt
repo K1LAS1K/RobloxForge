@@ -1,0 +1,51 @@
+# -*- coding: utf-8 -*-
+"""Dangerous creatures: sharks (sea), bears and wolves (forest)."""
+from ..xml import make_part, make_model, rgb
+
+SHARK_GRAY = rgb(107, 122, 140)
+SHARK_DARK = rgb(76, 86, 100)
+SHARK_BELLY = rgb(235, 237, 245)
+SHARK_EYE = rgb(12, 12, 12)
+
+BEAR_BROWN = rgb(107, 76, 43)
+WOLF_GRAY = rgb(128, 128, 140)
+WOLF_SNOUT = rgb(200, 200, 205)
+
+
+def shark_model(name, x, y, z):
+    parts = []
+    parts.append(make_part(4, "Root", x, y, z, 1.5, 2.0, 6.0, SHARK_GRAY))
+    parts.append(make_part(4, "Belly", x, y - 1.05, z + 0.2, 1.2, 0.5, 4.5, SHARK_BELLY))
+    parts.append(make_part(4, "Snout", x, y + 0.1, z - 3.7, 1.2, 1.1, 1.8, SHARK_GRAY))
+    parts.append(make_part(4, "DorsalFin", x, y + 1.5, z + 0.2, 0.35, 1.5, 1.5, SHARK_DARK))
+    parts.append(make_part(4, "TailFin", x, y + 0.3, z + 3.4, 0.4, 1.6, 2.2, SHARK_DARK))
+    parts.append(make_part(4, "Eye", x - 0.45, y + 0.5, z - 3.4, 0.25, 0.25, 0.25, SHARK_EYE))
+    parts.append(make_part(4, "Eye", x + 0.45, y + 0.5, z - 3.4, 0.25, 0.25, 0.25, SHARK_EYE))
+    return make_model(4, name, "\n".join(parts))
+
+
+def bear_model(name, x, z):
+    parts = []
+    parts.append(make_part(4, "Root", x, 1.9, z, 1.7, 1.8, 2.6, BEAR_BROWN))
+    for sx in (-0.55, 0.55):
+        for sz in (-0.95, 0.95):
+            parts.append(make_part(4, "Leg", x + sx, 0.5, z + sz, 0.45, 0.8, 0.45, rgb(92, 64, 35)))
+    parts.append(make_part(4, "Head", x, 2.6, z - 1.8, 1.3, 1.2, 1.2, BEAR_BROWN))
+    parts.append(make_part(4, "Ear", x - 0.4, 3.25, z - 2.35, 0.3, 0.3, 0.3, BEAR_BROWN))
+    parts.append(make_part(4, "Ear", x + 0.4, 3.25, z - 2.35, 0.3, 0.3, 0.3, BEAR_BROWN))
+    parts.append(make_part(4, "Tail", x, 2.15, z + 1.5, 0.35, 0.35, 0.5, BEAR_BROWN))
+    return make_model(4, name, "\n".join(parts))
+
+
+def wolf_model(name, x, z):
+    parts = []
+    parts.append(make_part(4, "Root", x, 1.55, z, 1.1, 1.2, 2.4, WOLF_GRAY))
+    for sx in (-0.35, 0.35):
+        for sz in (-0.8, 0.8):
+            parts.append(make_part(4, "Leg", x + sx, 0.55, z + sz, 0.3, 0.9, 0.3, rgb(110, 110, 122)))
+    parts.append(make_part(4, "Head", x, 2.05, z - 1.7, 0.9, 0.9, 1.0, WOLF_GRAY))
+    parts.append(make_part(4, "Snout", x, 1.95, z - 2.3, 0.6, 0.35, 0.5, WOLF_SNOUT))
+    parts.append(make_part(4, "Ear", x - 0.35, 2.5, z - 2.1, 0.25, 0.25, 0.3, WOLF_GRAY))
+    parts.append(make_part(4, "Ear", x + 0.35, 2.5, z - 2.1, 0.25, 0.25, 0.3, WOLF_GRAY))
+    parts.append(make_part(4, "Tail", x, 1.85, z + 1.5, 0.3, 0.3, 0.9, WOLF_GRAY))
+    return make_model(4, name, "\n".join(parts))

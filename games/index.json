@@ -69,7 +69,8 @@
     "assets/models/modern-lighting/manifest.json",
     "assets/sound-presets/legacy/manifest.json",
     "assets/sound-presets/packt/manifest.json",
-    "assets/ui/packt-battle-royale/manifest.json"
+    "assets/ui/packt-battle-royale/manifest.json",
+    "assets/models/coastal-worldgen/manifest.json"
   ],
   "originalExamples": {
     "catalog": "games/original/catalog.json",

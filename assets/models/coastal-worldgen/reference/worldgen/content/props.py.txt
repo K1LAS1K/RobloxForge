@@ -1,0 +1,215 @@
+# -*- coding: utf-8 -*-
+"""World props: trees, rocks, lamps, furniture, signs, the shop stall."""
+import math
+
+from ..xml import (
+    make_part, make_model, make_light, make_click_detector, rgb,
+    MAT_WOOD, MAT_METAL, MAT_ROCK, SHAPE_BALL, SHAPE_CYLINDER, euler, yaw,
+)
+
+
+def oak(x, z, ind=4):
+    p = []
+    p.append(make_part(ind, "Trunk", x, 1.6, z, 1.0, 3.0, 1.0, rgb(102, 71, 38), MAT_WOOD))
+    p.append(make_part(ind, "Leaves", x, 4.6, z, 4.2, 3.2, 4.2, rgb(46, 128, 56), shape=SHAPE_BALL))
+    p.append(make_part(ind, "Leaves", x + 1.4, 3.2, z + 0.6, 2.6, 2.2, 2.6, rgb(58, 140, 62), shape=SHAPE_BALL))
+    p.append(make_part(ind, "Leaves", x - 1.5, 3.0, z - 0.7, 2.4, 2.0, 2.4, rgb(40, 120, 50), shape=SHAPE_BALL))
+    return "\n".join(p)
+
+
+def pine(x, z, ind=4):
+    p = []
+    p.append(make_part(ind, "Trunk", x, 1.4, z, 0.9, 2.8, 0.9, rgb(92, 62, 33), MAT_WOOD))
+    p.append(make_part(ind, "Foliage", x, 3.2, z, 3.6, 1.6, 3.6, rgb(38, 102, 51)))
+    p.append(make_part(ind, "Foliage", x, 4.5, z, 2.6, 1.6, 2.6, rgb(35, 94, 47)))
+    p.append(make_part(ind, "Foliage", x, 5.7, z, 1.6, 1.4, 1.6, rgb(32, 86, 43)))
+    p.append(make_part(ind, "Foliage", x, 6.7, z, 1.0, 1.0, 1.0, rgb(30, 80, 40)))
+    return "\n".join(p)
+
+
+def palm(x, z, ind=4):
+    p = []
+    p.append(make_part(ind, "Trunk", x, 1.7, z, 0.55, 3.2, 0.55, rgb(115, 77, 41), MAT_WOOD, shape=SHAPE_CYLINDER))
+    for i in range(6):
+        a = math.radians(i * 60.0)
+        fx = x + math.sin(a) * 1.7
+        fz = z + math.cos(a) * 1.7
+        m = euler(math.radians(50.0), a, 0.0)
+        p.append(make_part(ind, "Frond", fx, 3.0, fz, 3.2, 0.16, 0.6, rgb(40, 150, 60), m=m))
+    return "\n".join(p)
+
+
+def bush(x, z, ind=4):
+    p = []
+    p.append(make_part(ind, "Bush", x, 0.9, z, 1.4, 1.4, 1.4, rgb(40, 140, 55), shape=SHAPE_BALL))
+    p.append(make_part(ind, "Bush", x + 0.9, 0.7, z + 0.6, 1.0, 1.0, 1.0, rgb(55, 160, 65), shape=SHAPE_BALL))
+    p.append(make_part(ind, "Bush", x - 0.8, 0.7, z - 0.5, 0.9, 0.9, 0.9, rgb(35, 125, 48), shape=SHAPE_BALL))
+    return "\n".join(p)
+
+
+def rock(x, z, r=1.0, ind=4, tone=(128, 132, 140)):
+    return make_part(ind, "Rock", x, r * 0.55 + 0.1, z, r * 1.6, r * 1.1, r * 1.6,
+                     rgb(*tone), MAT_ROCK, shape=SHAPE_BALL)
+
+
+def lamp(x, z, arm=1):
+    p = []
+    p.append(make_part(3, "Pole", x, 2.6, z, 0.25, 5.0, 0.25, rgb(60, 62, 70), MAT_METAL, shape=SHAPE_CYLINDER))
+    p.append(make_part(3, "Arm", x + arm * 0.7, 5.05, z, 0.22, 0.22, 1.4, rgb(60, 62, 70), MAT_METAL))
+    p.append(make_part(3, "Head", x + arm * 1.05, 4.6, z, 0.6, 0.6, 0.6, rgb(255, 220, 140),
+                       m=euler(math.radians(90), 0, 0)))
+    bulb = make_part(3, "Bulb", x + arm * 1.05, 4.45, z, 0.35, 0.35, 0.35, rgb(255, 240, 170), shape=SHAPE_BALL,
+                     children=make_light(4, 1.0, 0.9, 0.6, rng=18.0, brightness=1.0))
+    p.append(bulb)
+    return "\n".join(p)
+
+
+def bench(x, z):
+    p = []
+    p.append(make_part(3, "Seat", x, 0.55, z, 1.9, 0.14, 0.6, rgb(122, 82, 44), MAT_WOOD))
+    p.append(make_part(3, "Leg", x - 0.7, 0.28, z, 0.12, 0.45, 0.5, rgb(100, 66, 36), MAT_WOOD))
+    p.append(make_part(3, "Leg", x + 0.7, 0.28, z, 0.12, 0.45, 0.5, rgb(100, 66, 36), MAT_WOOD))
+    p.append(make_part(3, "Backrest", x, 0.95, z - 0.28, 1.9, 0.55, 0.12, rgb(122, 82, 44), MAT_WOOD))
+    return "\n".join(p)
+
+
+def trashcan(x, z):
+    p = []
+    p.append(make_part(3, "Can", x, 0.55, z, 0.6, 0.9, 0.6, rgb(50, 115, 64), shape=SHAPE_CYLINDER))
+    p.append(make_part(3, "Lid", x, 1.1, z, 0.7, 0.12, 0.7, rgb(40, 96, 52), shape=SHAPE_CYLINDER))
+    return "\n".join(p)
+
+
+def umbrella(x, z):
+    p = []
+    p.append(make_part(3, "Pole", x, 1.5, z, 0.15, 3.0, 0.15, rgb(150, 152, 158), MAT_METAL, shape=SHAPE_CYLINDER))
+    p.append(make_part(3, "Canopy", x, 3.4, z, 4.2, 0.35, 4.2, rgb(217, 38, 38), shape=SHAPE_CYLINDER))
+    return "\n".join(p)
+
+
+def lounger(x, z):
+    p = []
+    p.append(make_part(3, "Base", x, 0.4, z, 2.4, 0.25, 0.9, rgb(235, 236, 240)))
+    p.append(make_part(3, "Back", x + 1.0, 0.65, z, 2.4, 0.25, 1.3, rgb(200, 80, 80),
+                       m=euler(math.radians(28), 0, 0)))
+    p.append(make_part(3, "Leg", x - 1.0, 0.25, z, 0.2, 0.5, 0.8, rgb(150, 152, 158)))
+    return "\n".join(p)
+
+
+def seaweed(x, z):
+    return make_part(3, "Seaweed", x, 1.4, z, 0.18, 2.6, 0.18, rgb(30, 130, 60),
+                     shape=SHAPE_CYLINDER, m=euler(0, 0, math.radians(8)))
+
+
+def coral(x, z):
+    p = []
+    p.append(make_part(3, "Coral", x, 0.5, z, 0.7, 0.8, 0.7, rgb(255, 100, 70), shape=SHAPE_CYLINDER))
+    p.append(make_part(3, "Coral", x + 0.2, 1.1, z, 0.4, 0.6, 0.4, rgb(255, 130, 90), shape=SHAPE_CYLINDER))
+    return "\n".join(p)
+
+
+def lighthouse(x, z):
+    p = [
+        make_part(3, "Base", x, 1.0, z, 5.2, 2.0, 5.2, rgb(210, 200, 180)),
+        make_part(3, "Tower", x, 9.0, z, 2.8, 14.0, 2.8, rgb(245, 244, 236)),
+        make_part(3, "Stripe", x, 6.0, z, 2.95, 1.6, 2.95, rgb(180, 40, 40)),
+        make_part(3, "Stripe", x, 12.0, z, 2.95, 1.6, 2.95, rgb(180, 40, 40)),
+        make_part(3, "Gallery", x, 16.4, z, 4.4, 0.35, 4.4, rgb(90, 90, 98), MAT_METAL),
+        make_part(3, "LampRoom", x, 17.6, z, 2.2, 2.2, 2.2, rgb(255, 230, 140),
+                  transp=0.25, children=make_light(4, 1.0, 0.85, 0.45, rng=40.0, brightness=2.2)),
+        make_part(3, "Cap", x, 19.2, z, 3.0, 1.2, 3.0, rgb(180, 40, 40)),
+        make_part(3, "Spire", x, 20.4, z, 0.3, 1.4, 0.3, rgb(150, 152, 158), MAT_METAL,
+                  shape=SHAPE_CYLINDER),
+        make_part(3, "Door", x - 1.5, 1.6, z, 0.2, 2.4, 1.1, rgb(70, 50, 35), MAT_WOOD),
+    ]
+    return make_model(3, "Lighthouse", p)
+
+
+def campfire(x, z):
+    p = [
+        make_part(3, "Pit", x, 0.2, z, 2.4, 0.25, 2.4, rgb(70, 70, 74), MAT_ROCK),
+        make_part(3, "Log", x - 0.5, 0.45, z, 1.6, 0.28, 0.28, rgb(102, 71, 38), MAT_WOOD),
+        make_part(3, "Log", x + 0.4, 0.45, z + 0.2, 1.5, 0.28, 0.28, rgb(92, 64, 34), MAT_WOOD,
+                  m=yaw(math.radians(70))),
+        make_part(3, "Flame", x, 1.15, z, 0.7, 1.2, 0.7, rgb(255, 120, 30),
+                  transp=0.2, shape=SHAPE_BALL,
+                  children=make_light(4, 1.0, 0.55, 0.2, rng=22.0, brightness=1.8)),
+    ]
+    return make_model(3, "Campfire", p)
+
+
+def road_strip(name, x, z, sx, sz, color, material):
+    return make_part(3, name, x, 0.15, z, sx, 0.28, sz, rgb(*color), material)
+
+
+def sign_model(name, x, z, yaw_deg):
+    post = make_part(3, "Post", x, 1.25, z, 0.18, 2.5, 0.18, rgb(102, 71, 38), MAT_WOOD, shape=SHAPE_CYLINDER)
+    board = make_part(3, "Board", x, 3.1, z, 2.6, 1.1, 0.15, rgb(245, 245, 245), m=yaw(math.radians(yaw_deg)))
+    return make_model(3, name, "\n".join([post, board]))
+
+
+def shop_stall(x, z):
+    p = []
+    for dz in (-9.9, 0, 9.9):
+        for side in (-1, 1):
+            p.append(make_part(3, "Leg", x + side * 3.3, 4.0, z + dz, 0.5, 8.0, 0.5, rgb(102, 71, 38), MAT_WOOD))
+    p.append(make_part(3, "Front", x - 3.3, 1.6, z, 0.3, 3.2, 19.8, rgb(96, 62, 34), MAT_WOOD))
+    p.append(make_part(3, "Back", x + 3.3, 1.6, z, 0.3, 3.2, 19.8, rgb(96, 62, 34), MAT_WOOD))
+    p.append(make_part(3, "Counter", x, 1.6, z, 7.2, 0.3, 19.8, rgb(122, 82, 44), MAT_WOOD))
+    p.append(make_part(3, "Canopy", x, 8.0, z, 9.6, 0.4, 21.6, rgb(210, 48, 48)))
+    p.append(make_part(3, "Trim", x - 4.6, 7.2, z, 0.4, 1.4, 21.6, rgb(176, 36, 36),
+                       m=euler(math.radians(12), 0, 0)))
+    p.append(make_part(3, "Post", x - 4.4, 8.6, z - 6.0, 0.25, 2.6, 0.25, rgb(102, 71, 38), MAT_WOOD))
+    p.append(make_part(3, "Post", x - 4.4, 8.6, z + 6.0, 0.25, 2.6, 0.25, rgb(102, 71, 38), MAT_WOOD))
+    p.append(make_part(3, "ShopBoard", x - 4.4, 10.1, z, 0.35, 3.2, 13.2, rgb(245, 245, 245),
+                       m=yaw(math.radians(-90))))
+    p.append(make_part(3, "RoofPole", x, 5.4, z, 0.3, 5.4, 0.3, rgb(150, 152, 158), MAT_METAL,
+                       shape=SHAPE_CYLINDER))
+    p.append(make_part(3, "Beacon", x, 8.6, z, 1.0, 1.0, 1.0, rgb(255, 90, 90), shape=SHAPE_BALL,
+                       children=make_light(4, 1.0, 0.4, 0.3, rng=26.0, brightness=1.6)))
+    for dx in (-4.6, 4.6):
+        for dz in (-10.6, 10.6):
+            p.append(make_part(3, "Lantern", x + dx, 7.7, z + dz, 0.8, 0.8, 0.8, rgb(255, 220, 120),
+                               shape=SHAPE_BALL,
+                               children=make_light(4, 1.0, 0.9, 0.5, rng=16.0, brightness=1.1)))
+    p.append(make_part(3, "Pole", x + 4.8, 4.8, z + 11.2, 0.35, 9.6, 0.35, rgb(150, 152, 158),
+                       MAT_METAL, shape=SHAPE_CYLINDER))
+    p.append(make_part(3, "Flag", x + 4.8, 8.8, z + 12.0, 2.6, 1.6, 0.1, rgb(255, 60, 60),
+                       m=euler(math.radians(20), 0, 0)))
+    p.append(make_part(3, "Tip", x + 4.8, 9.9, z + 11.2, 0.9, 0.9, 0.9, rgb(255, 220, 80),
+                       shape=SHAPE_BALL,
+                       children=make_light(4, 1.0, 0.9, 0.4, rng=20.0, brightness=1.3)))
+    p.append(make_part(3, "BellPole", x - 4.2, 1.2, z, 0.3, 2.4, 0.3, rgb(60, 62, 70),
+                       MAT_METAL, shape=SHAPE_CYLINDER))
+    bell = make_part(3, "Bell", x - 4.2, 2.5, z, 1.1, 1.1, 1.1, rgb(255, 200, 60),
+                     shape=SHAPE_BALL,
+                     children=make_light(4, 1.0, 0.85, 0.3, rng=18.0, brightness=1.4))
+    p.append(bell)
+    return make_model(3, "Shop", "\n".join(p))
+
+
+def potion(x, y, z, color, ind=3, s=1.0):
+    p = []
+    p.append(make_part(ind, "Potion", x, y, z, 0.3 * s, 0.45 * s, 0.3 * s, rgb(*color),
+                       transp=0.25, shape=SHAPE_CYLINDER))
+    p.append(make_part(ind, "Cork", x, y + 0.32 * s, z, 0.16 * s, 0.18 * s, 0.16 * s, rgb(150, 110, 70),
+                       MAT_WOOD, shape=SHAPE_CYLINDER))
+    return "\n".join(p)
+
+
+def barrel(x, z, ind=3, s=1.0):
+    p = []
+    p.append(make_part(ind, "Barrel", x, 0.8 * s, z, 1.1 * s, 1.5 * s, 1.1 * s, rgb(120, 84, 44), MAT_WOOD,
+                       shape=SHAPE_CYLINDER))
+    p.append(make_part(ind, "Hoop", x, 0.35 * s, z, 1.2 * s, 0.1 * s, 1.2 * s, rgb(70, 70, 78), MAT_METAL,
+                       shape=SHAPE_CYLINDER))
+    p.append(make_part(ind, "Hoop", x, 1.25 * s, z, 1.2 * s, 0.1 * s, 1.2 * s, rgb(70, 70, 78), MAT_METAL,
+                       shape=SHAPE_CYLINDER))
+    return "\n".join(p)
+
+
+def crate(x, z, ind=3, s=1.0):
+    p = []
+    p.append(make_part(ind, "Crate", x, 0.6 * s, z, 1.3 * s, 1.2 * s, 1.3 * s, rgb(130, 92, 50), MAT_WOOD))
+    p.append(make_part(ind, "Band", x, 0.6 * s, z, 1.4 * s, 0.12 * s, 1.4 * s, rgb(60, 60, 68), MAT_METAL))
+    return "\n".join(p)

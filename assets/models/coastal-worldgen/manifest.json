@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "upstream": "KirillMelchagov/coastal-worldgen",
+  "commit": "7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+  "sourceFiles": {
+    "worldgen/content/props.py": "386711ab34de83864afd725c746685ece6f99925",
+    "worldgen/content/creatures.py": "c2d8cc164223a4033d9a8e79a7f3644ea6671e02",
+    "worldgen/content/prizes.py": "a84abd2a63b604f6c082f92a91899e94373927f7",
+    "worldgen/xml.py": "9c42c9ae350eb79bed09890bc920c8983bb0a8b3"
+  },
+  "assets": [
+    {
+      "id": "coastal-oak",
+      "path": "assets/models/coastal-worldgen/oak.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "oak",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 4,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-pine",
+      "path": "assets/models/coastal-worldgen/pine.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "pine",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 5,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-palm",
+      "path": "assets/models/coastal-worldgen/palm.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "palm",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 7,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-bush",
+      "path": "assets/models/coastal-worldgen/bush.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "bush",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 3,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-rock",
+      "path": "assets/models/coastal-worldgen/rock.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "rock",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0,
+        "r": 1,
+        "tone": [
+          128,
+          132,
+          140
+        ]
+      },
+      "partCount": 1,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-lamp",
+      "path": "assets/models/coastal-worldgen/lamp.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "lamp",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 4,
+      "pointLights": 1,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-bench",
+      "path": "assets/models/coastal-worldgen/bench.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "bench",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 4,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-trashcan",
+      "path": "assets/models/coastal-worldgen/trashcan.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "trashcan",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-umbrella",
+      "path": "assets/models/coastal-worldgen/umbrella.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "umbrella",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-lounger",
+      "path": "assets/models/coastal-worldgen/lounger.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "lounger",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 3,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-seaweed",
+      "path": "assets/models/coastal-worldgen/seaweed.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "seaweed",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 1,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-coral",
+      "path": "assets/models/coastal-worldgen/coral.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "coral",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-lighthouse",
+      "path": "assets/models/coastal-worldgen/lighthouse.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "lighthouse",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 9,
+      "pointLights": 1,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-campfire",
+      "path": "assets/models/coastal-worldgen/campfire.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "campfire",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 4,
+      "pointLights": 1,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-sign",
+      "path": "assets/models/coastal-worldgen/sign.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "sign_model",
+      "sourceArguments": {
+        "name": "Sign",
+        "x": 0,
+        "z": 0,
+        "yaw_deg": 0
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-shop-stall",
+      "path": "assets/models/coastal-worldgen/shop-stall.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "shop_stall",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 25,
+      "pointLights": 7,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-potion-green",
+      "path": "assets/models/coastal-worldgen/potion-green.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "potion",
+      "sourceArguments": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0,
+        "color": [
+          120,
+          230,
+          120
+        ],
+        "s": 1
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-potion-blue",
+      "path": "assets/models/coastal-worldgen/potion-blue.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "potion",
+      "sourceArguments": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0,
+        "color": [
+          120,
+          150,
+          255
+        ],
+        "s": 1
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-potion-pink",
+      "path": "assets/models/coastal-worldgen/potion-pink.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "potion",
+      "sourceArguments": {
+        "x": 0,
+        "y": 0.5,
+        "z": 0,
+        "color": [
+          255,
+          120,
+          200
+        ],
+        "s": 1
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-barrel",
+      "path": "assets/models/coastal-worldgen/barrel.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "barrel",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 3,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-crate",
+      "path": "assets/models/coastal-worldgen/crate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/props.py",
+      "sourceGitBlob": "386711ab34de83864afd725c746685ece6f99925",
+      "sourceFunction": "crate",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 2,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-shark",
+      "path": "assets/models/coastal-worldgen/shark.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/creatures.py",
+      "sourceGitBlob": "c2d8cc164223a4033d9a8e79a7f3644ea6671e02",
+      "sourceFunction": "shark_model",
+      "sourceArguments": {
+        "name": "Shark",
+        "x": 0,
+        "y": 2,
+        "z": 0
+      },
+      "partCount": 7,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-bear",
+      "path": "assets/models/coastal-worldgen/bear.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/creatures.py",
+      "sourceGitBlob": "c2d8cc164223a4033d9a8e79a7f3644ea6671e02",
+      "sourceFunction": "bear_model",
+      "sourceArguments": {
+        "name": "Bear",
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 9,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-wolf",
+      "path": "assets/models/coastal-worldgen/wolf.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/creatures.py",
+      "sourceGitBlob": "c2d8cc164223a4033d9a8e79a7f3644ea6671e02",
+      "sourceFunction": "wolf_model",
+      "sourceArguments": {
+        "name": "Wolf",
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 10,
+      "pointLights": 0,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-chest",
+      "path": "assets/models/coastal-worldgen/chest.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/prizes.py",
+      "sourceGitBlob": "a84abd2a63b604f6c082f92a91899e94373927f7",
+      "sourceFunction": "chest",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0
+      },
+      "partCount": 1,
+      "pointLights": 1,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-gem-cyan",
+      "path": "assets/models/coastal-worldgen/gem-cyan.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/prizes.py",
+      "sourceGitBlob": "a84abd2a63b604f6c082f92a91899e94373927f7",
+      "sourceFunction": "gem",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0,
+        "cyan": true
+      },
+      "partCount": 1,
+      "pointLights": 1,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "coastal-gem-pink",
+      "path": "assets/models/coastal-worldgen/gem-pink.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "source": "KirillMelchagov/coastal-worldgen@7793a1b9ab168e9d54b8f2c579af7f2b18b48a26",
+      "sourcePath": "worldgen/content/prizes.py",
+      "sourceGitBlob": "a84abd2a63b604f6c082f92a91899e94373927f7",
+      "sourceFunction": "gem",
+      "sourceArguments": {
+        "x": 0,
+        "z": 0,
+        "cyan": false
+      },
+      "partCount": 1,
+      "pointLights": 1,
+      "verification": "reviewed primitive source formulas; generated static native XML; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "partCount": 118,
+  "pointLights": 13,
+  "notice": "Source prop formulas recreated at local origin, matching source positions, sizes, material/shape tokens, packed RGB and rotations (rounded to seven decimals). CanTouch disabled. New Model wrappers, no scripts, external assets, references or opaque metadata. Creatures static, not AI NPCs. Source cylinder orientations retained; Studio appearance not checked."
+}
