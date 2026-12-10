@@ -1,0 +1,39 @@
+name: Recover two creator-associated example places
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-creator-examples.yml'
+      - 'tools/recover_creator_examples.py'
+      - 'games/creator-examples/**/Gameplay.luau'
+permissions:
+  contents: write
+concurrency:
+  group: creator-example-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch only pinned input files
+        run: |
+          mkdir -p "$RUNNER_TEMP/creator-examples"
+          curl --fail --location --max-time 120 --max-filesize 1000000 'https://raw.githubusercontent.com/KH0DIN/Biggest_Uncopylocked_Roblox_Games_Library/c2399c10ce929d0dee8b881645b9943ea67b2b1c/2020/EgoMoose%20-%20Gravity%20Controller.rbxl' -o "$RUNNER_TEMP/creator-examples/gravity-controller.rbxl"
+          curl --fail --location --max-time 120 --max-filesize 3000000 'https://raw.githubusercontent.com/KH0DIN/Biggest_Uncopylocked_Roblox_Games_Library/c2399c10ce929d0dee8b881645b9943ea67b2b1c/2021/Nexus%20Development%20%28%20TheNexusAvenger%29%20-%20Nexus%20Battles.rbxl' -o "$RUNNER_TEMP/creator-examples/nexus-battles.rbxl"
+      - name: Verify and reconstruct
+        run: python3 tools/recover_creator_examples.py "$RUNNER_TEMP/creator-examples" .
+      - name: Commit actual place and model files
+        run: |
+          git add -- games/creator-examples/ assets/models/creator-examples/
+          git add -f -- games/creator-examples/*/Game.rbxlx assets/models/creator-examples/*/*.rbxmx
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Store two creator-associated partial adaptations and separate geometry"
+          git push origin HEAD:main
