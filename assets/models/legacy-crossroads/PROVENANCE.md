@@ -20,3 +20,10 @@ These are geometry-only reconstructions, not full original games. Ground alignme
 - SecretPassage: secret-passage.rbxmx, 3 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
 - Grill: grill.rbxmx, 7 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
 - SecretWall: secret-wall.rbxmx, 14 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
+
+## Script-bearing and external-content models reconstructed
+- TeamBeacon Red: team-beacon-red.rbxmx, 7 parts; excluded Script, BodyPosition, BodyVelocity.
+- BattleArmorStand: battle-armor-stand.rbxmx, 3 parts; excluded Script.
+- Billboard: billboard-blank.rbxmx, 5 parts; excluded Decal.
+- Room: arena-room.rbxmx, 13 parts; excluded no extra classes.
+All models are static visual geometry, not the original gameplay. See knowledge/security/crossroads.md for the reviewed scripts and original replacement approach.

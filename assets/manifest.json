@@ -330,6 +330,62 @@
       "partCount": 14,
       "verification": "geometry-only reconstructed; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "crossroads-team-beacon-red",
+      "path": "assets/models/legacy-crossroads/team-beacon-red.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "TeamBeacon Red",
+      "partCount": 7,
+      "removedClasses": [
+        "Script",
+        "BodyPosition",
+        "BodyVelocity"
+      ],
+      "verification": "reconstructed from inspected XML; script and external-reference free by construction; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-battle-armor-stand",
+      "path": "assets/models/legacy-crossroads/battle-armor-stand.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "BattleArmorStand",
+      "partCount": 3,
+      "removedClasses": [
+        "Script"
+      ],
+      "verification": "reconstructed from inspected XML; script and external-reference free by construction; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-billboard-blank",
+      "path": "assets/models/legacy-crossroads/billboard-blank.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "Billboard",
+      "partCount": 5,
+      "removedClasses": [
+        "Decal"
+      ],
+      "verification": "reconstructed from inspected XML; script and external-reference free by construction; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-arena-room",
+      "path": "assets/models/legacy-crossroads/arena-room.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "Room",
+      "partCount": 13,
+      "removedClasses": [],
+      "verification": "reconstructed from inspected XML; script and external-reference free by construction; Studio import pending",
+      "dependencies": []
     }
   ]
 }

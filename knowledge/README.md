@@ -19,3 +19,8 @@ Priority: authoritative API documentation first, original implementations with t
 
 ## Offline official documentation
 [Creator Docs local snapshot](offline/creator-docs/README.md): full selected API YAML and guides, not only links. Use the two manifests to see exact archive-matched files. See [security source review](security/additive-game.md) for concrete issues and safe original replacements.
+
+## Expanded local reference
+- [Literal asset ID index](asset-id-references.json): 161 unique references with source paths, separate from curated asset IDs; examples and unverified IDs must not be automatically loaded.
+- [Crossroads semantic review](security/crossroads.md): behavior removed from four reconstructed models.
+- [Nested game inventory](games/nested-archive.md): four additional places, internals pending.

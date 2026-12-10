@@ -1,0 +1,1402 @@
+{
+  "schemaVersion": 1,
+  "source": "creator-docs-main.zip/content/en-us; regex scan of .md, .yaml, .lua and .luau for literal rbxassetid:// followed by digits",
+  "archiveSHA256": "902d6954ebdcf6bec15baede2140982b386f094be848e4494b9717505ef001c4",
+  "notice": "This is a complete literal-pattern index for the stated scan, not an exhaustive asset catalog. Some IDs are placeholders or private; no asset permissions, types, content or availability verified. Never auto-insert. Underlying media not included.",
+  "references": [
+    {
+      "id": "5432167890",
+      "uri": "rbxassetid://5432167890",
+      "sourcePaths": [
+        "animation/events.md"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "123456789",
+      "uri": "rbxassetid://123456789",
+      "sourcePaths": [
+        "animation/graph-editor.md"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "2515090838",
+      "uri": "rbxassetid://2515090838",
+      "sourcePaths": [
+        "animation/using.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "kick"
+    },
+    {
+      "id": "656117400",
+      "uri": "rbxassetid://656117400",
+      "sourcePaths": [
+        "animation/using.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "idle variant 1"
+    },
+    {
+      "id": "656118341",
+      "uri": "rbxassetid://656118341",
+      "sourcePaths": [
+        "animation/using.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "idle variant 2"
+    },
+    {
+      "id": "656118852",
+      "uri": "rbxassetid://656118852",
+      "sourcePaths": [
+        "animation/using.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "Ninja run example"
+    },
+    {
+      "id": "7715145252",
+      "uri": "rbxassetid://7715145252",
+      "sourcePaths": [
+        "art/characters/facial-animation/moods.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "mood example"
+    },
+    {
+      "id": "109157529833093",
+      "uri": "rbxassetid://109157529833093",
+      "sourcePaths": [
+        "chat/bubble-chat.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "chat bubble image"
+    },
+    {
+      "id": "3400146391",
+      "uri": "rbxassetid://3400146391",
+      "sourcePaths": [
+        "input/mouse-and-keyboard.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "106420009602747",
+      "uri": "rbxassetid://106420009602747",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "113160939160788",
+      "uri": "rbxassetid://113160939160788",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "120109824668127",
+      "uri": "rbxassetid://120109824668127",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "134460273008628",
+      "uri": "rbxassetid://134460273008628",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "135944592365226",
+      "uri": "rbxassetid://135944592365226",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "139288987285823",
+      "uri": "rbxassetid://139288987285823",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "71302144984955",
+      "uri": "rbxassetid://71302144984955",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "90621205713698",
+      "uri": "rbxassetid://90621205713698",
+      "sourcePaths": [
+        "performance-optimization/improve.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "4965945816",
+      "uri": "rbxassetid://4965945816",
+      "sourcePaths": [
+        "players/loading-screens.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "loading ring"
+    },
+    {
+      "id": "2957093606",
+      "uri": "rbxassetid://2957093606",
+      "sourcePaths": [
+        "production/localization/localize-with-scripting.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "2957093671",
+      "uri": "rbxassetid://2957093671",
+      "sourcePaths": [
+        "production/localization/localize-with-scripting.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "2957093727",
+      "uri": "rbxassetid://2957093727",
+      "sourcePaths": [
+        "production/localization/localize-with-scripting.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "3845386987",
+      "uri": "rbxassetid://3845386987",
+      "sourcePaths": [
+        "projects/assets/index.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6768917255",
+      "uri": "rbxassetid://6768917255",
+      "sourcePaths": [
+        "projects/assets/index.md",
+        "projects/index.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7229442422",
+      "uri": "rbxassetid://7229442422",
+      "sourcePaths": [
+        "projects/assets/index.md",
+        "projects/index.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "9125402735",
+      "uri": "rbxassetid://9125402735",
+      "sourcePaths": [
+        "projects/assets/index.md",
+        "projects/index.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "9120386436",
+      "uri": "rbxassetid://9120386436",
+      "sourcePaths": [
+        "reference/engine/classes/ContextActionService.yaml",
+        "sound/objects.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "sound example 2"
+    },
+    {
+      "id": "86896501",
+      "uri": "rbxassetid://86896501",
+      "sourcePaths": [
+        "reference/engine/classes/Pants.yaml"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "111",
+      "uri": "rbxassetid://111",
+      "sourcePaths": [
+        "reference/engine/classes/SceneAnalysisService.yaml"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "222",
+      "uri": "rbxassetid://222",
+      "sourcePaths": [
+        "reference/engine/classes/SceneAnalysisService.yaml"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "333",
+      "uri": "rbxassetid://333",
+      "sourcePaths": [
+        "reference/engine/classes/SceneAnalysisService.yaml"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "444",
+      "uri": "rbxassetid://444",
+      "sourcePaths": [
+        "reference/engine/classes/SceneAnalysisService.yaml"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "555",
+      "uri": "rbxassetid://555",
+      "sourcePaths": [
+        "reference/engine/classes/SceneAnalysisService.yaml"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "86896487",
+      "uri": "rbxassetid://86896487",
+      "sourcePaths": [
+        "reference/engine/classes/Shirt.yaml"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "12345",
+      "uri": "rbxassetid://12345",
+      "sourcePaths": [
+        "reference/engine/enums/AnimationNodeType.yaml"
+      ],
+      "review": "likely illustrative placeholder; exclude from automatic selection"
+    },
+    {
+      "id": "101534439290003",
+      "uri": "rbxassetid://101534439290003",
+      "sourcePaths": [
+        "resources/boneheads/character-controller.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "108395972232389",
+      "uri": "rbxassetid://108395972232389",
+      "sourcePaths": [
+        "resources/boneheads/character-controller.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "116517673048325",
+      "uri": "rbxassetid://116517673048325",
+      "sourcePaths": [
+        "resources/boneheads/character-controller.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "121802838137152",
+      "uri": "rbxassetid://121802838137152",
+      "sourcePaths": [
+        "resources/boneheads/character-controller.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "71984145361462",
+      "uri": "rbxassetid://71984145361462",
+      "sourcePaths": [
+        "resources/boneheads/character-controller.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "90425900536225",
+      "uri": "rbxassetid://90425900536225",
+      "sourcePaths": [
+        "resources/boneheads/character-controller.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "3344650532",
+      "uri": "rbxassetid://3344650532",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5915693819",
+      "uri": "rbxassetid://5915693819",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6905802778",
+      "uri": "rbxassetid://6905802778",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6998633654",
+      "uri": "rbxassetid://6998633654",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md",
+        "resources/modules/surface-art.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6998635824",
+      "uri": "rbxassetid://6998635824",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md",
+        "resources/modules/surface-art.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7027440823",
+      "uri": "rbxassetid://7027440823",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md",
+        "resources/modules/photo-booth.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7344843157",
+      "uri": "rbxassetid://7344843157",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7719817462",
+      "uri": "rbxassetid://7719817462",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "emote bar image example"
+    },
+    {
+      "id": "7720292217",
+      "uri": "rbxassetid://7720292217",
+      "sourcePaths": [
+        "resources/modules/emote-bar.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "emote bar image example 2"
+    },
+    {
+      "id": "1838673350",
+      "uri": "rbxassetid://1838673350",
+      "sourcePaths": [
+        "resources/modules/event-sequencer.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "event sequencer sound example"
+    },
+    {
+      "id": "3695333486",
+      "uri": "rbxassetid://3695333486",
+      "sourcePaths": [
+        "resources/modules/event-sequencer.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "event sequencer animation example"
+    },
+    {
+      "id": "6899663224",
+      "uri": "rbxassetid://6899663224",
+      "sourcePaths": [
+        "resources/modules/photo-booth.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7018713114",
+      "uri": "rbxassetid://7018713114",
+      "sourcePaths": [
+        "resources/modules/photo-booth.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7027440891",
+      "uri": "rbxassetid://7027440891",
+      "sourcePaths": [
+        "resources/modules/photo-booth.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7743999789",
+      "uri": "rbxassetid://7743999789",
+      "sourcePaths": [
+        "resources/modules/photo-booth.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7744000850",
+      "uri": "rbxassetid://7744000850",
+      "sourcePaths": [
+        "resources/modules/photo-booth.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "950538356",
+      "uri": "rbxassetid://950538356",
+      "sourcePaths": [
+        "resources/modules/photo-booth.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8025860488",
+      "uri": "rbxassetid://8025860488",
+      "sourcePaths": [
+        "resources/modules/scavenger-hunt.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8073794477",
+      "uri": "rbxassetid://8073794477",
+      "sourcePaths": [
+        "resources/modules/scavenger-hunt.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8073794624",
+      "uri": "rbxassetid://8073794624",
+      "sourcePaths": [
+        "resources/modules/scavenger-hunt.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8081777495",
+      "uri": "rbxassetid://8081777495",
+      "sourcePaths": [
+        "resources/modules/scavenger-hunt.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8167172095",
+      "uri": "rbxassetid://8167172095",
+      "sourcePaths": [
+        "resources/modules/scavenger-hunt.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "3334538554",
+      "uri": "rbxassetid://3334538554",
+      "sourcePaths": [
+        "resources/modules/social-interactions.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5911729486",
+      "uri": "rbxassetid://5911729486",
+      "sourcePaths": [
+        "resources/modules/social-interactions.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7322508294",
+      "uri": "rbxassetid://7322508294",
+      "sourcePaths": [
+        "resources/modules/surface-art.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "7322547665",
+      "uri": "rbxassetid://7322547665",
+      "sourcePaths": [
+        "resources/modules/surface-art.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8072764852",
+      "uri": "rbxassetid://8072764852",
+      "sourcePaths": [
+        "resources/modules/surface-art.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8072765021",
+      "uri": "rbxassetid://8072765021",
+      "sourcePaths": [
+        "resources/modules/surface-art.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "8076723774",
+      "uri": "rbxassetid://8076723774",
+      "sourcePaths": [
+        "resources/modules/surface-art.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "1266170131",
+      "uri": "rbxassetid://1266170131",
+      "sourcePaths": [
+        "sound/objects.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "texture",
+      "label": "particle texture example"
+    },
+    {
+      "id": "1835405646",
+      "uri": "rbxassetid://1835405646",
+      "sourcePaths": [
+        "sound/objects.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "sound example 1"
+    },
+    {
+      "id": "14978048121",
+      "uri": "rbxassetid://14978048121",
+      "sourcePaths": [
+        "studio/plugins.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5833235272",
+      "uri": "rbxassetid://5833235272",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5833323391",
+      "uri": "rbxassetid://5833323391",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5857851618",
+      "uri": "rbxassetid://5857851618",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5857851812",
+      "uri": "rbxassetid://5857851812",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5857892330",
+      "uri": "rbxassetid://5857892330",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5857892405",
+      "uri": "rbxassetid://5857892405",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5857931724",
+      "uri": "rbxassetid://5857931724",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5860841663",
+      "uri": "rbxassetid://5860841663",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5860841737",
+      "uri": "rbxassetid://5860841737",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6711256324",
+      "uri": "rbxassetid://6711256324",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6772783963",
+      "uri": "rbxassetid://6772783963",
+      "sourcePaths": [
+        "tutorials/curriculums/artist/work-with-particle-emitters.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14302399641",
+      "uri": "rbxassetid://14302399641",
+      "sourcePaths": [
+        "tutorials/curriculums/core/building/create-basic-visual-effects.md",
+        "tutorials/curriculums/environmental-art/construct-your-world.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "texture",
+      "label": "visual effects texture 2"
+    },
+    {
+      "id": "8983307836",
+      "uri": "rbxassetid://8983307836",
+      "sourcePaths": [
+        "tutorials/curriculums/core/building/create-basic-visual-effects.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "texture",
+      "label": "visual effects texture 1"
+    },
+    {
+      "id": "10714362544",
+      "uri": "rbxassetid://10714362544",
+      "sourcePaths": [
+        "tutorials/curriculums/environmental-art/construct-your-world.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "texture",
+      "label": "cloud texture"
+    },
+    {
+      "id": "10714433747",
+      "uri": "rbxassetid://10714433747",
+      "sourcePaths": [
+        "tutorials/curriculums/environmental-art/construct-your-world.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "texture",
+      "label": "foreground cloud layer"
+    },
+    {
+      "id": "14304826831",
+      "uri": "rbxassetid://14304826831",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "directional fade"
+    },
+    {
+      "id": "14304826876",
+      "uri": "rbxassetid://14304826876",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14304826985",
+      "uri": "rbxassetid://14304826985",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "multi-directional fade"
+    },
+    {
+      "id": "14304827147",
+      "uri": "rbxassetid://14304827147",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14304827265",
+      "uri": "rbxassetid://14304827265",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "inverted trapezoid"
+    },
+    {
+      "id": "14304827304",
+      "uri": "rbxassetid://14304827304",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14304828123",
+      "uri": "rbxassetid://14304828123",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "trapezoid"
+    },
+    {
+      "id": "14304828203",
+      "uri": "rbxassetid://14304828203",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14305849451",
+      "uri": "rbxassetid://14305849451",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "opposite directional fade"
+    },
+    {
+      "id": "14309094641",
+      "uri": "rbxassetid://14309094641",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14309094777",
+      "uri": "rbxassetid://14309094777",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14309187238",
+      "uri": "rbxassetid://14309187238",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14309187282",
+      "uri": "rbxassetid://14309187282",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14309518613",
+      "uri": "rbxassetid://14309518613",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "border fade"
+    },
+    {
+      "id": "14309518632",
+      "uri": "rbxassetid://14309518632",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14309678549",
+      "uri": "rbxassetid://14309678549",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "pink team icon"
+    },
+    {
+      "id": "14309678581",
+      "uri": "rbxassetid://14309678581",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14309678670",
+      "uri": "rbxassetid://14309678670",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "green team icon"
+    },
+    {
+      "id": "14309678701",
+      "uri": "rbxassetid://14309678701",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14400935446",
+      "uri": "rbxassetid://14400935446",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14400935532",
+      "uri": "rbxassetid://14400935532",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14401148736",
+      "uri": "rbxassetid://14401148736",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "rectangular hit marker"
+    },
+    {
+      "id": "14401148777",
+      "uri": "rbxassetid://14401148777",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14462567888",
+      "uri": "rbxassetid://14462567888",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "14462567943",
+      "uri": "rbxassetid://14462567943",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "18308372558",
+      "uri": "rbxassetid://18308372558",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "18308372597",
+      "uri": "rbxassetid://18308372597",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "18308375035",
+      "uri": "rbxassetid://18308375035",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "blast button"
+    },
+    {
+      "id": "18308375067",
+      "uri": "rbxassetid://18308375067",
+      "sourcePaths": [
+        "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "122652394532816",
+      "uri": "rbxassetid://122652394532816",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/animation/play-character-animations.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "walk example"
+    },
+    {
+      "id": "3716468774",
+      "uri": "rbxassetid://3716468774",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/animation/play-character-animations.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "animation",
+      "label": "fall backwards"
+    },
+    {
+      "id": "1841461968",
+      "uri": "rbxassetid://1841461968",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/audio/add-2D-audio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "upbeat loop example"
+    },
+    {
+      "id": "3422389728",
+      "uri": "rbxassetid://3422389728",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/audio/add-2D-audio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "retro jingle"
+    },
+    {
+      "id": "9113723699",
+      "uri": "rbxassetid://9113723699",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/audio/add-2D-audio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "chomp"
+    },
+    {
+      "id": "1516791621",
+      "uri": "rbxassetid://1516791621",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/audio/add-3D-audio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "rain"
+    },
+    {
+      "id": "1846248593",
+      "uri": "rbxassetid://1846248593",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/audio/add-3D-audio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "celebration"
+    },
+    {
+      "id": "5930776613",
+      "uri": "rbxassetid://5930776613",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/audio/add-3D-audio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "sliding metal gate"
+    },
+    {
+      "id": "92917410841704",
+      "uri": "rbxassetid://92917410841704",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/audio/add-3D-audio.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "instructional voice"
+    },
+    {
+      "id": "6593020923",
+      "uri": "rbxassetid://6593020923",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/input-and-camera/detect-user-input.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "92628145",
+      "uri": "rbxassetid://92628145",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/input-and-camera/detect-user-input.md",
+        "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "player tool hotbar image"
+    },
+    {
+      "id": "161998893",
+      "uri": "rbxassetid://161998893",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/lighting/enhance-indoor-environments.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "162001887",
+      "uri": "rbxassetid://162001887",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/lighting/enhance-indoor-environments.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "162001897",
+      "uri": "rbxassetid://162001897",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/lighting/enhance-indoor-environments.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "162001904",
+      "uri": "rbxassetid://162001904",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/lighting/enhance-indoor-environments.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "162001919",
+      "uri": "rbxassetid://162001919",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/lighting/enhance-indoor-environments.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "162001926",
+      "uri": "rbxassetid://162001926",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/lighting/enhance-indoor-environments.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "130113322",
+      "uri": "rbxassetid://130113322",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "tool activate"
+    },
+    {
+      "id": "282906960",
+      "uri": "rbxassetid://282906960",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "audio",
+      "label": "tool equip"
+    },
+    {
+      "id": "92656610",
+      "uri": "rbxassetid://92656610",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "mesh",
+      "label": "player tool example mesh"
+    },
+    {
+      "id": "92658105",
+      "uri": "rbxassetid://92658105",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5673786644",
+      "uri": "rbxassetid://5673786644",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/ui/create-a-score-bar.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "crown icon"
+    },
+    {
+      "id": "91715286435585",
+      "uri": "rbxassetid://91715286435585",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/ui/create-hud-meters.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "heart icon"
+    },
+    {
+      "id": "101125859760167",
+      "uri": "rbxassetid://101125859760167",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/ui/interactive-ui.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "104919049969988",
+      "uri": "rbxassetid://104919049969988",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/ui/interactive-ui.md",
+        "ui/styling/css-comparisons.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "gear icon"
+    },
+    {
+      "id": "5577404210",
+      "uri": "rbxassetid://5577404210",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/ui/interactive-ui.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "close button icon"
+    },
+    {
+      "id": "90019827067389",
+      "uri": "rbxassetid://90019827067389",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/ui/interactive-ui.md"
+      ],
+      "review": "previously categorized; availability unverified",
+      "type": "image",
+      "label": "audio note and burst icon"
+    },
+    {
+      "id": "2903918852",
+      "uri": "rbxassetid://2903918852",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/basic-particle-effects.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "16811365086",
+      "uri": "rbxassetid://16811365086",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md",
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "16829556885",
+      "uri": "rbxassetid://16829556885",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md",
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "16830667309",
+      "uri": "rbxassetid://16830667309",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md",
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "16830673704",
+      "uri": "rbxassetid://16830673704",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "17023930265",
+      "uri": "rbxassetid://17023930265",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "17082061238",
+      "uri": "rbxassetid://17082061238",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md",
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "17363668312",
+      "uri": "rbxassetid://17363668312",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "17363669906",
+      "uri": "rbxassetid://17363669906",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "17581858560",
+      "uri": "rbxassetid://17581858560",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-volcanoes.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "16808075391",
+      "uri": "rbxassetid://16808075391",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "16808804567",
+      "uri": "rbxassetid://16808804567",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "16828911033",
+      "uri": "rbxassetid://16828911033",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "4787437624",
+      "uri": "rbxassetid://4787437624",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/create-waterfalls.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "3845808160",
+      "uri": "rbxassetid://3845808160",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/custom-particle-effects.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6060542021",
+      "uri": "rbxassetid://6060542021",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/laser-traps-with-beams.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "6101261905",
+      "uri": "rbxassetid://6101261905",
+      "sourcePaths": [
+        "tutorials/use-case-tutorials/vfx/use-particles-for-explosions.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    },
+    {
+      "id": "5608384572",
+      "uri": "rbxassetid://5608384572",
+      "sourcePaths": [
+        "ui/video-frames.md"
+      ],
+      "review": "literal source reference; type and availability unverified"
+    }
+  ]
+}
