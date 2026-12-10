@@ -38,7 +38,7 @@ def read_xml(raw):
         def fix(m):
             n=int(m[1] or m[2],16 if m[1] else 10)
             return b'&#65533;' if n not in (9,10,13) and (n<32 or 0xd800<=n<=0xdfff or n>0x10ffff or n in (0xfffe,0xffff)) else m[0]
-        return ET.fromstring(re.sub(rb'&#(?:x([0-9a-fA-F]+)|([0-9]+));',fix,raw)),True)
+        return ET.fromstring(re.sub(rb'&#(?:x([0-9a-fA-F]+)|([0-9]+));',fix,raw)),True
 
 def geometry_key(data):
     root=ET.fromstring(data)
