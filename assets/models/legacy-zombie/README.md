@@ -1,0 +1,3 @@
+# Historical level geometry
+
+Source: Old-Open-Source-Levels-master.zip / ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl, second Model named Model (zero-based index 1). MIT, copyright (c) 2020 Roblox Corporation; see ../legacy-crossroads/LICENSE (same source archive). 16 primitive Parts extracted from actual XML, two ManualWeld instances omitted, original hierarchy flattened and new references created. Relative positions, rotations, size, BrickColor and shape retained (numeric rounding); anchoring and collision enabled, touch disabled. No scripts, remote assets or original generation behavior. Visual purpose of the generic source model was not established; inspect in Studio before use. Studio test pending.

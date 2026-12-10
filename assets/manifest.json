@@ -476,6 +476,34 @@
       "gitBlobSHA": "c38c4960b7c3a48ef08d294592a5089931bb542a",
       "verification": "geometry reconstructed; local XML class/part-count/reference assertions passed; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "overhead-ramp",
+      "path": "assets/models/legacy-crossroads/overhead-ramp.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "Overhead Ramp",
+      "sourceModelIndex": 0,
+      "partCount": 25,
+      "removedClasses": [],
+      "verification": "source XML inspected; primitive geometry reconstructed, minor numerical rounding; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "zombie-level-geometry",
+      "path": "assets/models/legacy-zombie/level-geometry.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+      "sourceModel": "Model",
+      "sourceModelIndex": 1,
+      "partCount": 16,
+      "removedClasses": [
+        "ManualWeld"
+      ],
+      "verification": "source XML inspected; primitive geometry reconstructed, minor numerical rounding; Studio import pending",
+      "dependencies": []
     }
   ]
 }

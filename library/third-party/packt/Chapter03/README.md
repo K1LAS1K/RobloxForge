@@ -1,0 +1,3 @@
+# Chapter 3 — archived educational examples
+
+MIT, Packt 2020, see ../LICENSE. Original source files from the uploaded Coding-Roblox-Games-Made-Easy-main.zip. Four additional files were read in full (Table, Vector, Instance, String). They have no network, external asset loader, remote execution or dynamic evaluation calls. These are teaching snippets, not production systems. Instance creates a Part in workspace; Vector needs Roblox data types; String demonstrates historical coercion (prefer explicit tonumber checks). Table uses table.getn, prefer # on dense arrays. Earlier Bool, Number and Dictionary examples use normalized line endings. No auto execution; not under src/. Runtime tests pending. See knowledge/security/source-rescan.md.
