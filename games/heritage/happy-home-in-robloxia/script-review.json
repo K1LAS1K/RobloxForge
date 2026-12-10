@@ -1,0 +1,66 @@
+[
+  {
+    "class": "Script",
+    "name": "TVScript",
+    "index": 0,
+    "sourceSHA256": "8a7aa987135b833d2d46d8f378af84ba4308065ce56165fa9a9f542faccf4087",
+    "sourceBytes": 1345,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 1,
+    "sourceSHA256": "8862a3ea6a31ceeba589a82c905bd74c08fce28b77a0aae7d92ba39f192b3cb5",
+    "sourceBytes": 5439,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "VehicleScript",
+    "index": 2,
+    "sourceSHA256": "4ae3f313e647e230fee0873758b1600658cb8278cdfb1dd3105f626140e323ba",
+    "sourceBytes": 4732,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "VehicleSmashScript",
+    "index": 3,
+    "sourceSHA256": "f13006caa4a422dcc79aeadae702a24ca164dd5f01818dec9402289819f42dd7",
+    "sourceBytes": 6995,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "DoorScript",
+    "index": 4,
+    "sourceSHA256": "f4baea62c9e526be435406a994d63dd853d6c361d6001c9e967555639b9ed1d9",
+    "sourceBytes": 4974,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "DoorScript",
+    "index": 5,
+    "sourceSHA256": "f4baea62c9e526be435406a994d63dd853d6c361d6001c9e967555639b9ed1d9",
+    "sourceBytes": 4974,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

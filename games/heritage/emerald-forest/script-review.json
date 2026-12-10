@@ -1,0 +1,318 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 0,
+    "sourceSHA256": "3f4b99dd22b4bb4528fa871b81722f22e2ac37e2c1bc585ec76f2663bd9861ed",
+    "sourceBytes": 554,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 1,
+    "sourceSHA256": "9149bdadfd27d996a418ac75e7310ff4a8e5e494ef10093e434a687cc424d4c8",
+    "sourceBytes": 556,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 2,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RemoveSnaps",
+    "index": 0,
+    "sourceSHA256": "7e64b65603776fa4f8fdc6d1b00beada4d2f92667dce8ea3b4667ec285c25ea9",
+    "sourceBytes": 334,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Notes",
+    "index": 1,
+    "sourceSHA256": "b6bf2bae1e163c90ef538b12aedb6cdb167bfd7a8406dfb6ad4f6f585a0cb402",
+    "sourceBytes": 4450,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 2,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 3,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 4,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 5,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 6,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 7,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 8,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 9,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 10,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 11,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bird",
+    "index": 12,
+    "sourceSHA256": "91d54979915bf1801cf2a39af6d95ccdfca8b133cf6c967c2e99216f686c9fe3",
+    "sourceBytes": 1431,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "LinkedLeaderboard",
+    "index": 13,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "MoveScriptToPlayer",
+    "index": 14,
+    "sourceSHA256": "31ff8eb8ccac522479f71a5a4a50ae1c6406675dac02a2ad97e51e2c8df30366",
+    "sourceBytes": 387,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Leap",
+    "index": 15,
+    "sourceSHA256": "2ac774b983efef042c156b9ae136d887ae9bcc028ff2b7f8c9797c441b824730",
+    "sourceBytes": 301,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "MessageBox",
+    "index": 16,
+    "sourceSHA256": "893dcf064acee07d8ac0a091b4078f8171ad3147b2f89c753d22dfc0bb92466f",
+    "sourceBytes": 702,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 17,
+    "sourceSHA256": "04736c0237ed4a46ca1b82adbbd17b7736ca4ef8d47c4e74084efc715552157f",
+    "sourceBytes": 587,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Arrow",
+    "index": 18,
+    "sourceSHA256": "dab7bb312e6ce26bff90f3fbad3ddb9f8aa60812d7dde2a66e0ad74708fab69e",
+    "sourceBytes": 984,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bow",
+    "index": 19,
+    "sourceSHA256": "55d30995ca7f190b14bab0dc16f1adf28784862c33c330b183ebd5dc7da6c221",
+    "sourceBytes": 1442,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Arrow",
+    "index": 20,
+    "sourceSHA256": "85cb1d69769437fccfc26d4e0e23dcf4f972594e96366729de16999e88993aad",
+    "sourceBytes": 983,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bow",
+    "index": 21,
+    "sourceSHA256": "8a7219a0f5a45ef2528979a8c68fe89746a426b6b4939d94458fc54c1768e761",
+    "sourceBytes": 1440,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SwordScript",
+    "index": 22,
+    "sourceSHA256": "7a3f3d8093c52bd3352c40fe7aa5e7263b3deec764428a066ff854ceb59c17bc",
+    "sourceBytes": 3087,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Slingshot",
+    "index": 23,
+    "sourceSHA256": "fea3fdb3f5eca4e369de33c2d4331df62cee6087d0642645fd608a949d206d69",
+    "sourceBytes": 2834,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PelletScript",
+    "index": 24,
+    "sourceSHA256": "5971e71347adfb0bf15150c57e3f5f3193520bf6c1f7b6ef143e8c06e4f54808",
+    "sourceBytes": 919,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SwordScript",
+    "index": 25,
+    "sourceSHA256": "65ceeac8168918f294b2ece26a698405e8976719cf3753ef32325406d270f2df",
+    "sourceBytes": 3088,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  }
+]

@@ -1,0 +1,2618 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 0,
+    "sourceSHA256": "3f4b99dd22b4bb4528fa871b81722f22e2ac37e2c1bc585ec76f2663bd9861ed",
+    "sourceBytes": 554,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 1,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 2,
+    "sourceSHA256": "74f656ead3dad2ac29d6273707f7ddb312ee23872f60c86cf00b9e331ac0bc03",
+    "sourceBytes": 908,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Note to team members! |UPDATED| READ THIS",
+    "index": 0,
+    "sourceSHA256": "9981db2e7405dae151346c512d6d09bdb4f0c3a8130347b93b0f9d6b3a4d50c4",
+    "sourceBytes": 559,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 1,
+    "sourceSHA256": "43a5d49b62919130d2599ac26c0bb0d124a46adf1008109d4229f552413a22e0",
+    "sourceBytes": 2339,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 2,
+    "sourceSHA256": "92364bf4921d0b864c9c6d4b380f470ddee368854b5db14953d1b1f6a31e557c",
+    "sourceBytes": 1952,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 3,
+    "sourceSHA256": "6b4f6bc403d58d21f017ced1f2083c8e54f3b44224d700d5333062941d2c20d7",
+    "sourceBytes": 2332,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 4,
+    "sourceSHA256": "c3fd1fa53992c175a5d9ca9fc4e0cf2396af524f3bbaf02ee4604fcda27b8eac",
+    "sourceBytes": 2330,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 5,
+    "sourceSHA256": "1ab1bd1f9e0a9031a262183bc3080fffe61b98b19c2bf786f23a494be64abc71",
+    "sourceBytes": 2232,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 6,
+    "sourceSHA256": "f665352a38e14a54eb3c2d7d4da26399f73648e164f3aed81cd8fa5e0aaf9831",
+    "sourceBytes": 72,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 7,
+    "sourceSHA256": "0dd51735a751ba36ad7b72dadcb4fc1ac4d4b4a08cc6cb9ec89055f70383fc71",
+    "sourceBytes": 122,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 8,
+    "sourceSHA256": "de77c9bafe9ab3321a49e8204f16ddf6e43854d87666fb38a82fedf49372c40f",
+    "sourceBytes": 122,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 9,
+    "sourceSHA256": "98104778bec835d0d581201eb55039035e7f94756900ff502073f439b29aa794",
+    "sourceBytes": 122,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 10,
+    "sourceSHA256": "73fc205eadc5e8286cbb2524d57238dbc2f172db4a42d6ed2cfe22e66f182012",
+    "sourceBytes": 122,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 11,
+    "sourceSHA256": "21e97f17b283e7a92ab7df27703c6a8b5407012a6b4a9b55b8ce5ec77c492c90",
+    "sourceBytes": 1304,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 12,
+    "sourceSHA256": "f289ba46d82a212715d510e52c54d702b844b00750025b5f15a29ac8411af7f9",
+    "sourceBytes": 411,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 13,
+    "sourceSHA256": "fd8e0bbe42f288b28a8e905d55a200fe19496e421d032136bf65d0ac69a3f521",
+    "sourceBytes": 197,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 14,
+    "sourceSHA256": "bbb967ea40938fa05879b4510c1000c752fa7c097e0dc856e21307b47c1a4b31",
+    "sourceBytes": 1100,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "LinkedLeaderboard",
+    "index": 15,
+    "sourceSHA256": "10bd0e8dbaab9aa50303c84b52dc13f1f1ac9f9c692f428fae5ce969895d7499",
+    "sourceBytes": 3870,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 16,
+    "sourceSHA256": "5fa84d749828314ece96a170406ff65f36e6d9b6a1f2737a0a93d286155daf98",
+    "sourceBytes": 268,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 17,
+    "sourceSHA256": "5fa84d749828314ece96a170406ff65f36e6d9b6a1f2737a0a93d286155daf98",
+    "sourceBytes": 268,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 18,
+    "sourceSHA256": "5fa84d749828314ece96a170406ff65f36e6d9b6a1f2737a0a93d286155daf98",
+    "sourceBytes": 268,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 19,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 20,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 21,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 22,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 23,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 24,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 25,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 26,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 27,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 28,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 29,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 30,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 31,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 32,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 33,
+    "sourceSHA256": "3cfd7a543736f70a2894ea26f6ba4f26579f2a2da78cb9091470dc510a9b8d9b",
+    "sourceBytes": 524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 34,
+    "sourceSHA256": "62d07ae1e0bec169aeecbfa22ed23da6bbf2841652238b2026bf880a9c638168",
+    "sourceBytes": 261,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 35,
+    "sourceSHA256": "21e97f17b283e7a92ab7df27703c6a8b5407012a6b4a9b55b8ce5ec77c492c90",
+    "sourceBytes": 1304,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 36,
+    "sourceSHA256": "f289ba46d82a212715d510e52c54d702b844b00750025b5f15a29ac8411af7f9",
+    "sourceBytes": 411,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "FallScript",
+    "index": 37,
+    "sourceSHA256": "2067e575c1ab7c5c18c754685a6112de3f693bc934785031b7ed3135d2829d98",
+    "sourceBytes": 85,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "FindPlayer",
+    "index": 38,
+    "sourceSHA256": "2eed7ef60ff9c405422bc9468d3146f9cfb38bd82f826476909aacf519dddf65",
+    "sourceBytes": 131,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Tag",
+    "index": 39,
+    "sourceSHA256": "e02c24a3591c3d0c82137b2200ed1ce653c23b603dc2e645041b48810daf2835",
+    "sourceBytes": 306,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 40,
+    "sourceSHA256": "bbb967ea40938fa05879b4510c1000c752fa7c097e0dc856e21307b47c1a4b31",
+    "sourceBytes": 1100,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Activate",
+    "index": 41,
+    "sourceSHA256": "0ea7d9ace7f56cc744e2a6af3ac9955ef5a0ced087365b0c1fbaee336567cfad",
+    "sourceBytes": 421,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 42,
+    "sourceSHA256": "13eb1524a8fe9cb2920a12cdc3f17392a6eca72070e7bca6cdd21f3f2378e202",
+    "sourceBytes": 136,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 43,
+    "sourceSHA256": "17cd9ae9f56f50e7404d528cdc3103bf68dfd50d22fc55f6e57f3ef33f8efda6",
+    "sourceBytes": 182,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Note to team members!",
+    "index": 44,
+    "sourceSHA256": "33ce1bedf3bbf234a9d2dd479254907903c24fe0e4a93a6cb6b83e0353b36611",
+    "sourceBytes": 444,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 45,
+    "sourceSHA256": "e62c41fc86893cd009aba2c56484c0d23d02a155ba1d411a807a042b241b62f7",
+    "sourceBytes": 46,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 46,
+    "sourceSHA256": "20b7fcdabb62dbf07b9d6822672eb753160d9f96cf4244cf3afb0b125c6e7a4c",
+    "sourceBytes": 783,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 47,
+    "sourceSHA256": "1139311bba361cf906b58ca68e7295c4de308e217e7571caa216f42d434c629b",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 48,
+    "sourceSHA256": "045cc6dd06abd51b27a210c2f1a524ef4e8ca528d0f303d2a1c68ffc91988240",
+    "sourceBytes": 2838,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 49,
+    "sourceSHA256": "9d850e7fe13158e6d9578871ea671d6ef5c12e9dc8e8b7d31957a6bc07279044",
+    "sourceBytes": 784,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 50,
+    "sourceSHA256": "415f58c81657bc9af91442f404e8ea86588a5c781df40addb62e7913eb529c54",
+    "sourceBytes": 785,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 51,
+    "sourceSHA256": "f9841323722c4674d88e96def9e6dba3ace994141b053789823e52e197bfe05f",
+    "sourceBytes": 403,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 52,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 53,
+    "sourceSHA256": "6c99aa341d384ac5673359e6d2db91ff9d92c49ea404820357fb1e82124fa9b3",
+    "sourceBytes": 183,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 54,
+    "sourceSHA256": "d130ce1023d8b3d5757068dc2c3a44e916f6e3b81c98d6d3c6a0e321f6423900",
+    "sourceBytes": 1610,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 55,
+    "sourceSHA256": "1139311bba361cf906b58ca68e7295c4de308e217e7571caa216f42d434c629b",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 56,
+    "sourceSHA256": "1139311bba361cf906b58ca68e7295c4de308e217e7571caa216f42d434c629b",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 57,
+    "sourceSHA256": "be2f0f5f0f698281b2bd326b27c5b3141904a01565fc7e20a482326c3996e763",
+    "sourceBytes": 128,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 58,
+    "sourceSHA256": "e62c41fc86893cd009aba2c56484c0d23d02a155ba1d411a807a042b241b62f7",
+    "sourceBytes": 46,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 59,
+    "sourceSHA256": "20b7fcdabb62dbf07b9d6822672eb753160d9f96cf4244cf3afb0b125c6e7a4c",
+    "sourceBytes": 783,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 60,
+    "sourceSHA256": "1139311bba361cf906b58ca68e7295c4de308e217e7571caa216f42d434c629b",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 61,
+    "sourceSHA256": "045cc6dd06abd51b27a210c2f1a524ef4e8ca528d0f303d2a1c68ffc91988240",
+    "sourceBytes": 2838,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 62,
+    "sourceSHA256": "9d850e7fe13158e6d9578871ea671d6ef5c12e9dc8e8b7d31957a6bc07279044",
+    "sourceBytes": 784,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 63,
+    "sourceSHA256": "415f58c81657bc9af91442f404e8ea86588a5c781df40addb62e7913eb529c54",
+    "sourceBytes": 785,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 64,
+    "sourceSHA256": "f9841323722c4674d88e96def9e6dba3ace994141b053789823e52e197bfe05f",
+    "sourceBytes": 403,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 65,
+    "sourceSHA256": "6c99aa341d384ac5673359e6d2db91ff9d92c49ea404820357fb1e82124fa9b3",
+    "sourceBytes": 183,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 66,
+    "sourceSHA256": "d130ce1023d8b3d5757068dc2c3a44e916f6e3b81c98d6d3c6a0e321f6423900",
+    "sourceBytes": 1610,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 67,
+    "sourceSHA256": "e62c41fc86893cd009aba2c56484c0d23d02a155ba1d411a807a042b241b62f7",
+    "sourceBytes": 46,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 68,
+    "sourceSHA256": "20b7fcdabb62dbf07b9d6822672eb753160d9f96cf4244cf3afb0b125c6e7a4c",
+    "sourceBytes": 783,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 69,
+    "sourceSHA256": "1139311bba361cf906b58ca68e7295c4de308e217e7571caa216f42d434c629b",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 70,
+    "sourceSHA256": "d130ce1023d8b3d5757068dc2c3a44e916f6e3b81c98d6d3c6a0e321f6423900",
+    "sourceBytes": 1610,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 71,
+    "sourceSHA256": "045cc6dd06abd51b27a210c2f1a524ef4e8ca528d0f303d2a1c68ffc91988240",
+    "sourceBytes": 2838,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 72,
+    "sourceSHA256": "9d850e7fe13158e6d9578871ea671d6ef5c12e9dc8e8b7d31957a6bc07279044",
+    "sourceBytes": 784,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 73,
+    "sourceSHA256": "415f58c81657bc9af91442f404e8ea86588a5c781df40addb62e7913eb529c54",
+    "sourceBytes": 785,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 74,
+    "sourceSHA256": "f9841323722c4674d88e96def9e6dba3ace994141b053789823e52e197bfe05f",
+    "sourceBytes": 403,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 75,
+    "sourceSHA256": "6c99aa341d384ac5673359e6d2db91ff9d92c49ea404820357fb1e82124fa9b3",
+    "sourceBytes": 183,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 76,
+    "sourceSHA256": "e62c41fc86893cd009aba2c56484c0d23d02a155ba1d411a807a042b241b62f7",
+    "sourceBytes": 46,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 77,
+    "sourceSHA256": "20b7fcdabb62dbf07b9d6822672eb753160d9f96cf4244cf3afb0b125c6e7a4c",
+    "sourceBytes": 783,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 78,
+    "sourceSHA256": "1139311bba361cf906b58ca68e7295c4de308e217e7571caa216f42d434c629b",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 79,
+    "sourceSHA256": "045cc6dd06abd51b27a210c2f1a524ef4e8ca528d0f303d2a1c68ffc91988240",
+    "sourceBytes": 2838,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 80,
+    "sourceSHA256": "9d850e7fe13158e6d9578871ea671d6ef5c12e9dc8e8b7d31957a6bc07279044",
+    "sourceBytes": 784,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 81,
+    "sourceSHA256": "415f58c81657bc9af91442f404e8ea86588a5c781df40addb62e7913eb529c54",
+    "sourceBytes": 785,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 82,
+    "sourceSHA256": "f9841323722c4674d88e96def9e6dba3ace994141b053789823e52e197bfe05f",
+    "sourceBytes": 403,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 83,
+    "sourceSHA256": "6c99aa341d384ac5673359e6d2db91ff9d92c49ea404820357fb1e82124fa9b3",
+    "sourceBytes": 183,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 84,
+    "sourceSHA256": "d130ce1023d8b3d5757068dc2c3a44e916f6e3b81c98d6d3c6a0e321f6423900",
+    "sourceBytes": 1610,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 85,
+    "sourceSHA256": "e62c41fc86893cd009aba2c56484c0d23d02a155ba1d411a807a042b241b62f7",
+    "sourceBytes": 46,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 86,
+    "sourceSHA256": "20b7fcdabb62dbf07b9d6822672eb753160d9f96cf4244cf3afb0b125c6e7a4c",
+    "sourceBytes": 783,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 87,
+    "sourceSHA256": "1139311bba361cf906b58ca68e7295c4de308e217e7571caa216f42d434c629b",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 88,
+    "sourceSHA256": "045cc6dd06abd51b27a210c2f1a524ef4e8ca528d0f303d2a1c68ffc91988240",
+    "sourceBytes": 2838,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 89,
+    "sourceSHA256": "9d850e7fe13158e6d9578871ea671d6ef5c12e9dc8e8b7d31957a6bc07279044",
+    "sourceBytes": 784,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 90,
+    "sourceSHA256": "415f58c81657bc9af91442f404e8ea86588a5c781df40addb62e7913eb529c54",
+    "sourceBytes": 785,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 91,
+    "sourceSHA256": "f9841323722c4674d88e96def9e6dba3ace994141b053789823e52e197bfe05f",
+    "sourceBytes": 403,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 92,
+    "sourceSHA256": "6c99aa341d384ac5673359e6d2db91ff9d92c49ea404820357fb1e82124fa9b3",
+    "sourceBytes": 183,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 93,
+    "sourceSHA256": "d130ce1023d8b3d5757068dc2c3a44e916f6e3b81c98d6d3c6a0e321f6423900",
+    "sourceBytes": 1610,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 94,
+    "sourceSHA256": "67f1f00505cdb39dd5b76c2c4478f68d4640f08368ee883aaa749b2f2910c114",
+    "sourceBytes": 450,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 95,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 96,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 97,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 98,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 99,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 100,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 101,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 102,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 103,
+    "sourceSHA256": "67f1f00505cdb39dd5b76c2c4478f68d4640f08368ee883aaa749b2f2910c114",
+    "sourceBytes": 450,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 104,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 105,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 106,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 107,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 108,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 109,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 110,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 111,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 112,
+    "sourceSHA256": "67f1f00505cdb39dd5b76c2c4478f68d4640f08368ee883aaa749b2f2910c114",
+    "sourceBytes": 450,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 113,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 114,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 115,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 116,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 117,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 118,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 119,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 120,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 121,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 122,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 123,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 124,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 125,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 126,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 127,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 128,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 129,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 130,
+    "sourceSHA256": "67f1f00505cdb39dd5b76c2c4478f68d4640f08368ee883aaa749b2f2910c114",
+    "sourceBytes": 450,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 131,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 132,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 133,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 134,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 135,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 136,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 137,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 138,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 139,
+    "sourceSHA256": "67f1f00505cdb39dd5b76c2c4478f68d4640f08368ee883aaa749b2f2910c114",
+    "sourceBytes": 450,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 140,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 141,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 142,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 143,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 144,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 145,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 146,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 147,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 148,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 149,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 150,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 151,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 152,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 153,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 154,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 155,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 156,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 157,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 158,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 159,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 160,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 161,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 162,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 163,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 164,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 165,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 166,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 167,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 168,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 169,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 170,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 171,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 172,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 173,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 174,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 175,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 176,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 177,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 178,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 179,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 180,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 181,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 182,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 183,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 184,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 185,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 186,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 187,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 188,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 189,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 190,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 191,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 192,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 193,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 194,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 195,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 196,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 197,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 198,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 199,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 200,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 201,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 202,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 203,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 204,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 205,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 206,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 207,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 208,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 209,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 210,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 211,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 212,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 213,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 214,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 215,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 216,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 217,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 218,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 219,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 220,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 221,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 222,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 223,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 224,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 225,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 226,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 227,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 228,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Splat",
+    "index": 229,
+    "sourceSHA256": "a33882ed565c7579054efc910465c52c146a119cee8416888f76745c954f32cd",
+    "sourceBytes": 506,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Robot",
+    "index": 230,
+    "sourceSHA256": "6c770275eb1416b578bf05e1b0ebdaeaf5b2a6500004d0c821a546f596495e18",
+    "sourceBytes": 23764,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 231,
+    "sourceSHA256": "829e004e3b196f0aaa5054fe6ef6252f6b92e60f1450505218fc317cb3a8059e",
+    "sourceBytes": 1093,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Respawn",
+    "index": 232,
+    "sourceSHA256": "5d8eb7eea26b9261fba258c04937655262bf8520464193b7cc376490b551b319",
+    "sourceBytes": 237,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 233,
+    "sourceSHA256": "eef504ff4965a465e4bf9623dfa724bf0e09c47e09536314d138338a43fe3ef2",
+    "sourceBytes": 1639,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillbotScript",
+    "index": 234,
+    "sourceSHA256": "29c4c2a94afb16372f96fd3c158be232804ad9a972ccd77dc4a2efa687d93402",
+    "sourceBytes": 2879,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KO",
+    "index": 235,
+    "sourceSHA256": "29658a9a014b4aa918fb6b371ab0d8c672d09e9d26c36f6b4abf6f1178b6bf1f",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 236,
+    "sourceSHA256": "dcb534d7e4f10bc456a16b414fa7388deea13d2069933cdda05411e395a36566",
+    "sourceBytes": 106,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GunRemove",
+    "index": 237,
+    "sourceSHA256": "dc1e5812923728cf5e82b7d9432fcc67c833d86edbe877ed85d483bf81286a68",
+    "sourceBytes": 298,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Reset",
+    "index": 238,
+    "sourceSHA256": "99ebdf195e19faadd24f14d6bfda2712d9f4aab12ea17582b10a93816a67d1e6",
+    "sourceBytes": 438,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Wheeeee",
+    "index": 239,
+    "sourceSHA256": "8c59a812b0c399466369bdf1c7ab6a5034d00520af3202169275badd59a18cb6",
+    "sourceBytes": 983,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BrickCleanup",
+    "index": 240,
+    "sourceSHA256": "64382ecf8207e80220ded931d44888b049c3f4da162700a954d92daf509fce35",
+    "sourceBytes": 108,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PaintballShooter",
+    "index": 241,
+    "sourceSHA256": "a88594436490d7ef34d3c8ab7c9e31ad08c93c4a2f7eac3da0a304958f6a6dad",
+    "sourceBytes": 1620,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Paintball",
+    "index": 242,
+    "sourceSHA256": "f9a71a57bb971393e91a5e8601b03b6ee0bf8d73088940472cd79e5a7369f6a3",
+    "sourceBytes": 1269,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Server Launcher",
+    "index": 243,
+    "sourceSHA256": "0a4320b2e98580e81b7572c038eced3520167245a5539ab7b53baba8947dbbd4",
+    "sourceBytes": 1940,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 244,
+    "sourceSHA256": "8cf3fedb87de5ce6fae9be5492fec145a97ac3e7fb5e64176f7c780ddf805c78",
+    "sourceBytes": 1619,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PaintballShooter",
+    "index": 245,
+    "sourceSHA256": "faab53c5f2f175519c77e5c4de3ac31442ab53221597342f255a13059fb936a7",
+    "sourceBytes": 2006,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BrickCleanup",
+    "index": 246,
+    "sourceSHA256": "16bc30ce21216c7cc5cf4927b95132e962a268aadceecbb85ad107bea9d06feb",
+    "sourceBytes": 111,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Paintball",
+    "index": 247,
+    "sourceSHA256": "38bd84cba948cb215064bc261f260c8650e2f31174d9dd67d4186be68b4011c2",
+    "sourceBytes": 1340,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PelletScript",
+    "index": 248,
+    "sourceSHA256": "b87ce2dafa9d96e89210706471072f8c74fa4783a27c893e598f98949252db49",
+    "sourceBytes": 1524,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Slingshot",
+    "index": 249,
+    "sourceSHA256": "a76f6d83cf8ca9fc8621e1bc1768969a79f5586ed873579255434daa376d1666",
+    "sourceBytes": 2854,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PlaneFlyer",
+    "index": 250,
+    "sourceSHA256": "642f7f2854b8a699d8f69794b94a0cd23309c71db2105d886d10d084c1984c4a",
+    "sourceBytes": 6853,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "FlyScript",
+    "index": 251,
+    "sourceSHA256": "ee6d98b826d768ff70046043b1d1d021a12f0f5c8dbb59ce926d43950a0d9a1f",
+    "sourceBytes": 194,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 252,
+    "sourceSHA256": "cb1e9c397e85150d2111cbb1bccab8c1253cd77557d1945131d27da2144efdba",
+    "sourceBytes": 1979,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

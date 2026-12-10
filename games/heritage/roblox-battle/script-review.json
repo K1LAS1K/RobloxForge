@@ -1,0 +1,1295 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "PingScript",
+    "index": 0,
+    "sourceSHA256": "8001ae1c6a47840816c6c41af3eec5b801aecc59f8708c26de60b58aadff22ff",
+    "sourceBytes": 431,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "RightArmCheck",
+    "index": 1,
+    "sourceSHA256": "5614c815b227e7d84c8bfd652914c6e1681059a7bea62e649783bb7a0acb39d3",
+    "sourceBytes": 415,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Autoequip",
+    "index": 2,
+    "sourceSHA256": "8db61703e251bb3897e61ce68ef6501cd2cc8d1b73e5c71f8424b47becc82c47",
+    "sourceBytes": 1328,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ForceFieldRemoval",
+    "index": 3,
+    "sourceSHA256": "d7a4316debd2e42c7e8ad55e0d7ec5a6894c0f8d7c4423a57e53fc806055f9a8",
+    "sourceBytes": 963,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "JumpLimiter",
+    "index": 4,
+    "sourceSHA256": "11bd6e714252eb69402fd0123ef9411fd193b8b7b6142937e83603dc718f91d4",
+    "sourceBytes": 1898,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CharacterAppearance",
+    "index": 5,
+    "sourceSHA256": "63d3c3f34a0f83f85a12bf8057d1252878ab0b4cb6e2086ad452304b57533521",
+    "sourceBytes": 2310,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "HitLocalScript",
+    "index": 6,
+    "sourceSHA256": "bc449d19c76f28eaf029ec06d608beb6ea7cfb64553d191dc517b6eb26ca9536",
+    "sourceBytes": 6375,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ActionButtonGuiScript",
+    "index": 7,
+    "sourceSHA256": "29020651ce6e13ec376921265088054b391321e85ed0afd362ec90ed53a1cbf9",
+    "sourceBytes": 10458,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ValueUpdater",
+    "index": 8,
+    "sourceSHA256": "de10b37b400b92a141c658cd3120399e7c6072ae7314b6cd1856c5f7db10c5b8",
+    "sourceBytes": 1089,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "BindableLocalScript",
+    "index": 9,
+    "sourceSHA256": "b4c6b8db6480c32cb48418bcc0fb3c20566ab01d4f4481f8c9ef7e429698381a",
+    "sourceBytes": 604,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "TouchDeviceCountScript",
+    "index": 10,
+    "sourceSHA256": "1ff215f4263026b625641a34e6e457b3b5ee21f0b572981a0beae1b9cab768a1",
+    "sourceBytes": 1255,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ScreenSizeScript",
+    "index": 11,
+    "sourceSHA256": "4c69a19885895436875d7ac2aa77c8a99330189ec726f367d6486e420b46319d",
+    "sourceBytes": 730,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "FragFeedGuiScript",
+    "index": 12,
+    "sourceSHA256": "63d8972d112d859f996fefd6c986b6340db9a2073e9de8c1994461ade89518b4",
+    "sourceBytes": 5319,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "RoundTimerGuiScript",
+    "index": 13,
+    "sourceSHA256": "4570e4fa314c23e018476ff612c502361b24c21a442cf2ffa9a2223046145f37",
+    "sourceBytes": 2232,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "BadgeGuiScript",
+    "index": 14,
+    "sourceSHA256": "076d4a53d7cd799614f976bd2f423843194459379dd0434f332dad3748ccc314",
+    "sourceBytes": 4998,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "NotificationScript",
+    "index": 15,
+    "sourceSHA256": "874ff5f3b27105c69b3c40bec0d5d83a7427aaa7c9300e2f0ce9e15820dc05b9",
+    "sourceBytes": 2790,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "VersionGuiScript",
+    "index": 16,
+    "sourceSHA256": "babbf9faebe38346f2b8e517ce3998b323b1c0eeaf2487c2670a2358aee79ec5",
+    "sourceBytes": 680,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CameraScript",
+    "index": 17,
+    "sourceSHA256": "9017a32c5de0f66bef3fa2914d85c9b3c61e754b8415a1d011cc5bcc2597f5a7",
+    "sourceBytes": 14019,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "StatGuiScript",
+    "index": 18,
+    "sourceSHA256": "d13837e4a6805062e4c540e7ecaba9ad61ea5358aeeb79ddad8bd7ead447d130",
+    "sourceBytes": 11141,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CameraMan",
+    "index": 19,
+    "sourceSHA256": "3be51ff9e6b5e7836fb0e4fdf2665eafdeec4a7f9211827c800f4a57284ffac2",
+    "sourceBytes": 3772,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "WalletGuiScript",
+    "index": 20,
+    "sourceSHA256": "f9f3e8ac101260d22a9137c9aba1b1c2b6aa3451ae2949e708a0238852c268b1",
+    "sourceBytes": 9338,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "NewInventoryMain",
+    "index": 21,
+    "sourceSHA256": "7df67daedb3d641e695dfcf8bb33f823210405c78d41a5036a402336f2f5b077",
+    "sourceBytes": 42411,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "RoundEndGuiScript",
+    "index": 22,
+    "sourceSHA256": "e02ac918775dd0f400585b9df5d8979995d9ea97be345b234f58bdd79428930e",
+    "sourceBytes": 10308,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "GameTypeGuiScript",
+    "index": 23,
+    "sourceSHA256": "15207662a509baa6eebd97f3beee4d81696aa3307489a43a226a2f81a7c5b37f",
+    "sourceBytes": 2915,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "LocalScript",
+    "index": 24,
+    "sourceSHA256": "083ec3b44027713d81cfc07e1b9b8821aaaa81245f9ffe0cb222583f541c0109",
+    "sourceBytes": 2538,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Animate",
+    "index": 25,
+    "sourceSHA256": "fa3dc5500712f2ca58c3351fef0ebeacc35067bbf92b25967e109e7e8749f07e",
+    "sourceBytes": 5326,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "AnimationScript",
+    "index": 26,
+    "sourceSHA256": "a8fe9f20bea304b8f72214f5c73a525e96d0240e831fac7fad73f8ba81e633f4",
+    "sourceBytes": 1958,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 27,
+    "sourceSHA256": "330e2779a1514cc33ef2e49abd72ec0931b689db510c2b50183204d6dbdf2616",
+    "sourceBytes": 560,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ModifierScript",
+    "index": 28,
+    "sourceSHA256": "f626389cba8f73cf8c4c8ebab2b4f1f4c6067569cf613a0e67891a9a1a7733d9",
+    "sourceBytes": 1682,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "LocalGuiAndAnimations",
+    "index": 29,
+    "sourceSHA256": "41a458b4f8f973548594524599bf691240d9625441b6f3c750f6836ea0ae33e7",
+    "sourceBytes": 1092,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Slingshot",
+    "index": 30,
+    "sourceSHA256": "5d0f6d9686f82177ee65cec0c1619ab2f0b76c74aaf6d7f65f67162fdfe1cccc",
+    "sourceBytes": 7110,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ModifierScript",
+    "index": 31,
+    "sourceSHA256": "dd0ebd225455e770980c824aab142a6d6a15916ad48f84691346dfb0f48caa86",
+    "sourceBytes": 1643,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 32,
+    "sourceSHA256": "b555f1938d7b185949efba695f7eaed562521df5d013a8eb2e3ac118c05f687d",
+    "sourceBytes": 483,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ClickTransmitter",
+    "index": 33,
+    "sourceSHA256": "b9ecc742fa2b94ce517d21cff05f0c1b34e77d9645e6b87284163efe3804b27e",
+    "sourceBytes": 2896,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ModifierScript",
+    "index": 34,
+    "sourceSHA256": "2aa6d3ddc5f3e69d99cf56ffbeb23b53e1f457df7b05c52781e1e2c54da22755",
+    "sourceBytes": 2019,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ThrowBomb",
+    "index": 35,
+    "sourceSHA256": "d205ae590058860609b930c8009f09602c60abfc6eb9f665cbcfb8df61123c2e",
+    "sourceBytes": 5465,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "AnimationScript",
+    "index": 36,
+    "sourceSHA256": "10ce2f092b361ab2254d1ca59fe6c98f726df4e652d6a2f35385f65067a75205",
+    "sourceBytes": 1402,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ModifierScript",
+    "index": 37,
+    "sourceSHA256": "dce3fbce31ee18286e433b1425ed9a7a09dddb13e6ca633662d9daf870d3c2f4",
+    "sourceBytes": 2573,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 38,
+    "sourceSHA256": "579c24121905dc642ab7e38cd7909ef6e21bf162affc73301707a031a6d86726",
+    "sourceBytes": 504,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 39,
+    "sourceSHA256": "b555f1938d7b185949efba695f7eaed562521df5d013a8eb2e3ac118c05f687d",
+    "sourceBytes": 483,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ClickTransmitter",
+    "index": 40,
+    "sourceSHA256": "3f6f2813133269838a9da2f2cc85a2feca43b1239507bf30e83a86386344ba26",
+    "sourceBytes": 3767,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ModifierScript",
+    "index": 41,
+    "sourceSHA256": "2aa6d3ddc5f3e69d99cf56ffbeb23b53e1f457df7b05c52781e1e2c54da22755",
+    "sourceBytes": 2019,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CameraTransmitter",
+    "index": 42,
+    "sourceSHA256": "54ae99e01195e5a067189bb8bb73d7ab89fb2ca874ab0eadaab823d7808ea8e6",
+    "sourceBytes": 189,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ToolScript",
+    "index": 43,
+    "sourceSHA256": "652ac33cef4119f9ad7421959d49e00d1cd113930943d9e3cd9543745f80df5b",
+    "sourceBytes": 3155,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 44,
+    "sourceSHA256": "579c24121905dc642ab7e38cd7909ef6e21bf162affc73301707a031a6d86726",
+    "sourceBytes": 504,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 45,
+    "sourceSHA256": "b555f1938d7b185949efba695f7eaed562521df5d013a8eb2e3ac118c05f687d",
+    "sourceBytes": 483,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ClickTransmitter",
+    "index": 46,
+    "sourceSHA256": "b25dd191cd467aa904fddf248db85456cf500cd1e7f6c5e49ecd2a586cdcb6af",
+    "sourceBytes": 1520,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "BottleRocketScript",
+    "index": 47,
+    "sourceSHA256": "5011fdd7914905c49800546885c8e4cbfadd4a7dbdfefee5ee18b38a72c6570a",
+    "sourceBytes": 14404,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 48,
+    "sourceSHA256": "b555f1938d7b185949efba695f7eaed562521df5d013a8eb2e3ac118c05f687d",
+    "sourceBytes": 483,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Taser",
+    "index": 49,
+    "sourceSHA256": "10ffa206555fc6ae4306c327d02b2946e770890d373955193d2f6948e3dacabd",
+    "sourceBytes": 8562,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 50,
+    "sourceSHA256": "579c24121905dc642ab7e38cd7909ef6e21bf162affc73301707a031a6d86726",
+    "sourceBytes": 504,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 51,
+    "sourceSHA256": "174b53292e3c7d9bba8e14e6ed393b675a1aada45d33397934b9f80ba17a48ba",
+    "sourceBytes": 525,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "AnimationScript",
+    "index": 52,
+    "sourceSHA256": "85ee19e0401dfc576780a909635aaf05bac33674dc9be7aafa835ac85cd19771",
+    "sourceBytes": 1281,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ModifierScript",
+    "index": 53,
+    "sourceSHA256": "6e3a17f9381f81d4bee9bcb87f6c38ea6658a410522a3a45c9a1a24b28e59b4a",
+    "sourceBytes": 1697,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CannonScript",
+    "index": 54,
+    "sourceSHA256": "48bc27edc6ec95ba0b052a4fae7c5ac7879ea42d6fdc4e7d47d2b014b87d7103",
+    "sourceBytes": 7876,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 55,
+    "sourceSHA256": "579c24121905dc642ab7e38cd7909ef6e21bf162affc73301707a031a6d86726",
+    "sourceBytes": 504,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Animation",
+    "index": 56,
+    "sourceSHA256": "6130d7c283ac84d9b07aa5b073c879253fb979beefd510dc21f97a5ade4858fa",
+    "sourceBytes": 1949,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Launcher",
+    "index": 57,
+    "sourceSHA256": "019883c0d6524299317d6c288953dea0be15cc6bccbddd276eeaac7311c39120",
+    "sourceBytes": 6889,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Animation",
+    "index": 58,
+    "sourceSHA256": "d3a79430aab7a0bea7c62c36fba065ce6ac356029e8bdf69fca9bf5d8b633f73",
+    "sourceBytes": 1290,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "MouseIcon",
+    "index": 59,
+    "sourceSHA256": "b555f1938d7b185949efba695f7eaed562521df5d013a8eb2e3ac118c05f687d",
+    "sourceBytes": 483,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "VisualizeReload",
+    "index": 60,
+    "sourceSHA256": "eb9b8ce737d7e3d651f57d0ef5296dfa83f242aaffe9cc241965a1f031fa0bc7",
+    "sourceBytes": 2261,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 61,
+    "sourceSHA256": "174b53292e3c7d9bba8e14e6ed393b675a1aada45d33397934b9f80ba17a48ba",
+    "sourceBytes": 525,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "AnimationScript",
+    "index": 62,
+    "sourceSHA256": "85ee19e0401dfc576780a909635aaf05bac33674dc9be7aafa835ac85cd19771",
+    "sourceBytes": 1281,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "ModifierScript",
+    "index": 63,
+    "sourceSHA256": "6e3a17f9381f81d4bee9bcb87f6c38ea6658a410522a3a45c9a1a24b28e59b4a",
+    "sourceBytes": 1697,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CannonScript",
+    "index": 64,
+    "sourceSHA256": "bf3e44f1375fe188ff20fd805570dd74d01e28031c7b0c666434bc20f0341b46",
+    "sourceBytes": 8137,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "CameraManager",
+    "index": 0,
+    "sourceSHA256": "7523727878f3affa584423d786cd9e3ef0665e1a58b5adb9f8eaabb6d1a439ec",
+    "sourceBytes": 1690,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "ArmorService",
+    "index": 1,
+    "sourceSHA256": "1e977b779093635dc38e539eb14ef3c22ca510d6798c1b54ac5319b37e40d3e8",
+    "sourceBytes": 31150,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval",
+      "asset_loader"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "AchievementService",
+    "index": 2,
+    "sourceSHA256": "da7eb65ab809cda2bed2046040df8d548292e021c11f17c1b035b6896421f472",
+    "sourceBytes": 10451,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "ErrorOut",
+    "index": 3,
+    "sourceSHA256": "44b8eae43b116188fe642c40813b814e749075bc2593afa557c1c0c5b659480a",
+    "sourceBytes": 65167,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Stats",
+    "index": 4,
+    "sourceSHA256": "bdb5e00e8f8bb5cb6960e797da480a23f52b5969e8e2db13c321cec8701f5eae",
+    "sourceBytes": 15522,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "StreakTracker",
+    "index": 5,
+    "sourceSHA256": "92c105531e3b41c8fc0b21d4b87d78547efc5bc1f8d3891593f79a8a6df0a4fa",
+    "sourceBytes": 2828,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "XPTracker",
+    "index": 6,
+    "sourceSHA256": "ec4aa8a7f9b8abf7ea113f9af18b31b3b1aefafa2b324826dca73dbb3469889e",
+    "sourceBytes": 3023,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PlayerManager",
+    "index": 7,
+    "sourceSHA256": "8f22cdb6843d88263aa1f4b2eb59250c2eb8531bb683364836b9a3195a30a5f4",
+    "sourceBytes": 3210,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "AdminChat",
+    "index": 8,
+    "sourceSHA256": "88e58120b49c0b31403ea35601b7aaa7664f7404fb1946fd57f3b83dd108e467",
+    "sourceBytes": 594,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "DebugServerScript",
+    "index": 9,
+    "sourceSHA256": "39ecb1ea0dc20328328692cbacce975ed42c430a79fcbf99032b898a500c70c3",
+    "sourceBytes": 786,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 10,
+    "sourceSHA256": "0e33d1acfdfb54e5f25b310ce547d36d986191bd13cd29823eec0be2bf839e05",
+    "sourceBytes": 935,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 11,
+    "sourceSHA256": "0e33d1acfdfb54e5f25b310ce547d36d986191bd13cd29823eec0be2bf839e05",
+    "sourceBytes": 935,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "DepositScript",
+    "index": 12,
+    "sourceSHA256": "6aeced49626101713d9784e839277104d92db678828d48d562a714b7238c8f55",
+    "sourceBytes": 1004,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 13,
+    "sourceSHA256": "d8d09a744bc0209394f9e87feb675e19d6a1180aa108b7b75fee2f329ffa6c6c",
+    "sourceBytes": 684,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "DepositScript",
+    "index": 14,
+    "sourceSHA256": "8ec724db225ef42805c76b0873ef70c43f780edc176a42d70113e4e0728a1dc2",
+    "sourceBytes": 1399,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SignScript",
+    "index": 15,
+    "sourceSHA256": "ead8d97308812dabe4b6b637eee88b9bab453b1c1ca36ea77cf4f5e877e350c5",
+    "sourceBytes": 1200,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RoundTimer",
+    "index": 16,
+    "sourceSHA256": "515d0be215c16dfe0276a6057cc9d4503149c479bf12d726453727fd95a864be",
+    "sourceBytes": 913,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "MainGameScript",
+    "index": 17,
+    "sourceSHA256": "850e51ae5fd251ba30f9247067044496e1f5892cc72c854636c85d6303dba037",
+    "sourceBytes": 10109,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "CoinService",
+    "index": 18,
+    "sourceSHA256": "2c637f00d6b2cd9869a9e7b736f2bc64af48205a3030dfe79fe443bae2dc0290",
+    "sourceBytes": 7507,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "HitFeedback",
+    "index": 19,
+    "sourceSHA256": "5e0198c2235a47298f3e15e063979feac3301779507983e6d1c09310c9d517a8",
+    "sourceBytes": 1728,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "HitScript",
+    "index": 20,
+    "sourceSHA256": "bc449d19c76f28eaf029ec06d608beb6ea7cfb64553d191dc517b6eb26ca9536",
+    "sourceBytes": 6375,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SkyboxFixer",
+    "index": 21,
+    "sourceSHA256": "fd64a5710e7f11d3df65b70dfad98e07c03e76f05ac5ed1950668ae08586745b",
+    "sourceBytes": 481,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "DataPersistence",
+    "index": 22,
+    "sourceSHA256": "1d2fa27fc872f1d2d5b6101dad316998dfe1ac74746986357b572bd990a04ce5",
+    "sourceBytes": 11952,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "FragFeed",
+    "index": 23,
+    "sourceSHA256": "ddb9e6a29de1c7e483c5a0e5774eccdc7d47eb7d5bd1b2f1e836ae0cc197c8e9",
+    "sourceBytes": 2866,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "OriginService",
+    "index": 24,
+    "sourceSHA256": "a4114a6ad68e0a69dbadaf8b313ae81f92ba1eb1033cbfd4682c95929237108e",
+    "sourceBytes": 1559,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "UnlockableManager",
+    "index": 25,
+    "sourceSHA256": "705d70101cf03961405e7bd82cceb3578b1c61a10ecdac7702383544dce302c6",
+    "sourceBytes": 3089,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "LevelLoader",
+    "index": 26,
+    "sourceSHA256": "fb1500b7d28f57e61a4993f311d089b59b183c26a4aa0c1d1a1744c3b2c42bac",
+    "sourceBytes": 3437,
+    "externalLinkedSource": false,
+    "signals": [
+      "asset_loader"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "ModifierManager",
+    "index": 27,
+    "sourceSHA256": "155bf4caa452340d25f357a517d1f5a868c2c00ce67116bec69b718d1f8cd954",
+    "sourceBytes": 11737,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Autobalance",
+    "index": 28,
+    "sourceSHA256": "617769e48a50a87dd61324a64ee71cf4083aaa0c972c419f31f8a822ef5d44d8",
+    "sourceBytes": 3209,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "AntiZombieScript",
+    "index": 29,
+    "sourceSHA256": "5f952115143dab2bf83ba6a9534c7db3e8ee559459c762615551e919fc86ff85",
+    "sourceBytes": 596,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Spawner",
+    "index": 30,
+    "sourceSHA256": "00627a3a46f3acb76ac44bac8507345a5bb51789fcc382cdd1475c152c8c9d9b",
+    "sourceBytes": 9266,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BindableScript",
+    "index": 31,
+    "sourceSHA256": "7913fc3933d8fbe432fcca6e1c7b68019139a231da5af18967291789b594583c",
+    "sourceBytes": 1137,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "TutorialScript",
+    "index": 32,
+    "sourceSHA256": "716cd9b62993bf7c7fac5d949a058055193e7e93e13a3f6ad8cb5854b3934bd7",
+    "sourceBytes": 3631,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "ShopGuiScript",
+    "index": 33,
+    "sourceSHA256": "1acbaf7d2d39b0bb0397530080ef0915ad0cd58d00278c73a80278865838e989",
+    "sourceBytes": 7679,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Party",
+    "index": 34,
+    "sourceSHA256": "033ad943d786529f9746af67ff5e80eeef9bfd0462c350813bc4b234b38cd489",
+    "sourceBytes": 902,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SwordSwept",
+    "index": 35,
+    "sourceSHA256": "9681d718f72b368dc03089beadd253baf098ca40e389e95b2adaa68e1d56fb7f",
+    "sourceBytes": 1233,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 36,
+    "sourceSHA256": "ad042427ceb94dae08c073d0032d1a56887abfc468231f2283ed163686b047fa",
+    "sourceBytes": 342,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Lobby",
+    "index": 37,
+    "sourceSHA256": "bf818e185b00ed888903f7d938542e0a66455b583ae4b04a039b04f1e2b7b37a",
+    "sourceBytes": 15015,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Juggernaut",
+    "index": 38,
+    "sourceSHA256": "20adc434798d7cc7df2dd13c8a14d626b8cfbbf4fd930467b2b9273ccb07128d",
+    "sourceBytes": 12224,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BurnDown",
+    "index": 39,
+    "sourceSHA256": "c6c84c9d75544e525c32b6faa2613fd9579fbd567fa6d846bb8a40feaf860d58",
+    "sourceBytes": 6852,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Dodgeball",
+    "index": 40,
+    "sourceSHA256": "3b94a39be314ad06f92b67c260418709043a360d285ef196016f1c5b883985bf",
+    "sourceBytes": 8692,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Sound",
+    "index": 41,
+    "sourceSHA256": "9121c58e659f3d07e5a39b9be2b7b2bf874fe3fd3f19fd5a1e52892039fd10e8",
+    "sourceBytes": 1611,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health",
+    "index": 42,
+    "sourceSHA256": "c5a62fb6ed7619bd9365115595e62b7ea239723259805c3e770a599692568acc",
+    "sourceBytes": 991,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "HealthScript v3.1",
+    "index": 43,
+    "sourceSHA256": "e699b17f3090283404c7834fff6947f72ecbdfef05a1bf8bd90163fc3628806b",
+    "sourceBytes": 3682,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SwordScript",
+    "index": 44,
+    "sourceSHA256": "ad8a46e8b648a133f2fb25526c7cf0f6e716ad1a9ccd1cd53258a99fe03defe2",
+    "sourceBytes": 7417,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PelletScript",
+    "index": 45,
+    "sourceSHA256": "478530e1b9729479b218d3660c2bc35aaa407f925569f6414a5f38f6b06b6c32",
+    "sourceBytes": 1891,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Explode",
+    "index": 46,
+    "sourceSHA256": "dd7f6a7b7dc8642bd9b6ccd8086d80f76a1a140b8fede62876b526d07b5ff407",
+    "sourceBytes": 8688,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BlockScript",
+    "index": 47,
+    "sourceSHA256": "f791e5d2b687f495fcc4d78f10b57b6dc0beb19b7fbbafbfebc1f4f94518e7f5",
+    "sourceBytes": 6537,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PitchScript",
+    "index": 48,
+    "sourceSHA256": "a763a705c408de32bb85ab75afdde289920e48ce6c6c1847e32631fc7cc43d11",
+    "sourceBytes": 7016,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "DisruptorScript",
+    "index": 49,
+    "sourceSHA256": "ecd7529528c2990cb750138ab660785db9a4f727873d4a064359ca9f5790d24e",
+    "sourceBytes": 3898,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Explode",
+    "index": 50,
+    "sourceSHA256": "46be307eb2f355ee83db1ba4b1f3544fc1735439b9bf0824f3056a3db594b029",
+    "sourceBytes": 4599,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "ThrowBomb",
+    "index": 51,
+    "sourceSHA256": "0c24b9f5df5aadd87f2c2dcc7dd65854ad82024870b8952757cffab56dca1e31",
+    "sourceBytes": 6032,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketMineScript",
+    "index": 52,
+    "sourceSHA256": "f8e58287a3d2f90e8f27f985b8794cc4ec849ec6586a625de28c94092c1608e2",
+    "sourceBytes": 5020,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Stun",
+    "index": 53,
+    "sourceSHA256": "c91c16419f81beca89e74ef8075f144664f944379f58e0325b0f8883f3f66d86",
+    "sourceBytes": 1790,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "CannonBall",
+    "index": 54,
+    "sourceSHA256": "a048cac88189c8403ecb627ccbb6aa95b159f973f2c204c75971d26a5e9f9f1e",
+    "sourceBytes": 5121,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BounceEffect",
+    "index": 55,
+    "sourceSHA256": "40a8462cebb9f789be4bcf2afbcb160e05b802360ded5507f9ed6b4c416b1ac3",
+    "sourceBytes": 709,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "ToolScript",
+    "index": 56,
+    "sourceSHA256": "0286f03611d53d4474c11fca77fb0bd2becc73a8d67f575fa44314ab278988c7",
+    "sourceBytes": 4767,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rocket",
+    "index": 57,
+    "sourceSHA256": "d51577e5e0690a27cd0ee250994f394a52c5785eb61e49f894fecbc68fd4c1c9",
+    "sourceBytes": 9703,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "KillBrick",
+    "index": 58,
+    "sourceSHA256": "af2b0a771ec73bbc436bcbbb33edd6a9a95b98ab4b30bbe12f0dc5f256dac1c3",
+    "sourceBytes": 311,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "CannonBall",
+    "index": 59,
+    "sourceSHA256": "15c3d4412c169cd0a7f11d3c7dbea52a591542555ed4bc28e1066869109e04d9",
+    "sourceBytes": 5121,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BounceEffect",
+    "index": 60,
+    "sourceSHA256": "40a8462cebb9f789be4bcf2afbcb160e05b802360ded5507f9ed6b4c416b1ac3",
+    "sourceBytes": 709,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

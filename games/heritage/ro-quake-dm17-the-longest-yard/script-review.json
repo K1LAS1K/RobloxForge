@@ -1,0 +1,836 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "KillFeedScript",
+    "index": 0,
+    "sourceSHA256": "6902ba79307c44dc47a0f1c58db25f183bff31fbfff5031740d78787f19ff87b",
+    "sourceBytes": 6705,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CharacterMover",
+    "index": 1,
+    "sourceSHA256": "a33394c45d27d2a6ac113fe3d53078cad595ea8158d2371337f1eae1035a5f91",
+    "sourceBytes": 14743,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "QuadDamageGui",
+    "index": 2,
+    "sourceSHA256": "85c9ecfbee2d229c85a6ebaebdf9461083e5641392e3911e382f0fafb3bf0065",
+    "sourceBytes": 1820,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "CameraZoomer",
+    "index": 3,
+    "sourceSHA256": "2d48bd5858f51160a5054b8ef41ef91244eb80c79141dee3285c7964b9fc5b86",
+    "sourceBytes": 3242,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Gun_Local",
+    "index": 4,
+    "sourceSHA256": "cf65ebc5c996264584dff9cb7b6b9be43c5fd20eb7e45fb73df4fbf6bd26ccfa",
+    "sourceBytes": 11343,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Rocket_Local",
+    "index": 5,
+    "sourceSHA256": "e8ca38e80da313f91ef5cdb1c5327336f3fd3ff0975c7b19397a52ada9f30720",
+    "sourceBytes": 6607,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Rail_Local",
+    "index": 6,
+    "sourceSHA256": "6240bb17c17f9d784eb847d092d7cc63087adb3a31c9ba41ee884768bf5cd16b",
+    "sourceBytes": 8463,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Shot_Local",
+    "index": 7,
+    "sourceSHA256": "49068ed7cd6d6c2ed8040996a963f94c7fabcb45e77c905c77d1a4984a878310",
+    "sourceBytes": 9275,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 0,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "NetworkScript",
+    "index": 1,
+    "sourceSHA256": "d4632949a849d3881cf9c004eb82ce66718822e872ef1a2d66335f7141a5b1d9",
+    "sourceBytes": 3556,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Teleport",
+    "index": 2,
+    "sourceSHA256": "f10c82db6eabad3b684e292aea561281caeda318ff9c893ffe4193595810860c",
+    "sourceBytes": 346,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Teleport",
+    "index": 3,
+    "sourceSHA256": "f10c82db6eabad3b684e292aea561281caeda318ff9c893ffe4193595810860c",
+    "sourceBytes": 346,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Teleport",
+    "index": 4,
+    "sourceSHA256": "f10c82db6eabad3b684e292aea561281caeda318ff9c893ffe4193595810860c",
+    "sourceBytes": 346,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Rail_Give",
+    "index": 5,
+    "sourceSHA256": "6a2f931169dd9e98f766d0bb257924fe6a5c6ac26aab56c2df6fe1aa43d01a42",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Rocket_Give",
+    "index": 6,
+    "sourceSHA256": "cd06803a41aca8dd9a81d339e2182f53fbe0dbdf9bde2c250bcb47bea62dab84",
+    "sourceBytes": 56,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 7,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health_50_Give",
+    "index": 8,
+    "sourceSHA256": "6e3e2b4b0349f6b3c24d29b762d2f655852085d7b08691462257c7c5bd0cb486",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 9,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 10,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 11,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rocket_Give",
+    "index": 12,
+    "sourceSHA256": "bdaafb404f381aeb2410ce01baa77e9123413af6981cc685035cccd3fdd4f47a",
+    "sourceBytes": 58,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Rocket_Give",
+    "index": 13,
+    "sourceSHA256": "cd06803a41aca8dd9a81d339e2182f53fbe0dbdf9bde2c250bcb47bea62dab84",
+    "sourceBytes": 56,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Shot_Give",
+    "index": 14,
+    "sourceSHA256": "7774f688bbaab552d036955d653d6664c9ccb7537f8c43d322868d7b4a25ac0f",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Shot_Give",
+    "index": 15,
+    "sourceSHA256": "b4e3c1b998435179756544471d992d14eeda543419ed7cb5bd2f8d054cadb502",
+    "sourceBytes": 56,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Rail_Give",
+    "index": 16,
+    "sourceSHA256": "6a2f931169dd9e98f766d0bb257924fe6a5c6ac26aab56c2df6fe1aa43d01a42",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Gun_Give",
+    "index": 17,
+    "sourceSHA256": "f144212f95394c082c7731ce3bad008c7dfd1b35fccb317940f9d35bbf482575",
+    "sourceBytes": 53,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health_50_Give",
+    "index": 18,
+    "sourceSHA256": "6e3e2b4b0349f6b3c24d29b762d2f655852085d7b08691462257c7c5bd0cb486",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health_50_Give",
+    "index": 19,
+    "sourceSHA256": "6e3e2b4b0349f6b3c24d29b762d2f655852085d7b08691462257c7c5bd0cb486",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health_50_Give",
+    "index": 20,
+    "sourceSHA256": "6e3e2b4b0349f6b3c24d29b762d2f655852085d7b08691462257c7c5bd0cb486",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health_50_Give",
+    "index": 21,
+    "sourceSHA256": "6e3e2b4b0349f6b3c24d29b762d2f655852085d7b08691462257c7c5bd0cb486",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health_50_Give",
+    "index": 22,
+    "sourceSHA256": "6e3e2b4b0349f6b3c24d29b762d2f655852085d7b08691462257c7c5bd0cb486",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 23,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 24,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Shot_Give",
+    "index": 25,
+    "sourceSHA256": "b4e3c1b998435179756544471d992d14eeda543419ed7cb5bd2f8d054cadb502",
+    "sourceBytes": 56,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Shot_Give",
+    "index": 26,
+    "sourceSHA256": "7774f688bbaab552d036955d653d6664c9ccb7537f8c43d322868d7b4a25ac0f",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "QuadDamage_Give",
+    "index": 27,
+    "sourceSHA256": "d1ffef0477d7e2f55b552476b6c84f4001e2eeaac132ba69367e86c3e2345e70",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health_100_Give",
+    "index": 28,
+    "sourceSHA256": "948a51370e141f83ccb1bd801841738b3e726d97dbd522cbaab9844bc8c46518",
+    "sourceBytes": 57,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 29,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 30,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rocket_Give",
+    "index": 31,
+    "sourceSHA256": "bdaafb404f381aeb2410ce01baa77e9123413af6981cc685035cccd3fdd4f47a",
+    "sourceBytes": 58,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_50_Give",
+    "index": 32,
+    "sourceSHA256": "59d2ebd99b735a5c90c8ad0b8e43fe181a7102ed6f2294afde8a31d64fa9acbc",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_100_Give",
+    "index": 33,
+    "sourceSHA256": "bb5cfa1e35822c66181d50f3fba0efb13f80f428ded081d95d1a0e5d7c9012f3",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "EditCommands",
+    "index": 34,
+    "sourceSHA256": "da2c7170a9a362c20e1f007592325fd68d91c62b6f2691f6c9f94f8166cfa800",
+    "sourceBytes": 756,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "MainScript",
+    "index": 35,
+    "sourceSHA256": "bc27520a59827eba7f2f0d3ede1685b6ad456d84f4316b42ae4eb70438c6325c",
+    "sourceBytes": 36592,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour50_Source",
+    "index": 36,
+    "sourceSHA256": "ec0eac1c60b92534db874d916e0a856285267c81e46d67bd50f206c5bf1ab395",
+    "sourceBytes": 926,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour5_Source",
+    "index": 37,
+    "sourceSHA256": "cdaec9ec49538b26112d2cb1475678f320ca17b65ea6e40cc5c0dc853183c9e4",
+    "sourceBytes": 1028,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health100_Source",
+    "index": 38,
+    "sourceSHA256": "1af4789d5c40c1b154f14f12d6e09f1f82cbdce683c625aea6fabd657a3a267d",
+    "sourceBytes": 1191,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour100_Source",
+    "index": 39,
+    "sourceSHA256": "038690cd78362765be0e472bc143eee246fb83241512a59f5e213e8368d36a5a",
+    "sourceBytes": 929,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "AmmoGun_Source",
+    "index": 40,
+    "sourceSHA256": "ad4bb0663b764c3d465cf15337c4fd218d6f27cbced4263e92602b4afce80c94",
+    "sourceBytes": 976,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "AmmoRocket_Source",
+    "index": 41,
+    "sourceSHA256": "56c0e716e222eb4d73cb1ad9cbf9b13b2a8ec5e399c740b2e77bf7219387b939",
+    "sourceBytes": 983,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "AmmoRail_Source",
+    "index": 42,
+    "sourceSHA256": "c41f46d165c1287d8c4d2dfdbf5a6828f87364d726918412693474e704a14bd4",
+    "sourceBytes": 977,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "AmmoShot_Source",
+    "index": 43,
+    "sourceSHA256": "280a00be1bb6ab2436f61373b961375b0e62c79c57d8d8bb1a18d06fc876732c",
+    "sourceBytes": 977,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveShot_Source",
+    "index": 44,
+    "sourceSHA256": "efd067349b040b70a960dc11f74daaaffac1819df8053329de8af9c17f231d7a",
+    "sourceBytes": 1281,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveRocket_Source",
+    "index": 45,
+    "sourceSHA256": "ea44bc7da60fb8cdb96c6b8bb5fe4eed15d1f4c8dd61f4e09f621c89a1874c88",
+    "sourceBytes": 1476,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveRail_Source",
+    "index": 46,
+    "sourceSHA256": "821ab7c6d47e446746b66d95f64fa9585fccc34b0834fd10834be6cccc353246",
+    "sourceBytes": 1812,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Health50_Source",
+    "index": 47,
+    "sourceSHA256": "bfb1a907c019b3b01f61fa2180c57baf87182c8c440c6ca86a555f4f62370000",
+    "sourceBytes": 1039,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveQuad_Source",
+    "index": 48,
+    "sourceSHA256": "9dfcf9d787a2ddc27f027392552af01a88c353b7caa3b5237e0f45f586c9db06",
+    "sourceBytes": 959,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveQuad_OneTime_Source",
+    "index": 49,
+    "sourceSHA256": "d39bd4e3f03e75f7ef9dece5750916b05464aef97b49033b3f26341640dd577e",
+    "sourceBytes": 882,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveShot_OneTime_Source",
+    "index": 50,
+    "sourceSHA256": "f170ff0cb161c6edfaf3d5f83e874f72906ff5ba7d48cef088fab7f762339eb7",
+    "sourceBytes": 1235,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveRail_OneTime_Source",
+    "index": 51,
+    "sourceSHA256": "33b3c00ee79736f20f99a5e75cdd97781841b04e359a5d3cca5d072a7c6dfaa1",
+    "sourceBytes": 1532,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "GiveRocket_OneTime_Source",
+    "index": 52,
+    "sourceSHA256": "92a1daefbe9dafb5600b0b22f5edd3fc50ea4482114537c98c1b1985f3191d75",
+    "sourceBytes": 1372,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 53,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rail_Give",
+    "index": 54,
+    "sourceSHA256": "df2daac6d8bb4f83479f469ef394460ce035c56692431c0f3c407a8c6b5deba1",
+    "sourceBytes": 54,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 55,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Armour_5_Give",
+    "index": 56,
+    "sourceSHA256": "86f3b8b707fe139fbdc964e7174b39a34f90d6a20bdef1673c9583a084aeae81",
+    "sourceBytes": 55,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ammo_Gun_Give",
+    "index": 57,
+    "sourceSHA256": "f144212f95394c082c7731ce3bad008c7dfd1b35fccb317940f9d35bbf482575",
+    "sourceBytes": 53,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Gun_Global",
+    "index": 58,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rocket_Global",
+    "index": 59,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rocket_Driver",
+    "index": 60,
+    "sourceSHA256": "36e1a00daa3ee8e9035e5cba77cce373ecf48cfb97a9883ae207d0be38da7a4d",
+    "sourceBytes": 3326,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rail_Global",
+    "index": 61,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Shot_Global",
+    "index": 62,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rail_Give",
+    "index": 63,
+    "sourceSHA256": "5c54316384024dd63b1883ecefee3592cdae17d260a9476384c2ff69ae3e6d3a",
+    "sourceBytes": 62,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "QuadDamage_Give",
+    "index": 64,
+    "sourceSHA256": "4f8c768226781fe2b7eb7f807428d2923f7f1a64fa91325ee22722389fefedc6",
+    "sourceBytes": 62,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Rocket_Give",
+    "index": 65,
+    "sourceSHA256": "94d0fc503790647b68ad392fcb627ffcb899e30701a622d9a16e41325f94c02a",
+    "sourceBytes": 66,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Shot_Give",
+    "index": 66,
+    "sourceSHA256": "f5cdbb1eb0d8097603d8b25d27b72d9f07e01fbba70ca30b355e343ae8fb75dc",
+    "sourceBytes": 64,
+    "externalLinkedSource": false,
+    "signals": [
+      "dynamic_eval"
+    ],
+    "decision": "source cleared and disabled"
+  }
+]

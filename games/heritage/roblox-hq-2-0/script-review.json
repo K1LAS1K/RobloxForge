@@ -1,0 +1,64 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 0,
+    "sourceSHA256": "7edc19b9eb2bf94f86ba2542418298034645e2ed8294dbfeac0ca64b3894d74f",
+    "sourceBytes": 613,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RemoveSnaps",
+    "index": 0,
+    "sourceSHA256": "7e64b65603776fa4f8fdc6d1b00beada4d2f92667dce8ea3b4667ec285c25ea9",
+    "sourceBytes": 334,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Note",
+    "index": 1,
+    "sourceSHA256": "e058b2c9c0b520d82da60973f80cc3d3ad780e9f901271da355ee97a53c32ef5",
+    "sourceBytes": 350,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ghostwalk",
+    "index": 2,
+    "sourceSHA256": "6a8159da26417ba69a0f9506bd3a10cb2bb296569b9ac577aa38a93fe2bcae61",
+    "sourceBytes": 2028,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Server Launcher",
+    "index": 3,
+    "sourceSHA256": "e4c2c4edb4da68d0b692fbcc116a83645e238079e6439ea1d2e6b3b1bd66d2c0",
+    "sourceBytes": 2125,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 4,
+    "sourceSHA256": "0a1180e03889a4aefce9d9ffd61e3330b9c51bb586464321fa6b4a28e3c8025c",
+    "sourceBytes": 1763,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

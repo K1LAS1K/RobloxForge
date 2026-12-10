@@ -1,0 +1,250 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 0,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 1,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 2,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 3,
+    "sourceSHA256": "956f283e32a57852f60ebc0d2c132403e191d448c3e81b6fae4b089577aa1336",
+    "sourceBytes": 554,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RemoveSnaps",
+    "index": 0,
+    "sourceSHA256": "7e64b65603776fa4f8fdc6d1b00beada4d2f92667dce8ea3b4667ec285c25ea9",
+    "sourceBytes": 334,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script1",
+    "index": 1,
+    "sourceSHA256": "8cad831d3c642c3bf47ed5efadc9261f8f298d5f258048b8ec850cd01b3d944d",
+    "sourceBytes": 460,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Leaderboard",
+    "index": 2,
+    "sourceSHA256": "3c45f671a612efa5af90a77b208db7170590266b59fb98b117fed3bd4808dda4",
+    "sourceBytes": 4416,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script2",
+    "index": 3,
+    "sourceSHA256": "0ff33e76d51792d64fb68184b1557d308378b56dde89c53717acacfa53075d49",
+    "sourceBytes": 472,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script3",
+    "index": 4,
+    "sourceSHA256": "6dc1e7fcf8e638bb02e81c5813ea1b15dd74360f443c992f324f8a074398acee",
+    "sourceBytes": 473,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script4",
+    "index": 5,
+    "sourceSHA256": "c0f40ab9e6f14f0061d123fe3574583a12799ccff084e5e8e344629c7972cdad",
+    "sourceBytes": 473,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script5",
+    "index": 6,
+    "sourceSHA256": "409ad4c4fd1dd85d83c46ccf11bc59a452c2402c8545e62b741e17d37a14be91",
+    "sourceBytes": 473,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BattleArmorScript",
+    "index": 7,
+    "sourceSHA256": "269e723da8412f7efb9ba06c6413bf2ea5be605b8ec68e436e8b4a5452ff0c65",
+    "sourceBytes": 1199,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PaintballShooter",
+    "index": 8,
+    "sourceSHA256": "0987bc5706d3da9f6c02aacbc032ad9fbc1ae167f56a4943d574e123f8d8b5cf",
+    "sourceBytes": 1622,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BrickCleanup",
+    "index": 9,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Paintball",
+    "index": 10,
+    "sourceSHA256": "fd12618b9e02aa5d86e3c01a57c156f271f4785ab09ed7ee3a6db19994db907e",
+    "sourceBytes": 1581,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PaintballShooter",
+    "index": 11,
+    "sourceSHA256": "0987bc5706d3da9f6c02aacbc032ad9fbc1ae167f56a4943d574e123f8d8b5cf",
+    "sourceBytes": 1622,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BrickCleanup",
+    "index": 12,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Paintball",
+    "index": 13,
+    "sourceSHA256": "fd12618b9e02aa5d86e3c01a57c156f271f4785ab09ed7ee3a6db19994db907e",
+    "sourceBytes": 1581,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BattleArmorScript",
+    "index": 14,
+    "sourceSHA256": "269e723da8412f7efb9ba06c6413bf2ea5be605b8ec68e436e8b4a5452ff0c65",
+    "sourceBytes": 1199,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SwordScript",
+    "index": 15,
+    "sourceSHA256": "b622f548b9c933f881e9a1b3fffffe9e093b06bc7e50f623e406511ab7b71ae1",
+    "sourceBytes": 3069,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Sprint",
+    "index": 16,
+    "sourceSHA256": "3cc1b32cf0970759a2fddc5608b947dd90bf523316df6c532df6199bf78aebb0",
+    "sourceBytes": 1570,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Paintball",
+    "index": 17,
+    "sourceSHA256": "16e091fd5e7c97c2fb6de750ae059f04facc528708eb38ba9013b4ffe19c857a",
+    "sourceBytes": 1225,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PaintballShooter",
+    "index": 18,
+    "sourceSHA256": "4a0b280dec687adbc8ea3eb91dbbb1a3fc55832038d0085402bb5c8c6f68ff8a",
+    "sourceBytes": 1619,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BrickCleanup",
+    "index": 19,
+    "sourceSHA256": "26e458af3d2d906e628f749f2150f3ad47f482d2326a0b9d8916119a90f2b909",
+    "sourceBytes": 112,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 0,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 0,
+    "sourceSHA256": "730e19214c678e9d77c65fb1a0b4bd1e7ddbff6278892289a358b8b2e29bb786",
+    "sourceBytes": 423,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 1,
+    "sourceSHA256": "3bd0a477cac6cc70b7e0e19a74c6bdef36f9604856628020a304ccf259e0b46c",
+    "sourceBytes": 421,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 2,
+    "sourceSHA256": "b903041c62d38fc6a965a82d33998747f2b3c204d6b44ac1e43cfee82d095757",
+    "sourceBytes": 421,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 3,
+    "sourceSHA256": "f1f38b7f7ad53ca2fa1a4529fb11ba271ba58c21da7e7046eec67c840fdc7ebb",
+    "sourceBytes": 421,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 4,
+    "sourceSHA256": "082f3e7faa698b40ec3c3ac6521e6b738f6b2f7e3f9211ea140f75cacea69bbd",
+    "sourceBytes": 421,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Working regen script",
+    "index": 5,
+    "sourceSHA256": "bd9da025a59078b8bbae4df7b7372f5f66d8a9796c28853aad3ece8c91e88bfc",
+    "sourceBytes": 420,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Launcher",
+    "index": 6,
+    "sourceSHA256": "2e198cbc4e02a7af9045558bc1a4ddd3578da67e6ab80fb3e36b825e52bb6308",
+    "sourceBytes": 1580,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 7,
+    "sourceSHA256": "f1e7528639490c087d226d49ea271fadb8bf5dc8a4360502621892776d769f8f",
+    "sourceBytes": 1543,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PlantBomb",
+    "index": 8,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bomb",
+    "index": 9,
+    "sourceSHA256": "c7e294e6932facb7f05fc3790c5ac33c381e8655982a702f20f3f089069e2d1e",
+    "sourceBytes": 1752,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

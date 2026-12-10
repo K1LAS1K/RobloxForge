@@ -1,0 +1,946 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 0,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 1,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 2,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "LinkedLeaderboard",
+    "index": 0,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Starts",
+    "index": 1,
+    "sourceSHA256": "81448bb599465d9f08389cd44d5125f6634c07c84284c95dc9d21413c46c81b7",
+    "sourceBytes": 615,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Storm",
+    "index": 2,
+    "sourceSHA256": "1773505cf6879fea4a6058d07c0726aac327770b11ea0e186bc23d5cc4a10242",
+    "sourceBytes": 2090,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Regen",
+    "index": 3,
+    "sourceSHA256": "e3d8a5ed9ffce1b89e139a2952854894a75708cd5b08819b28786d495234b92f",
+    "sourceBytes": 148,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Patterns",
+    "index": 4,
+    "sourceSHA256": "2d4c0e3e0845e3a8feff17d41a3597f3fa7ae7b59dcde3efee35e2d244adbd7e",
+    "sourceBytes": 4319,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 5,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 6,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 7,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 8,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 9,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 10,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 11,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 12,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 13,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 14,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 15,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 16,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 17,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 18,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 19,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 20,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 21,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 22,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 23,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 24,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 25,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 26,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 27,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 28,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 29,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 30,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 31,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 32,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 33,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 34,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 35,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 36,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 37,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 38,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 39,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 40,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 41,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 42,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 43,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 44,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 45,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 46,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 47,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 48,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 49,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 50,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 51,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 52,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 53,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 54,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 55,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 56,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 57,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 58,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 59,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 60,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 61,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 62,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 63,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 64,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 65,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 66,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 67,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 68,
+    "sourceSHA256": "589493e1306d821a4d53b9b91ef860d1e31b288ed503cfc99930ba208c13c864",
+    "sourceBytes": 60,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Detect",
+    "index": 69,
+    "sourceSHA256": "1644fe627e3e47c3794b2027c943274ba0266101eaa9648b28f2a56a07acc126",
+    "sourceBytes": 487,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Script",
+    "index": 70,
+    "sourceSHA256": "6baea06b1094f902402d34e9ac349fa6faedc1f066ee93343f5eaed30e06d536",
+    "sourceBytes": 921,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SwordScript",
+    "index": 71,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "CannonBall",
+    "index": 72,
+    "sourceSHA256": "4fdbd356f3b7df149365dfb61c4e4db25c155f46fdf5b74ffae74877adfea810",
+    "sourceBytes": 1311,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "CannonScript",
+    "index": 73,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "WallMaker",
+    "index": 74,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "BrickCleanup",
+    "index": 75,
+    "sourceSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sourceBytes": 0,
+    "externalLinkedSource": true,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Launcher",
+    "index": 76,
+    "sourceSHA256": "f4d33f512ad627307f1a4627683106be1fa062ef6ecd5519e5140344dfb508c1",
+    "sourceBytes": 1579,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 77,
+    "sourceSHA256": "252647e7d89890edb0853d618430a9efffddb38be1dc5a291850db1ceadc644a",
+    "sourceBytes": 1540,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

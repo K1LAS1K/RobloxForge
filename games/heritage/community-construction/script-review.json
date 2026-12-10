@@ -1,0 +1,32 @@
+[
+  {
+    "class": "Script",
+    "name": "Regen",
+    "index": 0,
+    "sourceSHA256": "50e9c9643fa65d0f484eb4472a04488b3d16368d6094ccb1842c34d3dc7e39f8",
+    "sourceBytes": 283,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "StopSpawnCampingNoobs",
+    "index": 1,
+    "sourceSHA256": "b3ef767b83281056bc0fef2ed76857565cbb0e500d4633f58971383d750b764a",
+    "sourceBytes": 776,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Leaderboard",
+    "index": 2,
+    "sourceSHA256": "5eb3fc89cd4d321c643029920ac0208319a27254ae3bf6ea1d010e5fe9662521",
+    "sourceBytes": 433,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "original source replaced with local workshop"
+  }
+]

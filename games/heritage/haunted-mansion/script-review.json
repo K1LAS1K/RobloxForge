@@ -1,0 +1,164 @@
+[
+  {
+    "class": "Script",
+    "name": "Storm",
+    "index": 0,
+    "sourceSHA256": "cd0c5e4d2a15c6f7e39445be390309b1f51c2aaa78db703952738e6bc7b7f0ae",
+    "sourceBytes": 1323,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Leaderboard",
+    "index": 1,
+    "sourceSHA256": "05ebe135f16e831234e462531ab608402a27a96cc8583152f9a674e5717460f6",
+    "sourceBytes": 1967,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "StopSpawnCampingNoobs",
+    "index": 2,
+    "sourceSHA256": "c0fd636f1f0c265b888670987cffabd6362b4e59b882837fa6b83b5b7f684c5b",
+    "sourceBytes": 776,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "WitchBrew",
+    "index": 3,
+    "sourceSHA256": "b09602420c6fea27fad4cac39758dcaa33b8a5725f0f7ae6db8413a0a6e25e69",
+    "sourceBytes": 573,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RegenerateFurniture",
+    "index": 4,
+    "sourceSHA256": "699b5f5aa0cccbc06ac4b14456ad04148aa0b2faa6dfce2873e48d252199b7e4",
+    "sourceBytes": 410,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RegenerateScenery",
+    "index": 5,
+    "sourceSHA256": "73f3c71aad7366d55fe870ffffd6b453932e9e7655355d109aca72dac2c1b961",
+    "sourceBytes": 408,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RegenerateWindows",
+    "index": 6,
+    "sourceSHA256": "568098843f576ec5bfeda1eb50a99c19e8e29c43a9e19afeaf54427c4d93cd56",
+    "sourceBytes": 406,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Bomb",
+    "index": 7,
+    "sourceSHA256": "70344bdd43860baff8783ef7cc8e4b8d297549fc42f4aa3dfd62ec9cee2787f8",
+    "sourceBytes": 2210,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PlantBomb",
+    "index": 8,
+    "sourceSHA256": "8aa1dcb05f9e8f0012710151e90a2437ff6d7fe3895a3c85e2c092004a5e7093",
+    "sourceBytes": 1117,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "FireShot",
+    "index": 9,
+    "sourceSHA256": "f66b51e8499b19af81990cb112a44ba091920feff9e6e9b4bae1d1002137cb88",
+    "sourceBytes": 1072,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "RocketScript",
+    "index": 10,
+    "sourceSHA256": "2c99a9e0df9b129d845970a0f3b575e2798a81eb4fbfa67de95faeaaa3ece8a8",
+    "sourceBytes": 1534,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Launcher",
+    "index": 11,
+    "sourceSHA256": "815dafcc9c48fbd2bcd461f3171c595bbdaf00b87621cdffb0ee3c57326369c1",
+    "sourceBytes": 1579,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Slingshot",
+    "index": 12,
+    "sourceSHA256": "98ce8ab5b3995da80888456e6beb408cd068661dbd118b22e366f0ba24c51188",
+    "sourceBytes": 3004,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "PelletScript",
+    "index": 13,
+    "sourceSHA256": "632593dfc0cc97862ab5bbfa39dedfd1130c53871deae9d32493bd5440348b70",
+    "sourceBytes": 1487,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Ghostwalk",
+    "index": 14,
+    "sourceSHA256": "cf2f863b4a16c49019bbaf7be159676a09468676ab9ae9034e9b5d9af4e49569",
+    "sourceBytes": 2068,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "SeekAsylum",
+    "index": 15,
+    "sourceSHA256": "a22a1ed20183e3f9679cbdca5d7d9ed97af6b18e9d5555f31885d3a1c27fb8c0",
+    "sourceBytes": 1130,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]

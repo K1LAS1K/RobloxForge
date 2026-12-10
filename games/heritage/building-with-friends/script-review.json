@@ -1,0 +1,64 @@
+[
+  {
+    "class": "LocalScript",
+    "name": "Local Gui",
+    "index": 0,
+    "sourceSHA256": "0840f5aea4367937ebfd87d6006159c2eb29f67abe3c85cae9cbccca7e3e69d7",
+    "sourceBytes": 523,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Leaderboard",
+    "index": 0,
+    "sourceSHA256": "cdaf981fba24979c0594115af4f1be4560943e2ea0f3783e69b3087dff40ac56",
+    "sourceBytes": 408,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "original source replaced with local workshop"
+  },
+  {
+    "class": "Script",
+    "name": "Spark",
+    "index": 1,
+    "sourceSHA256": "b395b1120992b10d7be0af11ce55e5fe95acfa17f60ab187d1d939d7fdff91cf",
+    "sourceBytes": 724,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "WizardStaff",
+    "index": 2,
+    "sourceSHA256": "5543e633d4360bd742d077a2507bfd4cdcbe4d26babaffa624e743ac800ab23d",
+    "sourceBytes": 2277,
+    "externalLinkedSource": false,
+    "signals": [
+      "legacy_physics"
+    ],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "Regen",
+    "index": 3,
+    "sourceSHA256": "d7fa1bbda1ed3f9d8b8e3bd34a9e758557d6c857284794ed35010553307e8597",
+    "sourceBytes": 264,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  },
+  {
+    "class": "Script",
+    "name": "StopSpawnCampingNoobs",
+    "index": 4,
+    "sourceSHA256": "a44a22b7a4d36bbee1af403639df66eb2e4f71acba85f8c248db5e4bc8236ef9",
+    "sourceBytes": 732,
+    "externalLinkedSource": false,
+    "signals": [],
+    "decision": "source cleared and disabled"
+  }
+]
