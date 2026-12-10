@@ -89,3 +89,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Deduplicated source review queue](tools/review_queue.py) joins the full 818-entry audit with intake: 789 unique file hashes, 29 duplicate aliases. [Scriptless source candidates](knowledge/security/scriptless-source-candidates.json) records 25 reread large-archive entries, 24 currently unmapped. Rights review still required.
 
 [Packt Obby original-layout restoration](games/restored/packt-obby-original-layout/README.md): actual uploaded binary hierarchy preserved, nine embedded scripts inspected, local replacement mechanics; 54 place files. No Studio runtime test.
+
+[Packt Battle Royale UI pack](assets/ui/packt-battle-royale/README.md): eight actual source UI nodes split into four independent native GUI assets (full, HUD, spectator, mobile variant). No executable scripts.

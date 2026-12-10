@@ -75,3 +75,6 @@ Native Sound settings adapted from two Roblox Corporation 2020 MIT Old-Open-Sour
 
 ## Packt Obby original-layout restoration
 Copyright Packt 2020 MIT. Uploaded binary matches upstream commit 7ef4d2e2d9a44807fba4c2fa4017fcaff1899250, Chapter05/ObbyDemo.rbxl. Original hierarchy and native properties preserved except documented chunks; replacement Luau original MIT; external media not active.
+
+## Packt Battle Royale UI
+MIT Packt 2020, native layout properties extracted from Chapter06/BattleRoyaleDemo.rbxl, exact source SHA-256 and eight original node references in manifest. Local license; script-free, no media copied.

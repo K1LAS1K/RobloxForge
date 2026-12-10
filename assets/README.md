@@ -33,3 +33,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Modern native lighting](models/modern-lighting/README.md): 60 atmosphere, lighting and native effect presets with exact source hashes and original/adapted settings.
 
 [Historical Sound settings](sound-presets/legacy/README.md) and [Packt Sound settings](sound-presets/packt/README.md): 73 source-derived reusable presets. Original media references recorded as provenance, not active dependencies.
+
+[Battle Royale UI](ui/packt-battle-royale/README.md): source-derived HUD and spectator layouts, four script-free `.rbxmx` files.

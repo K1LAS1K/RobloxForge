@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "Coding-Roblox-Games-Made-Easy-main.zip",
+  "sourceNodes": [
+    {
+      "cls": "ScreenGui",
+      "index": 0,
+      "id": 130,
+      "name": "Main",
+      "parent": null,
+      "props": {
+        "DisplayOrder": 0,
+        "Enabled": true,
+        "IgnoreGuiInset": false,
+        "ResetOnSpawn": true,
+        "ZIndexBehavior": 0
+      }
+    },
+    {
+      "cls": "TextLabel",
+      "index": 0,
+      "id": 131,
+      "name": "Message",
+      "parent": 130,
+      "props": {
+        "AnchorPoint": [
+          0.5,
+          0.5
+        ],
+        "BackgroundColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BackgroundTransparency": 0.5,
+        "BorderColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BorderSizePixel": 1,
+        "ClipsDescendants": false,
+        "Font": 1,
+        "Rotation": 0,
+        "Text": "",
+        "TextColor3": [
+          0.7058824,
+          0.7058824,
+          0.7058824
+        ],
+        "TextScaled": true,
+        "TextSize": 50,
+        "TextStrokeColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextStrokeTransparency": 0.7,
+        "TextTransparency": 0,
+        "TextWrapped": true,
+        "TextXAlignment": 2,
+        "TextYAlignment": 1,
+        "Visible": true,
+        "ZIndex": 1,
+        "Active": false,
+        "Position": [
+          0.5,
+          0.05,
+          0,
+          0
+        ],
+        "Size": [
+          1,
+          0.1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cls": "TextLabel",
+      "index": 1,
+      "id": 132,
+      "name": "Remaining",
+      "parent": 130,
+      "props": {
+        "AnchorPoint": [
+          0.5,
+          0.5
+        ],
+        "BackgroundColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BackgroundTransparency": 1,
+        "BorderColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BorderSizePixel": 1,
+        "ClipsDescendants": false,
+        "Font": 1,
+        "Rotation": 0,
+        "Text": "",
+        "TextColor3": [
+          0.7058824,
+          0.7058824,
+          0.7058824
+        ],
+        "TextScaled": true,
+        "TextSize": 50,
+        "TextStrokeColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextStrokeTransparency": 0.7,
+        "TextTransparency": 0,
+        "TextWrapped": true,
+        "TextXAlignment": 2,
+        "TextYAlignment": 1,
+        "Visible": true,
+        "ZIndex": 2,
+        "Active": false,
+        "Position": [
+          0.85,
+          0.05,
+          0,
+          0
+        ],
+        "Size": [
+          0.2,
+          0.1,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cls": "Frame",
+      "index": 0,
+      "id": 136,
+      "name": "Spectate",
+      "parent": 130,
+      "props": {
+        "Active": false,
+        "AnchorPoint": [
+          0.5,
+          0.5
+        ],
+        "BackgroundColor3": [
+          1,
+          1,
+          1
+        ],
+        "BackgroundTransparency": 1,
+        "BorderColor3": [
+          0.1058824,
+          0.1647059,
+          0.2078432
+        ],
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Position": [
+          0.5,
+          0.5,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Size": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "Visible": true,
+        "ZIndex": 1
+      }
+    },
+    {
+      "cls": "TextLabel",
+      "index": 2,
+      "id": 137,
+      "name": "NameLabel",
+      "parent": 136,
+      "props": {
+        "AnchorPoint": [
+          0.5,
+          0.5
+        ],
+        "BackgroundColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BackgroundTransparency": 0.5,
+        "BorderColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BorderSizePixel": 1,
+        "ClipsDescendants": false,
+        "Font": 1,
+        "Rotation": 0,
+        "Text": "PlayerName",
+        "TextColor3": [
+          0.7058824,
+          0.7058824,
+          0.7058824
+        ],
+        "TextScaled": true,
+        "TextSize": 50,
+        "TextStrokeColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextStrokeTransparency": 0.7,
+        "TextTransparency": 0,
+        "TextWrapped": true,
+        "TextXAlignment": 2,
+        "TextYAlignment": 1,
+        "Visible": true,
+        "ZIndex": 2,
+        "Active": false,
+        "Position": [
+          0.5,
+          0.92,
+          0,
+          0
+        ],
+        "Size": [
+          0.1017413,
+          0.0791976,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cls": "TextButton",
+      "index": 0,
+      "id": 138,
+      "name": "LastPlayer",
+      "parent": 136,
+      "props": {
+        "AnchorPoint": [
+          0.5,
+          0.5
+        ],
+        "BackgroundColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BackgroundTransparency": 0.5,
+        "BorderColor3": [
+          0.1058824,
+          0.1647059,
+          0.2078432
+        ],
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Font": 32,
+        "Rotation": 0,
+        "Text": "Last",
+        "TextColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextScaled": true,
+        "TextSize": 14,
+        "TextStrokeColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextStrokeTransparency": 1,
+        "TextTransparency": 0,
+        "TextWrapped": true,
+        "TextXAlignment": 2,
+        "TextYAlignment": 1,
+        "Visible": true,
+        "ZIndex": 1,
+        "Active": true,
+        "AutoButtonColor": true,
+        "Position": [
+          0.4244403,
+          0.9196212,
+          0,
+          0
+        ],
+        "Size": [
+          0.0327115,
+          0.0784398,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cls": "TextButton",
+      "index": 1,
+      "id": 139,
+      "name": "NextPlayer",
+      "parent": 136,
+      "props": {
+        "AnchorPoint": [
+          0.5,
+          0.5
+        ],
+        "BackgroundColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BackgroundTransparency": 0.5,
+        "BorderColor3": [
+          0.1058824,
+          0.1647059,
+          0.2078432
+        ],
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Font": 32,
+        "Rotation": 0,
+        "Text": "Next",
+        "TextColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextScaled": true,
+        "TextSize": 14,
+        "TextStrokeColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextStrokeTransparency": 1,
+        "TextTransparency": 0,
+        "TextWrapped": true,
+        "TextXAlignment": 2,
+        "TextYAlignment": 1,
+        "Visible": true,
+        "ZIndex": 1,
+        "Active": true,
+        "AutoButtonColor": true,
+        "Position": [
+          0.5768034,
+          0.9196212,
+          0,
+          0
+        ],
+        "Size": [
+          0.0327115,
+          0.0784398,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "cls": "TextButton",
+      "index": 2,
+      "id": 140,
+      "name": "Toggle",
+      "parent": 130,
+      "props": {
+        "AnchorPoint": [
+          0.5,
+          0.5
+        ],
+        "BackgroundColor3": [
+          0.3372549,
+          0.3372549,
+          0.3372549
+        ],
+        "BackgroundTransparency": 0.5,
+        "BorderColor3": [
+          0.1058824,
+          0.1647059,
+          0.2078432
+        ],
+        "BorderSizePixel": 0,
+        "ClipsDescendants": false,
+        "Font": 32,
+        "Rotation": 0,
+        "Text": "Spectate",
+        "TextColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextScaled": true,
+        "TextSize": 14,
+        "TextStrokeColor3": [
+          0,
+          0,
+          0
+        ],
+        "TextStrokeTransparency": 1,
+        "TextTransparency": 0,
+        "TextWrapped": true,
+        "TextXAlignment": 2,
+        "TextYAlignment": 1,
+        "Visible": true,
+        "ZIndex": 1,
+        "Active": true,
+        "AutoButtonColor": true,
+        "Position": [
+          0.0220771,
+          0.485743,
+          0,
+          0
+        ],
+        "Size": [
+          0.0451493,
+          0.1051857,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "assets": [
+    {
+      "id": "packt-br-main-original",
+      "path": "assets/ui/packt-battle-royale/main-original.rbxmx",
+      "type": "ui",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceRefs": [
+        130,
+        131,
+        132,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "instanceCount": 8,
+      "adaptedProperties": {},
+      "note": "Full source UI with all eight source nodes",
+      "verification": "decoded source layout and native UI properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-br-round-hud",
+      "path": "assets/ui/packt-battle-royale/round-hud.rbxmx",
+      "type": "ui",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceRefs": [
+        130,
+        131,
+        132
+      ],
+      "instanceCount": 3,
+      "adaptedProperties": {},
+      "note": "Message and remaining count only",
+      "verification": "decoded source layout and native UI properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-br-spectator-panel",
+      "path": "assets/ui/packt-battle-royale/spectator-panel.rbxmx",
+      "type": "ui",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceRefs": [
+        130,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "instanceCount": 6,
+      "adaptedProperties": {
+        "136": {
+          "Visible": false
+        }
+      },
+      "note": "Spectator controls with hidden-by-default panel",
+      "verification": "decoded source layout and native UI properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-br-spectator-mobile",
+      "path": "assets/ui/packt-battle-royale/spectator-mobile.rbxmx",
+      "type": "ui",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceRefs": [
+        130,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "instanceCount": 6,
+      "adaptedProperties": {
+        "136": {
+          "Visible": false
+        },
+        "137": {
+          "Size": [
+            0,
+            120,
+            0,
+            48
+          ],
+          "TextColor3": [
+            1,
+            1,
+            1
+          ],
+          "BackgroundTransparency": 0.1
+        },
+        "138": {
+          "Size": [
+            0,
+            80,
+            0,
+            48
+          ],
+          "Position": [
+            0.5,
+            0.92,
+            -105,
+            0
+          ],
+          "TextColor3": [
+            1,
+            1,
+            1
+          ],
+          "BackgroundTransparency": 0.1
+        },
+        "139": {
+          "Size": [
+            0,
+            80,
+            0,
+            48
+          ],
+          "Position": [
+            0.5,
+            0.92,
+            105,
+            0
+          ],
+          "TextColor3": [
+            1,
+            1,
+            1
+          ],
+          "BackgroundTransparency": 0.1
+        },
+        "140": {
+          "Size": [
+            0,
+            88,
+            0,
+            48
+          ],
+          "Position": [
+            0,
+            0.5,
+            50,
+            0
+          ],
+          "TextColor3": [
+            1,
+            1,
+            1
+          ],
+          "BackgroundTransparency": 0.1
+        }
+      },
+      "note": "Original source layout with accessible-size controls, hidden by default",
+      "verification": "decoded source layout and native UI properties; script-free XML; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "notice": "Source values rounded to 7 decimals; selected native UI properties preserved. Runtime controllers, localization refs, tags, attributes, SourceAssetId and other opaque properties omitted. No images or external assets. Three subset/adapted layouts share source nodes; not four different original UIs."
+}
