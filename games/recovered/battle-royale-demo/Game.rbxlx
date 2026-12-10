@@ -1,1 +1,214 @@
-<roblox version="4"><Item class="Workspace" referent="RBX1"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX2"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4294898619</Color3uint8><Vector3 name="size"><X>100</X><Y>20</Y><Z>100</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">Part</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288303927</Color3uint8><Vector3 name="size"><X>11.5356865</X><Y>0.109999999</Y><Z>0.109999999</Z></Vector3><CoordinateFrame name="CFrame"><X>33.7350006</X><Y>0.300000012</Y><Z>-1362.40002</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.99999994</R20><R21>0</R21><R22>0</R22></CoordinateFrame><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Part</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4284193356</Color3uint8><Vector3 name="size"><X>0.550000012</X><Y>0.550000012</Y><Z>0.550000012</Z></Vector3><CoordinateFrame name="CFrame"><X>33.7350006</X><Y>0.300000012</Y><Z>-1357.10498</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">0</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Part</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4284702562</Color3uint8><Vector3 name="size"><X>0.5995</X><Y>4.3499999</Y><Z>4.3499999</Z></Vector3><CoordinateFrame name="CFrame"><X>33.7350121</X><Y>0.29974997</Y><Z>-1354.79504</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.99999994</R22></CoordinateFrame><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4294506744</Color3uint8><Vector3 name="size"><X>645.559998</X><Y>20</Y><Z>758.919983</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>-1521.20996</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX7"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4294506744</Color3uint8><Vector3 name="size"><X>645.559998</X><Y>20</Y><Z>758.919983</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>-1521.20996</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="SpawnLocation" referent="RBX8"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-39.1500015</X><Y>0.5</Y><Z>38.4400024</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="SpawnLocation" referent="RBX9"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>39.9699936</X><Y>0.5</Y><Z>38.4400024</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="SpawnLocation" referent="RBX10"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>39.9699936</X><Y>0.5</Y><Z>-40.0599976</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="SpawnLocation" referent="RBX11"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-39.1500015</X><Y>0.5</Y><Z>-40.0599976</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="Folder" referent="RBX12"><Properties><string name="Name">Spawns</string></Properties><Item class="Part" referent="RBX13"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>-6.27001953</X><Y>0.5</Y><Z>-1872.16992</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999999583</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX14"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>18.1199951</X><Y>0.5</Y><Z>-1184.34009</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999999583</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX15"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>283.940002</X><Y>0.5</Y><Z>-1549.2699</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX16"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>-291.579987</X><Y>0.5</Y><Z>-1509.44995</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item></Item><Item class="Folder" referent="RBX17"><Properties><string name="Name">LootSpawns</string></Properties><Item class="Part" referent="RBX18"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>4.5</X><Y>0.5</Y><Z>-1460.55994</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999999106</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX19"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>13.1000061</X><Y>0.5</Y><Z>-1468.75</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999998212</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX20"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>-4.80001831</X><Y>0.5</Y><Z>-1470.16003</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999996424</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX21"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>4.52999878</X><Y>0.5</Y><Z>-1477.28003</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999992847</R22></CoordinateFrame><token name="shape">1</token></Properties></Item></Item></Item></roblox>
+<roblox version="4"><Item class="Workspace" referent="RBX1"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX2"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4294898619</Color3uint8><Vector3 name="size"><X>100</X><Y>20</Y><Z>100</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">Part</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288303927</Color3uint8><Vector3 name="size"><X>11.5356865</X><Y>0.109999999</Y><Z>0.109999999</Z></Vector3><CoordinateFrame name="CFrame"><X>33.7350006</X><Y>0.300000012</Y><Z>-1362.40002</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.99999994</R20><R21>0</R21><R22>0</R22></CoordinateFrame><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Part</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4284193356</Color3uint8><Vector3 name="size"><X>0.550000012</X><Y>0.550000012</Y><Z>0.550000012</Z></Vector3><CoordinateFrame name="CFrame"><X>33.7350006</X><Y>0.300000012</Y><Z>-1357.10498</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">0</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Part</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4284702562</Color3uint8><Vector3 name="size"><X>0.5995</X><Y>4.3499999</Y><Z>4.3499999</Z></Vector3><CoordinateFrame name="CFrame"><X>33.7350121</X><Y>0.29974997</Y><Z>-1354.79504</Z><R00>0</R00><R01>-1</R01><R02>0</R02><R10>1</R10><R11>0</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.99999994</R22></CoordinateFrame><token name="shape">2</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4294506744</Color3uint8><Vector3 name="size"><X>645.559998</X><Y>20</Y><Z>758.919983</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>-1521.20996</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX7"><Properties><string name="Name">Baseplate</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4294506744</Color3uint8><Vector3 name="size"><X>645.559998</X><Y>20</Y><Z>758.919983</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-10</Y><Z>-1521.20996</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="SpawnLocation" referent="RBX8"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-39.1500015</X><Y>0.5</Y><Z>38.4400024</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="SpawnLocation" referent="RBX9"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>39.9699936</X><Y>0.5</Y><Z>38.4400024</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="SpawnLocation" referent="RBX10"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>39.9699936</X><Y>0.5</Y><Z>-40.0599976</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="SpawnLocation" referent="RBX11"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>5</X><Y>1</Y><Z>5</Z></Vector3><CoordinateFrame name="CFrame"><X>-39.1500015</X><Y>0.5</Y><Z>-40.0599976</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="Folder" referent="RBX12"><Properties><string name="Name">Spawns</string></Properties><Item class="Part" referent="RBX13"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>-6.27001953</X><Y>0.5</Y><Z>-1872.16992</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999999583</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX14"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>18.1199951</X><Y>0.5</Y><Z>-1184.34009</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999999583</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX15"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>283.940002</X><Y>0.5</Y><Z>-1549.2699</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX16"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>-291.579987</X><Y>0.5</Y><Z>-1509.44995</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><token name="shape">1</token></Properties></Item></Item><Item class="Folder" referent="RBX17"><Properties><string name="Name">LootSpawns</string></Properties><Item class="Part" referent="RBX18"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>4.5</X><Y>0.5</Y><Z>-1460.55994</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999999106</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX19"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>13.1000061</X><Y>0.5</Y><Z>-1468.75</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999998212</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX20"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>-4.80001831</X><Y>0.5</Y><Z>-1470.16003</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999996424</R22></CoordinateFrame><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX21"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">false</bool><bool name="CanTouch">false</bool><float name="Transparency">0.0</float><Color3uint8 name="Color3uint8">4288914085</Color3uint8><Vector3 name="size"><X>4</X><Y>1</Y><Z>4</Z></Vector3><CoordinateFrame name="CFrame"><X>4.52999878</X><Y>0.5</Y><Z>-1477.28003</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>0.999992847</R22></CoordinateFrame><token name="shape">1</token></Properties></Item></Item></Item><Item class="ServerScriptService" referent="RBX22"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX23"><Properties><string name="Name">Game</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original RobloxForge configuration; shared server runtime is embedded by the builder.
+local CONFIG = {mode="royale", title="Battle royale", toolName="Pulse", damage=25, range=100, cooldown=0.5, maxBots=0, botHealth=75, roundSeconds=180}
+
+-- Original, standalone server script body. Prepend a local CONFIG declaration.
+-- Not a ModuleScript; no client-supplied hit, damage, position, or reward arguments.
+local Players=game:GetService("Players")
+local rng=Random.new(812)
+local center=Vector3.new(0,5000,0)
+local mode=CONFIG.mode
+local folder=Instance.new("Folder");folder.Name="ForgeCombatArena"
+local function block(name,size,pos,color,collide)
+	local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos
+	p.Color=color;p.CanCollide=collide;p.CanTouch=false;p.Parent=folder;return p
+end
+block("ArenaFloor",Vector3.new(140,2,140),center-Vector3.new(0,1,0),Color3.fromRGB(72,80,94),true)
+block("LobbyFloor",Vector3.new(30,2,30),center+Vector3.new(0,-1,100),Color3.fromRGB(65,115,145),true)
+for _,x in ipairs({-70,70}) do block("Boundary",Vector3.new(2,10,142),center+Vector3.new(x,5,0),Color3.fromRGB(91,102,125),true) end
+for _,z in ipairs({-70,70}) do block("Boundary",Vector3.new(142,10,2),center+Vector3.new(0,5,z),Color3.fromRGB(91,102,125),true) end
+for _,x in ipairs({-24,24}) do
+	for _,z in ipairs({-24,24}) do
+		block("Cover",Vector3.new(8,6,14),center+Vector3.new(x,3,z),Color3.fromRGB(120,124,140),true)
+	end
+end
+local spawn=Instance.new("SpawnLocation");spawn.Name="ArenaLobbySpawn";spawn.Anchored=true;spawn.Neutral=true;spawn.Duration=0
+spawn.Size=Vector3.new(8,1,8);spawn.Position=center+Vector3.new(0,0.5,100);spawn.Parent=folder
+folder.Parent=workspace
+local states={}
+local targets={}
+local round={}
+local phase="waiting"
+local deadline=0
+local nextBot=0
+local nextZone=0
+local roundStart=0
+local radius=65
+local zone=nil
+local function alive(p)
+	local c=p.Character
+	local h=c and c:FindFirstChildOfClass("Humanoid")
+	local r=c and c:FindFirstChild("HumanoidRootPart")
+	if h and r and r:IsA("BasePart") and h.Health&gt;0 then return c,h,r end
+	return nil,nil,nil
+end
+local function leader(p,key)
+	local f=p:FindFirstChild("leaderstats")
+	if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+	local v=f:FindFirstChild(key)
+	if not v then v=Instance.new("IntValue");v.Name=key;v.Parent=f end
+	return v
+end
+local function hud(p,text)
+	local pg=p:FindFirstChildOfClass("PlayerGui");if not pg then return end
+	local g=pg:FindFirstChild("ForgeArenaHUD")
+	if not g then
+		g=Instance.new("ScreenGui");g.Name="ForgeArenaHUD";g.ResetOnSpawn=false
+		local l=Instance.new("TextLabel");l.Name="Status";l.Size=UDim2.new(0.9,0,0,54);l.Position=UDim2.new(0.05,0,0,8)
+		l.BackgroundColor3=Color3.fromRGB(22,29,43);l.TextColor3=Color3.new(1,1,1);l.TextScaled=true;l.TextWrapped=true;l.Parent=g;g.Parent=pg
+	end
+	g.Status.Text=text
+end
+local function inArena(r)
+	local d=r.Position-center
+	return math.abs(d.Y)&lt;25 and math.abs(d.X)&lt;70 and math.abs(d.Z)&lt;70
+end
+local function participating(p,c)
+	return mode~="royale" or (phase=="playing" and round[p]==c)
+end
+local function award(p,key,amount)
+	local v=leader(p,key);v.Value=math.min(100000000,v.Value+amount)
+end
+local function equip(p,c)
+	local s=states[p];if not s then return end
+	if s.tool then s.tool:Destroy() end
+	local tool=Instance.new("Tool");tool.Name=CONFIG.toolName;tool.RequiresHandle=false;tool.CanBeDropped=false
+	s.tool=tool
+	tool.Activated:Connect(function()
+		local char,h,r=alive(p)
+		local now=os.clock()
+		if not states[p] or states[p]~=s or s.tool~=tool or char~=c or tool.Parent~=c or not h or not inArena(r) or not participating(p,c) or now&lt;s.nextAttack then return end
+		s.nextAttack=now+CONFIG.cooldown
+		-- The facing direction, origin, damage, range and actual hit are all server-derived.
+		local params=RaycastParams.new();params.FilterType=Enum.RaycastFilterType.Exclude;params.FilterDescendantsInstances={c};params.IgnoreWater=true
+		local result=workspace:Raycast(r.Position+Vector3.new(0,0.5,0),r.CFrame.LookVector*CONFIG.range,params)
+		if not result then return end
+		local target=targets[result.Instance]
+		if target and target.hp&gt;0 and mode~="royale" then
+			target.hp-=CONFIG.damage
+			if target.hp&lt;=0 then
+				targets[result.Instance]=nil;result.Instance:Destroy();award(p,"Eliminations",1)
+			else result.Instance.Color=Color3.fromRGB(255,140,80) end
+			return
+		end
+		if mode=="hunt" then return end
+		local victim=result.Instance:FindFirstAncestorOfClass("Model")
+		local other=victim and Players:GetPlayerFromCharacter(victim)
+		local vc,vh,vr
+		if other then vc,vh,vr=alive(other) end
+		if other and other~=p and vc==victim and vh and inArena(vr) and participating(other,vc) then
+			local before=vh.Health;vh:TakeDamage(CONFIG.damage)
+			if before&gt;0 and vh.Health&lt;=0 then award(p,"Eliminations",1) end
+		end
+	end)
+	local bag=p:FindFirstChildOfClass("Backpack") or p:WaitForChild("Backpack",5)
+	if bag and states[p]==s and p.Character==c then tool.Parent=bag else tool:Destroy() end
+end
+local function setup(p)
+	if states[p] then return end
+	states[p]={nextAttack=0,tool=nil}
+	p.RespawnLocation=spawn
+	leader(p,"Eliminations");leader(p,"Wins")
+	local function character(c)
+		local r=c:WaitForChild("HumanoidRootPart",10)
+		if not r or p.Character~=c or not states[p] then return end
+		if mode=="royale" then c:PivotTo(CFrame.new(spawn.Position+Vector3.new(0,4,0)))
+		else c:PivotTo(CFrame.new(center+Vector3.new(rng:NextNumber(-50,50),4,rng:NextNumber(-50,50)))) end
+		equip(p,c)
+	end
+	p.CharacterAdded:Connect(character)
+	if p.Character then task.spawn(character,p.Character) end
+end
+Players.PlayerAdded:Connect(setup);for _,p in Players:GetPlayers() do setup(p) end
+Players.PlayerRemoving:Connect(function(p)
+	local s=states[p];if s and s.tool then s.tool:Destroy() end
+	states[p]=nil;round[p]=nil
+end)
+local function botCount() local n=0;for _ in targets do n+=1 end;return n end
+local function addBot()
+	local x,z=rng:NextNumber(-52,52),rng:NextNumber(-52,52)
+	local p=block("TrainingEnemy",Vector3.new(4,5,4),center+Vector3.new(x,2.5,z),Color3.fromRGB(218,76,90),false)
+	p.CanQuery=true;targets[p]={hp=CONFIG.botHealth,born=os.clock(),nextHit=0}
+end
+local function finish(winner)
+	if winner then award(winner,"Wins",1) end
+	for p,c in round do
+		if p.Character==c and c.Parent then c:PivotTo(CFrame.new(spawn.Position+Vector3.new(0,4,0))) end
+	end
+	table.clear(round);phase="results";deadline=os.clock()+5
+	if zone then zone:Destroy();zone=nil end
+end
+local function startRound(now)
+	local list={}
+	for _,p in Players:GetPlayers() do local c=alive(p);if c and #list&lt;16 then table.insert(list,p) end end
+	if #list&lt;2 then phase="waiting";return end
+	table.clear(round);phase="playing";roundStart=now;deadline=now+CONFIG.roundSeconds;radius=65;nextZone=now+1
+	for i,p in ipairs(list) do
+		local c,h=alive(p)
+		if c and h then
+			round[p]=c
+			h.Health=h.MaxHealth
+			local angle=(i-1)*2*math.pi/#list
+			c:PivotTo(CFrame.new(center+Vector3.new(math.cos(angle)*45,4,math.sin(angle)*45),center+Vector3.new(0,4,0)))
+		end
+	end
+	zone=block("Zone",Vector3.new(0.2,130,130),center+Vector3.new(0,0.2,0),Color3.fromRGB(90,160,230),false)
+	zone.Shape=Enum.PartType.Cylinder;zone.CFrame=CFrame.new(center+Vector3.new(0,0.2,0))*CFrame.Angles(0,0,math.pi/2);zone.Transparency=0.85;zone.CanQuery=false
+end
+local last=os.clock()
+while task.wait(0.15) do
+	local now=os.clock();local dt=math.clamp(now-last,0,0.3);last=now
+	if mode=="royale" then
+		if phase=="waiting" and #Players:GetPlayers()&gt;=2 then phase="intermission";deadline=now+5
+		elseif phase=="intermission" and now&gt;=deadline then startRound(now)
+		elseif phase=="results" and now&gt;=deadline then phase="waiting"
+		elseif phase=="playing" then
+			radius=math.max(12,65-(now-roundStart)/CONFIG.roundSeconds*53)
+			if zone then zone.Size=Vector3.new(0.2,radius*2,radius*2) end
+			local zoneTick=now&gt;=nextZone
+			if zoneTick then nextZone=now+1 end
+			local remaining=0;local lastPlayer=nil
+			for p,c in round do
+				local cur,h,r=alive(p)
+				if cur~=c or not h or not inArena(r) then round[p]=nil
+				else
+					local d=r.Position-center
+					if zoneTick and Vector2.new(d.X,d.Z).Magnitude&gt;radius then h:TakeDamage(10) end
+					if h.Health&gt;0 then remaining+=1;lastPlayer=p else round[p]=nil end
+				end
+			end
+			if remaining&lt;=1 or now&gt;=deadline then finish(if remaining==1 then lastPlayer else nil) end
+		end
+	else
+		if now&gt;=nextBot and botCount()&lt;CONFIG.maxBots then nextBot=now+1.5;addBot() end
+		for bot,rec in targets do
+			if now-rec.born&gt;80 then targets[bot]=nil;bot:Destroy();continue end
+			if mode=="hunt" then
+				local closest=nil;local best=math.huge
+				for _,p in Players:GetPlayers() do
+					local _,h,r=alive(p)
+					if h and inArena(r) then
+						local d=(Vector3.new(r.Position.X,bot.Position.Y,r.Position.Z)-bot.Position).Magnitude
+						if d&lt;best then best=d;closest=r end
+					end
+				end
+				if closest and best&gt;0.1 then
+					local delta=Vector3.new(closest.Position.X,bot.Position.Y,closest.Position.Z)-bot.Position
+					-- Check walls before advancing; stationary if blocked.
+					local params=RaycastParams.new();params.FilterType=Enum.RaycastFilterType.Exclude;params.FilterDescendantsInstances={bot,closest.Parent}
+					local step=delta.Unit*math.min(best,6*dt)
+					if not workspace:Raycast(bot.Position,step,params) then bot.Position+=step end
+				end
+				if closest and best&lt;5 and now&gt;=rec.nextHit then
+					rec.nextHit=now+1
+					local hum=closest.Parent:FindFirstChildOfClass("Humanoid");if hum then hum:TakeDamage(8) end
+				end
+			end
+		end
+	end
+	for _,p in Players:GetPlayers() do
+		if mode=="royale" then
+			hud(p,phase=="playing" and ("Last survivor | Zone "..math.floor(radius).." | "..math.max(0,math.ceil(deadline-now)).."s") or (phase=="waiting" and "Waiting for two players" or phase.." | "..math.max(0,math.ceil(deadline-now)).."s"))
+		else hud(p,CONFIG.title.." | Equip "..CONFIG.toolName..", face a target and activate | Eliminations "..leader(p,"Eliminations").Value) end
+	end
+end
+</ProtectedString></Properties></Item></Item></roblox>
