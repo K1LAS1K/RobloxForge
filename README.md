@@ -27,3 +27,10 @@ MIT license for original RobloxForge code. External projects and assets retain t
 
 ## Developer and AI knowledge base
 Start at [knowledge/README.md](knowledge/README.md) for reviewed sources, engine guidance, game-mechanic research and community tooling. The [source registry](knowledge/sources.json) distinguishes inventory, partial static inspection and runtime validation. Research entries are not installed game modules.
+
+## Self-contained asset and code library
+- [assets/](assets/README.md): actual local OBJ meshes, WAV effects, animation keyframes and native script-free Roblox models.
+- [library/](library/README.md): locally stored reviewed code, including attributed MIT examples.
+- [knowledge/asset-ids.json](knowledge/asset-ids.json): documented Roblox IDs, separate from offline files; permissions and availability must be verified.
+- [knowledge/game-development.md](knowledge/game-development.md): genre-neutral implementation recipes.
+Prefer checked-in content over external dependency links. Assets are not automatically loaded into the starter place.

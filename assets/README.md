@@ -1,0 +1,10 @@
+# Local asset library (starter)
+Actual reusable files, not links. All assets in this batch are original, MIT-licensed, and have no scripts or external dependencies embedded in models/meshes. Studio import/playback has not yet been tested.
+
+- models/*.rbxmx: anchored primitive Models; insert via Studio's Insert from File, or copy instances into a game. Sizes/positions in studs, origin at ground center. Inspect and adjust collision.
+- meshes/*.obj: static low-poly meshes, import with Studio 3D Importer, check scale/pivot/normals/collision. OBJ has no rig or texture.
+- audio/*.wav: original 16-bit mono PCM, 22050 Hz. Import to the owner's Roblox account/group, then assign the resulting authorized asset ID. Local WAV files are not directly playable by a published Roblox experience.
+- animations/prop-keyframes.json: original reusable prop animation data (degrees, studs, seconds), not a published Roblox animation ID or character animation. See player module for sampling/applying to props.
+- manifest.json: local paths, usage, license, verification.
+
+Never assume a remotely referenced asset ID is owned by the experience or redistributable. Use local assets where possible. Do not insert models from unknown IDs automatically.

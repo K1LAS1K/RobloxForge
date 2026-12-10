@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "source": "User-supplied Roblox creator-docs-main.zip, content/en-us (CC BY 4.0 documentation)",
+  "notice": "Remote IDs only; not stored files. Asset rights, availability, and experience permission unverified. Do not auto-insert. Example placeholders excluded.",
+  "assets": [
+    {
+      "id": "2515090838",
+      "uri": "rbxassetid://2515090838",
+      "type": "animation",
+      "label": "kick",
+      "sourcePath": "animation/using.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "656118852",
+      "uri": "rbxassetid://656118852",
+      "type": "animation",
+      "label": "Ninja run example",
+      "sourcePath": "animation/using.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "656117400",
+      "uri": "rbxassetid://656117400",
+      "type": "animation",
+      "label": "idle variant 1",
+      "sourcePath": "animation/using.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "656118341",
+      "uri": "rbxassetid://656118341",
+      "type": "animation",
+      "label": "idle variant 2",
+      "sourcePath": "animation/using.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "122652394532816",
+      "uri": "rbxassetid://122652394532816",
+      "type": "animation",
+      "label": "walk example",
+      "sourcePath": "tutorials/use-case-tutorials/animation/play-character-animations.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "3716468774",
+      "uri": "rbxassetid://3716468774",
+      "type": "animation",
+      "label": "fall backwards",
+      "sourcePath": "tutorials/use-case-tutorials/animation/play-character-animations.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "1841461968",
+      "uri": "rbxassetid://1841461968",
+      "type": "audio",
+      "label": "upbeat loop example",
+      "sourcePath": "tutorials/use-case-tutorials/audio/add-2D-audio.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "9113723699",
+      "uri": "rbxassetid://9113723699",
+      "type": "audio",
+      "label": "chomp",
+      "sourcePath": "tutorials/use-case-tutorials/audio/add-2D-audio.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "3422389728",
+      "uri": "rbxassetid://3422389728",
+      "type": "audio",
+      "label": "retro jingle",
+      "sourcePath": "tutorials/use-case-tutorials/audio/add-2D-audio.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "1516791621",
+      "uri": "rbxassetid://1516791621",
+      "type": "audio",
+      "label": "rain",
+      "sourcePath": "tutorials/use-case-tutorials/audio/add-3D-audio.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "5930776613",
+      "uri": "rbxassetid://5930776613",
+      "type": "audio",
+      "label": "sliding metal gate",
+      "sourcePath": "tutorials/use-case-tutorials/audio/add-3D-audio.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "1846248593",
+      "uri": "rbxassetid://1846248593",
+      "type": "audio",
+      "label": "celebration",
+      "sourcePath": "tutorials/use-case-tutorials/audio/add-3D-audio.md",
+      "availability": "unverified"
+    },
+    {
+      "id": "92917410841704",
+      "uri": "rbxassetid://92917410841704",
+      "type": "audio",
+      "label": "instructional voice",
+      "sourcePath": "tutorials/use-case-tutorials/audio/add-3D-audio.md",
+      "availability": "unverified"
+    }
+  ]
+}

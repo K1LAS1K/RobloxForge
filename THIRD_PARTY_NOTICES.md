@@ -1,3 +1,11 @@
 # Third-party notices
 
-No third-party code or assets are included in the initial foundation. Reference-only archives are listed in docs/source-research.md. Any future imported work must retain its required notices and documented provenance.
+Original RobloxForge code and original assets use the repository MIT license. The first-party sound effects are synthesized, meshes constructed procedurally, and keyframe data authored for this project. No third-party audio or mesh files included in this batch.
+
+## Packt examples
+Files under library/third-party/packt/ are copied from the user-supplied Coding-Roblox-Games-Made-Easy-main.zip, Chapter03, copyright (c) 2020 Packt, MIT. Full notice: [LICENSE](library/third-party/packt/LICENSE). These educational examples are not in the Rojo runtime tree and have not been executed.
+
+## Documentation references
+Asset IDs and paraphrased descriptions in knowledge/asset-ids.json were observed in the supplied Roblox creator-docs snapshot (documentation CC BY 4.0, Roblox Corporation; https://github.com/Roblox/creator-docs). The IDs identify remote assets; neither the ID nor this documentation license grants permission to redistribute the underlying assets. See source path per record. No media copied from LFS pointers.
+
+Earlier reference-only archives remain recorded in docs/source-research.md and knowledge/sources.json. Future imports require exact provenance and review.

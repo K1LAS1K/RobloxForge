@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "id": "crate-model",
+      "path": "assets/models/crate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crate-mesh",
+      "path": "assets/meshes/crate.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "bench-model",
+      "path": "assets/models/bench.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "bench-mesh",
+      "path": "assets/meshes/bench.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "tree-model",
+      "path": "assets/models/tree.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "tree-mesh",
+      "path": "assets/meshes/tree.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "ore-node-model",
+      "path": "assets/models/ore-node.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "ore-node-mesh",
+      "path": "assets/meshes/ore-node.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "checkpoint-model",
+      "path": "assets/models/checkpoint.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "checkpoint-mesh",
+      "path": "assets/meshes/checkpoint.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "wall-segment-model",
+      "path": "assets/models/wall-segment.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "wall-segment-mesh",
+      "path": "assets/meshes/wall-segment.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "door-frame-model",
+      "path": "assets/models/door-frame.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "door-frame-mesh",
+      "path": "assets/meshes/door-frame.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "obstacle-platform-model",
+      "path": "assets/models/obstacle-platform.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "obstacle-platform-mesh",
+      "path": "assets/meshes/obstacle-platform.obj",
+      "type": "mesh",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "prop-keyframes",
+      "path": "assets/animations/prop-keyframes.json",
+      "type": "animation-data",
+      "license": "MIT",
+      "origin": "original",
+      "verification": "Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "ui-click",
+      "path": "assets/audio/ui-click.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.08,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "pickup",
+      "path": "assets/audio/pickup.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.22,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "error",
+      "path": "assets/audio/error.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.24,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "impact",
+      "path": "assets/audio/impact.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.18,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "success",
+      "path": "assets/audio/success.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.42,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "jump",
+      "path": "assets/audio/jump.wav",
+      "type": "audio",
+      "license": "MIT",
+      "origin": "original synthesized PCM",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationSeconds": 0.19,
+      "verification": "WAV generated; Studio import pending",
+      "dependencies": []
+    }
+  ]
+}
