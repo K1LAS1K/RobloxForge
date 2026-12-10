@@ -1,0 +1,13 @@
+local R=require("./RemoteRouter")
+local B=require("./RemoteBudget")
+local calls=0
+local router=R.new(B,{craft={validate=function(p) return p.item=="wood" and p.qty==1 end,handle=function(id,p) assert(id==1);calls+=1 end}},2)
+assert(router.dispatch(1,"unknown",{},0)=="route")
+assert(router.dispatch(1,"craft",{item="wood",qty=0/0},0)=="payload")
+assert(router.dispatch(1,"craft",{item="wood",qty={}},0)=="payload")
+assert(router.dispatch(1,"craft",{item="wood",qty=2},0)=="invalid")
+assert(router.dispatch(1,"craft",{item="wood",qty=1},0)=="ok" and calls==1)
+assert(router.dispatch(1,"craft",{item="wood",qty=1},0)=="ok" and calls==2)
+assert(router.dispatch(1,"craft",{item="wood",qty=1},0)=="rate")
+assert(router.remove(1))
+assert(router.dispatch(1,"craft",{item="wood",qty=1},1)=="ok")

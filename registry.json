@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.3.0",
+  "projectVersion": "0.4.0",
   "modules": [
     {
       "id": "inventory",
@@ -246,6 +246,43 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": []
+    },
+    {
+      "id": "store-adapter",
+      "path": "library/persistence/StoreAdapter.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "profile-state"
+      ],
+      "test": "library/persistence/StoreAdapter.spec.luau",
+      "testEnvironment": "luau-cli"
+    },
+    {
+      "id": "remote-router",
+      "path": "library/security/RemoteRouter.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "remote-budget"
+      ],
+      "test": "library/security/RemoteRouter.spec.luau",
+      "testEnvironment": "luau-cli"
+    },
+    {
+      "id": "wave-plan",
+      "path": "library/gameplay/WavePlan.luau",
+      "category": "tower-defense",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/WavePlan.spec.luau",
+      "testEnvironment": "luau-cli"
     }
   ],
   "planned": [
@@ -255,9 +292,9 @@
     "persistent-quests",
     "production-world-streaming",
     "studio-integration",
-    "datastore-adapter",
-    "remote-dispatcher",
-    "ui-component-library"
+    "ui-component-library",
+    "live-datastore-integration",
+    "remote-event-binding"
   ],
   "note": "Root is a library, not a game. Implemented-example is not production-ready or runtime-certified. Original independent utilities have no external module dependencies; Roblox engine datatypes may be required. Some scripts are runtime bodies rather than modules and are not indexed here."
 }
