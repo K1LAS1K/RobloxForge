@@ -225,6 +225,56 @@
       "durationSeconds": 0.19,
       "verification": "WAV generated; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "crossroads-ruin-rock",
+      "path": "assets/models/legacy-crossroads/ruin-rock.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "partCount": 6,
+      "verification": "geometry-only reconstruction from inspected XML; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-column",
+      "path": "assets/models/legacy-crossroads/column.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "partCount": 9,
+      "verification": "geometry-only reconstruction from inspected XML; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-ladder",
+      "path": "assets/models/legacy-crossroads/ladder.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "partCount": 7,
+      "verification": "geometry-only reconstruction from inspected XML; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-secret-stair",
+      "path": "assets/models/legacy-crossroads/secret-stair.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "partCount": 4,
+      "verification": "geometry-only reconstruction from inspected XML; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-ramp-section",
+      "path": "assets/models/legacy-crossroads/ramp-section.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "partCount": 5,
+      "verification": "geometry-only reconstruction from inspected XML; Studio import pending",
+      "dependencies": []
     }
   ]
 }

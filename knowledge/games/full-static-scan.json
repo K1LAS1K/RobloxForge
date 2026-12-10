@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "review": "static-scan",
+  "totalPlaces": 814,
+  "parsed": 814,
+  "firstPassParsed": 757,
+  "retried": 57,
+  "retryMethods": {
+    "zstandard": 33,
+    "invalidXmlCharacterReferences": 24
+  },
+  "scriptInstances": 217159,
+  "nonemptyReadableSources": 214470,
+  "warning": "Counts are pattern matches, not malware findings; overlapping scripts, duplicate archives and unreadable/empty sources possible. No place executed. Nested archive and LFS pointers excluded.",
+  "sources": [
+    {
+      "id": "old-levels",
+      "places": 31,
+      "parsed": 31,
+      "scripts": 1532,
+      "readableNonempty": 1404,
+      "externalSignal": 41,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 41,
+      "assetInsertSignal": 3
+    },
+    {
+      "id": "roblox-games",
+      "places": 5,
+      "parsed": 5,
+      "scripts": 328,
+      "readableNonempty": 328,
+      "externalSignal": 6,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 1
+    },
+    {
+      "id": "additive-game",
+      "places": 1,
+      "parsed": 1,
+      "scripts": 17,
+      "readableNonempty": 17,
+      "externalSignal": 0,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 0
+    },
+    {
+      "id": "packt-examples",
+      "places": 2,
+      "parsed": 2,
+      "scripts": 29,
+      "readableNonempty": 29,
+      "externalSignal": 0,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 2
+    },
+    {
+      "id": "uncopylocked-library",
+      "places": 775,
+      "parsed": 775,
+      "scripts": 215253,
+      "readableNonempty": 212692,
+      "externalSignal": 855,
+      "numericRequireSignal": 174,
+      "dynamicEvalSignal": 350,
+      "assetInsertSignal": 638
+    }
+  ],
+  "uncopylockedByFolder": [
+    {
+      "id": "2006",
+      "places": 23,
+      "parsed": 23,
+      "scripts": 426,
+      "readableNonempty": 351,
+      "externalSignal": 0,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 0
+    },
+    {
+      "id": "2007",
+      "places": 29,
+      "parsed": 29,
+      "scripts": 683,
+      "readableNonempty": 606,
+      "externalSignal": 0,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 0
+    },
+    {
+      "id": "2008",
+      "places": 146,
+      "parsed": 146,
+      "scripts": 25290,
+      "readableNonempty": 24826,
+      "externalSignal": 46,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 43,
+      "assetInsertSignal": 68
+    },
+    {
+      "id": "2009",
+      "places": 130,
+      "parsed": 130,
+      "scripts": 24624,
+      "readableNonempty": 24466,
+      "externalSignal": 62,
+      "numericRequireSignal": 3,
+      "dynamicEvalSignal": 59,
+      "assetInsertSignal": 178
+    },
+    {
+      "id": "2010",
+      "places": 80,
+      "parsed": 80,
+      "scripts": 23715,
+      "readableNonempty": 23485,
+      "externalSignal": 61,
+      "numericRequireSignal": 6,
+      "dynamicEvalSignal": 43,
+      "assetInsertSignal": 49
+    },
+    {
+      "id": "2011",
+      "places": 38,
+      "parsed": 38,
+      "scripts": 25394,
+      "readableNonempty": 25354,
+      "externalSignal": 17,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 17,
+      "assetInsertSignal": 10
+    },
+    {
+      "id": "2012",
+      "places": 20,
+      "parsed": 20,
+      "scripts": 9288,
+      "readableNonempty": 9226,
+      "externalSignal": 65,
+      "numericRequireSignal": 1,
+      "dynamicEvalSignal": 59,
+      "assetInsertSignal": 31
+    },
+    {
+      "id": "2013",
+      "places": 31,
+      "parsed": 31,
+      "scripts": 8953,
+      "readableNonempty": 8595,
+      "externalSignal": 79,
+      "numericRequireSignal": 1,
+      "dynamicEvalSignal": 70,
+      "assetInsertSignal": 45
+    },
+    {
+      "id": "2014",
+      "places": 43,
+      "parsed": 43,
+      "scripts": 13012,
+      "readableNonempty": 12886,
+      "externalSignal": 79,
+      "numericRequireSignal": 6,
+      "dynamicEvalSignal": 26,
+      "assetInsertSignal": 24
+    },
+    {
+      "id": "2015",
+      "places": 49,
+      "parsed": 49,
+      "scripts": 8015,
+      "readableNonempty": 7838,
+      "externalSignal": 21,
+      "numericRequireSignal": 3,
+      "dynamicEvalSignal": 10,
+      "assetInsertSignal": 28
+    },
+    {
+      "id": "2016",
+      "places": 33,
+      "parsed": 33,
+      "scripts": 12142,
+      "readableNonempty": 12098,
+      "externalSignal": 68,
+      "numericRequireSignal": 20,
+      "dynamicEvalSignal": 7,
+      "assetInsertSignal": 14
+    },
+    {
+      "id": "2017",
+      "places": 31,
+      "parsed": 31,
+      "scripts": 14053,
+      "readableNonempty": 14051,
+      "externalSignal": 96,
+      "numericRequireSignal": 86,
+      "dynamicEvalSignal": 1,
+      "assetInsertSignal": 19
+    },
+    {
+      "id": "2018",
+      "places": 21,
+      "parsed": 21,
+      "scripts": 7218,
+      "readableNonempty": 7217,
+      "externalSignal": 32,
+      "numericRequireSignal": 12,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 0
+    },
+    {
+      "id": "2019",
+      "places": 7,
+      "parsed": 7,
+      "scripts": 2601,
+      "readableNonempty": 2591,
+      "externalSignal": 1,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 2
+    },
+    {
+      "id": "2020",
+      "places": 16,
+      "parsed": 16,
+      "scripts": 20505,
+      "readableNonempty": 20499,
+      "externalSignal": 36,
+      "numericRequireSignal": 5,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 4
+    },
+    {
+      "id": "2021",
+      "places": 16,
+      "parsed": 16,
+      "scripts": 6967,
+      "readableNonempty": 6961,
+      "externalSignal": 81,
+      "numericRequireSignal": 18,
+      "dynamicEvalSignal": 1,
+      "assetInsertSignal": 11
+    },
+    {
+      "id": "2022",
+      "places": 14,
+      "parsed": 14,
+      "scripts": 1676,
+      "readableNonempty": 1669,
+      "externalSignal": 38,
+      "numericRequireSignal": 3,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 1
+    },
+    {
+      "id": "2023",
+      "places": 9,
+      "parsed": 9,
+      "scripts": 1262,
+      "readableNonempty": 1262,
+      "externalSignal": 45,
+      "numericRequireSignal": 8,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 5
+    },
+    {
+      "id": "2024",
+      "places": 2,
+      "parsed": 2,
+      "scripts": 219,
+      "readableNonempty": 218,
+      "externalSignal": 5,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 0
+    },
+    {
+      "id": "2026",
+      "places": 1,
+      "parsed": 1,
+      "scripts": 9,
+      "readableNonempty": 9,
+      "externalSignal": 0,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 0
+    },
+    {
+      "id": "Unknown",
+      "places": 33,
+      "parsed": 33,
+      "scripts": 9171,
+      "readableNonempty": 8454,
+      "externalSignal": 23,
+      "numericRequireSignal": 2,
+      "dynamicEvalSignal": 14,
+      "assetInsertSignal": 148
+    },
+    {
+      "id": "Unreleased",
+      "places": 3,
+      "parsed": 3,
+      "scripts": 30,
+      "readableNonempty": 30,
+      "externalSignal": 0,
+      "numericRequireSignal": 0,
+      "dynamicEvalSignal": 0,
+      "assetInsertSignal": 1
+    }
+  ]
+}

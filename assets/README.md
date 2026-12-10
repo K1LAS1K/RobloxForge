@@ -1,5 +1,5 @@
 # Local asset library (starter)
-Actual reusable files, not links. All assets in this batch are original, MIT-licensed, and have no scripts or external dependencies embedded in models/meshes. Studio import/playback has not yet been tested.
+Actual reusable files, not links. First-party assets are original, MIT-licensed, and have no scripts or external dependencies embedded in models/meshes. Studio import/playback has not yet been tested.
 
 - models/*.rbxmx: anchored primitive Models; insert via Studio's Insert from File, or copy instances into a game. Sizes/positions in studs, origin at ground center. Inspect and adjust collision.
 - meshes/*.obj: static low-poly meshes, import with Studio 3D Importer, check scale/pivot/normals/collision. OBJ has no rig or texture.
@@ -8,3 +8,6 @@ Actual reusable files, not links. All assets in this batch are original, MIT-lic
 - manifest.json: local paths, usage, license, verification.
 
 Never assume a remotely referenced asset ID is owned by the experience or redistributable. Use local assets where possible. Do not insert models from unknown IDs automatically.
+
+### Historical model extraction
+Five actual primitive geometry groups reconstructed from the supplied MIT-licensed Crossroads game are stored in [models/legacy-crossroads/](models/legacy-crossroads/PROVENANCE.md). They contain no scripts or external asset references; import and inspect before use. The ladder is static geometry, not a climbing controller.

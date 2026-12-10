@@ -9,3 +9,6 @@ Files under library/third-party/packt/ are copied from the user-supplied Coding-
 Asset IDs and paraphrased descriptions in knowledge/asset-ids.json were observed in the supplied Roblox creator-docs snapshot (documentation CC BY 4.0, Roblox Corporation; https://github.com/Roblox/creator-docs). The IDs identify remote assets; neither the ID nor this documentation license grants permission to redistribute the underlying assets. See source path per record. No media copied from LFS pointers.
 
 Earlier reference-only archives remain recorded in docs/source-research.md and knowledge/sources.json. Future imports require exact provenance and review.
+
+## Historical Crossroads primitive models
+The models under assets/models/legacy-crossroads/ are reconstructed from Model/Part geometry in ROBLOX/Miscellaneous/Crossroads.rbxl in the supplied Old-Open-Source-Levels-master.zip. Copyright (c) 2020 Roblox Corporation, MIT; full license in the same folder. Source hierarchy, absolute position, nonallowlisted properties and any external content are not retained. See the provenance file. No third-party mesh or audio data imported.

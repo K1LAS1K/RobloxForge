@@ -13,3 +13,6 @@ A durable, English-language reference for humans and coding agents. This complem
 | Choose systems to implement | [Mechanic candidates](mechanics.json) |
 
 Priority: authoritative API documentation first, original implementations with tests second, community references third. Never equate a keyword match with a working feature. All snapshots are user-provided; upstream freshness and live links were not checked. No third-party code or assets copied in this update.
+
+## Updated coverage
+[Full static game survey](games/full-static-scan.md) now supersedes the earlier sampling counts: 814 direct places parsed using two approaches. No blanket safety clearance. [Local assets](../assets/README.md), [code library](../library/README.md) and [genre cookbook](game-development.md) are the primary local-first resources.
