@@ -1,0 +1,41 @@
+{
+  "archive": "creator-docs-main.zip",
+  "files": [
+    {
+      "p": "content/en-us/reference/engine/classes/CollectionService.yaml",
+      "sha": "9d26d9ba080146276a4e3d212d0624d05deaaeb1",
+      "size": 20068
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/PathfindingService.yaml",
+      "sha": "4b0aef0082c0c7dbcb749db964fb04ed7e6cd3c1",
+      "size": 9084
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Path.yaml",
+      "sha": "882769c56a0698745ec73461b9cfcd4fcbc5bf68",
+      "size": 7819
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/TweenService.yaml",
+      "sha": "d8336fef85bb3e874abef2ec5faef2c788bb9e16",
+      "size": 6943
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/RunService.yaml",
+      "sha": "21a4fcb33136cee44734e3d9907d77b074c557c6",
+      "size": 44056
+    },
+    {
+      "p": "content/en-us/projects/client-server.md",
+      "sha": "5314a7f1d3bf539bad8934ef1cb254f3b793a700",
+      "size": 6954
+    },
+    {
+      "p": "content/en-us/scripting/events/remote.md",
+      "sha": "11a2a7fb9558f4cdc28c69aeab724ab80528c836",
+      "size": 29169
+    }
+  ],
+  "rejected": []
+}
