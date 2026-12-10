@@ -1,0 +1,287 @@
+{
+  "source": "Shared/Colors.lua",
+  "sourceGitBlob": "c9a89c99f054b3679f2cc1ed81db74ed164de237",
+  "palettes": [
+    {
+      "name": "Brights",
+      "colors": [
+        {
+          "brickColor": "Bright red",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Bright orange",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Bright yellow",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Bright green",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Bright blue",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Dark indigo",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Bright violet",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        }
+      ]
+    },
+    {
+      "name": "Darks",
+      "colors": [
+        {
+          "brickColor": "Dark red",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Dark orange",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Sand yellow",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Dark green",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Storm blue",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Medium lilac",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Lilac",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        }
+      ]
+    },
+    {
+      "name": "Vivids",
+      "colors": [
+        {
+          "brickColor": "Really red",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Deep orange",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "New Yeller",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Lime green",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Really blue",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Magenta",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Hot pink",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        }
+      ]
+    },
+    {
+      "name": "Browns",
+      "colors": [
+        {
+          "brickColor": "Hurricane grey",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Beige",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Bronze",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Brown",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Rust",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Reddish brown",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Dark nougat",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        }
+      ]
+    },
+    {
+      "name": "Urban",
+      "colors": [
+        {
+          "brickColor": "Black",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Black metallic",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Light grey metallic",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Silver",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Seashell",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Rust",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Smoky grey",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        }
+      ]
+    },
+    {
+      "name": "Glass",
+      "colors": [
+        {
+          "brickColor": "Bright red",
+          "transparency": 0.5,
+          "material": "Glass"
+        },
+        {
+          "brickColor": "Bright orange",
+          "transparency": 0.5,
+          "material": "Glass"
+        },
+        {
+          "brickColor": "Bright yellow",
+          "transparency": 0.5,
+          "material": "Glass"
+        },
+        {
+          "brickColor": "Bright green",
+          "transparency": 0.5,
+          "material": "Glass"
+        },
+        {
+          "brickColor": "Bright blue",
+          "transparency": 0.5,
+          "material": "Glass"
+        },
+        {
+          "brickColor": "Dark indigo",
+          "transparency": 0.5,
+          "material": "Glass"
+        },
+        {
+          "brickColor": "Bright violet",
+          "transparency": 0.5,
+          "material": "Glass"
+        }
+      ]
+    },
+    {
+      "name": "Grays",
+      "colors": [
+        {
+          "brickColor": "Institutional white",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Lily white",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Mid gray",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Light grey",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Cloudy grey",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Flint",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        },
+        {
+          "brickColor": "Really black",
+          "transparency": 0,
+          "material": "SmoothPlastic"
+        }
+      ]
+    }
+  ],
+  "notice": "49 original named BrickColor palette entries, including repeated colors across categories. Glass string mapped to Enum.Material.Glass when used by a caller."
+}

@@ -81,3 +81,6 @@ MIT Packt 2020, native layout properties extracted from Chapter06/BattleRoyaleDe
 
 ## Coastal Worldgen source props
 Copyright (c) 2026 KirillMelchagov, MIT. Source from KirillMelchagov/coastal-worldgen commit 7793a1b9ab168e9d54b8f2c579af7f2b18b48a26. Reviewed prop, creature, prize and XML builder sources preserved as inactive exact .txt references. Local native primitive models adapt the geometry only; no upstream gameplay or media copied. License included.
+
+## Brick Building Game geometry kit
+Copyright 2019 voximity, MIT; pinned commit a354fd561196e18714031bab060428f5d377e6bd. Exact three source references and local license accompany generated geometry. External textures and absent Fence1 excluded; unknown-provenance compression code not copied.

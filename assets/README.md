@@ -37,3 +37,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Battle Royale UI](ui/packt-battle-royale/README.md): source-derived HUD and spectator layouts, four script-free `.rbxmx` files.
 
 [Coastal Worldgen models](models/coastal-worldgen/README.md): 27 reusable nature, creature, furniture and structure props derived from pinned MIT source formulas.
+
+[Brick Building kit](models/brick-building/README.md): 86 independent source-shaped building pieces and seven palettes.

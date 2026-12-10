@@ -1,0 +1,1568 @@
+{
+  "schemaVersion": 1,
+  "upstream": "voximity/brick-building-game",
+  "commit": "a354fd561196e18714031bab060428f5d377e6bd",
+  "sourceFiles": {
+    "Shared/BrickGenerator.lua": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+    "Shared/Colors.lua": "c9a89c99f054b3679f2cc1ed81db74ed164de237",
+    "Shared/UserdataSerializer.lua": "80932ed5e074678de5907bac4b64b60f8a6a5ac8"
+  },
+  "assets": [
+    {
+      "id": "brick-1x1x1-normal",
+      "path": "assets/models/brick-building/brick-1x1x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        1,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1x1-normal",
+      "path": "assets/models/brick-building/brick-2x1x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        1,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-3x1x1-normal",
+      "path": "assets/models/brick-building/brick-3x1x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        3,
+        1,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x1-normal",
+      "path": "assets/models/brick-building/brick-4x1x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x1x1-normal",
+      "path": "assets/models/brick-building/brick-8x1x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        1,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x1-3x1-normal",
+      "path": "assets/models/brick-building/brick-1x1-3x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        0.3333333333333333,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1-3x1-normal",
+      "path": "assets/models/brick-building/brick-2x1-3x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        0.3333333333333333,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1-3x1-normal",
+      "path": "assets/models/brick-building/brick-4x1-3x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        0.3333333333333333,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x1-3x1-normal",
+      "path": "assets/models/brick-building/brick-8x1-3x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        0.3333333333333333,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1x2-normal",
+      "path": "assets/models/brick-building/brick-2x1x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        1,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-3x1x2-normal",
+      "path": "assets/models/brick-building/brick-3x1x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        3,
+        1,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x2-normal",
+      "path": "assets/models/brick-building/brick-4x1x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x1x2-normal",
+      "path": "assets/models/brick-building/brick-8x1x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        1,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x1x2-normal",
+      "path": "assets/models/brick-building/brick-16x1x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        1,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1-3x2-normal",
+      "path": "assets/models/brick-building/brick-2x1-3x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        0.3333333333333333,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1-3x2-normal",
+      "path": "assets/models/brick-building/brick-4x1-3x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        0.3333333333333333,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x1-3x2-normal",
+      "path": "assets/models/brick-building/brick-8x1-3x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        0.3333333333333333,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x1-3x2-normal",
+      "path": "assets/models/brick-building/brick-16x1-3x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        0.3333333333333333,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x4-normal",
+      "path": "assets/models/brick-building/brick-4x1x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x1x4-normal",
+      "path": "assets/models/brick-building/brick-8x1x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        1,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x1x4-normal",
+      "path": "assets/models/brick-building/brick-16x1x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        1,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1-3x4-normal",
+      "path": "assets/models/brick-building/brick-4x1-3x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        0.3333333333333333,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x1-3x4-normal",
+      "path": "assets/models/brick-building/brick-8x1-3x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        0.3333333333333333,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x1-3x4-normal",
+      "path": "assets/models/brick-building/brick-16x1-3x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        0.3333333333333333,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x2x1-normal",
+      "path": "assets/models/brick-building/brick-1x2x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        2,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x2x1-normal",
+      "path": "assets/models/brick-building/brick-2x2x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        2,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x2x1-normal",
+      "path": "assets/models/brick-building/brick-4x2x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        2,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x2x1-normal",
+      "path": "assets/models/brick-building/brick-8x2x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        2,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x2x2-normal",
+      "path": "assets/models/brick-building/brick-2x2x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        2,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x2x2-normal",
+      "path": "assets/models/brick-building/brick-4x2x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        2,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x2x2-normal",
+      "path": "assets/models/brick-building/brick-8x2x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        2,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x2x2-normal",
+      "path": "assets/models/brick-building/brick-16x2x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        2,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x2x4-normal",
+      "path": "assets/models/brick-building/brick-4x2x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        2,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x2x4-normal",
+      "path": "assets/models/brick-building/brick-8x2x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        2,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x2x4-normal",
+      "path": "assets/models/brick-building/brick-16x2x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        2,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x5x1-normal",
+      "path": "assets/models/brick-building/brick-1x5x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        5,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x5x1-normal",
+      "path": "assets/models/brick-building/brick-2x5x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        5,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x5x1-normal",
+      "path": "assets/models/brick-building/brick-4x5x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        5,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x5x1-normal",
+      "path": "assets/models/brick-building/brick-8x5x1-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        5,
+        1
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x5x2-normal",
+      "path": "assets/models/brick-building/brick-2x5x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        5,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x5x2-normal",
+      "path": "assets/models/brick-building/brick-4x5x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        5,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x5x2-normal",
+      "path": "assets/models/brick-building/brick-8x5x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        5,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x5x2-normal",
+      "path": "assets/models/brick-building/brick-16x5x2-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        5,
+        2
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x5x4-normal",
+      "path": "assets/models/brick-building/brick-4x5x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        5,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-8x5x4-normal",
+      "path": "assets/models/brick-building/brick-8x5x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        8,
+        5,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x5x4-normal",
+      "path": "assets/models/brick-building/brick-16x5x4-normal.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        5,
+        4
+      ],
+      "subtype": "normal",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x1x2-wedge",
+      "path": "assets/models/brick-building/brick-1x1x2-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        1,
+        2
+      ],
+      "subtype": "wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1x2-wedge",
+      "path": "assets/models/brick-building/brick-2x1x2-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        1,
+        2
+      ],
+      "subtype": "wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x2-wedge",
+      "path": "assets/models/brick-building/brick-4x1x2-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        2
+      ],
+      "subtype": "wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x3x4-wedge",
+      "path": "assets/models/brick-building/brick-1x3x4-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        3,
+        4
+      ],
+      "subtype": "wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x3x4-wedge",
+      "path": "assets/models/brick-building/brick-2x3x4-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        3,
+        4
+      ],
+      "subtype": "wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x3x4-wedge",
+      "path": "assets/models/brick-building/brick-4x3x4-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        3,
+        4
+      ],
+      "subtype": "wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x1x2-flipped-wedge",
+      "path": "assets/models/brick-building/brick-1x1x2-flipped-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        1,
+        2
+      ],
+      "subtype": "flipped_wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1x2-flipped-wedge",
+      "path": "assets/models/brick-building/brick-2x1x2-flipped-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        1,
+        2
+      ],
+      "subtype": "flipped_wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x2-flipped-wedge",
+      "path": "assets/models/brick-building/brick-4x1x2-flipped-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        2
+      ],
+      "subtype": "flipped_wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x3x4-flipped-wedge",
+      "path": "assets/models/brick-building/brick-1x3x4-flipped-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        3,
+        4
+      ],
+      "subtype": "flipped_wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x3x4-flipped-wedge",
+      "path": "assets/models/brick-building/brick-2x3x4-flipped-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        3,
+        4
+      ],
+      "subtype": "flipped_wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x3x4-flipped-wedge",
+      "path": "assets/models/brick-building/brick-4x3x4-flipped-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        3,
+        4
+      ],
+      "subtype": "flipped_wedge",
+      "partCount": 3,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1x2-outer-wedge",
+      "path": "assets/models/brick-building/brick-2x1x2-outer-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        1,
+        2
+      ],
+      "subtype": "outer_wedge",
+      "partCount": 5,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1x2-inner-wedge",
+      "path": "assets/models/brick-building/brick-2x1x2-inner-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        1,
+        2
+      ],
+      "subtype": "inner_wedge",
+      "partCount": 6,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x2-outer-wedge",
+      "path": "assets/models/brick-building/brick-4x1x2-outer-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        2
+      ],
+      "subtype": "outer_wedge",
+      "partCount": 5,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x2-inner-wedge",
+      "path": "assets/models/brick-building/brick-4x1x2-inner-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        2
+      ],
+      "subtype": "inner_wedge",
+      "partCount": 6,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x4-outer-wedge",
+      "path": "assets/models/brick-building/brick-4x1x4-outer-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        4
+      ],
+      "subtype": "outer_wedge",
+      "partCount": 5,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x4-inner-wedge",
+      "path": "assets/models/brick-building/brick-4x1x4-inner-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        4
+      ],
+      "subtype": "inner_wedge",
+      "partCount": 6,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x3x2-outer-wedge",
+      "path": "assets/models/brick-building/brick-2x3x2-outer-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        3,
+        2
+      ],
+      "subtype": "outer_wedge",
+      "partCount": 5,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x3x2-inner-wedge",
+      "path": "assets/models/brick-building/brick-2x3x2-inner-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        3,
+        2
+      ],
+      "subtype": "inner_wedge",
+      "partCount": 6,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x3x2-outer-wedge",
+      "path": "assets/models/brick-building/brick-4x3x2-outer-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        3,
+        2
+      ],
+      "subtype": "outer_wedge",
+      "partCount": 5,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x3x2-inner-wedge",
+      "path": "assets/models/brick-building/brick-4x3x2-inner-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        3,
+        2
+      ],
+      "subtype": "inner_wedge",
+      "partCount": 6,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x3x4-outer-wedge",
+      "path": "assets/models/brick-building/brick-4x3x4-outer-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        3,
+        4
+      ],
+      "subtype": "outer_wedge",
+      "partCount": 5,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x3x4-inner-wedge",
+      "path": "assets/models/brick-building/brick-4x3x4-inner-wedge.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        3,
+        4
+      ],
+      "subtype": "inner_wedge",
+      "partCount": 6,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x1x1-circle",
+      "path": "assets/models/brick-building/brick-1x1x1-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        1,
+        1
+      ],
+      "subtype": "circle",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1x2-circle",
+      "path": "assets/models/brick-building/brick-2x1x2-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        1,
+        2
+      ],
+      "subtype": "circle",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-3x1x3-circle",
+      "path": "assets/models/brick-building/brick-3x1x3-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        3,
+        1,
+        3
+      ],
+      "subtype": "circle",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1x4-circle",
+      "path": "assets/models/brick-building/brick-4x1x4-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        1,
+        4
+      ],
+      "subtype": "circle",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x2x1-circle",
+      "path": "assets/models/brick-building/brick-1x2x1-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        2,
+        1
+      ],
+      "subtype": "circle",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x2x2-circle",
+      "path": "assets/models/brick-building/brick-2x2x2-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        2,
+        2
+      ],
+      "subtype": "circle",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x2x4-circle",
+      "path": "assets/models/brick-building/brick-4x2x4-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        2,
+        4
+      ],
+      "subtype": "circle",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-1x1-3x1-circle",
+      "path": "assets/models/brick-building/brick-1x1-3x1-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        1,
+        0.3333333333333333,
+        1
+      ],
+      "subtype": "circle",
+      "partCount": 2,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-2x1-3x2-circle",
+      "path": "assets/models/brick-building/brick-2x1-3x2-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        2,
+        0.3333333333333333,
+        2
+      ],
+      "subtype": "circle",
+      "partCount": 2,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-3x1-3x3-circle",
+      "path": "assets/models/brick-building/brick-3x1-3x3-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        3,
+        0.3333333333333333,
+        3
+      ],
+      "subtype": "circle",
+      "partCount": 2,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-4x1-3x4-circle",
+      "path": "assets/models/brick-building/brick-4x1-3x4-circle.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        4,
+        0.3333333333333333,
+        4
+      ],
+      "subtype": "circle",
+      "partCount": 2,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-5x1-3x5-baseplate",
+      "path": "assets/models/brick-building/brick-5x1-3x5-baseplate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        5,
+        0.3333333333333333,
+        5
+      ],
+      "subtype": "baseplate",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-10x1-3x10-baseplate",
+      "path": "assets/models/brick-building/brick-10x1-3x10-baseplate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        10,
+        0.3333333333333333,
+        10
+      ],
+      "subtype": "baseplate",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-16x1-3x16-baseplate",
+      "path": "assets/models/brick-building/brick-16x1-3x16-baseplate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        16,
+        0.3333333333333333,
+        16
+      ],
+      "subtype": "baseplate",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-32x1-3x32-baseplate",
+      "path": "assets/models/brick-building/brick-32x1-3x32-baseplate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        32,
+        0.3333333333333333,
+        32
+      ],
+      "subtype": "baseplate",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "brick-64x1-3x64-baseplate",
+      "path": "assets/models/brick-building/brick-64x1-3x64-baseplate.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Shared/BrickGenerator.lua",
+      "sourceGitBlob": "ab30cb4b94b954a9b59d4920980c72f982b660e0",
+      "source": "voximity/brick-building-game@a354fd561196e18714031bab060428f5d377e6bd",
+      "dimensions": [
+        64,
+        0.3333333333333333,
+        64
+      ],
+      "subtype": "baseplate",
+      "partCount": 1,
+      "verification": "source catalogue and geometry formulas; static XML; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "partCount": 168,
+  "excluded": [
+    {
+      "subtype": "custom",
+      "reason": "Fence1 asset absent; no replacement falsely presented as source"
+    }
+  ],
+  "notice": "Source standard dimensions parsed directly from pinned source. Geometry reconstructed using original part sizes and transforms; invisible zero-scale root and external game texture omitted, CanTouch false. Neutral SmoothPlastic color chosen for portability. Native static models only, not full game."
+}

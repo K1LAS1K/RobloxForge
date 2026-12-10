@@ -95,3 +95,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Binary restoration verifier](tools/verify_restoration.py): offline source/payload integrity checks with exact allowed changed properties; CI verifies committed Packt Obby data without running Roblox scripts.
 
 [Coastal Worldgen prop kit](assets/models/coastal-worldgen/README.md): 27 independent source-shaped models, 118 parts and 13 lights; trees, wildlife, shop, landmarks and collectibles, no scripts or remote assets. MIT pinned source.
+
+[Brick Building geometry kit](assets/models/brick-building/README.md): 86 standard source-dimension brick models, 168 parts and 49 palette entries; native wedges, rounds, plates and corner pieces. No external textures.
