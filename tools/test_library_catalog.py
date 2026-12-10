@@ -19,6 +19,8 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(query(rows,"dash-whoosh",kind="asset"))
         for term,kind in [("flipfall-obby","game"),("ro-quake-fire","asset"),("packt-snow","asset"),("particle-snowflake","asset"),("flipfall-checkpoint-pad","asset"),("r6-idle-breathe","asset")]:
             self.assertTrue(query(rows,term,kind=kind),term)
+        for term,kind in [("modern-lighting","asset"),("photon-atmosphere","asset"),("minestuff-adaptation","game"),("wishing-castle-regeneration","game"),("sparse-voxel-grid","module")]:
+            self.assertTrue(query(rows,term,kind=kind),term)
         self.assertEqual(len({r["path"] for r in rows}),len(rows))
         self.assertEqual(sum(bool(r["release"].get("path")) for r in intake),70)
 if __name__=="__main__":unittest.main()
