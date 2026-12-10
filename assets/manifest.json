@@ -275,6 +275,61 @@
       "partCount": 5,
       "verification": "geometry-only reconstruction from inspected XML; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "crossroads-young-tree",
+      "path": "assets/models/legacy-crossroads/young-tree.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "Young Tree",
+      "partCount": 2,
+      "verification": "geometry-only reconstructed; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-climb-ramp",
+      "path": "assets/models/legacy-crossroads/climb-ramp.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "Climb Ramp",
+      "partCount": 5,
+      "verification": "geometry-only reconstructed; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-secret-passage",
+      "path": "assets/models/legacy-crossroads/secret-passage.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "SecretPassage",
+      "partCount": 3,
+      "verification": "geometry-only reconstructed; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-grill",
+      "path": "assets/models/legacy-crossroads/grill.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "Grill",
+      "partCount": 7,
+      "verification": "geometry-only reconstructed; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-secret-wall",
+      "path": "assets/models/legacy-crossroads/secret-wall.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "SecretWall",
+      "partCount": 14,
+      "verification": "geometry-only reconstructed; Studio import pending",
+      "dependencies": []
     }
   ]
 }

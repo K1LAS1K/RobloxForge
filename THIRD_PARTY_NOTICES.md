@@ -12,3 +12,6 @@ Earlier reference-only archives remain recorded in docs/source-research.md and k
 
 ## Historical Crossroads primitive models
 The models under assets/models/legacy-crossroads/ are reconstructed from Model/Part geometry in ROBLOX/Miscellaneous/Crossroads.rbxl in the supplied Old-Open-Source-Levels-master.zip. Copyright (c) 2020 Roblox Corporation, MIT; full license in the same folder. Source hierarchy, absolute position, nonallowlisted properties and any external content are not retained. See the provenance file. No third-party mesh or audio data imported.
+
+## Offline Creator Docs
+Selected exact documentation from Roblox/creator-docs under knowledge/offline/creator-docs. CC BY 4.0 documentation, MIT code, full local licenses. Attribution: Roblox Corporation and contributors; upstream URL and archive-matched Git blob identifiers recorded in local manifests. Some referenced media not included. Additional Crossroads geometry under the same MIT notice.

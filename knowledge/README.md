@@ -16,3 +16,6 @@ Priority: authoritative API documentation first, original implementations with t
 
 ## Updated coverage
 [Full static game survey](games/full-static-scan.md) now supersedes the earlier sampling counts: 814 direct places parsed using two approaches. No blanket safety clearance. [Local assets](../assets/README.md), [code library](../library/README.md) and [genre cookbook](game-development.md) are the primary local-first resources.
+
+## Offline official documentation
+[Creator Docs local snapshot](offline/creator-docs/README.md): full selected API YAML and guides, not only links. Use the two manifests to see exact archive-matched files. See [security source review](security/additive-game.md) for concrete issues and safe original replacements.

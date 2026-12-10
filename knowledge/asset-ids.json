@@ -106,6 +106,303 @@
       "label": "instructional voice",
       "sourcePath": "tutorials/use-case-tutorials/audio/add-3D-audio.md",
       "availability": "unverified"
+    },
+    {
+      "id": "7715145252",
+      "type": "animation",
+      "label": "mood example",
+      "sourcePath": "art/characters/facial-animation/moods.md",
+      "uri": "rbxassetid://7715145252",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "109157529833093",
+      "type": "image",
+      "label": "chat bubble image",
+      "sourcePath": "chat/bubble-chat.md",
+      "uri": "rbxassetid://109157529833093",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "4965945816",
+      "type": "image",
+      "label": "loading ring",
+      "sourcePath": "players/loading-screens.md",
+      "uri": "rbxassetid://4965945816",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "7719817462",
+      "type": "image",
+      "label": "emote bar image example",
+      "sourcePath": "resources/modules/emote-bar.md",
+      "uri": "rbxassetid://7719817462",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "7720292217",
+      "type": "image",
+      "label": "emote bar image example 2",
+      "sourcePath": "resources/modules/emote-bar.md",
+      "uri": "rbxassetid://7720292217",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "1838673350",
+      "type": "audio",
+      "label": "event sequencer sound example",
+      "sourcePath": "resources/modules/event-sequencer.md",
+      "uri": "rbxassetid://1838673350",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "3695333486",
+      "type": "animation",
+      "label": "event sequencer animation example",
+      "sourcePath": "resources/modules/event-sequencer.md",
+      "uri": "rbxassetid://3695333486",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "1266170131",
+      "type": "texture",
+      "label": "particle texture example",
+      "sourcePath": "sound/objects.md",
+      "uri": "rbxassetid://1266170131",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "1835405646",
+      "type": "audio",
+      "label": "sound example 1",
+      "sourcePath": "sound/objects.md",
+      "uri": "rbxassetid://1835405646",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "9120386436",
+      "type": "audio",
+      "label": "sound example 2",
+      "sourcePath": "sound/objects.md",
+      "uri": "rbxassetid://9120386436",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "8983307836",
+      "type": "texture",
+      "label": "visual effects texture 1",
+      "sourcePath": "tutorials/curriculums/core/building/create-basic-visual-effects.md",
+      "uri": "rbxassetid://8983307836",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14302399641",
+      "type": "texture",
+      "label": "visual effects texture 2",
+      "sourcePath": "tutorials/curriculums/core/building/create-basic-visual-effects.md",
+      "uri": "rbxassetid://14302399641",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "10714362544",
+      "type": "texture",
+      "label": "cloud texture",
+      "sourcePath": "tutorials/curriculums/environmental-art/construct-your-world.md",
+      "uri": "rbxassetid://10714362544",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "10714433747",
+      "type": "texture",
+      "label": "foreground cloud layer",
+      "sourcePath": "tutorials/curriculums/environmental-art/construct-your-world.md",
+      "uri": "rbxassetid://10714433747",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14304828123",
+      "type": "image",
+      "label": "trapezoid",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14304828123",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14304827265",
+      "type": "image",
+      "label": "inverted trapezoid",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14304827265",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14304826831",
+      "type": "image",
+      "label": "directional fade",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14304826831",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14305849451",
+      "type": "image",
+      "label": "opposite directional fade",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14305849451",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14401148736",
+      "type": "image",
+      "label": "rectangular hit marker",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14401148736",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "18308375035",
+      "type": "image",
+      "label": "blast button",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://18308375035",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14309678670",
+      "type": "image",
+      "label": "green team icon",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14309678670",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14309678549",
+      "type": "image",
+      "label": "pink team icon",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14309678549",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14304826985",
+      "type": "image",
+      "label": "multi-directional fade",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14304826985",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "14309518613",
+      "type": "image",
+      "label": "border fade",
+      "sourcePath": "tutorials/curriculums/user-interface-design/implement-designs-in-studio.md",
+      "uri": "rbxassetid://14309518613",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "92656610",
+      "type": "mesh",
+      "label": "player tool example mesh",
+      "sourcePath": "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md",
+      "uri": "rbxassetid://92656610",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "92628145",
+      "type": "image",
+      "label": "player tool hotbar image",
+      "sourcePath": "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md",
+      "uri": "rbxassetid://92628145",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "282906960",
+      "type": "audio",
+      "label": "tool equip",
+      "sourcePath": "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md",
+      "uri": "rbxassetid://282906960",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "130113322",
+      "type": "audio",
+      "label": "tool activate",
+      "sourcePath": "tutorials/use-case-tutorials/scripting/intermediate-scripting/create-player-tools.md",
+      "uri": "rbxassetid://130113322",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "5673786644",
+      "type": "image",
+      "label": "crown icon",
+      "sourcePath": "tutorials/use-case-tutorials/ui/create-a-score-bar.md",
+      "uri": "rbxassetid://5673786644",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "91715286435585",
+      "type": "image",
+      "label": "heart icon",
+      "sourcePath": "tutorials/use-case-tutorials/ui/create-hud-meters.md",
+      "uri": "rbxassetid://91715286435585",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "104919049969988",
+      "type": "image",
+      "label": "gear icon",
+      "sourcePath": "tutorials/use-case-tutorials/ui/interactive-ui.md",
+      "uri": "rbxassetid://104919049969988",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "90019827067389",
+      "type": "image",
+      "label": "audio note and burst icon",
+      "sourcePath": "tutorials/use-case-tutorials/ui/interactive-ui.md",
+      "uri": "rbxassetid://90019827067389",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
+    },
+    {
+      "id": "5577404210",
+      "type": "image",
+      "label": "close button icon",
+      "sourcePath": "tutorials/use-case-tutorials/ui/interactive-ui.md",
+      "uri": "rbxassetid://5577404210",
+      "availability": "unverified",
+      "origin": "creator-docs supplied snapshot"
     }
   ]
 }

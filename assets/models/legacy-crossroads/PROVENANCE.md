@@ -13,3 +13,10 @@ Selected the first matching source Model of each name with only Model and Part d
 | Ramp Section | ramp-section.rbxmx | 5 |
 
 These are geometry-only reconstructions, not full original games. Ground alignment, surface behavior, climb mechanics and Studio rendering/import have not been tested. Legacy BrickColor and shape serialization require Studio verification.
+
+## Additional extraction
+- Young Tree: young-tree.rbxmx, 2 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
+- Climb Ramp: climb-ramp.rbxmx, 5 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
+- SecretPassage: secret-passage.rbxmx, 3 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
+- Grill: grill.rbxmx, 7 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
+- SecretWall: secret-wall.rbxmx, 14 parts; same geometry-only allowlist and license. Original origin translated to first part; anchoring and collisions standardized.
