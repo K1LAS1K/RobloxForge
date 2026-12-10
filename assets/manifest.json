@@ -504,6 +504,18 @@
       ],
       "verification": "source XML inspected; primitive geometry reconstructed, minor numerical rounding; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "crossroads-teleporter-frame",
+      "path": "assets/models/legacy-crossroads/teleporter-frame.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "Teleporter",
+      "sourceModelIndex": 0,
+      "partCount": 21,
+      "verification": "selected source primitive geometry; rounded positions/axis-aligned rotations; excluded beams and nonprimitive descendants; Studio import pending",
+      "dependencies": []
     }
   ]
 }
