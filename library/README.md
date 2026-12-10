@@ -21,3 +21,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [SoccerMatch](gameplay/SoccerMatch.luau): pure round-token guarded scoring, win state and restart module with CLI spec.
 
 [Reviewed Packt references](third-party/packt-reviewed-reference/README.md): four additional exact uploaded source examples, inactive format with review notes.
+
+[DesertTrip](gameplay/DesertTrip.luau): pure bounded vehicle trip simulation and CLI spec.

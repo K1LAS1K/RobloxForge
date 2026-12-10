@@ -1,0 +1,14 @@
+{
+  "upstream": "jballe/roblox-demo-desert-bus-2077",
+  "commit": "4d432f1d03ebf7778cc41dd146a39c6a74d5c03e",
+  "license": "MIT",
+  "models": [
+    "assets/models/desert-bus/Bus.rbxmx",
+    "assets/models/desert-bus/Lobby.rbxmx",
+    "assets/models/desert-bus/RoadSegment.rbxmx"
+  ],
+  "runtime": "original independent adaptation",
+  "module": "library/gameplay/DesertTrip.luau",
+  "sourceReview": "upstream server session and remote server reviewed; original dependencies and other runtime files not fully audited; not copied",
+  "studioTested": false
+}

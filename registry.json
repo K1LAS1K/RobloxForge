@@ -373,6 +373,21 @@
         "goal(state,team,round)",
         "restart(state)"
       ]
+    },
+    {
+      "id": "desert-trip",
+      "path": "library/gameplay/DesertTrip.luau",
+      "category": "vehicle",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/DesertTrip.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(target)",
+        "step(state,dt,steer)"
+      ]
     }
   ],
   "planned": [

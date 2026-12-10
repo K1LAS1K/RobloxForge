@@ -101,3 +101,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Packt Obby independent parts](assets/models/packt-obby-parts/README.md): 9 native files from actual source geometry and gameplay values, including Spring Potion and the ten-pad layout.
 
 [Desert Bus exact native models](assets/models/desert-bus/README.md): original bus, lobby and road segment, three byte-identical MIT source model files with local welds and lights.
+
+[Desert Bus standalone game](games/external/desert-bus-adaptation/README.md): three exact source models embedded in a newly authored finite multiplayer driving adaptation. 55 places, 32 modules; Studio pending.

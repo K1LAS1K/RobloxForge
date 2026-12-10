@@ -105,3 +105,5 @@ Three existing binary derivatives now include original local replacements on 45 
 [Soccer minigame](external/soccer-minigame/README.md): original field, scoring and server-owned kick mechanic based on reviewed source concept. No Studio test.
 
 [Packt original-layout Obby](restored/packt-obby-original-layout/README.md) keeps original geometry and session-based gameplay with external integrations disabled.
+
+[Desert Bus adaptation](external/desert-bus-adaptation/README.md): original bus/road/lobby geometry, new server-authoritative driving simulation.

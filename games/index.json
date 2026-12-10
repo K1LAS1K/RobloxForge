@@ -40,17 +40,17 @@
     {
       "catalog": "games/external/catalog.json",
       "kind": "external-game-adaptations",
-      "committedPlaceCount": 3
+      "committedPlaceCount": 4
     }
   ],
-  "totalCommittedPlaces": 54,
+  "totalCommittedPlaces": 55,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
     "gameplayAdaptations": 26,
     "historicalEnvironments": 22,
     "originalExamples": 3,
-    "externalGameAdaptations": 3
+    "externalGameAdaptations": 4
   },
   "exactSourceAliases": 26,
   "representedSourceEntries": 70,

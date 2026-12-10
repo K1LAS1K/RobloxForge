@@ -26,6 +26,14 @@
       "license": "MIT",
       "verification": "generated XML; Studio pending",
       "note": "original arena and gameplay, upstream reference only"
+    },
+    {
+      "id": "desert-bus-adaptation",
+      "path": "games/external/desert-bus-adaptation/Game.rbxlx",
+      "kind": "external-game-adaptation",
+      "source": "https://github.com/jballe/roblox-demo-desert-bus-2077/tree/4d432f1d03ebf7778cc41dd146a39c6a74d5c03e",
+      "license": "MIT",
+      "verification": "exact source geometry and generated runtime XML; Studio pending"
     }
   ]
 }
