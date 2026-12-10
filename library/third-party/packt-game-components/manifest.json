@@ -1,0 +1,33 @@
+{
+  "source": "PacktPublishing/Coding-Roblox-Games-Made-Easy",
+  "commit": "7ef4d2e2d9a44807fba4c2fa4017fcaff1899250",
+  "license": "MIT",
+  "status": "reference-only; static read; not executed",
+  "files": [
+    {
+      "path": "Chapter05/Client/Effects.lua",
+      "gitBlob": "760d0d868ed6d532735e2abe0e2a21e956e3daaa",
+      "review": "Client effects, rotating parts; assumes named folders and valid effect name; no teardown."
+    },
+    {
+      "path": "Chapter06/Client/Display.lua",
+      "gitBlob": "bcbac4e762ebf45f6a3d4c1d66d09274b4558108",
+      "review": "Round message and remaining-value GUI binding; assumes the demo hierarchy."
+    },
+    {
+      "path": "Chapter06/Client/Settings.lua",
+      "gitBlob": "fcb9cde55a45ec69a063223d4af8adc64eb62ece",
+      "review": "Visual settings and example gameplay constants; do not trust client damage/range values."
+    },
+    {
+      "path": "Chapter06/Client/Spectate.lua",
+      "gitBlob": "be732574fa79b14438ba965ad9e8b2306a2b9b4e",
+      "review": "Spectator camera and roster; recursive retry and stale character references need replacement."
+    },
+    {
+      "path": "Chapter06/Client/Replication.lua",
+      "gitBlob": "b745bfaef7f6fffaf0fe901a47a00def4ad09bd5",
+      "review": "Client cosmetic tracer; unbounded input and assumed remote hierarchy, reference only."
+    }
+  ]
+}

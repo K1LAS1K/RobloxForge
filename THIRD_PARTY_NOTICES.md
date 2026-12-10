@@ -36,3 +36,6 @@ Copyright 2019 Rudimentality; original MIT notice embedded in supplied Main Menu
 
 ## Nexus VR Backpack historical modules
 Copyright (c) 2022 TheNexusAvenger, MIT. Five modules matched to uploaded Two-Handed VR Backpack source after CRLF normalization, official commit 3886d1cdd365296e65e6a18a7f2444a572dc629c. Four unmodified, ToolIcon adapted to text-only local visuals. Full original license and source hash manifest included under library/third-party/nexus-vr-backpack. Not a complete package or place recovery.
+
+## Packt game component references
+Five exact uploaded-source Git blobs under library/third-party/packt-game-components, copyright (c) 2020 Packt, MIT. Upstream PacktPublishing/Coding-Roblox-Games-Made-Easy commit 7ef4d2e2d9a44807fba4c2fa4017fcaff1899250. Full local license and review manifest included. Reference only; no auto-execution or original remote media.
