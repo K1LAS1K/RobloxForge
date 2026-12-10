@@ -21,3 +21,6 @@ Maintain actual reusable files under assets/ and library/ wherever redistributio
 
 ## Game collection policy
 Keep independent ready-to-open place files, game-specific source, provenance and verification status under games/. Keep original licensed models and other reusable assets separately under assets/, reusable systems under library/ or src/, and starting templates under templates/. Never require a consumer to open the repository root in Studio. Preserve original game content when rights and review allow; label partial restorations and gameplay rewrites honestly. Never call a reconstruction the original complete game or claim virus-free status. Prefer reviewed local payloads to links. Original scripts that cannot be safely retained may be replaced with locally authored implementations and a documented behavior comparison.
+
+## Full game backlog
+Use games/intake/index.json and its per-source files to track every uploaded game/place entry, not just the published examples. Never report a sampled subset as completion. Update a source row only after verifying the actual output and rights/review status. Distinguish static scan, semantic review, preserved environment, playable adaptation and runtime validation. Archive-level licensing alone does not clear embedded third-party assets.

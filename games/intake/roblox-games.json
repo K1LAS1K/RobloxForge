@@ -1,0 +1,70 @@
+{
+  "source": "roblox-games",
+  "entries": [
+    {
+      "id": "roblox-games:0001",
+      "path": "BanglaBattlegrounds_20240706_01.rbxl",
+      "assetReferenceOccurrences": 258,
+      "distinctAssetIDs": 121,
+      "scriptInstances": 27,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "roblox-games:0002",
+      "path": "BrokenPVPgame_20240713_01.rbxl",
+      "assetReferenceOccurrences": 24693,
+      "distinctAssetIDs": 1974,
+      "scriptInstances": 163,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "roblox-games:0003",
+      "path": "DemonHunting_20240717_04.rbxl",
+      "assetReferenceOccurrences": 20702,
+      "distinctAssetIDs": 2190,
+      "scriptInstances": 121,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "roblox-games:0004",
+      "path": "Photon_2.rbxl",
+      "assetReferenceOccurrences": 16,
+      "distinctAssetIDs": 10,
+      "scriptInstances": 13,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "roblox-games:0005",
+      "path": "SaveHer.rbxl",
+      "assetReferenceOccurrences": 35,
+      "distinctAssetIDs": 33,
+      "scriptInstances": 4,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    }
+  ]
+}

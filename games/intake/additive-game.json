@@ -1,0 +1,17 @@
+{
+  "source": "additive-game",
+  "entries": [
+    {
+      "id": "additive-game:0001",
+      "path": "build/additive-game.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "rights": "No license file observed; redistribution unconfirmed",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "redistribution rights and semantic review pending"
+      }
+    }
+  ]
+}

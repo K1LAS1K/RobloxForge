@@ -1,0 +1,31 @@
+{
+  "source": "packt-examples",
+  "entries": [
+    {
+      "id": "packt-examples:0001",
+      "path": "Chapter05/ObbyDemo.rbxl",
+      "assetReferenceOccurrences": 8,
+      "distinctAssetIDs": 3,
+      "scriptInstances": 9,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "packt-examples:0002",
+      "path": "Chapter06/BattleRoyaleDemo.rbxl",
+      "assetReferenceOccurrences": 63,
+      "distinctAssetIDs": 33,
+      "scriptInstances": 20,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    }
+  ]
+}

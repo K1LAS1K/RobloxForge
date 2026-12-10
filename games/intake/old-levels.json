@@ -1,0 +1,415 @@
+{
+  "source": "old-levels",
+  "entries": [
+    {
+      "id": "old-levels:0001",
+      "path": "ROBLOX/Community-created/Builderman's Vacation Sim! Relax to Survive!.rbxl",
+      "assetReferenceOccurrences": 164,
+      "distinctAssetIDs": 72,
+      "scriptInstances": 248,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0002",
+      "path": "ROBLOX/Community-created/Castle Warfare.rbxl",
+      "assetReferenceOccurrences": 8,
+      "distinctAssetIDs": 6,
+      "scriptInstances": 41,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0003",
+      "path": "ROBLOX/Community-created/Chaos Canyon.rbxl",
+      "assetReferenceOccurrences": 4,
+      "distinctAssetIDs": 4,
+      "scriptInstances": 48,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0004",
+      "path": "ROBLOX/Community-created/Elemental Lake.rbxl",
+      "assetReferenceOccurrences": 10,
+      "distinctAssetIDs": 3,
+      "scriptInstances": 216,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0005",
+      "path": "ROBLOX/Community-created/Emerald Forest.rbxl",
+      "assetReferenceOccurrences": 30,
+      "distinctAssetIDs": 4,
+      "scriptInstances": 29,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0006",
+      "path": "ROBLOX/Community-created/Four Towers Bridge Battle.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 31,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0007",
+      "path": "ROBLOX/Community-created/Martian Invasion.rbxl",
+      "assetReferenceOccurrences": 12,
+      "distinctAssetIDs": 5,
+      "scriptInstances": 256,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0008",
+      "path": "ROBLOX/Community-created/Ninjas vs. Samurai Pagoda Battle.rbxl",
+      "assetReferenceOccurrences": 3,
+      "distinctAssetIDs": 2,
+      "scriptInstances": 24,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0009",
+      "path": "ROBLOX/Community-created/Roblox HQ 2.0.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 6,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0010",
+      "path": "ROBLOX/Community-created/Wishing Castle.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 11,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0011",
+      "path": "ROBLOX/Content team/ROBLOX Base Wars FPS.rbxl",
+      "assetReferenceOccurrences": 176,
+      "distinctAssetIDs": 102,
+      "scriptInstances": 57,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0012",
+      "path": "ROBLOX/Content team/ROBLOX Battle.rbxl",
+      "assetReferenceOccurrences": 229,
+      "distinctAssetIDs": 160,
+      "scriptInstances": 126,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0013",
+      "path": "ROBLOX/Content team/Ro-Quake DM17 - The Longest Yard.rbxl",
+      "assetReferenceOccurrences": 271,
+      "distinctAssetIDs": 87,
+      "scriptInstances": 75,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0014",
+      "path": "ROBLOX/Miscellaneous/Building with Friends.rbxl",
+      "assetReferenceOccurrences": 15,
+      "distinctAssetIDs": 15,
+      "scriptInstances": 6,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0015",
+      "path": "ROBLOX/Miscellaneous/Community Construction.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 3,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0016",
+      "path": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "assetReferenceOccurrences": 4,
+      "distinctAssetIDs": 4,
+      "scriptInstances": 48,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "gameplay-adaptation",
+        "path": "games/legacy/crossroads-arena/Game.rbxlx",
+        "studio": "not tested"
+      }
+    },
+    {
+      "id": "old-levels:0017",
+      "path": "ROBLOX/Miscellaneous/Glass Houses.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 46,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0018",
+      "path": "ROBLOX/Miscellaneous/Happy Home in Robloxia.rbxl",
+      "assetReferenceOccurrences": 9,
+      "distinctAssetIDs": 4,
+      "scriptInstances": 6,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0019",
+      "path": "ROBLOX/Miscellaneous/ROBLOX World Headquarters.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 22,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0020",
+      "path": "ROBLOX/Miscellaneous/Rocket Arena.rbxl",
+      "assetReferenceOccurrences": 12,
+      "distinctAssetIDs": 12,
+      "scriptInstances": 15,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0021",
+      "path": "ROBLOX/Shedletsky/Astroland.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 2,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "gameplay-adaptation",
+        "path": "games/legacy/astroland/Game.rbxlx",
+        "studio": "not tested"
+      }
+    },
+    {
+      "id": "old-levels:0022",
+      "path": "ROBLOX/Shedletsky/Dodge Stuff.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 8,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "gameplay-adaptation",
+        "path": "games/legacy/dodge-stuff/Game.rbxlx",
+        "studio": "not tested"
+      }
+    },
+    {
+      "id": "old-levels:0023",
+      "path": "ROBLOX/Shedletsky/Haunted Mansion.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 16,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0024",
+      "path": "ROBLOX/Shedletsky/Pinball Wizards.rbxl",
+      "assetReferenceOccurrences": 1,
+      "distinctAssetIDs": 1,
+      "scriptInstances": 32,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0025",
+      "path": "ROBLOX/Shedletsky/Rocket Fight Advanced.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 81,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0026",
+      "path": "ROBLOX/Shedletsky/Sword Fight in the Dark.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 42,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0027",
+      "path": "ROBLOX/Shedletsky/Timmy and the Killbots.rbxl",
+      "assetReferenceOccurrences": 0,
+      "distinctAssetIDs": 0,
+      "scriptInstances": 15,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "not published",
+        "blocker": "individual rights, dependency and semantic review pending"
+      }
+    },
+    {
+      "id": "old-levels:0028",
+      "path": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+      "assetReferenceOccurrences": 47,
+      "distinctAssetIDs": 29,
+      "scriptInstances": 20,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "gameplay-adaptation",
+        "path": "games/legacy/zombie-murder/Game.rbxlx",
+        "studio": "not tested"
+      }
+    },
+    {
+      "id": "old-levels:0029",
+      "path": "Users/Jardicel/Eagles Castle.rbxl",
+      "assetReferenceOccurrences": 84,
+      "distinctAssetIDs": 1,
+      "scriptInstances": 0,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "preserved-environment",
+        "path": "games/preserved/eagles-castle/Game.rbxl",
+        "studio": "not tested"
+      }
+    },
+    {
+      "id": "old-levels:0030",
+      "path": "Users/Jardicel/Lost Thoughts Fortress.rbxl",
+      "assetReferenceOccurrences": 1080,
+      "distinctAssetIDs": 20,
+      "scriptInstances": 1,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "preserved-environment",
+        "path": "games/preserved/lost-thoughts-fortress/Game.rbxl",
+        "studio": "not tested"
+      }
+    },
+    {
+      "id": "old-levels:0031",
+      "path": "Users/Jardicel/Pirates Heaven.rbxl",
+      "assetReferenceOccurrences": 89,
+      "distinctAssetIDs": 3,
+      "scriptInstances": 1,
+      "rights": "MIT archive; per-item rights still need review",
+      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "release": {
+        "kind": "preserved-environment",
+        "path": "games/preserved/pirates-heaven/Game.rbxl",
+        "studio": "not tested"
+      }
+    }
+  ]
+}

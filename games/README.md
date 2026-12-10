@@ -29,3 +29,6 @@ Future full restorations should retain audited original code when rights and saf
 | [Pirates Heaven](preserved/pirates-heaven/Game.rbxl) | Preserved map, one retained reviewed script |
 
 All seven place files were verified in the committed Git tree. None have been opened or playtested in Studio. The three preserved places are historical environments, not necessarily complete gameplay experiences.
+
+## Entire uploaded collection
+[All 818 source place entries](intake/README.md) now have individual intake records and release status. Seven actual published derivatives are only the first subset; 811 entries remain unpublished. 38 entries have archive-level MIT license evidence, including the seven published derivatives. The other 780 have no confirmed blanket redistribution license.

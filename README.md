@@ -31,3 +31,5 @@ The library currently includes seven standalone place files (four gameplay adapt
 Original third-party games, sanitized geometry, and original gameplay rewrites are different categories. Do not describe any file as virus-free or production-ready merely because static review passed. Each game records what was retained, removed, rewritten and tested. Studio playtesting is pending unless explicitly recorded. Preserve per-source licenses and attribution; do not redistribute unlicensed content. See [third-party notices](THIRD_PARTY_NOTICES.md) and [intake protocol](knowledge/intake.md).
 
 MIT applies to original RobloxForge material. Vendored documentation and third-party material have their own notices.
+
+The [complete game intake catalog](games/intake/README.md) tracks all 818 supplied place entries individually, including release status and rights blockers. The seven available derivatives are not the entire supplied collection.

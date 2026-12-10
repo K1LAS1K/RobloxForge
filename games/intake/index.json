@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "totalPlaceEntries": 818,
+  "distinctGames": "not deduplicated",
+  "publishedDerivatives": 7,
+  "unpublishedEntries": 811,
+  "archiveLicenseCandidates": 38,
+  "archiveLicenseUnconfirmed": 780,
+  "sourceCatalogs": [
+    {
+      "source": "old-levels",
+      "path": "games/intake/old-levels.json",
+      "count": 31
+    },
+    {
+      "source": "roblox-games",
+      "path": "games/intake/roblox-games.json",
+      "count": 5
+    },
+    {
+      "source": "packt-examples",
+      "path": "games/intake/packt-examples.json",
+      "count": 2
+    },
+    {
+      "source": "additive-game",
+      "path": "games/intake/additive-game.json",
+      "count": 1
+    },
+    {
+      "source": "uncopylocked-library",
+      "path": "games/intake/uncopylocked-library.json",
+      "count": 779
+    }
+  ],
+  "notice": "Counts include historical duplicates and separate places; archive-level MIT is not proof of all asset rights. Static parsing is not semantic or runtime clearance."
+}
