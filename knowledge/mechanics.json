@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "notice": "Research candidates only; not installed modules. Sources and review scope in sources.json.",
+  "candidates": [
+    {
+      "id": "round-controller",
+      "sources": [
+        "packt-examples",
+        "old-levels"
+      ],
+      "authority": "server",
+      "contract": "Idle/Lobby/Countdown/Playing/Results/Cleanup; explicit transitions; competitor membership",
+      "tests": [
+        "minimum players",
+        "disconnect",
+        "tie",
+        "timeout",
+        "cleanup"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "checkpoint-service",
+      "sources": [
+        "packt-examples"
+      ],
+      "authority": "server",
+      "contract": "Validated stage progression and respawn transform",
+      "tests": [
+        "skip attempt",
+        "repeat touch",
+        "missing character"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "hazard-service",
+      "sources": [
+        "packt-examples"
+      ],
+      "authority": "server",
+      "contract": "Per-player hazard cooldown and server-owned damage",
+      "tests": [
+        "two players",
+        "invalid touch",
+        "cleanup"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "loot-service",
+      "sources": [
+        "packt-examples",
+        "roblox-games"
+      ],
+      "authority": "server",
+      "contract": "Server-owned item pool and atomic pickup",
+      "tests": [
+        "empty pool",
+        "simultaneous pickup",
+        "invalid distance"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "combat-validation",
+      "sources": [
+        "packt-examples",
+        "roblox-games",
+        "creator-docs"
+      ],
+      "authority": "server",
+      "contract": "Finite inputs, equipped weapon, cadence, ammo, distance, LOS, team rules",
+      "tests": [
+        "spoofed hit",
+        "NaN",
+        "rapid requests",
+        "wall obstruction"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "profile-persistence",
+      "sources": [
+        "packt-examples",
+        "creator-docs"
+      ],
+      "authority": "server",
+      "contract": "Versioned profile, session ownership, bounded retry, safe save and shutdown",
+      "tests": [
+        "load failure",
+        "concurrent session",
+        "migration",
+        "shutdown"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "npc-navigation",
+      "sources": [
+        "old-levels",
+        "creator-docs"
+      ],
+      "authority": "server",
+      "contract": "Path computation and blocked-path recovery with bounded update budgets",
+      "tests": [
+        "blocked path",
+        "missing target",
+        "despawn"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "spectator-controller",
+      "sources": [
+        "packt-examples"
+      ],
+      "authority": "server membership; client camera",
+      "contract": "Eligible targets and exit lifecycle",
+      "tests": [
+        "target leaves",
+        "round end",
+        "respawn"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "streaming-aware-world",
+      "sources": [
+        "creator-docs"
+      ],
+      "authority": "server",
+      "contract": "Server world state, client tolerant of missing instances",
+      "tests": [
+        "stream out",
+        "late join",
+        "low memory device"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "remote-gateway",
+      "sources": [
+        "creator-docs",
+        "packt-examples"
+      ],
+      "authority": "server",
+      "contract": "Registered actions, schema, context permission, rate and bounded payload",
+      "tests": [
+        "unknown action",
+        "NaN",
+        "spam",
+        "unauthorized target"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    }
+  ]
+}

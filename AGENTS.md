@@ -12,3 +12,6 @@
 
 ## Definition of done
 An implemented module has a narrow API, documented authority and failure modes, a reproducible smoke test, and no undocumented external dependencies. Mark verification as pending until executed.
+
+## Knowledge intake (standing project workflow)
+For each user-supplied source or game archive, inspect the actual contents before publishing findings. Read [knowledge/README.md](knowledge/README.md), [knowledge/sources.json](knowledge/sources.json), and [knowledge/intake.md](knowledge/intake.md). Preserve useful facts, source paths, licenses, review depth, limitations and implementation ideas. Separate verified facts, static signals, untested candidates and implemented modules. Never execute unknown place scripts or treat a license claim as proof that every asset is redistributable. Do not upload raw archives, credentials or unreviewed source. Update the knowledge index in the same commit. Continue from existing evidence rather than repeat work.

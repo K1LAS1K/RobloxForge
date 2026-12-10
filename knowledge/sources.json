@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "creator-docs",
+      "snapshot": "creator-docs-main.zip",
+      "upstream": "https://github.com/Roblox/creator-docs",
+      "files": 9535,
+      "markdown": 1048,
+      "yaml": 1267,
+      "license": {
+        "documentation": "CC BY 4.0 (LICENSE)",
+        "code": "MIT (LICENSE-CODE; Roblox Corporation 2023)"
+      },
+      "review": "static-sample",
+      "scope": "Archive inventory, README/license, 8 selected guide headings and opening content; no full API review; some media/binary entries may be Git LFS pointers.",
+      "notes": "knowledge/engine/creator-docs.md"
+    },
+    {
+      "id": "community-resources",
+      "snapshot": "useful-roblox-resources-main.zip",
+      "upstream": "https://github.com/loominatrx/useful-roblox-resources",
+      "files": 5,
+      "license": {
+        "status": "no license file observed"
+      },
+      "review": "static-sample",
+      "scope": "README table/category and selected resource rows; downstream licenses and current safety not verified.",
+      "notes": "knowledge/resources/community-tools.md"
+    },
+    {
+      "id": "old-levels",
+      "snapshot": "Old-Open-Source-Levels-master.zip",
+      "upstream": "https://github.com/RobloxLabs/Old-Open-Source-Levels",
+      "files": 35,
+      "places": 31,
+      "attempted": 31,
+      "parsed": 30,
+      "license": {
+        "status": "MIT",
+        "notice": "Copyright (c) 2020 Roblox Corporation"
+      },
+      "review": "static-scan",
+      "scope": "Offline binary/XML script Source and class counts; Astroland XML parse failed. No runtime.",
+      "notes": "knowledge/games/place-audit.md"
+    },
+    {
+      "id": "packt-examples",
+      "snapshot": "Coding-Roblox-Games-Made-Easy-main.zip",
+      "upstream": "https://github.com/PacktPublishing/Coding-Roblox-Games-Made-Easy",
+      "files": 98,
+      "lua": 39,
+      "places": 2,
+      "attempted": 2,
+      "parsed": 2,
+      "license": {
+        "status": "MIT",
+        "notice": "Copyright (c) 2020 Packt"
+      },
+      "review": "static-sample",
+      "scope": "Both places statically scanned; selected source excerpts from Data, GameRunner, Loot, Weapons, Monetization and PartFunctions read. Not all functions reviewed.",
+      "notes": "knowledge/games/packt-examples.md"
+    },
+    {
+      "id": "roblox-games",
+      "snapshot": "RobloxGames-main.zip",
+      "upstream": "https://github.com/dwmk/RobloxGames",
+      "files": 7,
+      "places": 5,
+      "attempted": 5,
+      "parsed": 5,
+      "license": {
+        "status": "MIT per supplied LICENSE"
+      },
+      "review": "static-scan",
+      "scope": "All five place script sources scanned for signals; no full semantic or runtime review.",
+      "notes": "knowledge/games/place-audit.md"
+    },
+    {
+      "id": "additive-game",
+      "snapshot": "roblox-additive-game-main.zip",
+      "upstream": "https://github.com/awsdataarchitect/roblox-additive-game",
+      "files": 34,
+      "places": 1,
+      "attempted": 1,
+      "parsed": 1,
+      "license": {
+        "status": "no license file observed"
+      },
+      "review": "static-scan",
+      "scope": "Built place scanned; source tree inventory from prior intake; no full semantic review.",
+      "notes": "knowledge/games/place-audit.md"
+    },
+    {
+      "id": "uncopylocked-library",
+      "snapshot": "Biggest_Uncopylocked_Roblox_Games_Library-main.zip",
+      "upstream": "https://github.com/KH0DIN/Biggest_Uncopylocked_Roblox_Games_Library",
+      "files": 778,
+      "places": 775,
+      "attempted": 22,
+      "parsed": 22,
+      "license": {
+        "status": "no repository-wide license file observed"
+      },
+      "review": "static-sample",
+      "scope": "Smallest direct place in each of 22 directory groups; 753 direct places and nested archive unscanned; not representative of all games.",
+      "notes": "knowledge/games/place-audit.md"
+    }
+  ]
+}

@@ -24,3 +24,6 @@ For AI agents: read [AGENTS.md](AGENTS.md), then [registry.json](registry.json),
 See [docs/roadmap.md](docs/roadmap.md) and [docs/source-research.md](docs/source-research.md). Contributions should be original or have documented compatible licensing. The game archives are not included.
 
 MIT license for original RobloxForge code. External projects and assets retain their own rights.
+
+## Developer and AI knowledge base
+Start at [knowledge/README.md](knowledge/README.md) for reviewed sources, engine guidance, game-mechanic research and community tooling. The [source registry](knowledge/sources.json) distinguishes inventory, partial static inspection and runtime validation. Research entries are not installed game modules.
