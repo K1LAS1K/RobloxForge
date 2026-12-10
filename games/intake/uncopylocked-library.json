@@ -8294,12 +8294,19 @@
       "path": "2020/EgoMoose - Gravity Controller.rbxl",
       "assetReferenceOccurrences": 320,
       "distinctAssetIDs": 55,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator's official MIT repository has byte-matching source modules after CRLF normalization; full mirror place identity unconfirmed. Only selected primitive geometry and original gameplay retained; third-party media excluded.",
+      "review": "Source byte hash and selected official module matches verified; source inventory and selected manual review; original executable source excluded from place; fresh local code and geometry; Studio pending.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "gameplay-adaptation",
+        "path": "games/creator-examples/gravity-controller/Game.rbxlx",
+        "sourceSHA256": "e565e0ff833de6057987c1d78e9aca80bff70a2d11c6c5c3a1e35e24b7685ac6",
+        "outputSHA256": "d81c87b3dcde586089fb828b5aae53c8e416a57dc25082fa96207ee3d2af1c2b",
+        "sourceParts": 48,
+        "studio": "not tested",
+        "scriptReview": "games/creator-examples/gravity-controller/script-review.json"
+      },
+      "sourceSHA256": "e565e0ff833de6057987c1d78e9aca80bff70a2d11c6c5c3a1e35e24b7685ac6",
+      "rightsEvidence": "https://github.com/EgoMoose/Rbx-Gravity-Controller"
     },
     {
       "id": "uncopylocked-library:0685",
@@ -8546,12 +8553,19 @@
       "path": "2021/Nexus Development ( TheNexusAvenger) - Nexus Battles.rbxl",
       "assetReferenceOccurrences": 542,
       "distinctAssetIDs": 104,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator's official MIT repository has byte-matching source modules after CRLF normalization; full mirror place identity unconfirmed. Only selected primitive geometry and original gameplay retained; third-party media excluded.",
+      "review": "Source byte hash and selected official module matches verified; source inventory and selected manual review; original executable source excluded from place; fresh local code and geometry; Studio pending.",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
-      }
+        "kind": "gameplay-adaptation",
+        "path": "games/creator-examples/nexus-battles/Game.rbxlx",
+        "sourceSHA256": "ead17ce85c02328e980f2cf45fdb52f3b96fa964cd83cd4c2cc5045d8a320f50",
+        "outputSHA256": "044cdc268334ac3deb7e8c6e08dc0f4f1287a7466810e62d9fa4fd56de2a70ee",
+        "sourceParts": 1371,
+        "studio": "not tested",
+        "scriptReview": "games/creator-examples/nexus-battles/script-review.json"
+      },
+      "sourceSHA256": "ead17ce85c02328e980f2cf45fdb52f3b96fa964cd83cd4c2cc5045d8a320f50",
+      "rightsEvidence": "https://github.com/TheNexusAvenger/Nexus-Battles"
     },
     {
       "id": "uncopylocked-library:0706",

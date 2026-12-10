@@ -1,0 +1,28 @@
+name: Test local asset lookup
+on:
+  push:
+    branches: [main]
+    paths: ['tools/find_asset.py','tools/test_find_asset.py','.github/workflows/test-asset-search.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 -m unittest discover -s tools -p test_find_asset.py
+      - run: |
+          python3 tools/find_asset.py --id 3270017 > /tmp/exact.json
+          python3 tools/find_asset.py --category audio --limit 3 > /tmp/audio.json
+          python3 - <<'PY'
+          import json
+          exact=json.load(open('/tmp/exact.json'))
+          audio=json.load(open('/tmp/audio.json'))
+          assert exact['totalUniqueMatches']==1
+          assert exact['results'][0]['id']=='3270017'
+          assert audio['totalUniqueMatches']>0
+          assert all(all(p.endswith('.SoundId') for p in x['uses']) for x in audio['results'])
+          print('Exact ID lookup and audio filter verified on actual repository shards.')
+          PY

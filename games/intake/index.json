@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "totalPlaceEntries": 818,
   "distinctGames": "not deduplicated",
-  "publishedDerivatives": 42,
-  "unpublishedEntries": 750,
+  "publishedDerivatives": 44,
+  "unpublishedEntries": 748,
   "archiveLicenseCandidates": 38,
   "archiveLicenseUnconfirmed": 780,
   "sourceCatalogs": [
@@ -33,13 +33,13 @@
       "count": 779
     }
   ],
-  "notice": "42 physical place files represent 68 source entries including 26 exact duplicates; 750 unmapped. Four Ruddev source-associated adaptations use selected geometry and original local code; creator permission and embedded license evidence recorded, original restricted audio/animations omitted, exact upstream snapshot identity unconfirmed. Studio pending.",
+  "notice": "44 physical derivatives represent 70 source entries including 26 exact duplicates; 748 unmapped. Creator-associated reconstructions have source-specific permission evidence and selected code identity; full original place identity and third-party asset rights not established. Studio pending.",
   "publishedKinds": {
-    "gameplayAdaptations": 20,
+    "gameplayAdaptations": 22,
     "historicalEnvironments": 22
   },
   "exactSourceAliases": 26,
-  "representedSourceEntries": 68,
-  "additionalCreatorPermissionCandidates": 4,
-  "additionalCreatorPermissionDerivatives": 4
+  "representedSourceEntries": 70,
+  "additionalCreatorPermissionCandidates": 6,
+  "additionalCreatorPermissionDerivatives": 6
 }

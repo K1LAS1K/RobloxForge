@@ -26,22 +26,28 @@
       "catalog": "games/ruddev/catalog.json",
       "kind": "source-associated-local-adaptations",
       "committedPlaceCount": 4
+    },
+    {
+      "catalog": "games/creator-examples/catalog.json",
+      "kind": "creator-associated-local-adaptations",
+      "committedPlaceCount": 2
     }
   ],
-  "totalCommittedPlaces": 42,
+  "totalCommittedPlaces": 44,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
-    "gameplayAdaptations": 20,
+    "gameplayAdaptations": 22,
     "historicalEnvironments": 22
   },
   "exactSourceAliases": 26,
-  "representedSourceEntries": 68,
+  "representedSourceEntries": 70,
   "independentAssetManifests": [
     "assets/models/game-restorations/manifest.json",
     "assets/models/legacy-pack/manifest.json",
     "assets/models/recovered/manifest.json",
     "assets/models/ruddev/manifest.json",
-    "assets/manifest.json"
+    "assets/manifest.json",
+    "assets/models/creator-examples/manifest.json"
   ]
 }
