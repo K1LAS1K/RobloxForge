@@ -1,0 +1,176 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "LocalScript",
+    "sourceSHA256": "c412fc4f83d994ef48147d952f2efecfe2d76634771cfba53f1d404501aa8b22",
+    "sourceBytes": 4403,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "Animate",
+    "sourceSHA256": "8d136eda8c7f6356152cd1e184dd2ba653ed8a8c9cc8b29217ecc171fb5b0a2d",
+    "sourceBytes": 42,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PlayerScriptsLoader",
+    "sourceSHA256": "e1bab74dff14506341dae09ca15198fef1bc8ea956921998116e381a10a9aae2",
+    "sourceBytes": 8188,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RbxCharacterSounds",
+    "sourceSHA256": "b9b49706aea815946c4c60d2875972249f49176b96cbbf6a0bc893aed63062c3",
+    "sourceBytes": 9011,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Controller",
+    "sourceSHA256": "2fb26fb40bca5698785133eb30966ff195619e683ba3466f24f1d300ee2e9920",
+    "sourceBytes": 416,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "R15",
+    "sourceSHA256": "98f5ac458982d851252606b5d7a48a448d1eb16aa9d9091aa30d4a98923bac21",
+    "sourceBytes": 23852,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "R6",
+    "sourceSHA256": "43670ddaba4536cf173dcc6c1cb9e1cb151bb1e01f8b2660156a2cb753ec8090",
+    "sourceBytes": 15748,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "VerifyAnims",
+    "sourceSHA256": "794300786747630d7babeaa196eee7886f558bd5da7208846181b780d7dc9c41",
+    "sourceBytes": 605,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CameraInjector",
+    "sourceSHA256": "ede4a3cf73974a36ecd12f26b976c849653adbf4001091133149605aaa0d65d2",
+    "sourceBytes": 1146,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "FakeUserSettings",
+    "sourceSHA256": "cb687a8cfbd62a33a112d1690bc1a4c7fdce369f3f8b592d0b0b010d572b4680",
+    "sourceBytes": 665,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "AnimationState",
+    "sourceSHA256": "756d5f68f905552d2a11bd55a3aa0480a6808b478cb6bfe7559bcccec28510f5",
+    "sourceBytes": 830,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "GravityController",
+    "sourceSHA256": "d7d735581ecd111ce127b728dabb7f7e9244f2547b7c9337c42d25ed2ee21aef",
+    "sourceBytes": 6795,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Camera",
+    "sourceSHA256": "72333add68a3f0061b67fb9b68f42218b36f31cb5a7de1b685e63841d3c7c992",
+    "sourceBytes": 825,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Control",
+    "sourceSHA256": "93432fe6d09fcd975865a6f26098c206dde659844997ac674c4d18c76e9fa9f8",
+    "sourceBytes": 627,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Collider",
+    "sourceSHA256": "75e7afcf6e09105d82247a89487eafd1c8a7b143cf531bb269644208de4a10d5",
+    "sourceBytes": 4215,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StateTracker",
+    "sourceSHA256": "b9529cf517f5d437b8d0167e9fed7bc82765b1383e34a5709f6e99c9191f3adb",
+    "sourceBytes": 2472,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Maid",
+    "sourceSHA256": "301bc90778fcbdb1c1d92d1b697f4a37da91a96c98db4632aafebedcf00f11ad",
+    "sourceBytes": 1122,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Signal",
+    "sourceSHA256": "0223a7d15571399f15cc9d2ac672644f3a8c4c65ceb47c437a6afe3ffe5c820c",
+    "sourceBytes": 2744,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "8ed863a9ad6baeefc337d20e95636118eff136eab23d32f2e17e81917fb11e10",
+    "sourceBytes": 1869,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "8ed863a9ad6baeefc337d20e95636118eff136eab23d32f2e17e81917fb11e10",
+    "sourceBytes": 1869,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "GravityController",
+    "sourceSHA256": "63df29875f44e5c9f36a1379ade3ee03d00f46f7705ac60f3310251df4686d21",
+    "sourceBytes": 760,
+    "signals": [],
+    "disposition": "not transferred"
+  }
+]

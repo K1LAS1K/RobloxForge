@@ -1,0 +1,2168 @@
+[
+  {
+    "className": "LocalScript",
+    "name": "LoadingScreen",
+    "sourceSHA256": "f63a0d185c0d0d4a83d3b25a9dde5c8f70ac56016b46b538746c6185dd29f9ef",
+    "sourceBytes": 7753,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "JumpLimiter",
+    "sourceSHA256": "69ad335157ea4a1736c0e45f006d33bb6af011c2bbdff6f42d213eb638b97f54",
+    "sourceBytes": 2872,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "CoinWallet",
+    "sourceSHA256": "de40499d648435c9df6f6fc22a99f5d56f5dd20e6d6eb76082594d230a6f73d8",
+    "sourceBytes": 8601,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "DataLoadErrorView",
+    "sourceSHA256": "0d905220d91e01517e9245d9624bbfdb2bb53a8ed0f8f7e7ceb0936b4f481639",
+    "sourceBytes": 1091,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "FirstTimeBundleView",
+    "sourceSHA256": "84a9abed695e663b9053ebe7cefe2aa3eff54153d2bb1965d35f61c9ebeb8922",
+    "sourceBytes": 1586,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "InventoryView",
+    "sourceSHA256": "8a6532a3c47b8acf1df109db33cd015c0709fcb556e72ba8b680738adafebc4b",
+    "sourceBytes": 4392,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "KillFeed",
+    "sourceSHA256": "822b6ff1b18cbd3d4f4f49accaf2bdc53dea0bcfd2fa738e0fd14610b2d89974",
+    "sourceBytes": 3087,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LeaderboardViews",
+    "sourceSHA256": "f44b67529e52fe506482e343b0f294e7c096579ba20ab54fd330bc0e85964770",
+    "sourceBytes": 7312,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LobbyPlayerDisplay",
+    "sourceSHA256": "48761fdcf2f049b38a19a1c8c8159d975659b0e428700497e96d58c9c80a47d4",
+    "sourceBytes": 9596,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LobbySelectionView",
+    "sourceSHA256": "73b4e97c17ce0980334bf58fcdc902de58c6ba414d605f07cc156249c16e80cb",
+    "sourceBytes": 7736,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LobbySpectateView",
+    "sourceSHA256": "7be3d447a1decdb70c3c2b9fa7645f9bf543a48cb750252a6ee18348322cc1d9",
+    "sourceBytes": 11430,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LocalEffectPlayer",
+    "sourceSHA256": "c8aea3ef0d10399c0ea5216e533c972f1900e1a5fa9ad63bcd050e623a536184",
+    "sourceBytes": 544,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "MapLighting",
+    "sourceSHA256": "2697b07ba8d378c1cb410f97e6f81afe0d1227241fe91087e8fe874dc682f3d5",
+    "sourceBytes": 1783,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "NexusAdminLoader",
+    "sourceSHA256": "e15ff94e4cf3d6f2a3842c1fb4a3c3c40dc7b6bc482c8059dd9cea5233b61b60",
+    "sourceBytes": 1307,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PersonalStatsView",
+    "sourceSHA256": "da8c0ecdd0453d83ad217266b6b030bea7cec1938de34532f1b593d05cc8971d",
+    "sourceBytes": 8498,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PlayerHider",
+    "sourceSHA256": "31170540c4b56db222a2b4d5867b742c0801100ad788741306757e698dd08cf3",
+    "sourceBytes": 4425,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PlayerMaps",
+    "sourceSHA256": "1c28afd7ec46a4df1151737fa0d5a89fb48572da321a2450600ab4fcb1ce6e5a",
+    "sourceBytes": 3469,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "PremiumSign",
+    "sourceSHA256": "ea76d94d9fa02c4d5a752903cd6df845899ccd8e9fddd87d4f6353335aed791b",
+    "sourceBytes": 4829,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RoundEndScreen",
+    "sourceSHA256": "df8339d1cfc0fa5cc3740f04204a5aaf557e6e46b4c5571be52ddaad0ad23ba5",
+    "sourceBytes": 7395,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RoundPlayerlist",
+    "sourceSHA256": "a8c7dad6e6ff2afd5a82b0e13429fa76ece2b65064fb4965610a62d2ebbed1f5",
+    "sourceBytes": 4738,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RoundTeamScores",
+    "sourceSHA256": "6b8c18f7b1c4afd8607dbcb21e24c8408d87d927c09252d22a24af6496761f62",
+    "sourceBytes": 3127,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "RoundTimer",
+    "sourceSHA256": "6fc05f51ccb16f6f3b4d3dad5d9d786f40ce8b878c5256573051e84bf69854af",
+    "sourceBytes": 9640,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SecretRoom",
+    "sourceSHA256": "1c355aea07a7019ef47577d362608b4ab0e64978a9e0532090b6479264e8bdbb",
+    "sourceBytes": 699,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ShopOpener",
+    "sourceSHA256": "9b46f3b5ba5a0b870ab382c6ba18082abef95f64b9c265b38b5f52c62df3c993",
+    "sourceBytes": 2494,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "SpectateView",
+    "sourceSHA256": "dc9ab1d274b264af59e0c36c1944f6c35c5ff09cb7b3b9983205876c6b743486",
+    "sourceBytes": 10312,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "TeamSelection",
+    "sourceSHA256": "a947612b0e4151400a7dbe47cdcaeb1071df441d159ce1b3e127c2e696307d1d",
+    "sourceBytes": 14830,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ClientBomb",
+    "sourceSHA256": "bb2d5582b9ced5fb6c0fc8331c758d6e3fd0ef4291d944f209f3c862140a27db",
+    "sourceBytes": 4117,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ClientBroom",
+    "sourceSHA256": "7242616422e26efe1aed5f3898038bcf406e423a7e6c3d71125f404c6ac9909c",
+    "sourceBytes": 2966,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "LocalDualRocks",
+    "sourceSHA256": "ac5bc298d2b737c7844873faedd263b72c9ce4aa8d328e12ae703e9bea85adff",
+    "sourceBytes": 2870,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ClientReflector",
+    "sourceSHA256": "3994df129db38b26bc15f0c2531b578172ba19e1a7318a7a53e698f758a4490c",
+    "sourceBytes": 1898,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ClientRocketLauncher",
+    "sourceSHA256": "7fa512b8988cfdf533738a7deb3b7d0385eb5f6572195606bcf46087db2ace78",
+    "sourceBytes": 5484,
+    "signals": [
+      "network",
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ClientSlingshot",
+    "sourceSHA256": "8c2e31bfcc126662e39d8121a8418eb11c53bd461d4f9600c57a9589e14c76ec",
+    "sourceBytes": 6905,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ClientSuperball",
+    "sourceSHA256": "cdcf9ba64d2f7e67d05c40e8e1f8fa75980e8672dc411326a70ad56aeeccd9b5",
+    "sourceBytes": 4785,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "LocalScript",
+    "name": "ClientSword",
+    "sourceSHA256": "d02c63e7c6b35cc7a07990bd56a2c296b7ab1fcb9e604d10fd79920ea3ccffe6",
+    "sourceBytes": 6184,
+    "signals": [
+      "network",
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CommandLoader",
+    "sourceSHA256": "032c702f80ffdd06c5170f2d9bb092058a6c8f2bb8d5c8410e05776c0309e1dd",
+    "sourceBytes": 1075,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ArmorService",
+    "sourceSHA256": "506aa37eddccd08f89c51e70b8b7fe95fdc1af270e8e658207250c2ed395a516",
+    "sourceBytes": 5710,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BadgeService",
+    "sourceSHA256": "2d102483ca1cd7c921ba3996f5e227fe5f62549fdda62d5d0de59687028c78fc",
+    "sourceBytes": 3704,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CharacterService",
+    "sourceSHA256": "864fdbb8af8fb1d77dddde9ab6e95eaaa65de389fdc1e95f67030976ca87eb74",
+    "sourceBytes": 9182,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CoinService",
+    "sourceSHA256": "a8f99a86d45022e368990c2718952b7b1bc45c9abe0002401991f022427b8ccf",
+    "sourceBytes": 4209,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DamageService",
+    "sourceSHA256": "9623da098615d3f5e41043ad52a0370c09d69746a8f02ddf88f8a728395ef66c",
+    "sourceBytes": 12727,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "FeatureFlagService",
+    "sourceSHA256": "61a1f05efe4049ec940307f52f4469d64f52c945736aca65929dda2a3d5bb11e",
+    "sourceBytes": 4139,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "InventoryService",
+    "sourceSHA256": "95d3d6f2755d8369dee8d253106612f714f8c28926fceb8fd1ff1adc46e4b88f",
+    "sourceBytes": 4193,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "LeaderboardService",
+    "sourceSHA256": "124c8b6d1c5c9cf9c29b97ee855be3df5e4941e74a5ea080bddae4023d3e5ec1",
+    "sourceBytes": 5542,
+    "signals": [
+      "http",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "LobbySelectionService",
+    "sourceSHA256": "3ab5c464a61a07f8c352623dc96706cc09444bdf0e2f7d7c30a30bb38e8cda0a",
+    "sourceBytes": 9590,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "LocalEffectService",
+    "sourceSHA256": "2f89f8c2ef1b17f45a00c9a5fbc4e017d24275348c449ebb151f03e09c48929c",
+    "sourceBytes": 1503,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ModifierService",
+    "sourceSHA256": "87233db88c3ead2218d60070c252ad47e7cbea4e270533478110e9fe6527c51f",
+    "sourceBytes": 2397,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RobuxService",
+    "sourceSHA256": "817edd7ad4426518634b2114719ac1aa2bcade9162d4ac1cd9832763b0c3af9b",
+    "sourceBytes": 4498,
+    "signals": [
+      "http",
+      "network",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RoundService",
+    "sourceSHA256": "0f7e1324492bc789c9462cf3f12ce61172f13fa564a93f61aa09b0a3844a4a2b",
+    "sourceBytes": 10219,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ShopService",
+    "sourceSHA256": "45166f04de949aa90a0d400e0bc00c99cd3f9661d51c1a23e035ad08fdb74ceb",
+    "sourceBytes": 2497,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StatService",
+    "sourceSHA256": "f93ee7792fa7e68f57893bb8417bfd06541fedbd4cdb712cdab91a6b2bb8bcb1",
+    "sourceBytes": 5593,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TeamService",
+    "sourceSHA256": "f9800eba9b71d8e0a44105c4fac2a2ba49b6cda67b92065331064b4ba15a2918",
+    "sourceBytes": 1059,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RocketRace",
+    "sourceSHA256": "9d944bbbef959e80a1c74699a772c449ae8d8cdaba6d45ae68f61dd87e73be9e",
+    "sourceBytes": 9206,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TheShard",
+    "sourceSHA256": "98897b1eb7aeb8ae93acec45fcaea4c6829d1908b6c13d858dff983f381994ff",
+    "sourceBytes": 19587,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BombCreator",
+    "sourceSHA256": "25994921243571f00a48f291a1d0ae3933976c1a34ad799a5df5533762d21bbe",
+    "sourceBytes": 1656,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Configuration",
+    "sourceSHA256": "4c337a38a9d973ff2f51777cf1a953efcddd7794117dfdaee25cb0390306d306",
+    "sourceBytes": 451,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Configuration",
+    "sourceSHA256": "a772c3b8c57b8de212d62ec8b08377087cfc32c39b65cc63e1f6401a010a682a",
+    "sourceBytes": 487,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "AnimationPlayer",
+    "sourceSHA256": "6b425685ad86cca31d1fd00e98f5a7813c0be17de9cc3336fce0a86b562cfa83",
+    "sourceBytes": 2545,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BufferCreator",
+    "sourceSHA256": "1b4dff2717457a110f065b463b1e014891a0aa5a31caa32404bd7cf37d365ca5",
+    "sourceBytes": 3066,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ExplosionCreator",
+    "sourceSHA256": "51cb2197ac54868f7fad3a4919670ca539744c749c956033a29d4b953327d473",
+    "sourceBytes": 6476,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "InputHandler",
+    "sourceSHA256": "cc91cd8e9bd41772e3db24541200f5c24ac393c66e38dc1ca6fb6cbb10491226",
+    "sourceBytes": 6243,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Modifiers",
+    "sourceSHA256": "067824656f94d518c63cc7d78262e041d877eb66304b403a8389c6a396ef0cb6",
+    "sourceBytes": 1728,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlayerDamager",
+    "sourceSHA256": "e12894e19eddf5eff98417a8496a3de1e8fd3d3262d56a1ea29a09d8bffcddfd",
+    "sourceBytes": 1218,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RemoteEventCreator",
+    "sourceSHA256": "d188e840f9f0d62694f090467487f30981476d0a555835af1f4276a17732e96e",
+    "sourceBytes": 1423,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Configuration",
+    "sourceSHA256": "8fc59d9d6085de4814e3d62b9b331601e954330d85d1f34acac3fa27887361ae",
+    "sourceBytes": 264,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ProjectileReflector",
+    "sourceSHA256": "2f96976c084bc9b855e4b41bffd3db72cac2dec2d450c8dbe703c4c212556333",
+    "sourceBytes": 2807,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Configuration",
+    "sourceSHA256": "8bc0434a7e3ee9869408db43b8ea3cfc3f26adf308f6bcf9ed13027ec5d15784",
+    "sourceBytes": 904,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RocketCreator",
+    "sourceSHA256": "822033c6a5452b26e97fb7514b7e2b98b2ff63b7e3f426802df7e407c1babbbf",
+    "sourceBytes": 2345,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Configuration",
+    "sourceSHA256": "b2962301ed772f187773964c278b3499f109de6ede4c4af4607d18812800642a",
+    "sourceBytes": 378,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SlingshotBallCreator",
+    "sourceSHA256": "1d12c0bc0a263a04f6444c8faed57579301e9d49579cb7b2054ac424261b29f8",
+    "sourceBytes": 1721,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Configuration",
+    "sourceSHA256": "9496cac770be7239750c10134898956304d1cd2d33bcad34634aa9b56a4b3422",
+    "sourceBytes": 677,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SuperballCreator",
+    "sourceSHA256": "d68cdbbfe6e623420d2ab0bcb971fb24f11f85803b74258c3a6f8ee2a6e9b7c8",
+    "sourceBytes": 1907,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Configuration",
+    "sourceSHA256": "d89574b89b4697d2121898309162219d68a0369d7cedc6f2e6eed4098d1c965d",
+    "sourceBytes": 477,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Animations",
+    "sourceSHA256": "6bd6b075e86a762beeacf0db578c46acce4348f9f3805d2b43ee40a7a41ee729",
+    "sourceBytes": 7524,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Armor",
+    "sourceSHA256": "472dbced444dc5b8433ce1f46f8e1e01ba3db13b5ca69fd359641a3680699bd2",
+    "sourceBytes": 4053,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Assets",
+    "sourceSHA256": "0f5f89ca2e1728d026f641f3aec620aaec29363e7185e37383d08f38c00e5671",
+    "sourceBytes": 2823,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Badges",
+    "sourceSHA256": "0b353ae396caf91ac06d0493c48efba35fa7c03a0392fc0947a6f9a82aa68ef6",
+    "sourceBytes": 677,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "GameTypes",
+    "sourceSHA256": "c14b0f6875c931e5c36eb7f6310251633714aea786d56b61f0c329841392d426",
+    "sourceBytes": 5900,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "MapTypes",
+    "sourceSHA256": "1052519e19698bf296b0f51a87a51a96e61804725632e684e95baac90e8a011e",
+    "sourceBytes": 4887,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RankIcons",
+    "sourceSHA256": "d33c37abcec987aeae3b5d1b61c8ad7d4e2277505ef402c597405c7bdf0c24f7",
+    "sourceBytes": 6241,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RobuxItems",
+    "sourceSHA256": "9c616e9b4a2825c18327ce585b3d39e12cb786e73422cd7e85bfa5dd8df6504a",
+    "sourceBytes": 2087,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CreateJuggernautArrow",
+    "sourceSHA256": "c525ff6c4f22da0073fe56dcaed3e91b251e47a4833e5d0a5e980eb5a8616da2",
+    "sourceBytes": 1526,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DisplayAlert",
+    "sourceSHA256": "9e41cb8a80726edb53a8a4d8c08ea7bd8430248b7411e5a67e1240fceb650543",
+    "sourceBytes": 1593,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DisplayCoinsUpdate",
+    "sourceSHA256": "708a45c0a6f86ec0e64a3daeb0fbe3b01be6f05f8634db35382248f441a30579",
+    "sourceBytes": 376,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DisplayDamageIndicator",
+    "sourceSHA256": "299757f31ab16cbe4bfc85f783eb23e4029a8bbf67414c79062803f27ffc1677",
+    "sourceBytes": 1426,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DisplayKillFeed",
+    "sourceSHA256": "e41f4bf68bf151139bb1d5d9ab3b9d0090b53dde851712cdcfa3052e51a39a00",
+    "sourceBytes": 352,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DisplayWorldSpaceCoin",
+    "sourceSHA256": "33fbc167bc5f87a9888c942cbd0aadade55e9bb5e8b4a0754e9f06164375b99e",
+    "sourceBytes": 429,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "FadePart",
+    "sourceSHA256": "078f51e7a477f1aa8299bb1c4e19a35590bba8d61d6690d2db7f33c825bc9961",
+    "sourceBytes": 335,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "FocusKillingPlayer",
+    "sourceSHA256": "8bd90e044907f2e3160bbae2c1b0b6f4db47cce187aeba968eba9021a2c59a0f",
+    "sourceBytes": 2855,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlayHitSound",
+    "sourceSHA256": "4003cbfe5802885e5fb69334967c8f359d22bc71bcfb335e4e7a88475d8ab2e1",
+    "sourceBytes": 490,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlayLeechingEffect",
+    "sourceSHA256": "82c6ab66c2a0d137033f8d7d3cc7e2978aef563c1a63685d6d1caa0d258425b0",
+    "sourceBytes": 1095,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlayReactiveEffect",
+    "sourceSHA256": "7ecc450bfc603916adf02451bdd2db749790bd9ea0631c858d24c501d02a4471",
+    "sourceBytes": 1095,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlaySound",
+    "sourceSHA256": "38980b4f95a8baf64d18ecb9f1ffd0788597c468d84ee8d71e80d53f34421697",
+    "sourceBytes": 718,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ReflectEffect",
+    "sourceSHA256": "423f81ba8ddb55dbf826e7581a5dce83e876b57d27f666869dd8c7e0bef587bf",
+    "sourceBytes": 4889,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StartFlashingPart",
+    "sourceSHA256": "51589257c7ecebae6d0fdf02f6dedaf660f0ac1b170e2d99635800a1050390ef",
+    "sourceBytes": 959,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SuperballEffect",
+    "sourceSHA256": "cd0d100b2977804730f4c42b5e67a025437f77654e6759b4da8342305c288375",
+    "sourceBytes": 3100,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "UpdateCoins",
+    "sourceSHA256": "2ddddf35feba63ab3c7dc67cbd6d35bf1e965148d8ea8e91bcd51e7ca34530af",
+    "sourceBytes": 411,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PostProcessingData",
+    "sourceSHA256": "4b3d2675727c0deac36f4e6ef7e48f0d867422aa48ee08d4d39f5737c26d6d75",
+    "sourceBytes": 1718,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PostProcessingData",
+    "sourceSHA256": "f8f35c712474ce65ebb102aa6b4446d0a86a5aded70cad7d463584a939977c4a",
+    "sourceBytes": 1341,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PostProcessingData",
+    "sourceSHA256": "7d4acf10169e8969df30a95c4e3d1aaf9db043beed4dfe0032e356b8ea0171cc",
+    "sourceBytes": 1157,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DumpObjects",
+    "sourceSHA256": "41f5029396d54cc1381fc6db9f7faa289b9b29a5cad1874590b65ea178ff426b",
+    "sourceBytes": 1212,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "AddCoins",
+    "sourceSHA256": "78fa58a7a162a7915014823dfadeb6eb87ff17b4aa47e2e96286dfa420f98965",
+    "sourceBytes": 954,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "AddRankScore",
+    "sourceSHA256": "d9843cafd586f3402b53b39b58618a167918dab73b1b4e08d98c7c891f78660e",
+    "sourceBytes": 1047,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CreateRound",
+    "sourceSHA256": "5acc5f46762001f0e9ca7a7a42b0cbd4681dddff3476f3cba02ba2a97bac5563",
+    "sourceBytes": 2377,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DumpObjects",
+    "sourceSHA256": "632fedacdd43b56c000b227cfef4d60bf5ef4c81dccbcf62475f5e8c9c3d8711",
+    "sourceBytes": 5079,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "MapType",
+    "sourceSHA256": "d5bc2888db10229f876651f3fd22d600b4b595da8fbba82de286be5fc4e44693",
+    "sourceBytes": 1408,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RoundType",
+    "sourceSHA256": "af69b3fdc503b3a778817878aa72a86c9bbb47b1c91f253dd4ccaa66a256a4ea",
+    "sourceBytes": 1427,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ReplicatedStorage",
+    "sourceSHA256": "59b04a42dfe81b60919fc85263df0b8105b8396c15af0030d41fb9372f100baa",
+    "sourceBytes": 897,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ServerScriptService",
+    "sourceSHA256": "3f7633b1b258020af67f6d4fa8ffdcbc755b60bbaa57385cbd2bbdd2a903226c",
+    "sourceBytes": 325,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BaseRound",
+    "sourceSHA256": "3eeb2d9920dbca76e607901e7bf73e3d9b3e8665398d4147816ee39d206afbb8",
+    "sourceBytes": 15681,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BaseTeamRound",
+    "sourceSHA256": "a2de3165dcd5325e6175b182bdfd83e9320a8bff9da866d2b1152394bab3b846",
+    "sourceBytes": 1973,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BurnDown",
+    "sourceSHA256": "e0aafb2acf7f36f35a03050c7627dcdb5704c72ef7f2eb2f6dd6aad189410f81",
+    "sourceBytes": 4680,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CaptureTheFlag",
+    "sourceSHA256": "d51cd8ea030b50e0f185c6147507dbfd2ff165040925c4a3887f59c2df0ab018",
+    "sourceBytes": 12873,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Dodgeball",
+    "sourceSHA256": "ba8433f4d781c96b770151300ef16886f2a9f5d59c58d6344c906bf3791c002d",
+    "sourceBytes": 8026,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "FreeForAll",
+    "sourceSHA256": "5aaff9830f264767d3d6acce43c64eadc0badf91c951dcba5b4cf870cc1b0119",
+    "sourceBytes": 1265,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Juggernaut",
+    "sourceSHA256": "f4d56e924164e58a6447030716a513f8dc92c6cfe8adc4425acff933868f04c6",
+    "sourceBytes": 7089,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "KingOfTheHill",
+    "sourceSHA256": "5297e3f7f3deb018f8872c61233b437ad4dcfccfcfe2a3435f0d01849dfae11d",
+    "sourceBytes": 3577,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "LobbySelectionRound",
+    "sourceSHA256": "61f24d0951d4a90fda61f87a816b0645a35d2757907d3ef859750aa3695a576d",
+    "sourceBytes": 12246,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "OneWeaponBomb",
+    "sourceSHA256": "a3e11597088c76f80c28b937aad0d0a43d6dd44c5cf1e63440eca6b6035d4e38",
+    "sourceBytes": 1234,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "OneWeaponMadness",
+    "sourceSHA256": "41d176d59d179e788c79452d3bfdd70d13057a1ce1ae52d2ca44e8373ab39047",
+    "sourceBytes": 3201,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "OneWeaponRocketLauncher",
+    "sourceSHA256": "a9a1d620eb0f3a690849fd256e64910a746dda6be3d768a6944cd33053e252a7",
+    "sourceBytes": 1345,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "OneWeaponSuperball",
+    "sourceSHA256": "305812b526ad7c885f313d593cd0d6af7bde27753738b435bd1a759359faa8b0",
+    "sourceBytes": 1289,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "OneWeaponSword",
+    "sourceSHA256": "3bd05745e31662166f22b9093b4ddad532608af349547ab266eff07afd41d132",
+    "sourceBytes": 1255,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Party",
+    "sourceSHA256": "aea6a156ba30a4e8caedebaa5c0aaa914eaa1ba70dae0b5a75ab3a0e6bb7835e",
+    "sourceBytes": 1818,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RocketRace",
+    "sourceSHA256": "29be1ef12910a44610a7ef3305c4adf34345e2da5f5ed0657bf8c1483cd66700",
+    "sourceBytes": 6249,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RocksVsBazookas",
+    "sourceSHA256": "9c2c2818e12a961aa52e20ddbcb11df21e23b8da5a9c97ae0090525aa919a72c",
+    "sourceBytes": 2224,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SwordElimination",
+    "sourceSHA256": "c0a1ef77a060780848d34716391c378c1aa5816be27e801be182cf7722371fb9",
+    "sourceBytes": 2961,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SwordSwept",
+    "sourceSHA256": "7104cfa03e33ab7c2126f60bf0179e533188a05c5982c4167605593e264e1f7f",
+    "sourceBytes": 1460,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TeamDeathmatch",
+    "sourceSHA256": "e3ab22249183ebc4434cf439ed0c7d8f6d322b1ffaa6ee7f31c886d05bcac486",
+    "sourceBytes": 1309,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TeamDestruction",
+    "sourceSHA256": "052a8c8cf0eb4c93443136fab6c971a6ed0ce028e023b0b17bc800ba2bfebe2e",
+    "sourceBytes": 4606,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TeamSwap",
+    "sourceSHA256": "e34f3c2d13281ecac62a467912e1c87944be1f1ca758f3bd63b9fa1b7840ef54",
+    "sourceBytes": 2362,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CharacterModifiers",
+    "sourceSHA256": "4d4fd9af0420a425f040e4357158ecfae2c5e1c933e757175b2dc0a5a9016ed4",
+    "sourceBytes": 3356,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SelectionGroup",
+    "sourceSHA256": "6f9149c45c0ba39fb4367a4c94e97cecd8bac187c13b06a184727a96e4362e5b",
+    "sourceBytes": 2199,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SelectionGroups",
+    "sourceSHA256": "56d99baccc557f6aa66b8ea39168feebee6531f84676ecf2ca56b90232d402d5",
+    "sourceBytes": 3300,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CurrentRound",
+    "sourceSHA256": "f193ad248552a318521110d9e1a665deed7e7e69cf78604fc0f5b65b6b1fdd8e",
+    "sourceBytes": 4660,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "WaitAny",
+    "sourceSHA256": "63a63f0ecf2ff171c7d132e0ebcc19c8895fd8241f0faa04c89dd6b3d3717d61",
+    "sourceBytes": 816,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ClientInventory",
+    "sourceSHA256": "8931959757582a06a3f26b4fe3a0826602fbde1fc918c2d08250ef1c61d80f98",
+    "sourceBytes": 886,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Inventory",
+    "sourceSHA256": "3c9526b360dbd8f77e6162cc0a59b6fbee29a76f81bb80fb27880335dbf2ec93",
+    "sourceBytes": 5774,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Leeching",
+    "sourceSHA256": "c3c0e293787ea48957cd116d8c1433de594a7f4431497569b8d2d17f31478f73",
+    "sourceBytes": 3663,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Regeneration",
+    "sourceSHA256": "b3ec21f06f4f31ef06adc674e113a750d583e079c56a8926927057279cbf2a52",
+    "sourceBytes": 1827,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Speed",
+    "sourceSHA256": "b7231ad2bb16465e7389e734b089d41ccb7df362ad4632a024cf7de68e92c49c",
+    "sourceBytes": 1956,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RankScoreBonuses",
+    "sourceSHA256": "bd6207ec1870e1b50e2087122b3189edfcde4a4c235bba4b696164148fde1e3f",
+    "sourceBytes": 1904,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Stat",
+    "sourceSHA256": "8eab03de306ed3a64b5f66977e2c85dcea46d7575c3845203c3f91cf9fa6ef0a",
+    "sourceBytes": 1307,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StatContainer",
+    "sourceSHA256": "6b3b1f1c1d9abb2125c15633a122f9e5a113ab255446cb8bc913bedbe526b685",
+    "sourceBytes": 3626,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StatsSorter",
+    "sourceSHA256": "faa1de8ace744dfca8e0e6523a16125604a4fd3625a45e52bfc753f71505800f",
+    "sourceBytes": 4846,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TeamSelection",
+    "sourceSHA256": "5b8556a194dca5f825df79f56c4620883b7a9b9bc9a99261230d70e7fa6796ae",
+    "sourceBytes": 4704,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "AudibleTextButtonFactory",
+    "sourceSHA256": "b241dfcc6546516dce8266699e2e613d1fd2b14fac4f7d46b420e3f1e19e7fd3",
+    "sourceBytes": 2447,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "FlashScreen",
+    "sourceSHA256": "1078d7fecec7f71ccae3ade66d767d53317df1700a805a61693aafa303407729",
+    "sourceBytes": 1044,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ArmorIcon",
+    "sourceSHA256": "70925180084208a228d8ccbd799475aa14708188f2bb6ed4abcbafc39e761068",
+    "sourceBytes": 679,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Base3DIcon",
+    "sourceSHA256": "ea9c4438decf7b77dbb93a610015f6dbe210eb634f3a74cea50b23f22dee00de",
+    "sourceBytes": 2586,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlayerIcon",
+    "sourceSHA256": "1274c27cdacbb836d000c96f3dae76cccc41ce5cc26ba6cb81c70d24eac5aea1",
+    "sourceBytes": 5206,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlayerInventoryIcon",
+    "sourceSHA256": "e133a3d9cd87b6cb9796896618cb89ecc8ecd8ca9ddcbce8a4edd3415418f8d5",
+    "sourceBytes": 1305,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RankIcon",
+    "sourceSHA256": "4132b0259f2c96a316f211e2c496a1a39bb67486e020b8ca88cfca20d763d3ff",
+    "sourceBytes": 3882,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "WeaponIcon",
+    "sourceSHA256": "e6b35e57cc5394aed742f61549d44bf5d9a3fc250de45396bb212bc48e792128",
+    "sourceBytes": 670,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "KillFeedMessage",
+    "sourceSHA256": "950448b5178ef737f58eab1d607b3ec7e9d47d43ae0804d833d1e2a5ea1d7ace",
+    "sourceBytes": 5615,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BaseEntry",
+    "sourceSHA256": "96f89080fd74ac8cdbc871319dcca71dc36b7b4016f4608ff076706be733000f",
+    "sourceBytes": 9096,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PlayerEntry",
+    "sourceSHA256": "f0add24a82fd0613664530197ea6dd8ae28c91ed06e9f73bfb92cc80d6a482b9",
+    "sourceBytes": 3860,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RoundEndPlayerlist",
+    "sourceSHA256": "6f0211df102e14e16e4eea98653a7bf6756f0b17800049fec5d6d60403344790",
+    "sourceBytes": 5359,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RoundPlayerlist",
+    "sourceSHA256": "61123b79c83fd19e249318698c19d03e2bd42d39103ed8db8b27a42096f30e39",
+    "sourceBytes": 10709,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TeamHeader",
+    "sourceSHA256": "1a428b4103c0e83d578ea3975090dd3abfc5b72f79879f517cfeaf2ec718b855",
+    "sourceBytes": 2682,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BasePrompt",
+    "sourceSHA256": "d2aa24c6dfe195176a56523e1e4f9c192a03db47cc4649e808b1dfe1c41383b9",
+    "sourceBytes": 3774,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CoinPurchasePrompt",
+    "sourceSHA256": "75cfc769f77d8a961c861c8489710ffd88c0e365c9d35008ee48734bf9821110",
+    "sourceBytes": 10803,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "DataLoadErrorPrompt",
+    "sourceSHA256": "9c35858db15445144048f95b5446db04b7529e2e4fba5c5d9b754121e0ded170",
+    "sourceBytes": 2904,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "FirstPlayBundlePrompt",
+    "sourceSHA256": "928019c4eb8480b6ff3fe4e5df8731b5cf9863098e13d59505e1076443a2ab24",
+    "sourceBytes": 7241,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "InventoryPrompt",
+    "sourceSHA256": "8c0126e1dbb60a474a5017fbf4c474ea424dc6d256e40efc8392eb5c8283f6f7",
+    "sourceBytes": 26889,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "PromptStack",
+    "sourceSHA256": "e44656635849f371ca65a92dbd10417188c48bd6293f9bfb7b68cb14a6b411b3",
+    "sourceBytes": 2400,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StorePrompt",
+    "sourceSHA256": "039167f15030dc9b5bb113509490d7f823961fa97b0e9ee895d376f2f4360a3b",
+    "sourceBytes": 16910,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RoundEndRank",
+    "sourceSHA256": "1c7fee1c89127d23dc9624955edbfd7d9db3d68d013c5929beb3dd9b2517a82e",
+    "sourceBytes": 7965,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TextTimer",
+    "sourceSHA256": "92056b19a46e02a8fbe54d24c1d0abb02e1ae9af54ff2e33ae08796bf8404704",
+    "sourceBytes": 2241,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Module3D",
+    "sourceSHA256": "9b81cdb8b96a372d6e1a6fe079ee5d63501b95e43a0cdb892a2eec6d14704be5",
+    "sourceBytes": 6112,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusButton",
+    "sourceSHA256": "db105ecf1001e26fa1fcb780208515889b2f3b3f2cb49c6a6b8f8366db750436",
+    "sourceBytes": 14597,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RectPoint8",
+    "sourceSHA256": "120c4c6634779f996f3b374a43af673fb7eb305960c7c7a0d92e16d2be81667e",
+    "sourceBytes": 1639,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RectSide",
+    "sourceSHA256": "646bd0920ff2df1bab69df223cb70e625eb55726f71d1dd2710f7a9268da9107",
+    "sourceBytes": 2558,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ButtonFactory",
+    "sourceSHA256": "25509b6b1b271d552e29e36d25b6e21f97f5c809a02b303898d46b6d9b07c4c9",
+    "sourceBytes": 2209,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TextButtonFactory",
+    "sourceSHA256": "7d4657d2c69b3c43ba46a3c86e07fa749e4d87dc102619a54a9de11818b72ba5",
+    "sourceBytes": 2939,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BaseButton",
+    "sourceSHA256": "e26f84b9cce3dfd1ab9a772d3c53e213d559434f1fc1c2f714fb3b3dae81c274",
+    "sourceBytes": 8826,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ColoredCutFrame",
+    "sourceSHA256": "49e8ff14da1c5ccd897f2706cc236ca58b64df21305932b11a3b2ec6a7c94dff",
+    "sourceBytes": 4210,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ControllerIcon",
+    "sourceSHA256": "d6318890b8b7390327791966b16d7edd48d20bb906d96c6766401682b81cf6e3",
+    "sourceBytes": 3578,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ControllerIconCreator",
+    "sourceSHA256": "6455fa05c22d2f2a6f287ae191a0b75adb172174bd7a97a89cd8cd6039882b56",
+    "sourceBytes": 1049,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Spritesheet",
+    "sourceSHA256": "f5baa3f1fbc1342e99300024d25217c0b2a29672a27195bfba6cdf40286f185e",
+    "sourceBytes": 1103,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Dark",
+    "sourceSHA256": "5b10d7348e1da0a8c0ad2ba65eb01e43f8491e57fefa4ca649426456c2a671cc",
+    "sourceBytes": 2049,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Light",
+    "sourceSHA256": "b1d72bee4cbeca5bb739894cbb8043b61f3b0b61014be3b6c909a53b001e67c1",
+    "sourceBytes": 2082,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CutFrame",
+    "sourceSHA256": "684ee0a8aa4471cc3ad76c7c56f88db0aefe3b9d24fe47c7b15d4c0532fd29b4",
+    "sourceBytes": 15186,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusConnection",
+    "sourceSHA256": "45ab787bc13d4b5099a9d6ead38bf6b23a04393e3b88dd65bc1e8a7d7dc8baa5",
+    "sourceBytes": 1008,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEvent",
+    "sourceSHA256": "776f97c75173c835fe719d592f8ee4852d791d7de169698f0000c27cfc35ba46",
+    "sourceBytes": 3615,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEventCreator",
+    "sourceSHA256": "890bc98eca28483e622342bff9d85ca8548289a1e5b9df0de3d429fcb05c3999",
+    "sourceBytes": 716,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusInstance",
+    "sourceSHA256": "cdc14bdbcabd3e03d8469de57cf1328df6276cdc5aecb874a3e291ec9b6b3b16",
+    "sourceBytes": 7777,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusObject",
+    "sourceSHA256": "986203109b14fe90b51a28a6a2ed7f62cc5829a857938787e64bfca0a66fabc1",
+    "sourceBytes": 5229,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TypePropertyValidator",
+    "sourceSHA256": "2aa6502d446bd8322a50937571e180e52f8be160aac505ee59456df5c0820872",
+    "sourceBytes": 1599,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusDataStore",
+    "sourceSHA256": "2abcb390af073bd0cdc153f633ab01c632a833ef8d447ba5933b436a1f61fbee",
+    "sourceBytes": 4943,
+    "signals": [
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "BulkMessagingService",
+    "sourceSHA256": "68f839c8ab1fa162930ac4cf8f22332164737c4f323dae70cbe9770330390837",
+    "sourceBytes": 4205,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "SaveData",
+    "sourceSHA256": "2fa6d79aafccd3f374a5a8978a6b7dd5816f7ecc174192d9a05b6f39b07466ac",
+    "sourceBytes": 12814,
+    "signals": [
+      "http",
+      "data"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusConnection",
+    "sourceSHA256": "45ab787bc13d4b5099a9d6ead38bf6b23a04393e3b88dd65bc1e8a7d7dc8baa5",
+    "sourceBytes": 1008,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEvent",
+    "sourceSHA256": "776f97c75173c835fe719d592f8ee4852d791d7de169698f0000c27cfc35ba46",
+    "sourceBytes": 3615,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEventCreator",
+    "sourceSHA256": "890bc98eca28483e622342bff9d85ca8548289a1e5b9df0de3d429fcb05c3999",
+    "sourceBytes": 716,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusInstance",
+    "sourceSHA256": "cdc14bdbcabd3e03d8469de57cf1328df6276cdc5aecb874a3e291ec9b6b3b16",
+    "sourceBytes": 7777,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusObject",
+    "sourceSHA256": "986203109b14fe90b51a28a6a2ed7f62cc5829a857938787e64bfca0a66fabc1",
+    "sourceBytes": 5229,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TypePropertyValidator",
+    "sourceSHA256": "2aa6502d446bd8322a50937571e180e52f8be160aac505ee59456df5c0820872",
+    "sourceBytes": 1599,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusProject",
+    "sourceSHA256": "46cceebd5b708af7ae52613edb0c6b5ea040270500a3153dece0b3f616008208",
+    "sourceBytes": 8718,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusProjectContext",
+    "sourceSHA256": "1e705aed87dbaba362c6b5ed306026c630c62b36a891b5e49c68fb93d86e8ee4",
+    "sourceBytes": 3146,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusConnection",
+    "sourceSHA256": "45ab787bc13d4b5099a9d6ead38bf6b23a04393e3b88dd65bc1e8a7d7dc8baa5",
+    "sourceBytes": 1008,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEvent",
+    "sourceSHA256": "776f97c75173c835fe719d592f8ee4852d791d7de169698f0000c27cfc35ba46",
+    "sourceBytes": 3615,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEventCreator",
+    "sourceSHA256": "890bc98eca28483e622342bff9d85ca8548289a1e5b9df0de3d429fcb05c3999",
+    "sourceBytes": 716,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusInstance",
+    "sourceSHA256": "cdc14bdbcabd3e03d8469de57cf1328df6276cdc5aecb874a3e291ec9b6b3b16",
+    "sourceBytes": 7777,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusObject",
+    "sourceSHA256": "986203109b14fe90b51a28a6a2ed7f62cc5829a857938787e64bfca0a66fabc1",
+    "sourceBytes": 5229,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TypePropertyValidator",
+    "sourceSHA256": "2aa6502d446bd8322a50937571e180e52f8be160aac505ee59456df5c0820872",
+    "sourceBytes": 1599,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusReplication",
+    "sourceSHA256": "77bbcb907881ece6c8b94d08c44a102cd0327022e2b344bceb0dbcd2e62ab092",
+    "sourceBytes": 4975,
+    "signals": [
+      "asset_loader",
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ClientObjectReplication",
+    "sourceSHA256": "c865b87d8543175bc5e68458988b201c217819d2978086550a45e50425fe70d3",
+    "sourceBytes": 4220,
+    "signals": [
+      "asset_loader",
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ReplicatedContainer",
+    "sourceSHA256": "5398e6f4ad84e38f7edce8f0ecec65babe7a1bc0c397408cfd13a0913c4f8a5c",
+    "sourceBytes": 9104,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ReplicatedTable",
+    "sourceSHA256": "ed34e2125a8f4049fcb81d018c02223b78fcaf000837f58cd86d03040a22ed0a",
+    "sourceBytes": 3910,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ObjectReplication",
+    "sourceSHA256": "639a0f0f9db82ccd8c06dec5349b1e5093be80fde97be62991c66efefbf68e28",
+    "sourceBytes": 3488,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Timer",
+    "sourceSHA256": "30fa7f2eba4d101b82c0b6cda54eb54c6225eff8bf2367cda23d6b4c1ba5574b",
+    "sourceBytes": 2451,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "ServerObjectReplication",
+    "sourceSHA256": "1046f14138811f13854375fa2d1bd8352b692dfe492afff1103796d5d15b3ace",
+    "sourceBytes": 2046,
+    "signals": [
+      "asset_loader",
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusConnection",
+    "sourceSHA256": "45ab787bc13d4b5099a9d6ead38bf6b23a04393e3b88dd65bc1e8a7d7dc8baa5",
+    "sourceBytes": 1008,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEvent",
+    "sourceSHA256": "776f97c75173c835fe719d592f8ee4852d791d7de169698f0000c27cfc35ba46",
+    "sourceBytes": 3615,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEventCreator",
+    "sourceSHA256": "890bc98eca28483e622342bff9d85ca8548289a1e5b9df0de3d429fcb05c3999",
+    "sourceBytes": 716,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusInstance",
+    "sourceSHA256": "cdc14bdbcabd3e03d8469de57cf1328df6276cdc5aecb874a3e291ec9b6b3b16",
+    "sourceBytes": 7777,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusObject",
+    "sourceSHA256": "986203109b14fe90b51a28a6a2ed7f62cc5829a857938787e64bfca0a66fabc1",
+    "sourceBytes": 5229,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TypePropertyValidator",
+    "sourceSHA256": "2aa6502d446bd8322a50937571e180e52f8be160aac505ee59456df5c0820872",
+    "sourceBytes": 1599,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusProject",
+    "sourceSHA256": "46cceebd5b708af7ae52613edb0c6b5ea040270500a3153dece0b3f616008208",
+    "sourceBytes": 8718,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusProjectContext",
+    "sourceSHA256": "1e705aed87dbaba362c6b5ed306026c630c62b36a891b5e49c68fb93d86e8ee4",
+    "sourceBytes": 3146,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusConnection",
+    "sourceSHA256": "45ab787bc13d4b5099a9d6ead38bf6b23a04393e3b88dd65bc1e8a7d7dc8baa5",
+    "sourceBytes": 1008,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEvent",
+    "sourceSHA256": "776f97c75173c835fe719d592f8ee4852d791d7de169698f0000c27cfc35ba46",
+    "sourceBytes": 3615,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusEventCreator",
+    "sourceSHA256": "890bc98eca28483e622342bff9d85ca8548289a1e5b9df0de3d429fcb05c3999",
+    "sourceBytes": 716,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusInstance",
+    "sourceSHA256": "cdc14bdbcabd3e03d8469de57cf1328df6276cdc5aecb874a3e291ec9b6b3b16",
+    "sourceBytes": 7777,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "NexusObject",
+    "sourceSHA256": "986203109b14fe90b51a28a6a2ed7f62cc5829a857938787e64bfca0a66fabc1",
+    "sourceBytes": 5229,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TypePropertyValidator",
+    "sourceSHA256": "2aa6502d446bd8322a50937571e180e52f8be160aac505ee59456df5c0820872",
+    "sourceBytes": 1599,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "CharacterModifiers.nexusspec",
+    "sourceSHA256": "968db589bb28a384328af0cb4dd98d2260cde569f008906311cee2b1c22aa4d0",
+    "sourceBytes": 3871,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Inventory.nexusspec",
+    "sourceSHA256": "61cc9bedcd0d1605bf58ec75f4338fb3798c3d6c36b815e322713c2d8d5398cb",
+    "sourceBytes": 17745,
+    "signals": [
+      "http"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "Stat.nexusspec",
+    "sourceSHA256": "aeb9886007ba3ec72fd56f1caf37f253d77cab9646b92bec9e8f767b55506a0d",
+    "sourceBytes": 2163,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StatContainer.nexusspec",
+    "sourceSHA256": "756d714e217c30c5ebbf76e2e3904c3510889b59e349446d8d7eeae02df22d59",
+    "sourceBytes": 4325,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "StatsSorter.nexusspec",
+    "sourceSHA256": "c5ed906333740ea7b7557652cb415fa6cc145892e35c170c8a1500e2a706c079",
+    "sourceBytes": 5228,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "TeamSelection.nexusspec",
+    "sourceSHA256": "e16ad99073f1cdfbdee2e8cfde07b272c32001af6f694dfdfc36ab01c08126ff",
+    "sourceBytes": 8723,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "ModuleScript",
+    "name": "RankIcon.nexusspec",
+    "sourceSHA256": "3ce7df846bf84d196ec319ee0435a4f1c8979efa88f439dacea799cadd1fd647",
+    "sourceBytes": 6036,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Health",
+    "sourceSHA256": "19cb8685fe2eb742d4e156c161bbad8859346364997b4e4972a379bd01cf18b4",
+    "sourceBytes": 100,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "MainScript",
+    "sourceSHA256": "28dfaeb05fbe8b391f565dfae99aaebbc85b14f7f3b2e154e07727cf81d4ab4a",
+    "sourceBytes": 2705,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "NexusAdminLoader",
+    "sourceSHA256": "9e711ba8a1cfea409c34197fab93cbcb9e801cc07835b5479625ab87007b4171",
+    "sourceBytes": 8300,
+    "signals": [
+      "numeric_require"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Unachorer",
+    "sourceSHA256": "607e0237931ff34342cb09b7fafcebece1a81d08f69ed8631d6f69b404c90c2b",
+    "sourceBytes": 58,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Unachorer",
+    "sourceSHA256": "607e0237931ff34342cb09b7fafcebece1a81d08f69ed8631d6f69b404c90c2b",
+    "sourceBytes": 58,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "2b392d8ee8f7fe03749c535ec910b16ad7eff55653e4b00c2a07254a49f9602c",
+    "sourceBytes": 2172,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "b4c46f39a5023714ac04d75fdc694f1ffc1fd3ad6441eb66babb0891bc0a1f05",
+    "sourceBytes": 2171,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "b4c46f39a5023714ac04d75fdc694f1ffc1fd3ad6441eb66babb0891bc0a1f05",
+    "sourceBytes": 2171,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "Script",
+    "sourceSHA256": "b4c46f39a5023714ac04d75fdc694f1ffc1fd3ad6441eb66babb0891bc0a1f05",
+    "sourceBytes": 2171,
+    "signals": [
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "BombScript",
+    "sourceSHA256": "d449a08b8c4215feb8266df9d44b2c0901514db556dcda7ed9fdf3235f2c68fc",
+    "sourceBytes": 2005,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerBomb",
+    "sourceSHA256": "4636371a43fdc944dc86797479b7e986321737f314bc458cc144d6d43d67b4f8",
+    "sourceBytes": 4995,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerBroom",
+    "sourceSHA256": "185b79df9e57116beb407dc24678a335a87a81a519a7a9ac359826f2789c73b6",
+    "sourceBytes": 4949,
+    "signals": [
+      "network",
+      "legacy_physics"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerDualRocks",
+    "sourceSHA256": "25e361f45b0443d6249a9ebefc446c8bc5d24e8a09d36dbf7fdee3d08947692c",
+    "sourceBytes": 2966,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "RockScript",
+    "sourceSHA256": "d1b083bf5fb2b28d976a3b51cecc8017f3aae7ac930cc873d76bbd64002b5217",
+    "sourceBytes": 1022,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerReflector",
+    "sourceSHA256": "4f508ecd44cf14298065ca5fc407abfb730a058c7153769a648c9d9a6d4a13da",
+    "sourceBytes": 1668,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "RocketScript",
+    "sourceSHA256": "0676b7412a8177e0467939d14b37f2089e7dd2d5e6c26d721d53912a78763a4b",
+    "sourceBytes": 2981,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerRocketLauncher",
+    "sourceSHA256": "ec9bee1283d5fe9a792e5b7258028fc52cc20886401513f827587264d0a7972c",
+    "sourceBytes": 2982,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerSlingshot",
+    "sourceSHA256": "03910317a0883edeee17508ae419707cefbc7763cef9b61f6595ee3347a2a146",
+    "sourceBytes": 4030,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "SlingshotBallScript",
+    "sourceSHA256": "252f6f73e7587fa610b2ba9a83d869405043ca901f25e2610434594b99d8133b",
+    "sourceBytes": 2468,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerSuperball",
+    "sourceSHA256": "ac361ba84d783d1035d9105c441b5ca0482350aafa7dd7fe0b380552c5ee9377",
+    "sourceBytes": 3489,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "SuperballScript",
+    "sourceSHA256": "bd3cefa22a92493a4afe60692fb6087cca713d686d3eec71b33a59222fc46f50",
+    "sourceBytes": 3640,
+    "signals": [],
+    "disposition": "not transferred"
+  },
+  {
+    "className": "Script",
+    "name": "ServerSword",
+    "sourceSHA256": "bcb71b0cf9c73813d86ab1fd5e0a98852ec7f081f8eb9b97fa58d9527c0bd89d",
+    "sourceBytes": 5112,
+    "signals": [
+      "network"
+    ],
+    "disposition": "not transferred"
+  }
+]

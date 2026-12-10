@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "path": "assets/models/creator-examples/gravity-controller/ground.rbxmx",
+      "sourcePath": "2020/EgoMoose - Gravity Controller.rbxl",
+      "sourceSHA256": "e565e0ff833de6057987c1d78e9aca80bff70a2d11c6c5c3a1e35e24b7685ac6",
+      "group": "Ground",
+      "parts": 4,
+      "sha256": "4fb225ce94636a55008cee60a47ed7d4dbafd573bdae4945d4e1abfb506f92dd"
+    },
+    {
+      "path": "assets/models/creator-examples/gravity-controller/loop.rbxmx",
+      "sourcePath": "2020/EgoMoose - Gravity Controller.rbxl",
+      "sourceSHA256": "e565e0ff833de6057987c1d78e9aca80bff70a2d11c6c5c3a1e35e24b7685ac6",
+      "group": "Loop",
+      "parts": 11,
+      "sha256": "78a7ce5de3d099c2cfd8d5e9a5fe4e7d73e2c3c520e6bdc93e72d45e002fdadb"
+    },
+    {
+      "path": "assets/models/creator-examples/gravity-controller/structure.rbxmx",
+      "sourcePath": "2020/EgoMoose - Gravity Controller.rbxl",
+      "sourceSHA256": "e565e0ff833de6057987c1d78e9aca80bff70a2d11c6c5c3a1e35e24b7685ac6",
+      "group": "Structure",
+      "parts": 29,
+      "sha256": "10c2064bc2c8765483c3b534ed42bc396ceaa34ea7443cf36e9a444a577c09d3"
+    },
+    {
+      "path": "assets/models/creator-examples/gravity-controller/tower.rbxmx",
+      "sourcePath": "2020/EgoMoose - Gravity Controller.rbxl",
+      "sourceSHA256": "e565e0ff833de6057987c1d78e9aca80bff70a2d11c6c5c3a1e35e24b7685ac6",
+      "group": "Tower",
+      "parts": 4,
+      "sha256": "f41a42abc4cc7d07f34f5ccc655ed4e70c7d01849b7672dc06cef27bea710cb7"
+    },
+    {
+      "path": "assets/models/creator-examples/nexus-battles/lobby.rbxmx",
+      "sourcePath": "2021/Nexus Development ( TheNexusAvenger) - Nexus Battles.rbxl",
+      "sourceSHA256": "ead17ce85c02328e980f2cf45fdb52f3b96fa964cd83cd4c2cc5045d8a320f50",
+      "group": "Lobby",
+      "parts": 1371,
+      "sha256": "f0f4fd9bd89fea9984f76396c2695ba7bae55a4a567a92af6fa58e48c757300a"
+    }
+  ],
+  "notice": "Selected primitive groups, original source licenses, no executable or external asset properties."
+}

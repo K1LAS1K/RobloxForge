@@ -1,0 +1,58 @@
+{
+  "games": [
+    {
+      "id": "gravity-controller",
+      "path": "games/creator-examples/gravity-controller/Game.rbxlx",
+      "sourcePath": "2020/EgoMoose - Gravity Controller.rbxl",
+      "sourceSHA256": "e565e0ff833de6057987c1d78e9aca80bff70a2d11c6c5c3a1e35e24b7685ac6",
+      "sha256": "d81c87b3dcde586089fb828b5aae53c8e416a57dc25082fa96207ee3d2af1c2b",
+      "parts": 48,
+      "scriptInstances": 21,
+      "sourceMatches": [
+        "GravityController",
+        "Maid",
+        "StateTracker"
+      ],
+      "classes": {
+        "Workspace": 1,
+        "Folder": 4,
+        "CornerWedgePart": 1,
+        "Part": 30,
+        "SpawnLocation": 1,
+        "WedgePart": 16,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "kind": "gameplay-adaptation",
+      "verification": "exact mirror source bytes, creator source module match, fresh allowlisted primitive XML and new script; no Studio test"
+    },
+    {
+      "id": "nexus-battles",
+      "path": "games/creator-examples/nexus-battles/Game.rbxlx",
+      "sourcePath": "2021/Nexus Development ( TheNexusAvenger) - Nexus Battles.rbxl",
+      "sourceSHA256": "ead17ce85c02328e980f2cf45fdb52f3b96fa964cd83cd4c2cc5045d8a320f50",
+      "sha256": "044cdc268334ac3deb7e8c6e08dc0f4f1287a7466810e62d9fa4fd56de2a70ee",
+      "parts": 1371,
+      "scriptInstances": 255,
+      "sourceMatches": [
+        "Armor",
+        "FadePart",
+        "GameTypes"
+      ],
+      "classes": {
+        "Workspace": 1,
+        "Folder": 1,
+        "CornerWedgePart": 10,
+        "Part": 1117,
+        "TrussPart": 71,
+        "WedgePart": 173,
+        "SpawnLocation": 1,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "kind": "gameplay-adaptation",
+      "verification": "exact mirror source bytes, creator source module match, fresh allowlisted primitive XML and new script; no Studio test"
+    }
+  ],
+  "notice": "Creator-associated partial adaptations; no full original code, assets or gameplay; source mirror identity not established against official complete place."
+}
