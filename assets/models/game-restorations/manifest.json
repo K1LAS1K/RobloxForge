@@ -1,0 +1,81 @@
+{
+  "models": [
+    {
+      "path": "assets/models/game-restorations/crossroads-map.rbxmx",
+      "source": {
+        "path": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "sha256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "selection": "Workspace Part and WedgePart geometry",
+      "parts": 1751,
+      "sha256": "12c2a6bd1f32a29b5f8012331acb974f0a8bc1d98162d5755bcdd6fcf5334ab5",
+      "license": "MIT (Roblox Corporation 2020)"
+    },
+    {
+      "path": "assets/models/game-restorations/dodge-stuff-props.rbxmx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Dodge Stuff.rbxl",
+        "sha256": "bea405bfa1fb05c2f11ed6a8199f7ebfb3ee6c2d4c4433412c4352c8a2fa230d"
+      },
+      "selection": "Workspace.Stuff",
+      "parts": 158,
+      "sha256": "0adb566fa2cb7216ce09a56d93279a8efd44a07a1414e6dfbdd9d683f9d9d6ce",
+      "license": "MIT (Roblox Corporation 2020)"
+    },
+    {
+      "path": "assets/models/game-restorations/dodge-stuff-large-prop.rbxmx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Dodge Stuff.rbxl",
+        "sha256": "bea405bfa1fb05c2f11ed6a8199f7ebfb3ee6c2d4c4433412c4352c8a2fa230d"
+      },
+      "selection": "Workspace.Model",
+      "parts": 496,
+      "sha256": "2041d0cd7d6b70f5cc50e760e3148c942bc60d6f43cf6632868627c3027e37be",
+      "license": "MIT (Roblox Corporation 2020)"
+    },
+    {
+      "path": "assets/models/game-restorations/astroland-meteor.rbxmx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Astroland.rbxl",
+        "sha256": "6e298441cb39fdffa8d6876187a03d779824a4728f2054f3cd64b148c0301364"
+      },
+      "selection": "Lighting.Meteor primitive",
+      "parts": 1,
+      "sha256": "36b2518a5b5a47a9b5ea3b259b8a726a8de189a9e45d0e870f1dc51cfc7a4eb2",
+      "license": "MIT (Roblox Corporation 2020)"
+    },
+    {
+      "path": "assets/models/game-restorations/zombie-grass.rbxmx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "sha256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "selection": "Lighting.Grass",
+      "parts": 1,
+      "sha256": "88ce0dbc2a6255118b5d66faf448d5fd3450290f5be5b04dc46d8cb2a59f7008",
+      "license": "MIT (Roblox Corporation 2020)"
+    },
+    {
+      "path": "assets/models/game-restorations/zombie-trees.rbxmx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "sha256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "selection": "Lighting.Trees",
+      "parts": 49,
+      "sha256": "7ea8de402aff514644e363b2400bf91484db8c9d0680236544716e9321e6cbb4",
+      "license": "MIT (Roblox Corporation 2020)"
+    },
+    {
+      "path": "assets/models/game-restorations/zombie-tower.rbxmx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "sha256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "selection": "Lighting.Tower",
+      "parts": 497,
+      "sha256": "8395f4df73a9b97aa5fe74633cdb59525d2f08202e64425794871de69f25a580",
+      "license": "MIT (Roblox Corporation 2020)"
+    }
+  ]
+}

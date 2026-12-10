@@ -1,0 +1,81 @@
+<roblox version="4"><Item class="Workspace" referent="RBX1"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX2"><Properties><string name="Name">GraniteGround</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>180</X><Y>4</Y><Z>180</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-2</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><int name="BrickColor">199</int><float name="Transparency">0</float><token name="shape">1</token></Properties></Item><Item class="SpawnLocation" referent="RBX3"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><int name="BrickColor">37</int><float name="Transparency">0</float><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX4"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX5"><Properties><string name="Name">Game</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original RobloxForge shared server-only game utilities.
+local Players = game:GetService("Players")
+local rng = Random.new()
+local function alive(p)
+	local c = p.Character
+	local h = c and c:FindFirstChildOfClass("Humanoid")
+	local r = c and c:FindFirstChild("HumanoidRootPart")
+	if h and r and r:IsA("BasePart") and h.Health &gt; 0 then return h,r end
+	return nil,nil
+end
+local function score(p,name)
+	local f=p:FindFirstChild("leaderstats")
+	if not f then f=Instance.new("Folder"); f.Name="leaderstats"; f.Parent=p end
+	local v=f:FindFirstChild(name)
+	if not v then v=Instance.new("IntValue"); v.Name=name; v.Parent=f end
+	return v
+end
+local function hud(p,message)
+	local pg=p:FindFirstChildOfClass("PlayerGui")
+	if not pg then return end
+	local g=pg:FindFirstChild("ForgeGameHUD")
+	if not g then
+		g=Instance.new("ScreenGui"); g.Name="ForgeGameHUD"; g.ResetOnSpawn=false
+		local label=Instance.new("TextLabel"); label.Name="Status"
+		label.Size=UDim2.new(0.9,0,0,54); label.Position=UDim2.new(0.05,0,0,10)
+		label.BackgroundColor3=Color3.fromRGB(26,33,44); label.BackgroundTransparency=0.15
+		label.TextColor3=Color3.fromRGB(255,255,255); label.Font=Enum.Font.GothamBold
+		label.TextWrapped=true; label.TextScaled=true; label.Parent=g; g.Parent=pg
+	end
+	g.Status.Text=message
+end
+local function part(name, size, pos, color, shape)
+	local p=Instance.new("Part"); p.Name=name; p.Size=size; p.Position=pos; p.Color=color
+	p.Anchored=true; p.CanCollide=false; p.CanTouch=false; p.CanQuery=false
+	if shape then p.Shape=shape end
+	p.Parent=workspace
+	return p
+end
+local function survivalTick(last)
+	local now=os.clock()
+	if now-last &lt; 1 then return last end
+	for _,p in Players:GetPlayers() do
+		local h=alive(p)
+		if h then local v=score(p,"Survival"); v.Value+=1 end
+	end
+	return now
+end
+
+-- Original bounded meteor shower. No explosions, external models or unbounded spawn cycle.
+local active={}
+local lastSpawn=0
+local lastSurvival=0
+local last=os.clock()
+while task.wait(0.05) do
+	local now=os.clock(); local dt=math.clamp(now-last,0,0.15); last=now
+	if now-lastSpawn&gt;=0.35 and #active&lt;32 then
+		lastSpawn=now
+		local size=rng:NextNumber(4,12)
+		local x,z=rng:NextNumber(-78,78),rng:NextNumber(-78,78)
+		local p=part("Meteor",Vector3.new(size,size,size),Vector3.new(x,65,z),Color3.fromRGB(255,104,36),Enum.PartType.Ball)
+		p.Material=Enum.Material.Neon
+		local mark=part("ImpactWarning",Vector3.new(size*1.8,0.1,size*1.8),Vector3.new(x,0.15,z),Color3.fromRGB(255,55,55))
+		mark.Transparency=0.35
+		table.insert(active,{part=p,mark=mark,speed=rng:NextNumber(22,40),born=now})
+	end
+	for i=#active,1,-1 do
+		local d=active[i];local p=d.part
+		p.Position-=Vector3.new(0,d.speed*dt,0)
+		local landed=p.Position.Y&lt;=p.Size.Y/2
+		if landed then
+			for _,pl in Players:GetPlayers() do
+				local h,r=alive(pl)
+				if h and (Vector3.new(r.Position.X,0,r.Position.Z)-Vector3.new(p.Position.X,0,p.Position.Z)).Magnitude&lt;=p.Size.X*0.9 and r.Position.Y&lt;15 then h:TakeDamage(40) end
+			end
+		end
+		if landed or now-d.born&gt;8 then p:Destroy(); d.mark:Destroy(); table.remove(active,i) end
+	end
+	lastSurvival=survivalTick(lastSurvival)
+	for _,p in Players:GetPlayers() do hud(p,"Meteor shower! Avoid red impact zones | Survival: "..score(p,"Survival").Value.."s") end
+end
+</ProtectedString></Properties></Item></Item></roblox>

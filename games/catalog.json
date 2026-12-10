@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "crossroads-arena",
+      "path": "games/legacy/crossroads-arena/Game.rbxlx",
+      "source": {
+        "path": "ROBLOX/Miscellaneous/Crossroads.rbxl",
+        "sha256": "acec28f504e6dc130a2409b95a01d72882d3503f0abc91d81368a0ac839e0edf"
+      },
+      "originalScriptsRemoved": 48,
+      "invalidXMLCharacterRepair": false,
+      "classes": {
+        "Workspace": 1,
+        "Model": 1,
+        "Part": 1723,
+        "WedgePart": 32,
+        "SpawnLocation": 7,
+        "Folder": 1,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "sha256": "6ec51405db4838806bafde406c6f9c0ff595fcf15c115546d0a991b7bc8143d6",
+      "gameplay": "original adaptation",
+      "verification": "structure and exact embedded new source checked; Studio runtime pending"
+    },
+    {
+      "id": "dodge-stuff",
+      "path": "games/legacy/dodge-stuff/Game.rbxlx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Dodge Stuff.rbxl",
+        "sha256": "bea405bfa1fb05c2f11ed6a8199f7ebfb3ee6c2d4c4433412c4352c8a2fa230d"
+      },
+      "originalScriptsRemoved": 8,
+      "invalidXMLCharacterRepair": false,
+      "classes": {
+        "Workspace": 1,
+        "Model": 1,
+        "Part": 190,
+        "SpawnLocation": 1,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "sha256": "2642faf8ab92e5bed6a2b696f8e157e725b9324c76a055130c3ee91014bae3f0",
+      "gameplay": "original adaptation",
+      "verification": "structure and exact embedded new source checked; Studio runtime pending"
+    },
+    {
+      "id": "astroland",
+      "path": "games/legacy/astroland/Game.rbxlx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Astroland.rbxl",
+        "sha256": "6e298441cb39fdffa8d6876187a03d779824a4728f2054f3cd64b148c0301364"
+      },
+      "originalScriptsRemoved": 2,
+      "invalidXMLCharacterRepair": true,
+      "classes": {
+        "Workspace": 1,
+        "Part": 1,
+        "SpawnLocation": 1,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "sha256": "8c46fb81cc3b21730bfaba5f57ce7f0393121f31ffe52aecf200850e42370e2a",
+      "gameplay": "original adaptation",
+      "verification": "structure and exact embedded new source checked; Studio runtime pending"
+    },
+    {
+      "id": "zombie-murder",
+      "path": "games/legacy/zombie-murder/Game.rbxlx",
+      "source": {
+        "path": "ROBLOX/Shedletsky/Zombie Murder - Random Level Gen.rbxl",
+        "sha256": "6a2777c478849758a128d934a878bfa60a45c234fb7dd950d4bb13b56b4c7bcc"
+      },
+      "originalScriptsRemoved": 20,
+      "invalidXMLCharacterRepair": false,
+      "classes": {
+        "Workspace": 1,
+        "Model": 25,
+        "Part": 1049,
+        "SpawnLocation": 1,
+        "ServerScriptService": 1,
+        "Script": 1
+      },
+      "sha256": "156c7b4e97d1684d1d3fbc51d4d42657a508a8bae683f614cc850bcaf5b2fdc4",
+      "gameplay": "original adaptation",
+      "verification": "structure and exact embedded new source checked; Studio runtime pending"
+    }
+  ],
+  "notice": "Independent adaptations, not identical originals. No original script execution. Studio runtime pending."
+}
