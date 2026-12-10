@@ -6,3 +6,5 @@ This is a small replacement building block for the reviewed legacy armor stand. 
 
 ## Additional independent modules
 RoundState: server-only elimination state with round generation, eligible roster, spawn-count check, deadline, winner/draw, explicit reset. Caller owns countdown, spawn selection, callbacks, cleanup and reward transactions. WeightedLoot: bounded weighted selection from a dense trusted catalog, injected random unit interval [0,1). Does not grant inventory or validate proximity. Both include test scripts, not yet executed in Luau or Studio.
+
+LaunchPadRules: server-only pure Vector3 velocity target helper, retaining horizontal speed and refusing invalid/nonfinite values or ineligible requests. Caller validates actual touch, living character, cooldown, network ownership and configured speed. Not an event binding or force application; Roblox Studio test pending.

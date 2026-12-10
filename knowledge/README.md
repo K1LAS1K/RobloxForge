@@ -33,3 +33,6 @@ Priority: authoritative API documentation first, original implementations with t
 
 ## Documentation expansion
 46 full selected official documents are stored in the repository after manifest 07. The exact uploaded snapshot contains 2,269 English .md/.yaml documents (1,039 Markdown and 1,230 YAML) plus two licenses. The tested bulk importer in tools/import_creator_docs.py materializes these locally from the supplied archive. The remaining documents have not been pushed. See the media review below.
+
+## Game asset property index
+[Game asset references](game-asset-references.json) contains 761 distinct IDs extracted from 39 actual places, across audio, animations, VFX, UI, decals and selected meshes. Full local scan found 4,668 IDs; the rest are not yet committed. See [method and caveats](security/place-asset-review.md). All remote asset permissions and content remain unverified. Three more reconstructed geometry files, including a script-stripped trampoline, are in assets/models/legacy-crossroads.

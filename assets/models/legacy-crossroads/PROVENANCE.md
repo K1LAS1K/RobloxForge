@@ -33,3 +33,6 @@ Blue, Green and Black variants: seven Parts each. All four source beacon scripts
 
 ## Overhead ramp
 The first source Model named Overhead Ramp contains 25 Part descendants and seven nested Model nodes, no executable descendants. The flat overhead-ramp.rbxmx reconstructs actual positions, dimensions and rotations; near-zero precision rounded, touch disabled, no source references or scripts. Studio import pending.
+
+## Additional terrain and launch pad models
+The source models BlackRock (35 Parts), LockedHillBricks (37 Parts) and PL3Trampoline (66 Parts plus 13 Scripts) were run through the local geometry extractor. All 138 Parts were reconstructed in three local models using validated rotations, sizes, shapes, relative positions and BrickColor; position rounding at five decimal places. The 13 trampoline scripts are omitted; see knowledge/security/place-asset-review.md. Static visuals only; collisions anchored and touch disabled. No automatic launch behavior, original references or external assets. Studio tests pending.

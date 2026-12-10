@@ -516,6 +516,44 @@
       "partCount": 21,
       "verification": "selected source primitive geometry; rounded positions/axis-aligned rotations; excluded beams and nonprimitive descendants; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "crossroads-trampoline",
+      "path": "assets/models/legacy-crossroads/trampoline.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "PL3Trampoline",
+      "partCount": 66,
+      "removedClasses": {
+        "Script": 13
+      },
+      "verification": "local extraction passed geometry validation; rounded translations; GitHub reconstructed XML; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-black-rock",
+      "path": "assets/models/legacy-crossroads/black-rock.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "BlackRock",
+      "partCount": 35,
+      "removedClasses": {},
+      "verification": "local extraction passed geometry validation; rounded translations; GitHub reconstructed XML; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "crossroads-locked-hill",
+      "path": "assets/models/legacy-crossroads/locked-hill.rbxmx",
+      "type": "model",
+      "license": "MIT (Roblox Corporation 2020)",
+      "origin": "Old-Open-Source-Levels-master.zip/ROBLOX/Miscellaneous/Crossroads.rbxl",
+      "sourceModel": "LockedHillBricks",
+      "partCount": 37,
+      "removedClasses": {},
+      "verification": "local extraction passed geometry validation; rounded translations; GitHub reconstructed XML; Studio import pending",
+      "dependencies": []
     }
   ]
 }
