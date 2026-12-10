@@ -14,3 +14,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 
 ## Game-derived assets
 [Bulk historical geometry](models/legacy-pack/README.md) contains 62 actual model files. [Game restoration assets](models/game-restorations/README.md) contains reusable source geometry separately from standalone game files (seven actual model files committed). All original script behavior is excluded. Each pack has its own license and manifest; root asset manifest does not enumerate every bulk-pack item.
+
+[Modern primitive map models](models/recovered/README.md): 14 actual files with 27,871 primitive parts, including seven stored Broken PvP map layouts; external MeshParts and original source scripts omitted. Separate manifest and source licenses.

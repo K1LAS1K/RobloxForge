@@ -24,7 +24,7 @@ Use this repository to build many different Roblox experiences, not to launch Ro
 3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
 4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-The library currently includes 31 standalone place files (six gameplay adaptations and 25 historical environments), seven independently exported game-derived geometry models, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
+The library currently includes 38 standalone place files (nine gameplay adaptations, 25 historical environments and four modern primitive map recoveries), seven independently exported game-derived geometry models, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, a 62-file reconstructed historical model pack plus individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
 ## Review labels
 
@@ -32,4 +32,4 @@ Original third-party games, sanitized geometry, and original gameplay rewrites a
 
 MIT applies to original RobloxForge material. Vendored documentation and third-party material have their own notices.
 
-The [complete game intake catalog](games/intake/README.md) tracks all 818 supplied place entries individually, including release status and rights blockers. The 31 available derivatives are not the entire supplied collection. All Old Open Source Levels source entries are represented; other source archives and original gameplay restoration remain incomplete.
+The [complete game intake catalog](games/intake/README.md) tracks all 818 supplied place entries individually, including release status and rights blockers. The 38 available derivatives are not the entire supplied collection. All 38 source entries with archive-level MIT evidence have a derivative; 780 other entries remain unpublished pending rights and review. Original gameplay restoration and runtime verification remain incomplete.

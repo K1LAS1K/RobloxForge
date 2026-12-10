@@ -27,3 +27,6 @@ The games/preserved collection is derived from the same MIT historical level arc
 
 ## Historical preservation batch
 24 additional binary derivatives in games/heritage retain original historical map hierarchies and unrelated binary chunks from MIT Old-Open-Source-Levels (Roblox Corporation 2020). Script bodies and linked source are cleared; two selected source slots replaced with original construction workshop logic. String asset references and opaque StringValue contents removed, FileMesh fallback changes recorded. Per-game source/license/hash/disposition ledgers included. No runtime certification, no underlying remote media redistributed.
+
+## Modern game recovery files
+Geometry under games/recovered and assets/models/recovered derives from RobloxGames (MIT, Dewan Mukto 2024; source README explicitly offers reuse of scripts/models/UI) and Coding-Roblox-Games-Made-Easy (MIT, Packt 2020). Original source license notices are included in both collections. New local gameplay code is original RobloxForge code. No original executable source, external mesh/texture content, terrain, or animation payloads copied in this batch. Obvious external asset-pack groups excluded; individual underlying rights are not automatically cleared. See per-file hashes and limitations in the manifests.

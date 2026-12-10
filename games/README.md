@@ -31,7 +31,7 @@ Future full restorations should retain audited original code when rights and saf
 All seven place files were verified in the committed Git tree. None have been opened or playtested in Studio. The three preserved places are historical environments, not necessarily complete gameplay experiences.
 
 ## Entire uploaded collection
-[All 818 source place entries](intake/README.md) now have individual intake records and release status. 31 actual published derivatives are only the first subset; 787 entries remain unpublished. 38 entries have archive-level MIT license evidence, including the 31 published derivatives. The other 780 have no confirmed blanket redistribution license.
+[All 818 source place entries](intake/README.md) now have individual intake records and release status. 38 actual published derivatives are only the first subset; 780 entries remain unpublished. All 38 archive-level MIT candidates have a derivative. The other 780 have no confirmed blanket redistribution license.
 
 ## Historical batch: 24 additional place files
 See [heritage](heritage/README.md) and [catalog](heritage/catalog.json). These preserve the actual binary map hierarchy and unrelated chunks. Two construction adaptations have a new server script; 22 are inert-script environments. The entire 31-entry Old Open Source Levels source archive is represented by a derivative now, not by fully restored original gameplay. All 24 place payloads and 24 source-disposition ledgers verified in Git. No Studio tests.
@@ -62,3 +62,16 @@ See [heritage](heritage/README.md) and [catalog](heritage/catalog.json). These p
 | Rocket Fight Advanced | [Game.rbxl](heritage/rocket-fight-advanced/Game.rbxl) | inert-historical-environment |
 | Sword Fight in the Dark | [Game.rbxl](heritage/sword-fight-in-the-dark/Game.rbxl) | inert-historical-environment |
 | Timmy and the Killbots | [Game.rbxl](heritage/timmy-and-the-killbots/Game.rbxl) | inert-historical-environment |
+
+## Modern recovery collection
+[Seven additional source-derived place files](recovered/README.md) and [catalog](recovered/catalog.json): three gameplay adaptations, four primitive map recoveries. Fourteen independent models, including seven stored Broken PvP map layouts, live in [assets/models/recovered](../assets/models/recovered/README.md).
+
+| Source | Place file | Classification |
+|---|---|---|
+| bangla-battlegrounds | [Game.rbxlx](recovered/bangla-battlegrounds/Game.rbxlx) | primitive-map-recovery |
+| broken-pvp | [Game.rbxlx](recovered/broken-pvp/Game.rbxlx) | primitive-map-recovery |
+| demon-hunting | [Game.rbxlx](recovered/demon-hunting/Game.rbxlx) | primitive-map-recovery |
+| photon | [Game.rbxlx](recovered/photon/Game.rbxlx) | gameplay-adaptation |
+| save-her | [Game.rbxlx](recovered/save-her/Game.rbxlx) | gameplay-adaptation |
+| obby-demo | [Game.rbxlx](recovered/obby-demo/Game.rbxlx) | gameplay-adaptation |
+| battle-royale-demo | [Game.rbxlx](recovered/battle-royale-demo/Game.rbxlx) | primitive-map-recovery |

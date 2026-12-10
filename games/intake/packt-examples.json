@@ -8,10 +8,14 @@
       "distinctAssetIDs": 3,
       "scriptInstances": 9,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "gameplay-adaptation",
+        "path": "games/recovered/obby-demo/Game.rbxlx",
+        "studio": "not tested",
+        "scriptReview": "games/recovered/obby-demo/script-review.json",
+        "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+        "outputSHA256": "cc36fcb4282257dc6f22f22617d6ce2adba20478c22d1b25ae06c31cd2ee7220"
       }
     },
     {
@@ -21,10 +25,14 @@
       "distinctAssetIDs": 33,
       "scriptInstances": 20,
       "rights": "MIT archive; per-item rights still need review",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "review": "all Source strings inventoried; selected code manually reviewed; primitive geometry reconstructed; original executable code omitted; structural validation passed",
       "release": {
-        "kind": "not published",
-        "blocker": "individual rights, dependency and semantic review pending"
+        "kind": "primitive-map-recovery",
+        "path": "games/recovered/battle-royale-demo/Game.rbxlx",
+        "studio": "not tested",
+        "scriptReview": "games/recovered/battle-royale-demo/script-review.json",
+        "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+        "outputSHA256": "4f8a5b045f8555a10fa520a32e7711ef48c40b6cddd82c996b32b8a88de37157"
       }
     }
   ]
