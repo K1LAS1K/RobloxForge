@@ -2,7 +2,7 @@ name: Verify offline library catalog
 on:
   push:
     branches: [main]
-    paths: ['tools/library_catalog.py','tools/verify_restoration.py','tools/test_verify_restoration.py','tools/review_queue.py','tools/test_review_queue.py','knowledge/security/scriptless-source-candidates.json','tools/test_library_catalog.py','tools/extract_native_animation.py','tools/test_extract_native_animation.py','tools/review_binary.py','knowledge/security/embedded-animation-inventory.json','games/**','assets/**','registry.json','.github/workflows/test-library-catalog.yml']
+    paths: ['tools/library_catalog.py','tools/test_native_source_packs.py','library/third-party/packt-reviewed-reference/**','tools/verify_restoration.py','tools/test_verify_restoration.py','tools/review_queue.py','tools/test_review_queue.py','knowledge/security/scriptless-source-candidates.json','tools/test_library_catalog.py','tools/extract_native_animation.py','tools/test_extract_native_animation.py','tools/review_binary.py','knowledge/security/embedded-animation-inventory.json','games/**','assets/**','registry.json','.github/workflows/test-library-catalog.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -13,6 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: python3 -m unittest discover -s tools -p test_library_catalog.py
+      - run: python3 -m unittest discover -s tools -p test_native_source_packs.py
       - run: python3 -m unittest discover -s tools -p test_verify_restoration.py
       - run: python3 tools/verify_restoration.py
       - run: python3 -m unittest discover -s tools -p test_review_queue.py

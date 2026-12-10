@@ -34,3 +34,6 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 
 ## Binary restoration verification
 `python tools/verify_restoration.py` checks the committed Packt Obby binary against exact source files, active/disabled slots, all linked sources, HTTP and cleared media, original part count and Git blob. Add `--archive /path/to/Coding-Roblox-Games-Made-Easy-main.zip` to verify uploaded source identity and require exactly the eight declared changes while preserving every other raw chunk and the header. This compares serialized data only and does not prove runtime compatibility or complete security. CI runs output verification and synthetic property-change tests.
+
+## Native source asset checks
+`python -m unittest discover -s tools -p test_native_source_packs.py` validates the 86 brick and nine Packt Obby models: XML class/property allowlist, counts, finite positive dimensions, proper rotation matrices, non-touchable parts, unique source dimensions, five original gameplay folder names and exact Git hashes of seven inactive references. No game execution or Studio import is implied.
