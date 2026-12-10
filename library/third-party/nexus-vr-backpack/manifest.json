@@ -1,0 +1,57 @@
+{
+  "repository": "TheNexusAvenger/Nexus-VR-Backpack",
+  "commit": "3886d1cdd365296e65e6a18a7f2444a572dc629c",
+  "sourcePlace": "2023/TheNexusAvenger - Two-Handed VR Backpack.rbxl",
+  "sourcePlaceSHA256": "1db03305da3d7b8a23b2369ed443e44d1721ba9c55dbb48c60ebef372837aa29",
+  "sourceNormalization": "CRLF to LF; five uploaded Source blobs match creator tree",
+  "files": [
+    {
+      "path": "library/third-party/nexus-vr-backpack/LICENSE",
+      "upstreamPath": "LICENSE",
+      "upstreamBlobSHA": "1f1ac543d7fdd7fe971636e36761418deed2056f",
+      "matchedUploadedSource": false,
+      "modified": false,
+      "decision": "unchanged reviewed reference"
+    },
+    {
+      "path": "library/third-party/nexus-vr-backpack/src/State/Inventory.lua",
+      "upstreamPath": "src/State/Inventory.lua",
+      "upstreamBlobSHA": "af540dcecddf566872b45d267098dab4b022b4be",
+      "matchedUploadedSource": true,
+      "modified": false,
+      "decision": "unchanged reviewed reference"
+    },
+    {
+      "path": "library/third-party/nexus-vr-backpack/src/CharacterBackpack.lua",
+      "upstreamPath": "src/CharacterBackpack.lua",
+      "upstreamBlobSHA": "fde6c861f96df158e4b84cd3d16689d2addd08d1",
+      "matchedUploadedSource": true,
+      "modified": false,
+      "decision": "unchanged reviewed reference"
+    },
+    {
+      "path": "library/third-party/nexus-vr-backpack/src/UI/Backpack3D.lua",
+      "upstreamPath": "src/UI/Backpack3D.lua",
+      "upstreamBlobSHA": "850140271fb28d86432e0c47d4a5448da4d9a890",
+      "matchedUploadedSource": true,
+      "modified": false,
+      "decision": "unchanged reviewed reference"
+    },
+    {
+      "path": "library/third-party/nexus-vr-backpack/src/UI/ToolGrid.lua",
+      "upstreamPath": "src/UI/ToolGrid.lua",
+      "upstreamBlobSHA": "448c334e84035288acb2604c7e4e10eff5e804a7",
+      "matchedUploadedSource": true,
+      "modified": false,
+      "decision": "unchanged reviewed reference"
+    },
+    {
+      "path": "library/third-party/nexus-vr-backpack/src/UI/ToolIcon.lua",
+      "upstreamPath": "src/UI/ToolIcon.lua",
+      "upstreamBlobSHA": "153feef1df8f51b91a071e8e92c4c3fe2ecc1dad",
+      "matchedUploadedSource": true,
+      "modified": true,
+      "decision": "replace external background and tool textures with local rounded text frame"
+    }
+  ]
+}
