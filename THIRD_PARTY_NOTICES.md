@@ -48,3 +48,6 @@ Copyright (c) 2026 Soup, MIT. Source from supdinals/flipfall-obby commit 23a4c63
 
 ## Historical native effect settings
 18 standalone models in assets/models/legacy-effects adapt 172 native effect instances from four uploaded MIT Old-Open-Source-Levels places, Roblox Corporation 2020. Full license, per-source SHA-256, class indices and extracted settings included. Parent parts newly authored; no script or external media copied.
+
+## Packt native particle configuration adaptations
+Copyright (c) 2020 Packt, MIT. Six models in assets/models/packt-particles adapt native settings from 12 instances in the uploaded Chapter05 ObbyDemo and Chapter06 BattleRoyaleDemo. External texture content excluded. Local provenance, source settings, adapted settings and license accompany files. The replacement PNGs are original RobloxForge MIT assets.

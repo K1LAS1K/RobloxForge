@@ -1,0 +1,548 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "Coding-Roblox-Games-Made-Easy-main.zip",
+  "sourceInstances": 12,
+  "assets": [
+    {
+      "id": "packt-snow",
+      "path": "assets/models/packt-particles/snow.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceClass": "ParticleEmitter",
+      "sourceClassIndices": [
+        0
+      ],
+      "sourceProperties": {
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "EmissionDirection": 1,
+        "Lifetime": [
+          20,
+          20
+        ],
+        "LightEmission": 0,
+        "LightInfluence": 20,
+        "Rate": 500,
+        "RotSpeed": [
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          0
+        ],
+        "Size": [
+          1,
+          1
+        ],
+        "Speed": [
+          75,
+          75
+        ],
+        "SpreadAngle": [
+          0,
+          50
+        ],
+        "Transparency": [
+          0,
+          0
+        ],
+        "TransparencyEnvelope": 0,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Color": [
+          1,
+          1,
+          1
+        ],
+        "EmissionDirection": 1,
+        "Lifetime": [
+          8,
+          8
+        ],
+        "LightEmission": 0,
+        "LightInfluence": 1,
+        "Rate": 50,
+        "RotSpeed": [
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          0
+        ],
+        "Size": [
+          1,
+          1
+        ],
+        "Speed": [
+          75,
+          75
+        ],
+        "SpreadAngle": [
+          0,
+          50
+        ],
+        "Transparency": [
+          0,
+          0
+        ],
+        "TransparencyEnvelope": 0,
+        "Enabled": false
+      },
+      "originalExternalTextureId": "304777684",
+      "originalTextureIncluded": false,
+      "replacementTexture": "assets/textures/procedural-particles/snowflake.png",
+      "verification": "decoded source settings; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-soft-smoke",
+      "path": "assets/models/packt-particles/soft-smoke.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceClass": "ParticleEmitter",
+      "sourceClassIndices": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.27451,
+          0.27451,
+          0.27451
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          1.25,
+          1.5
+        ],
+        "LightEmission": 0.1,
+        "LightInfluence": 0,
+        "Rate": 100,
+        "RotSpeed": [
+          10,
+          10
+        ],
+        "Rotation": [
+          0,
+          360
+        ],
+        "Size": [
+          1,
+          3
+        ],
+        "Speed": [
+          5,
+          7
+        ],
+        "SpreadAngle": [
+          15,
+          15
+        ],
+        "Transparency": [
+          0.90625,
+          1
+        ],
+        "TransparencyEnvelope": 0,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.27451,
+          0.27451,
+          0.27451
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          1.25,
+          1.5
+        ],
+        "LightEmission": 0.1,
+        "LightInfluence": 0,
+        "Rate": 50,
+        "RotSpeed": [
+          10,
+          10
+        ],
+        "Rotation": [
+          0,
+          360
+        ],
+        "Size": [
+          1,
+          3
+        ],
+        "Speed": [
+          5,
+          7
+        ],
+        "SpreadAngle": [
+          15,
+          15
+        ],
+        "Transparency": [
+          0.90625,
+          1
+        ],
+        "TransparencyEnvelope": 0,
+        "Enabled": false
+      },
+      "originalExternalTextureId": "244514423",
+      "originalTextureIncluded": false,
+      "replacementTexture": "assets/textures/procedural-particles/smoke.png",
+      "verification": "decoded source settings; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-dense-smoke",
+      "path": "assets/models/packt-particles/dense-smoke.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceClass": "ParticleEmitter",
+      "sourceClassIndices": [
+        2,
+        4
+      ],
+      "sourceProperties": {
+        "Color": [
+          0.27451,
+          0.27451,
+          0.27451
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          1.25,
+          1.5
+        ],
+        "LightEmission": 0.1,
+        "LightInfluence": 0,
+        "Rate": 100,
+        "RotSpeed": [
+          10,
+          10
+        ],
+        "Rotation": [
+          0,
+          360
+        ],
+        "Size": [
+          1,
+          3
+        ],
+        "Speed": [
+          5,
+          7
+        ],
+        "SpreadAngle": [
+          15,
+          15
+        ],
+        "Transparency": [
+          0.6,
+          1
+        ],
+        "TransparencyEnvelope": 0,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Color": [
+          0.27451,
+          0.27451,
+          0.27451
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          1.25,
+          1.5
+        ],
+        "LightEmission": 0.1,
+        "LightInfluence": 0,
+        "Rate": 50,
+        "RotSpeed": [
+          10,
+          10
+        ],
+        "Rotation": [
+          0,
+          360
+        ],
+        "Size": [
+          1,
+          3
+        ],
+        "Speed": [
+          5,
+          7
+        ],
+        "SpreadAngle": [
+          15,
+          15
+        ],
+        "Transparency": [
+          0.6,
+          1
+        ],
+        "TransparencyEnvelope": 0,
+        "Enabled": false
+      },
+      "originalExternalTextureId": "244514423",
+      "originalTextureIncluded": false,
+      "replacementTexture": "assets/textures/procedural-particles/smoke.png",
+      "verification": "decoded source settings; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-short-flash",
+      "path": "assets/models/packt-particles/short-flash.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceClass": "ParticleEmitter",
+      "sourceClassIndices": [
+        3
+      ],
+      "sourceProperties": {
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          0.05,
+          0.075
+        ],
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Rate": 1000,
+        "RotSpeed": [
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          90
+        ],
+        "Size": [
+          0.2,
+          0.2
+        ],
+        "Speed": [
+          10,
+          10
+        ],
+        "SpreadAngle": [
+          0,
+          0
+        ],
+        "Transparency": [
+          0.75,
+          1
+        ],
+        "TransparencyEnvelope": 0.125,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          0.05,
+          0.075
+        ],
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Rate": 50,
+        "RotSpeed": [
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          90
+        ],
+        "Size": [
+          0.2,
+          0.2
+        ],
+        "Speed": [
+          10,
+          10
+        ],
+        "SpreadAngle": [
+          0,
+          0
+        ],
+        "Transparency": [
+          0.75,
+          1
+        ],
+        "TransparencyEnvelope": 0.125,
+        "Enabled": false
+      },
+      "originalExternalTextureId": "562251151",
+      "originalTextureIncluded": false,
+      "replacementTexture": "assets/textures/procedural-particles/spark.png",
+      "verification": "decoded source settings; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-fast-flash",
+      "path": "assets/models/packt-particles/fast-flash.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceClass": "ParticleEmitter",
+      "sourceClassIndices": [
+        5
+      ],
+      "sourceProperties": {
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          0.05,
+          0.075
+        ],
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Rate": 1000,
+        "RotSpeed": [
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          90
+        ],
+        "Size": [
+          0.2,
+          0.2
+        ],
+        "Speed": [
+          50,
+          50
+        ],
+        "SpreadAngle": [
+          0,
+          0
+        ],
+        "Transparency": [
+          0.75,
+          1
+        ],
+        "TransparencyEnvelope": 0.125,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "EmissionDirection": 5,
+        "Lifetime": [
+          0.05,
+          0.075
+        ],
+        "LightEmission": 1,
+        "LightInfluence": 0,
+        "Rate": 50,
+        "RotSpeed": [
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          90
+        ],
+        "Size": [
+          0.2,
+          0.2
+        ],
+        "Speed": [
+          50,
+          50
+        ],
+        "SpreadAngle": [
+          0,
+          0
+        ],
+        "Transparency": [
+          0.75,
+          1
+        ],
+        "TransparencyEnvelope": 0.125,
+        "Enabled": false
+      },
+      "originalExternalTextureId": "3419963",
+      "originalTextureIncluded": false,
+      "replacementTexture": "assets/textures/procedural-particles/spark.png",
+      "verification": "decoded source settings; generated XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-flash-light",
+      "path": "assets/models/packt-particles/flash-light.rbxmx",
+      "type": "effect",
+      "license": "MIT",
+      "sourcePath": "Chapter06/BattleRoyaleDemo.rbxl",
+      "sourceSHA256": "1d0df23d6a194ede381922e3435c646df5c29808f3d1dc01a0a7d9fb23cf86f3",
+      "sourceClass": "PointLight",
+      "sourceClassIndices": [
+        0,
+        1,
+        2
+      ],
+      "sourceProperties": {
+        "Brightness": 10,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Range": 6,
+        "Shadows": true,
+        "Enabled": false
+      },
+      "adaptedProperties": {
+        "Brightness": 10,
+        "Color": [
+          1,
+          1,
+          0.498039
+        ],
+        "Range": 6,
+        "Shadows": true,
+        "Enabled": false
+      },
+      "originalExternalTextureId": null,
+      "originalTextureIncluded": false,
+      "replacementTexture": null,
+      "verification": "decoded source settings; generated XML; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "notice": "Native property configurations only; remote texture IDs recorded for provenance, not assigned in shipped models. Source rates capped to 50, lifetime to 8 seconds, LightInfluence to 1. All emitters and lights disabled by default. Use locally generated replacement PNGs after authorized upload."
+}

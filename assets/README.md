@@ -23,3 +23,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Effect props](models/effect-props/README.md): three script-free native models with lights and native visual effects. [Gameplay WAVs](audio/gameplay/README.md): three original sound effects. No external asset IDs or Studio test.
 
 [Historical effect library](models/legacy-effects/README.md): 18 source-derived Fire, Smoke, Sparkles, PointLight and SpotLight presets with source settings, license and provenance. No external asset IDs.
+
+[Packt particles](models/packt-particles/README.md) and [original procedural particle textures](textures/procedural-particles/README.md): six native effect configurations and three local PNG files. Original remote media excluded.

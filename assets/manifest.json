@@ -815,6 +815,45 @@
       "durationSeconds": 0.5,
       "verification": "WAV generated; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "particle-smoke",
+      "path": "assets/textures/procedural-particles/smoke.png",
+      "type": "texture",
+      "license": "MIT",
+      "origin": "original procedural RGBA PNG",
+      "width": 64,
+      "height": 64,
+      "bytes": 16516,
+      "gitBlob": "faf881681c7c3a1280f0370a062c3c53d1e65d66",
+      "verification": "PNG generated; Studio upload pending",
+      "dependencies": []
+    },
+    {
+      "id": "particle-spark",
+      "path": "assets/textures/procedural-particles/spark.png",
+      "type": "texture",
+      "license": "MIT",
+      "origin": "original procedural RGBA PNG",
+      "width": 64,
+      "height": 64,
+      "bytes": 16516,
+      "gitBlob": "879952482bbd7c9232618cf84ae9cda7988d9c3f",
+      "verification": "PNG generated; Studio upload pending",
+      "dependencies": []
+    },
+    {
+      "id": "particle-snowflake",
+      "path": "assets/textures/procedural-particles/snowflake.png",
+      "type": "texture",
+      "license": "MIT",
+      "origin": "original procedural RGBA PNG",
+      "width": 64,
+      "height": 64,
+      "bytes": 16516,
+      "gitBlob": "1fa69a04150a83fbc528e1cd80089b4a03a5045a",
+      "verification": "PNG generated; Studio upload pending",
+      "dependencies": []
     }
   ]
 }
