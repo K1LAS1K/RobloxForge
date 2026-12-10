@@ -1,0 +1,42 @@
+{
+  "archive": "creator-docs-main.zip",
+  "sha256": "902d6954ebdcf6bec15baede2140982b386f094be848e4494b9717505ef001c4",
+  "files": [
+    {
+      "p": "LICENSE",
+      "sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "size": 18657
+    },
+    {
+      "p": "LICENSE-CODE",
+      "sha": "19d13b3a287cbd1c0e6bf42a62c0b95a2152b9a7",
+      "size": 1069
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/RemoteEvent.yaml",
+      "sha": "3d0f44db065c43a2fff61cc5e21e3057a80d621b",
+      "size": 7946
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/RemoteFunction.yaml",
+      "sha": "b08980beb9347cbda22d773b4b77e6b8b36973dd",
+      "size": 9422
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/DataStoreService.yaml",
+      "sha": "0643ebeef93a760322b2baf3494c29c19d385fc3",
+      "size": 10827
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/GlobalDataStore.yaml",
+      "sha": "d731cf12a6cd272fbb8d6c4060fd784552404d86",
+      "size": 18855
+    },
+    {
+      "p": "content/en-us/scripting/security/client-server-boundary.md",
+      "sha": "1f7e25cad876d88bbadf9d42dbd7e8fba498b394",
+      "size": 24143
+    }
+  ],
+  "rejected": []
+}
