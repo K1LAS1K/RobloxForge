@@ -87,3 +87,6 @@ Three existing binary derivatives now include original local replacements on 45 
 
 ## Creator-associated examples (latest)
 [Gravity Controller and Nexus Battles](creator-examples/README.md) have two verified physical derivatives and five independent models (1,419 source primitive parts). Gravity is an original low-gravity exercise, not the creator's directional wall-walking system; Nexus is a recovered lobby plus original practice arena. The complete mirror files do not match an authenticated official download. Original scripts omitted from both places. Current totals: 44 physical place files, 22 gameplay adaptations and 22 environments; 70 source entries mapped, 748 unmapped. Studio pending.
+
+## Original independent examples
+[Two original games](original/README.md): Math Challenge and Workshop Simulator, with actual local place files. Current total 46 physical places, including 44 source-derived files. Source coverage remains 70/818 including duplicates. No Studio playtests.

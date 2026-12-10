@@ -1,0 +1,8 @@
+local T=require("./TycoonLedger")
+local s=T.new(0)
+assert(T.tick(s,0.25) and s.coins==0)
+assert(T.tick(s,0.5) and s.coins==1)
+assert(T.tick(s,100) and s.coins==11)
+assert(not T.tick(s,99))
+assert(not T.upgrade(s,100))
+assert(T.upgrade(s,102) and s.coins==0 and s.level==2 and s.rate==4)

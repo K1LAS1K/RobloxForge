@@ -24,7 +24,7 @@ Use this repository to build many different Roblox experiences, not to launch Ro
 3. For an AI agent, read [AGENTS.md](AGENTS.md). Select the smallest relevant game, model, module or documented API. Copy only what the target project needs.
 4. Open an individual game in Studio only when you want to inspect or play that game. Build a specific template only if you choose it. The root is not a Rojo game project.
 
-The library currently includes 44 standalone place files (22 gameplay/interaction adaptations and 22 historical environments), 221 independently exported game-derived geometry models across five bulk packs, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
+The library currently includes 46 standalone place files (44 source derivatives and two original examples: 22 gameplay/interaction adaptations, 22 historical environments, two original examples), 221 independently exported game-derived geometry models across five bulk packs, and the complete 2,269-document English text snapshot from the supplied Creator Docs archive, individually curated assets, and asset-reference indexes for 814 direct historical place entries. The asset IDs are unverified references, not local audio or model payloads. The actual local model/audio/texture files are separate.
 
 ## Review labels
 
@@ -41,3 +41,5 @@ The [complete game intake catalog](games/intake/README.md) tracks all 818 suppli
 [Ruddev source-associated recovery](games/ruddev/README.md): four local place files, 133 standalone model shards, 87,354 retained primitive parts. [Original R6 clips](assets/animations/ORIGINAL-R6.md) and [original sound effects](assets/audio/ORIGINAL-COMBAT.md) are separate local files. No original licensed Ruddev audio or animation copied.
 
 [Creator-associated examples](games/creator-examples/README.md) adds two places and five geometry models. [Exact source extracts](library/third-party/source-match-2026-12.json) identify reviewed MIT modules, including Nexus Battles game-mode/armor data and a cleanup utility. Search asset references offline with `python tools/find_asset.py --id 3270017` or `python tools/find_asset.py --category audio`.
+
+[Original game examples](games/original/README.md): Math Challenge and Workshop Simulator, with separately reusable quiz, crafting, quest and production modules. Original examples do not increase source archive coverage.

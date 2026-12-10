@@ -672,6 +672,36 @@
       "keyframes": 5,
       "verification": "generated native XML; Studio import/playback pending",
       "dependencies": []
+    },
+    {
+      "id": "crafting-station",
+      "path": "assets/models/workshop/crafting-station.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 7,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "ore-refinery",
+      "path": "assets/models/workshop/ore-refinery.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 5,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
+    },
+    {
+      "id": "conveyor-segment",
+      "path": "assets/models/workshop/conveyor-segment.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original primitive geometry",
+      "partCount": 11,
+      "dependencies": [],
+      "verification": "generated XML; Studio import pending"
     }
   ]
 }

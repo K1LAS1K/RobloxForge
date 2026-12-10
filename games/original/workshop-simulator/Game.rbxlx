@@ -1,0 +1,132 @@
+<roblox version="4"><Item class="Workspace" referent="RBX10"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Floor</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>80</X><Y>2</Y><Z>60</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282798946</Color3uint8><token name="shape">1</token></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283606658</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item><Item class="Folder" referent="RBX9"><Properties><string name="Name">Stations</string></Properties><Item class="Part" referent="RBX3"><Properties><string name="Name">Wood</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>9</X><Y>2</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>-18</X><Y>1</Y><Z>15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4285485872</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Ore</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>9</X><Y>2</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>1</Y><Z>15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4285891476</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Craft</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>9</X><Y>2</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>18</X><Y>1</Y><Z>15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4281769867</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Sell</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>9</X><Y>2</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>-18</X><Y>1</Y><Z>-15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4292648258</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX7"><Properties><string name="Name">Upgrade</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>9</X><Y>2</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>1</Y><Z>-15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283794126</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX8"><Properties><string name="Name">Reward</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><bool name="CanTouch">false</bool><Vector3 name="size"><X>9</X><Y>2</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>18</X><Y>1</Y><Z>-15</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288440518</Color3uint8><token name="shape">1</token></Properties></Item></Item></Item><Item class="ServerScriptService" referent="RBX12"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX11"><Properties><string name="Name">Game</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Pure atomic inventory transformation. Server selects the trusted recipe.
+local Craft={}
+export type Bag={[string]:number}
+export type Recipe={inputs:Bag,outputs:Bag}
+local function count(n:any,lo:number,hi:number):boolean
+	return type(n)=="number" and n==n and n%1==0 and n&gt;=lo and n&lt;=hi
+end
+local function validId(id:any):boolean
+	return type(id)=="string" and #id&gt;=1 and #id&lt;=64 and id:match("^[%w_%-]+$")~=nil
+end
+local function valid(b:Bag,positive:boolean):boolean
+	if type(b)~="table" then return false end
+	local n=0
+	for id,v in b do
+		n+=1
+		if n&gt;256 or not validId(id) or not count(v,if positive then 1 else 0,1000000) then return false end
+	end
+	return not positive or n&gt;0
+end
+function Craft.apply(bag:Bag,recipe:Recipe,quantity:number,capacity:number):(Bag?,string)
+	if not valid(bag,false) or type(recipe)~="table" or not valid(recipe.inputs,true) or not valid(recipe.outputs,true)
+		or not count(quantity,1,100) or not count(capacity,1,1000000) then return nil,"invalid" end
+	local copy:Bag=table.clone(bag)
+	for id,n in recipe.inputs do
+		local remaining=(copy[id] or 0)-n*quantity
+		if remaining&lt;0 then return nil,"ingredients" end
+		if remaining==0 then copy[id]=nil else copy[id]=remaining end
+	end
+	for id,n in recipe.outputs do
+		copy[id]=(copy[id] or 0)+n*quantity
+		if copy[id]&gt;1000000 then return nil,"capacity" end
+	end
+	local total,keys=0,0
+	for _,n in copy do total+=n;keys+=1 end
+	if total&gt;capacity or keys&gt;256 then return nil,"capacity" end
+	return copy,"ok"
+end
+
+-- Server-only one-objective quest primitive. Caller validates events and reward transaction.
+local Quest={}
+export type State={target:number,progress:number,claimed:boolean}
+local function integer(n:any,lo:number,hi:number):boolean
+	return type(n)=="number" and n==n and n%1==0 and n&gt;=lo and n&lt;=hi
+end
+function Quest.new(target:number):State
+	assert(integer(target,1,100000),"target")
+	return {target=target,progress=0,claimed=false}
+end
+function Quest.record(s:State,amount:number):boolean
+	if s.claimed or not integer(amount,1,1000) then return false end
+	s.progress=math.min(s.target,s.progress+amount)
+	return true
+end
+function Quest.claim(s:State):boolean
+	if s.claimed or s.progress&lt;s.target then return false end
+	s.claimed=true;return true
+end
+
+-- Original server-owned passive production ledger; no wall-clock or persistence calls.
+local T={}
+export type State={coins:number,level:number,rate:number,carry:number,last:number}
+local function finite(n:any):boolean return type(n)=="number" and n==n and math.abs(n)&lt;math.huge end
+function T.new(now:number):State
+	assert(finite(now),"time")
+	return {coins=0,level=1,rate=2,carry=0,last=now}
+end
+function T.tick(s:State,now:number):boolean
+	if not finite(now) or now&lt;s.last then return false end
+	local earned=math.min(now-s.last,5)*s.rate+s.carry
+	s.last=now
+	local whole=math.floor(earned)
+	s.coins=math.min(1000000,s.coins+whole);s.carry=earned-whole
+	return true
+end
+function T.upgrade(s:State,now:number):boolean
+	if not T.tick(s,now) or s.level&gt;=20 then return false end
+	local cost=s.level*15
+	if s.coins&lt;cost then return false end
+	s.coins-=cost;s.level+=1;s.rate=s.level*2
+	return true
+end
+
+-- CraftingRules, QuestProgress and TycoonLedger are embedded above.
+local Players=game:GetService("Players")
+local states={}
+local recipe={inputs={wood=2,ore=1},outputs={gear=1}}
+local function hud(p,s,msg)
+	local pg=p:FindFirstChildOfClass("PlayerGui");if not pg then return end
+	local g=pg:FindFirstChild("WorkshopHUD")
+	if not g then
+		g=Instance.new("ScreenGui");g.Name="WorkshopHUD";g.ResetOnSpawn=false
+		local l=Instance.new("TextLabel");l.Name="Status";l.Size=UDim2.new(0.92,0,0,94);l.Position=UDim2.new(0.04,0,0,8);l.BackgroundColor3=Color3.fromRGB(27,37,52);l.TextColor3=Color3.new(1,1,1);l.TextScaled=true;l.TextWrapped=true;l.Parent=g;g.Parent=pg
+	end
+	g.Status.Text=string.format("Wood %d | Ore %d | Gear %d | Coins %d | Factory Lv %d\nCraft quest %d/%d | %s",s.bag.wood or 0,s.bag.ore or 0,s.bag.gear or 0,s.ledger.coins,s.ledger.level,s.quest.progress,s.quest.target,msg)
+end
+local function setup(p)
+	if states[p] then return end
+	states[p]={bag={},quest=Quest.new(5),ledger=T.new(os.clock()),nextAction=0,message="Gather wood and ore, craft gear, sell, upgrade."}
+end
+Players.PlayerAdded:Connect(setup);for _,p in Players:GetPlayers() do setup(p) end
+Players.PlayerRemoving:Connect(function(p) states[p]=nil end)
+local actions={
+	Wood=function(s) if (s.bag.wood or 0)&lt;30 then s.bag.wood=(s.bag.wood or 0)+1;return "Wood +1" end;return "Wood full" end,
+	Ore=function(s) if (s.bag.ore or 0)&lt;30 then s.bag.ore=(s.bag.ore or 0)+1;return "Ore +1" end;return "Ore full" end,
+	Craft=function(s)
+		local bag,reason=Craft.apply(s.bag,recipe,1,100)
+		if not bag then return reason end
+		s.bag=bag;Quest.record(s.quest,1);return "Crafted gear"
+	end,
+	Sell=function(s)
+		if (s.bag.gear or 0)&lt;1 then return "No gear" end
+		s.bag.gear-=1;s.ledger.coins=math.min(1000000,s.ledger.coins+8);return "Sold gear +8"
+	end,
+	Upgrade=function(s) return T.upgrade(s.ledger,os.clock()) and "Upgraded factory" or "Need coins or max level" end,
+	Reward=function(s)
+		if not Quest.claim(s.quest) then return "Craft 5 gear first / already claimed" end
+		s.ledger.coins=math.min(1000000,s.ledger.coins+40);return "Quest reward +40"
+	end,
+}
+for name,action in actions do
+	local pad=workspace:WaitForChild("Stations"):WaitForChild(name)
+	local prompt=Instance.new("ProximityPrompt");prompt.ActionText=name;prompt.MaxActivationDistance=12;prompt.HoldDuration=0.25;prompt.Parent=pad
+	prompt.Triggered:Connect(function(p)
+		local s=states[p];local c=p.Character;local r=c and c:FindFirstChild("HumanoidRootPart");local h=c and c:FindFirstChildOfClass("Humanoid");local now=os.clock()
+		if not s or not r or not h or h.Health&lt;=0 or (r.Position-pad.Position).Magnitude&gt;14 or now&lt;s.nextAction then return end
+		s.nextAction=now+0.5;T.tick(s.ledger,now);s.message=action(s);hud(p,s,s.message)
+	end)
+end
+while task.wait(0.5) do
+	for p,s in states do T.tick(s.ledger,os.clock());hud(p,s,s.message) end
+end
+</ProtectedString></Properties></Item></Item></roblox>

@@ -1,0 +1,8 @@
+local Q=require("./QuestProgress")
+local s=Q.new(3)
+assert(not Q.claim(s))
+assert(not Q.record(s,-1))
+assert(Q.record(s,2) and s.progress==2)
+assert(Q.record(s,2) and s.progress==3)
+assert(Q.claim(s) and not Q.claim(s))
+assert(not Q.record(s,1))

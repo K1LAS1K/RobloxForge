@@ -33,12 +33,13 @@
       "committedPlaceCount": 2
     }
   ],
-  "totalCommittedPlaces": 44,
+  "totalCommittedPlaces": 46,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
     "gameplayAdaptations": 22,
-    "historicalEnvironments": 22
+    "historicalEnvironments": 22,
+    "originalExamples": 2
   },
   "exactSourceAliases": 26,
   "representedSourceEntries": 70,
@@ -49,5 +50,10 @@
     "assets/models/ruddev/manifest.json",
     "assets/manifest.json",
     "assets/models/creator-examples/manifest.json"
-  ]
+  ],
+  "originalExamples": {
+    "catalog": "games/original/catalog.json",
+    "committedPlaceCount": 2
+  },
+  "sourceDerivedPlaceCount": 44
 }

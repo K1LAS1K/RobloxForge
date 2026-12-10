@@ -1,0 +1,29 @@
+{
+  "games": [
+    {
+      "id": "math-challenge",
+      "path": "games/original/math-challenge/Game.rbxlx",
+      "kind": "original-game-example",
+      "source": "Original RobloxForge",
+      "modules": [
+        "library/gameplay/QuizSession.luau"
+      ],
+      "body": "games/original/math-challenge/Gameplay.luau",
+      "verification": "generated XML; Studio playtest pending"
+    },
+    {
+      "id": "workshop-simulator",
+      "path": "games/original/workshop-simulator/Game.rbxlx",
+      "kind": "original-game-example",
+      "source": "Original RobloxForge",
+      "modules": [
+        "library/gameplay/CraftingRules.luau",
+        "library/gameplay/QuestProgress.luau",
+        "library/gameplay/TycoonLedger.luau"
+      ],
+      "body": "games/original/workshop-simulator/Gameplay.luau",
+      "verification": "generated XML; Studio playtest pending"
+    }
+  ],
+  "notice": "Original examples, not restored source archive entries. No third-party code or media."
+}

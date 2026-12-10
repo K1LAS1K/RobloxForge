@@ -10,3 +10,6 @@ RoundState: server-only elimination state with round generation, eligible roster
 LaunchPadRules: server-only pure Vector3 velocity target helper, retaining horizontal speed and refusing invalid/nonfinite values or ineligible requests. Caller validates actual touch, living character, cooldown, network ownership and configured speed. Not an event binding or force application; Roblox Studio test pending.
 
 GridPlan provides exact-size seeded grass/forest/tower placement, capped at 1,024 cells. SpawnBudget reserves unique active IDs up to a configured limit and releases them on destruction or failure; does not itself instantiate NPCs. See templates/grid-world for the independent local tile starter. Tests added, execution pending.
+
+## Education, crafting and progression
+QuizSession: one server-owned pending question, id, deadline, replay rejection, session score. CraftingRules: atomic copy-on-success inventory transformation from a trusted recipe; no persistence. QuestProgress: one-objective bounded progress and one-time claim; grant must be coordinated with caller-owned transaction. TycoonLedger: bounded passive production with fractional carry and server-owned upgrade pricing, no offline income or persistence. Each has a standalone test file; Studio/Luau execution pending. Actual examples in games/original.
