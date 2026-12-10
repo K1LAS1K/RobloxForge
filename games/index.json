@@ -75,7 +75,8 @@
     "assets/models/packt-obby-parts/manifest.json",
     "assets/models/desert-bus/manifest.json",
     "assets/models/modern-beams-trails/manifest.json",
-    "assets/models/bangla-particles/manifest.json"
+    "assets/models/bangla-particles/manifest.json",
+    "assets/models/pvp-particles/manifest.json"
   ],
   "originalExamples": {
     "catalog": "games/original/catalog.json",

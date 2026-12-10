@@ -1,0 +1,2 @@
+# BrokenPVPgame_20240713_01.rbxl native particles
+55 standalone .rbxmx particle presets derived directly from all 92 source emitter objects in the supplied MIT RobloxGames archive. Exact uploaded source Git blob and SHA-256 verified; source settings, instances and indices in manifest. All disabled, no external media, rate capped at 50, other extreme settings bounded, duplicate sequence times normalized. Assign authorized textures and attachments. Studio rendering pending.

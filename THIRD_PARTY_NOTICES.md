@@ -103,3 +103,6 @@ MIT Dewan Mukto, from supplied RobloxGames maps BrokenPVPgame and DemonHunting; 
 
 ## BanglaBattlegrounds particles
 MIT Dewan Mukto, supplied RobloxGames archive. Native settings from 27 ParticleEmitter source instances, 15 grouped profiles, exact source SHA256 and decisions in manifest. Source textures not redistributed.
+
+## BrokenPVPgame_20240713_01.rbxl particle profiles
+MIT Dewan Mukto, supplied archive. 92 emitter instances grouped into 55 native settings profiles. Exact source hashes, local license and original references included; no texture media copied.

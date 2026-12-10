@@ -107,3 +107,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Modern Beam/Trail presets](assets/models/modern-beams-trails/README.md): 29 source-native effect profiles from all 74 Beam/Trail objects in two supplied maps, local attachments and blank media references.
 
 [BanglaBattlegrounds particles](assets/models/bangla-particles/README.md): 15 native profiles from all 27 original emitters, no source media or scripts.
+
+[pvp particle pack](assets/models/pvp-particles/README.md): 55 profiles covering 92 source objects decoded from matched binary.

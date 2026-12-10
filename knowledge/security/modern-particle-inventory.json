@@ -13,9 +13,10 @@
       "sourceSHA256": "bc7efd9d01fe4ad53539cc0376a73d0406c2b173160e1deea2eca0d57933cada",
       "emitters": 92,
       "uniqueProfiles": 55,
-      "published": null,
+      "published": "assets/models/pvp-particles/manifest.json",
       "nonfiniteRateProfiles": 2,
-      "nonfiniteHandling": "Positive infinity only in Rate preserved as string Infinity, capped to 50 for exported effect; other nonfinite values rejected."
+      "nonfiniteHandling": "Positive infinity only in Rate preserved as string Infinity, capped to 50 for exported effect; other nonfinite values rejected.",
+      "sourceGitBlob": "455079b30c13fd5037f049ee83a3a8b90cd5e1e9"
     },
     {
       "path": "DemonHunting_20240717_04.rbxl",
@@ -27,5 +28,5 @@
   ],
   "totalEmitters": 691,
   "totalProfiles": 396,
-  "notice": "Local source parser scan grouped decoded numeric/native settings excluding name and texture. Counts not unique source textures, not a security verdict. Fifteen Bangla profiles committed; remaining 381 not yet published."
+  "notice": "70 of 396 profiles committed; DemonHunting 326 pending."
 }
