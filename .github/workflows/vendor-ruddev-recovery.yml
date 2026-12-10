@@ -1,0 +1,37 @@
+name: Recover four pinned Ruddev source-associated places
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-ruddev-recovery.yml'
+      - 'tools/recover_ruddev.py'
+      - 'games/ruddev/**/Gameplay.luau'
+permissions:
+  contents: write
+concurrency:
+  group: ruddev-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch only the pinned nested ZIP
+        run: |
+          curl --fail --location --retry 2 --max-time 120 --max-filesize 4000000 'https://raw.githubusercontent.com/KH0DIN/Biggest_Uncopylocked_Roblox_Games_Library/c2399c10ce929d0dee8b881645b9943ea67b2b1c/2018/Brickbattle%20Royale%28Rudimentality%29%20-%20Ruddev%27s%20Battle%20Royale.zip' -o "$RUNNER_TEMP/ruddev.zip"
+      - name: Reconstruct selected geometry and original local code
+        run: python3 tools/recover_ruddev.py "$RUNNER_TEMP/ruddev.zip" .
+      - name: Commit only validated place and model files
+        run: |
+          git add -- games/ruddev/ assets/models/ruddev/
+          git add -f -- games/ruddev/*/Game.rbxlx assets/models/ruddev/*/*.rbxmx
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Store four Ruddev source-associated recoveries and reusable geometry"
+          git push origin HEAD:main

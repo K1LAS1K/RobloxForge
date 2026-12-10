@@ -1,0 +1,8 @@
+local A=require("./ArmorRules")
+local s=A.new(60,0)
+assert(A.absorb(s,80,1)==20 and s.armor==0)
+assert(A.regenerate(s,15,1)==0)
+assert(A.regenerate(s,16.5,1)==5)
+assert(A.regenerate(s,17.5,1)==15)
+assert(not pcall(A.absorb,s,0/0,18))
+assert(not pcall(A.regenerate,s,18,5))

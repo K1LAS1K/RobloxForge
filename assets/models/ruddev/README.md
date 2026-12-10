@@ -1,0 +1,3 @@
+# Ruddev source-derived geometry
+
+Native script-free Roblox models reconstructed from selected anchored primitive groups of the verified supplied nested ZIP. Shards of at most 2,500 parts, separated spatially for the larger Map and Model groups. Original positions, dimensions, colors, rotations and collision settings retained where supported. No copied MeshParts, external textures, terrain, unions, original scripts, audio or animation payloads. See manifest.json and LICENSE-RUDIMENTALITY.txt. Creator permission evidence, snapshot limitations and exclusions: games/ruddev/README.md. Studio import not tested.
