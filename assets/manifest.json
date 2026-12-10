@@ -554,6 +554,36 @@
       "removedClasses": {},
       "verification": "local extraction passed geometry validation; rounded translations; GitHub reconstructed XML; Studio import pending",
       "dependencies": []
+    },
+    {
+      "id": "grid-grass",
+      "path": "assets/models/grid-world/grass.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "partCount": 1,
+      "verification": "generated static geometry; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "grid-forest",
+      "path": "assets/models/grid-world/forest.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "partCount": 13,
+      "verification": "generated static geometry; Studio import pending",
+      "dependencies": []
+    },
+    {
+      "id": "grid-tower",
+      "path": "assets/models/grid-world/tower.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "origin": "original",
+      "partCount": 12,
+      "verification": "generated static geometry; Studio import pending",
+      "dependencies": []
     }
   ]
 }

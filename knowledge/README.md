@@ -36,3 +36,6 @@ Priority: authoritative API documentation first, original implementations with t
 
 ## Game asset property index
 [Game asset references](game-asset-references.json) contains 761 distinct IDs extracted from 39 actual places, across audio, animations, VFX, UI, decals and selected meshes. Full local scan found 4,668 IDs; the rest are not yet committed. See [method and caveats](security/place-asset-review.md). All remote asset permissions and content remain unverified. Three more reconstructed geometry files, including a script-stripped trampoline, are in assets/models/legacy-crossroads.
+
+## Material and world generation expansion
+The game asset index now has 1387 distinct IDs from the 39-place scan; additional PBR surface maps, clothing, tool icons, beam/trail and skybox properties. See [Zombie source review](security/zombie-levelgen.md), [grid world starter](../templates/grid-world/README.md) and [source revisions](source-revisions.json). The complete 2,271-file Creator Docs archive manifest matched the upstream pinned tree by count, size and aggregate hash, but the attempted cross-repository Git blob transfer failed with HTTP 422; the prior 46 vendored documents remain the verified local collection. No claim of full import.

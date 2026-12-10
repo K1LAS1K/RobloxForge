@@ -1,0 +1,46 @@
+{
+  "name": "GridWorld",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "GridPlan": {
+        "$path": "../../library/gameplay/GridPlan.luau"
+      },
+      "World": {
+        "$path": "World.server.luau"
+      }
+    },
+    "ServerStorage": {
+      "Tiles": {
+        "$className": "Folder",
+        "grass": {
+          "$path": "../../assets/models/grid-world/grass.rbxmx"
+        },
+        "forest": {
+          "$path": "../../assets/models/grid-world/forest.rbxmx"
+        },
+        "tower": {
+          "$path": "../../assets/models/grid-world/tower.rbxmx"
+        }
+      }
+    },
+    "Workspace": {
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Position": [
+            128,
+            2,
+            128
+          ],
+          "Size": [
+            6,
+            1,
+            6
+          ]
+        }
+      }
+    }
+  }
+}
