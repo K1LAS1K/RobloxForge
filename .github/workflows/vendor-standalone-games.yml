@@ -1,0 +1,36 @@
+name: Build standalone historical game adaptations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/vendor-standalone-games.yml'
+      - 'tools/build_legacy_games.py'
+      - 'games/legacy/**/*.luau'
+permissions:
+  contents: write
+concurrency:
+  group: standalone-legacy-games
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Fetch verified source snapshot
+        run: curl --fail --location --max-time 120 --max-filesize 15000000 'https://codeload.github.com/Roblox/Old-Open-Source-Levels/zip/ab6927b221ab4a91a5664f69b5be64b98e782e75' -o "$RUNNER_TEMP/legacy.zip"
+      - name: Rebuild and validate standalone files
+        run: python3 tools/build_legacy_games.py "$RUNNER_TEMP/legacy.zip" .
+      - name: Commit actual game and asset payloads
+        run: |
+          git add -- games/catalog.json games/legacy/LICENSE assets/models/game-restorations/
+          git add -f -- games/legacy/*/Game.rbxlx assets/models/game-restorations/*.rbxmx
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Store four standalone historical gameplay adaptations and independent source geometry"
+          git push origin HEAD:main
