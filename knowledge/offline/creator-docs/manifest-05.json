@@ -1,0 +1,41 @@
+{
+  "archive": "creator-docs-main.zip",
+  "files": [
+    {
+      "p": "content/en-us/reference/engine/classes/Model.yaml",
+      "sha": "481fda41450f035bb3fed9e68a82d059d2b3e622",
+      "size": 32753
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Workspace.yaml",
+      "sha": "25789e3d94a50375f4a6c00d1419feb4f73065f7",
+      "size": 60539
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Players.yaml",
+      "sha": "829fb166ce1dbf599c1677a927e821c7c66b4d08",
+      "size": 63045
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/ContextActionService.yaml",
+      "sha": "f67ffd646b7c551c75258f0fd9b27a5c33c8fba4",
+      "size": 35592
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Terrain.yaml",
+      "sha": "596faa8a36e0a195be247d51555ce9a8db7deb88",
+      "size": 47668
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/Camera.yaml",
+      "sha": "3124575a666fd3001ca03f8323ac3e6068f127fe",
+      "size": 57470
+    },
+    {
+      "p": "content/en-us/reference/engine/classes/PhysicsService.yaml",
+      "sha": "347245a13e0653f4215e8987810e5316728e47fa",
+      "size": 19800
+    }
+  ],
+  "rejected": []
+}
