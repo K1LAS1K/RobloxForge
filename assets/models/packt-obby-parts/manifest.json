@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "sourceArchive": "Coding-Roblox-Games-Made-Easy-main.zip",
+  "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+  "sourceNodes": [
+    {
+      "id": "kill-pad",
+      "sourceRef": 5,
+      "group": "KillParts",
+      "sourcePosition": [
+        12.3599987,
+        0.5,
+        -21.8700066
+      ],
+      "colorRGB": [
+        255,
+        0,
+        0
+      ],
+      "sourceCanCollide": true,
+      "sourceValues": []
+    },
+    {
+      "id": "damage-pad",
+      "sourceRef": 7,
+      "group": "DamageParts",
+      "sourcePosition": [
+        0.8499994,
+        0.5,
+        -24.9100056
+      ],
+      "colorRGB": [
+        213,
+        115,
+        61
+      ],
+      "sourceCanCollide": true,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Damage",
+          "value": 5,
+          "sourceRef": 8
+        }
+      ]
+    },
+    {
+      "id": "checkpoint-1",
+      "sourceRef": 10,
+      "group": "SpawnParts",
+      "sourcePosition": [
+        28.6600037,
+        0.5,
+        -12.0500031
+      ],
+      "colorRGB": [
+        9,
+        137,
+        207
+      ],
+      "sourceCanCollide": true,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Stage",
+          "value": 1,
+          "sourceRef": 11
+        }
+      ]
+    },
+    {
+      "id": "checkpoint-2",
+      "sourceRef": 14,
+      "group": "SpawnParts",
+      "sourcePosition": [
+        27.8699989,
+        0.5,
+        -24.9100056
+      ],
+      "colorRGB": [
+        9,
+        137,
+        207
+      ],
+      "sourceCanCollide": true,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Stage",
+          "value": 2,
+          "sourceRef": 15
+        }
+      ]
+    },
+    {
+      "id": "reward-1",
+      "sourceRef": 18,
+      "group": "RewardParts",
+      "sourcePosition": [
+        7.2799988,
+        6.7599998,
+        0.4500046
+      ],
+      "colorRGB": [
+        239,
+        184,
+        56
+      ],
+      "sourceCanCollide": false,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Reward",
+          "value": 1,
+          "sourceRef": 19
+        },
+        {
+          "className": "Vector3Value",
+          "name": "Rotate",
+          "value": [
+            0,
+            360,
+            0
+          ],
+          "sourceRef": 21
+        }
+      ]
+    },
+    {
+      "id": "reward-2",
+      "sourceRef": 22,
+      "group": "RewardParts",
+      "sourcePosition": [
+        1.6999989,
+        6.7599998,
+        0.4500046
+      ],
+      "colorRGB": [
+        239,
+        184,
+        56
+      ],
+      "sourceCanCollide": false,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Reward",
+          "value": 1,
+          "sourceRef": 23
+        },
+        {
+          "className": "Vector3Value",
+          "name": "Rotate",
+          "value": [
+            0,
+            360,
+            0
+          ],
+          "sourceRef": 25
+        }
+      ]
+    },
+    {
+      "id": "reward-3",
+      "sourceRef": 26,
+      "group": "RewardParts",
+      "sourcePosition": [
+        -3.4500012,
+        6.7599998,
+        0.4500046
+      ],
+      "colorRGB": [
+        239,
+        184,
+        56
+      ],
+      "sourceCanCollide": false,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Reward",
+          "value": 1,
+          "sourceRef": 27
+        },
+        {
+          "className": "Vector3Value",
+          "name": "Rotate",
+          "value": [
+            0,
+            360,
+            0
+          ],
+          "sourceRef": 29
+        }
+      ]
+    },
+    {
+      "id": "reward-4",
+      "sourceRef": 30,
+      "group": "RewardParts",
+      "sourcePosition": [
+        -8.9400005,
+        6.7599998,
+        0.4500046
+      ],
+      "colorRGB": [
+        239,
+        184,
+        56
+      ],
+      "sourceCanCollide": false,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Reward",
+          "value": 1,
+          "sourceRef": 31
+        },
+        {
+          "className": "Vector3Value",
+          "name": "Rotate",
+          "value": [
+            0,
+            360,
+            0
+          ],
+          "sourceRef": 33
+        }
+      ]
+    },
+    {
+      "id": "reward-5",
+      "sourceRef": 34,
+      "group": "RewardParts",
+      "sourcePosition": [
+        -14.0900002,
+        6.7599998,
+        0.4500046
+      ],
+      "colorRGB": [
+        239,
+        184,
+        56
+      ],
+      "sourceCanCollide": false,
+      "sourceValues": [
+        {
+          "className": "IntValue",
+          "name": "Reward",
+          "value": 1,
+          "sourceRef": 35
+        },
+        {
+          "className": "Vector3Value",
+          "name": "Rotate",
+          "value": [
+            0,
+            360,
+            0
+          ],
+          "sourceRef": 37
+        }
+      ]
+    },
+    {
+      "id": "shop-pad",
+      "sourceRef": 49,
+      "group": "ShopParts",
+      "sourcePosition": [
+        43.2700043,
+        0.5,
+        -10.2400045
+      ],
+      "colorRGB": [
+        180,
+        128,
+        255
+      ],
+      "sourceCanCollide": true,
+      "sourceValues": [
+        {
+          "className": "StringValue",
+          "name": "ItemName",
+          "value": "Spring Potion",
+          "sourceRef": 50
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "packt-obby-kill-pad",
+      "path": "assets/models/packt-obby-parts/kill-pad.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        5
+      ],
+      "partCount": 1,
+      "note": "Source KillParts; position normalized; touch disabled until a controller is attached.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-damage-pad",
+      "path": "assets/models/packt-obby-parts/damage-pad.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        7,
+        8
+      ],
+      "partCount": 1,
+      "note": "Source DamageParts; position normalized; touch disabled until a controller is attached.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-checkpoint-1",
+      "path": "assets/models/packt-obby-parts/checkpoint-1.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        10,
+        11
+      ],
+      "partCount": 1,
+      "note": "Source SpawnParts; position normalized; touch disabled until a controller is attached.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-checkpoint-2",
+      "path": "assets/models/packt-obby-parts/checkpoint-2.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        14,
+        15
+      ],
+      "partCount": 1,
+      "note": "Source SpawnParts; position normalized; touch disabled until a controller is attached.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-reward-1",
+      "path": "assets/models/packt-obby-parts/reward-1.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        18,
+        19,
+        21
+      ],
+      "partCount": 1,
+      "note": "Source RewardParts; position normalized; touch disabled until a controller is attached.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-shop-pad",
+      "path": "assets/models/packt-obby-parts/shop-pad.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        49,
+        50
+      ],
+      "partCount": 1,
+      "note": "Source ShopParts; position normalized; touch disabled until a controller is attached.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-reward-row",
+      "path": "assets/models/packt-obby-parts/reward-row.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        18,
+        22,
+        26,
+        30,
+        34
+      ],
+      "partCount": 5,
+      "note": "Five original reward pads, relative spacing retained, all original Reward/Rotate values.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-spring-potion",
+      "path": "assets/models/packt-obby-parts/spring-potion.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        101,
+        102
+      ],
+      "partCount": 1,
+      "note": "Original tool and handle size/color; collision disabled, no local script, no jump effect without controller.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    },
+    {
+      "id": "packt-obby-local-obstacle-layout",
+      "path": "assets/models/packt-obby-parts/local-obstacle-layout.rbxmx",
+      "type": "model",
+      "license": "MIT",
+      "sourcePath": "Chapter05/ObbyDemo.rbxl",
+      "sourceSHA256": "cf450b0e3ea0c3ce2dbf068364017719082f7f08bc4ee8e585a8bb99dc2aa94f",
+      "sourceRefs": [
+        5,
+        7,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        49
+      ],
+      "partCount": 10,
+      "note": "Ten actual local-gameplay pads at original map coordinates, organized by original folder names. Baseplate, badge/purchase pads and media excluded.",
+      "verification": "source native size/color/value properties; script-free XML; Studio pending",
+      "dependencies": []
+    }
+  ],
+  "sourceTool": {
+    "sourceRef": 101,
+    "handleRef": 102,
+    "sourcePosition": [
+      19.4300003,
+      0.500004,
+      -13.7799997
+    ],
+    "size": [
+      4,
+      1,
+      2
+    ],
+    "colorRGB": [
+      255,
+      0,
+      191
+    ]
+  },
+  "excluded": [
+    {
+      "sourceRefs": [
+        39,
+        42,
+        45
+      ],
+      "reason": "Badge and purchase integration omitted; IDs not activated"
+    },
+    {
+      "sourceRef": 2,
+      "reason": "512 stud baseplate not a reusable gameplay component"
+    },
+    {
+      "sourceRef": 13,
+      "reason": "Source particle preset already catalogued; no external texture added"
+    }
+  ],
+  "notice": "IntValue data decoded as interleaved zigzag int64; source dimensions, colors and local controller metadata preserved. Independent files normalize origin; combined layout preserves source coordinates. Touch disabled by design, no source scripts, no active media. Five reward instances share one single preset plus combined row/layout."
+}

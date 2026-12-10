@@ -39,3 +39,5 @@ Five actual primitive geometry groups reconstructed from the supplied MIT-licens
 [Coastal Worldgen models](models/coastal-worldgen/README.md): 27 reusable nature, creature, furniture and structure props derived from pinned MIT source formulas.
 
 [Brick Building kit](models/brick-building/README.md): 86 independent source-shaped building pieces and seven palettes.
+
+[Packt Obby native parts](models/packt-obby-parts/README.md): 9 script-free native gameplay geometry presets and layout, actual source metadata preserved.

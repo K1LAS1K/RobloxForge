@@ -87,3 +87,6 @@ Copyright 2019 voximity, MIT; pinned commit a354fd561196e18714031bab060428f5d377
 
 ## Additional Packt learning references
 Four exact uploaded MIT files (Packt 2020) from pinned upstream commit 7ef4d2e2d9a44807fba4c2fa4017fcaff1899250. License and source manifest in library/third-party/packt-reviewed-reference; no execution.
+
+## Packt Obby independent source parts
+Packt 2020 MIT, exact uploaded Chapter05 binary hash and instance refs in assets/models/packt-obby-parts. Native property subsets reconstructed, source scripts and purchase/media references omitted. License included.

@@ -97,3 +97,5 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [Coastal Worldgen prop kit](assets/models/coastal-worldgen/README.md): 27 independent source-shaped models, 118 parts and 13 lights; trees, wildlife, shop, landmarks and collectibles, no scripts or remote assets. MIT pinned source.
 
 [Brick Building geometry kit](assets/models/brick-building/README.md): 86 standard source-dimension brick models, 168 parts and 49 palette entries; native wedges, rounds, plates and corner pieces. No external textures.
+
+[Packt Obby independent parts](assets/models/packt-obby-parts/README.md): 9 native files from actual source geometry and gameplay values, including Spring Potion and the ten-pad layout.
