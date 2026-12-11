@@ -9,3 +9,6 @@ Choose one template for a new project. These are not a monolithic RobloxForge ga
 [13 genre selections](genre-presets.json) are available through [Forge Genre](../tools/FORGE-GENRE.md). The generated source starters contain modules, not a fully wired game loop.
 
 [Control Arena](control-arena/README.md): two-team capture point source game, scoring, repeating rounds, team spawn pads and HUD. Rojo build and Studio verification pending.
+
+## Standalone example ZIPs
+Use [Forge Example](../tools/FORGE-EXAMPLE.md) to export framework-starter, grid-world, crystal-expedition or control-arena without copying the entire repository. The resulting project retains the existing game wiring and includes only allowlisted local files. Studio verification remains pending.

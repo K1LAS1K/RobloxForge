@@ -52,3 +52,5 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 [Forge Discover and Forge Doctor](FORGE-DISCOVERY.md): offline ranked module metadata search and exact pristine starter inspection against the trusted local registry.
 
 The original Luau runner validates the full dependency graph and local test paths before executing anything, deduplicates shared specs, and reports module coverage separately from unique spec count. Test its orchestration with `python -m unittest discover -s tools -p test_luau_runner.py`.
+
+[Forge Example](FORGE-EXAMPLE.md): export four original wired example projects as independent source ZIPs with local dependencies and hash manifests.

@@ -159,3 +159,7 @@ All 50 registered modules now have declared API signatures. Three original core 
 ## RobloxForge 1.6 — Control Arena
 
 [Control Arena](templates/control-arena/README.md) is an original two-team Rojo source template with a recurring match loop, team spawn pads, sampled capture-point occupancy, score-limit/timeout results and replicated HUD. CapturePoint joins the registry (57 modules), with a pure CLI spec and two source-wiring tests. Studio playtest and Rojo build pending; no new standalone place or archive import.
+
+## RobloxForge 1.7 — standalone example exporter
+
+[Forge Example](tools/FORGE-EXAMPLE.md) packages four original templates as independent Rojo source ZIPs with existing game scripts, module dependencies, original license, local model assets where needed, rewritten paths and SHA-256 manifests. Five Python tests; all four examples exported and verified in CI. No new modules or imported games, no Rojo/Studio runtime verification.
