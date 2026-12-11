@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "2.5.0",
+  "projectVersion": "2.6.0",
   "modules": [
     {
       "id": "inventory",
@@ -1160,6 +1160,68 @@
       ],
       "summary": "Deterministic NPC patrol, chase, attack, search, return and death decisions.",
       "docs": "library/world/README.md"
+    },
+    {
+      "id": "trade-ledger",
+      "path": "library/systems/TradeLedger.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/TradeLedger.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(caps,capacity)",
+        "open(id,initial)",
+        "snapshot(id)",
+        "remove(id)",
+        "exchange(a,b,fromA,fromB)"
+      ],
+      "summary": "Atomic single-server exchange of bounded resources between two accounts.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-session",
+      "path": "library/systems/TradeSession.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "trade-ledger"
+      ],
+      "test": "library/systems/TradeSession.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,a,b)",
+        "snapshot()",
+        "setOffer(id,expected,raw)",
+        "accept(id,expected)",
+        "cancel(id)"
+      ],
+      "summary": "Revision-checked two-party consent and atomic exchange via private TradeLedger.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "quest-reward",
+      "path": "library/systems/QuestReward.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "objective-set",
+        "resource-ledger"
+      ],
+      "test": "library/systems/QuestReward.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(objectives,ledger,rewards)",
+        "claim()"
+      ],
+      "summary": "Retryable fixed in-memory quest reward claim after capacity validation.",
+      "docs": "library/systems/README.md"
     }
   ],
   "planned": [

@@ -27,7 +27,9 @@
         "grid-path",
         "spatial-index",
         "waypoint-cursor",
-        "npc-decision"
+        "npc-decision",
+        "trade-session",
+        "quest-reward"
       ]
     },
     {
@@ -76,7 +78,8 @@
         "cooldowns",
         "objective-set",
         "remote-router",
-        "value-label"
+        "value-label",
+        "quest-reward"
       ]
     },
     {
@@ -176,7 +179,8 @@
         "value-label",
         "team-roster",
         "dialogue-session",
-        "faction-reputation"
+        "faction-reputation",
+        "trade-session"
       ]
     },
     {
@@ -189,7 +193,8 @@
         "objective-set",
         "cooldowns",
         "remote-router",
-        "value-label"
+        "value-label",
+        "quest-reward"
       ]
     },
     {
@@ -224,7 +229,9 @@
         "grid-path",
         "spatial-index",
         "waypoint-cursor",
-        "npc-decision"
+        "npc-decision",
+        "trade-session",
+        "quest-reward"
       ]
     }
   ]

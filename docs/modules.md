@@ -46,3 +46,5 @@ All original registered modules now have API signature metadata in registry.json
 [GridPath and SpatialIndex](../library/world/README.md) supply bounded pure navigation and entity lookup; no engine controller or physics verification.
 
 [WaypointCursor and NpcDecision](../library/world/README.md#npc-decisions-and-route-progression) are bounded pure state utilities for navigation and NPC intent. The caller implements actual movement, perception and combat authorization.
+
+[In-memory trading and quest rewards](../library/systems/README.md#in-memory-trading-and-quest-rewards) provide a separate multi-account ledger, revision-checked consent, and fixed objective reward delivery. No durable cross-player or cross-server transaction.

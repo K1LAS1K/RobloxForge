@@ -195,3 +195,7 @@ Two original server-owned systems support bounded NPC dialogue graphs, stale-cho
 ## RobloxForge 2.5 — Guard Escape example
 
 [Guard Escape](templates/guard-escape/README.md) wires original grid navigation, waypoint cursor and NPC decisions into a server-controlled kinematic sentinel, wall visibility, damage, escape objective and HUD. Fifth allowlisted example; included by the exporter, wizard, Rojo build and distribution tools. Two new wiring tests, 63 registered modules unchanged. 2.4 Linux tests/build and Windows build succeeded; macOS cancelled. 2.5 Rojo and Studio gameplay verification pending; no new archive imports.
+
+## RobloxForge 2.6 — in-memory trading and quest rewards
+
+TradeLedger, TradeSession and QuestReward provide bounded atomic two-account exchange, revision-checked mutual consent and retryable fixed objective rewards. Three pure CLI specs and five expanded genre presets; 66 registered modules. 2.5 Linux tests/build and Windows build succeeded; macOS cancelled. Five-example artifact available. No persistent trading, real-money exchange, imported games or Studio testing.

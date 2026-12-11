@@ -1,0 +1,16 @@
+local Q=require("./QuestReward")
+local O=require("./ObjectiveSet")
+local L=require("./ResourceLedger")
+local o=O.new({gather=2})
+local l=L.new({coins=10},{coins=9})
+local config={coins=2}
+local q=Q.new(o,l,config)
+config.coins=100
+assert(select(2,q.claim())=="incomplete")
+assert(o.record("gather",2))
+assert(select(2,q.claim())=="capacity" and not o.isClaimed())
+assert(l.apply({coins=-3}))
+assert(q.claim() and o.isClaimed() and l.snapshot().coins==8)
+assert(select(2,q.claim())=="claimed" and l.snapshot().coins==8)
+assert(not pcall(Q.new,o,l,{coins=-1}))
+print("QuestReward OK")

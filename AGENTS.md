@@ -76,3 +76,5 @@ Use GridPath only for bounded uniform-cost static grids and distinguish budget e
 WaypointCursor reports sampled route progress or lack of improvement; it does not validate traversal or move an actor. NpcDecision emits intent only. Keep hit validation, movement, cooldowns, perception and target eligibility in trusted engine integration. Do not claim working NPC AI from pure state tests alone.
 
 Guard Escape illustrates original server-owned kinematic sentinel navigation. It is not a general Humanoid controller or competitive anti-cheat. Use its local Studio acceptance checklist and distinguish actual gameplay verification from Rojo compilation.
+
+TradeLedger is a single authoritative in-memory multi-account object, separate from ResourceLedger. Cancel sessions before account removal/reuse; bind session generation and identity, validate consent and rate limits. QuestReward assumes the original private non-yielding ObjectiveSet and ResourceLedger contracts. Neither system is a persistent or real-money transaction service.
