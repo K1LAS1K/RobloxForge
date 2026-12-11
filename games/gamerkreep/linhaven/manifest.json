@@ -1,0 +1,19 @@
+{
+  "id": "linhaven",
+  "path": "games/gamerkreep/linhaven/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0700",
+  "sourcePath": "2021/GamerOkami - Linhaven.rbxl",
+  "sourceSHA256": "35519cdc5c38f1de42b7809ca1af496ce512367a2394e4f6ca141f1dd7129b67",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 210,
+  "originalScriptSlots": 2322,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Original building block subset across the source map, new fort-based survival loop with supplies, day/night, enemy patrols and healing.",
+  "limitations": "Missing terrain and rotated/mesh buildings; new ground and playable survival region around source fort; remaining source blocks are preserved as reference environment, not a complete traversable world.",
+  "sourceReview": "InventoryLocalCore, InventoryServerCore and ZombieAI inspected: item slots and day/night NPC settings. Creator identifies buildings as authored material; all original executable slots excluded.",
+  "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
+  "geometryPackedSHA256": "4f49de44ca035c1fecbe301e75101520c28600e4b8390312bf440c84191c28c1",
+  "serverSource": "games/gamerkreep/linhaven/Runtime.server.luau"
+}

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "totalPlaceEntries": 818,
   "distinctGames": "not deduplicated",
-  "publishedDerivatives": 60,
-  "unpublishedEntries": 732,
+  "publishedDerivatives": 64,
+  "unpublishedEntries": 728,
   "archiveLicenseCandidates": 38,
   "archiveLicenseUnconfirmed": 780,
   "sourceCatalogs": [
@@ -33,19 +33,19 @@
       "count": 779
     }
   ],
-  "notice": "44 physical derivatives represent 70 source entries including 26 exact duplicates; 748 unmapped. Creator-associated reconstructions have source-specific permission evidence and selected code identity; full original place identity and third-party asset rights not established. Studio pending. One additional Community Construction variant is indexed separately; unique source coverage remains 70/818. Wishing Castle regeneration variant also indexed; no newly mapped source entry. Happy Home interaction variant also indexed; no new source coverage. Packt Obby original-layout variant indexed separately; no new unique source coverage. Three further partial mechanic restoration variants (Rocket Arena, Haunted Mansion, Timmy and the Killbots) preserve existing maps; no new unique source coverage. Independent mechanic counterparts are separately indexed and do not count as restored original files. Creator-authorized ScalewreckTeam partial adaptations: three new source records, three additional permission candidates pending. All six ScalewreckTeam permission candidates now have partial source-derived adaptations, not full restorations. Two creator-associated partial adaptations and two independent counterparts added; additive archive has a counterpart but original rights remain unconfirmed. Two showcase primitive-geometry adaptations and two independent puzzle/dialogue counterparts added. Three GamerKreep named-game partial primitive adaptations added; exact official mirror identity and third-party rights pending. Three further GamerKreep partial adaptations; remaining named permission candidates reduced to ten.",
+  "notice": "44 physical derivatives represent 70 source entries including 26 exact duplicates; 748 unmapped. Creator-associated reconstructions have source-specific permission evidence and selected code identity; full original place identity and third-party asset rights not established. Studio pending. One additional Community Construction variant is indexed separately; unique source coverage remains 70/818. Wishing Castle regeneration variant also indexed; no newly mapped source entry. Happy Home interaction variant also indexed; no new source coverage. Packt Obby original-layout variant indexed separately; no new unique source coverage. Three further partial mechanic restoration variants (Rocket Arena, Haunted Mansion, Timmy and the Killbots) preserve existing maps; no new unique source coverage. Independent mechanic counterparts are separately indexed and do not count as restored original files. Creator-authorized ScalewreckTeam partial adaptations: three new source records, three additional permission candidates pending. All six ScalewreckTeam permission candidates now have partial source-derived adaptations, not full restorations. Two creator-associated partial adaptations and two independent counterparts added; additive archive has a counterpart but original rights remain unconfirmed. Two showcase primitive-geometry adaptations and two independent puzzle/dialogue counterparts added. Three GamerKreep named-game partial primitive adaptations added; exact official mirror identity and third-party rights pending. Three further GamerKreep partial adaptations; remaining named permission candidates reduced to ten. Four source-associated geometry adaptations added; seven of the previous ten candidates remain, Trucking Mania separately matched to the same creator post.",
   "publishedKinds": {
-    "gameplayAdaptations": 38,
+    "gameplayAdaptations": 42,
     "historicalEnvironments": 22
   },
   "exactSourceAliases": 26,
-  "representedSourceEntries": 86,
-  "additionalCreatorPermissionCandidates": 22,
-  "additionalCreatorPermissionDerivatives": 22,
+  "representedSourceEntries": 90,
+  "additionalCreatorPermissionCandidates": 26,
+  "additionalCreatorPermissionDerivatives": 26,
   "additionalRestorationVariants": 7,
-  "totalPhysicalSourceDerivativesIncludingVariants": 67,
+  "totalPhysicalSourceDerivativesIncludingVariants": 71,
   "independentCounterpartCatalog": "games/counterparts/catalog.json",
   "independentCounterpartEntries": 24,
-  "sourceEntriesWithDerivativeOrCounterpart": 110,
-  "entriesWithoutDerivativeOrCounterpart": 708
+  "sourceEntriesWithDerivativeOrCounterpart": 114,
+  "entriesWithoutDerivativeOrCounterpart": 704
 }

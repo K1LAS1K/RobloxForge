@@ -4,3 +4,6 @@ Checkers: two distinct users, forced capture, chained capture, king promotion, i
 
 ## Second pass
 Noob Defense: deck access, purchase/upgrade/sell, wave cap, base depletion and reset, disconnect cleanup. When Day Breaks: raycast shade vs direct sun, checkpoint order, character respawn. Robbing Simulator: prompt hold timing, cooldown, private balance, deposit, capacity and disconnect. All Studio tests pending.
+
+## Third pass
+Qualification: ordered checkpoints and respawn/timing; missing access transitions and truss. Trucking: driver ownership, moving seat, route and cargo/fuel. Linhaven: fort ground and enemy bounded behavior, supplies and health. Site: clearance, gate timing, diagnostic uniqueness. All Studio tests pending.

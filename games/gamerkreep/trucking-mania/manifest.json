@@ -1,0 +1,19 @@
+{
+  "id": "trucking-mania",
+  "path": "games/gamerkreep/trucking-mania/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0686",
+  "sourcePath": "2020/GamerOkami - Trucking Mania.rbxl",
+  "sourceSHA256": "cc0037971c8b82d648618aff7cfe15443d441fd8028c1d801a5241d23eb33ef3",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 28,
+  "originalScriptSlots": 52,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Original city road subset and gas station shell; guided cargo shuttle, delivery route, fuel and session income.",
+  "limitations": "Guided new truck rather than original physics or complete road network, omitted assets and persistent economy.",
+  "sourceReview": "CargoStats and InventoryCore source excerpts inspected: cargo recipes, sale prices, persistence/marketplace dependencies excluded.",
+  "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
+  "geometryPackedSHA256": "ee57d5c7f136a2eac492a1e6e5c5ba1c6e59f74d0b7606f73f8fd5ea8ad82fbf",
+  "serverSource": "games/gamerkreep/trucking-mania/Runtime.server.luau"
+}

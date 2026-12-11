@@ -8341,11 +8341,15 @@
       "path": "2020/GamerOkami - Trucking Mania.rbxl",
       "assetReferenceOccurrences": 1193,
       "distinctAssetIDs": 58,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "CargoStats and InventoryCore source excerpts inspected: cargo recipes, sale prices, persistence/marketplace dependencies excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/trucking-mania/Game.rbxlx",
+        "sourceSHA256": "cc0037971c8b82d648618aff7cfe15443d441fd8028c1d801a5241d23eb33ef3",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/trucking-mania/manifest.json"
       }
     },
     {
@@ -8521,11 +8525,15 @@
       "path": "2021/GamerOkami - Linhaven.rbxl",
       "assetReferenceOccurrences": 33034,
       "distinctAssetIDs": 445,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "InventoryLocalCore, InventoryServerCore and ZombieAI inspected: item slots and day/night NPC settings. Creator identifies buildings as authored material; all original executable slots excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/linhaven/Game.rbxlx",
+        "sourceSHA256": "35519cdc5c38f1de42b7809ca1af496ce512367a2394e4f6ca141f1dd7129b67",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/linhaven/manifest.json"
       }
     },
     {
@@ -8600,11 +8608,15 @@
       "path": "2021/Phoenix Imperium - PI Qualification Course.rbxl",
       "assetReferenceOccurrences": 12,
       "distinctAssetIDs": 2,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "Creator release describes a qualification obby and timed speedruns; archive hierarchy contains Checkpoints, Stages and End. Original 65 script slots excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/pi-qualification-course/Game.rbxlx",
+        "sourceSHA256": "225338b559207a3071396bd9d97368693bb849720d372e9f7eaf410d953186e0",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/pi-qualification-course/manifest.json"
       }
     },
     {
@@ -8924,11 +8936,15 @@
       "path": "2023/GamerOkami - SCPF Site 103.rbxl",
       "assetReferenceOccurrences": 12567,
       "distinctAssetIDs": 219,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "TeamInfo, RadioAccess, TeamAccess, Door/LargeDoor and GameMananger excerpts: role access and RFID doors. Group and radio dependencies omitted.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/site-103/Game.rbxlx",
+        "sourceSHA256": "6920bb36e49f375973f8da1845f916dc8cba16ddca35eb6600d05489930ebbc9",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/site-103/manifest.json"
       }
     },
     {
