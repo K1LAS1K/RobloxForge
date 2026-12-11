@@ -1,0 +1,16 @@
+{
+  "id": "surface-display",
+  "path": "games/counterparts/surface-display/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0671",
+  "sourcePath": "2018/TheNexusAvenger - SurfaceGuiWrapperDemo.rbxl",
+  "sourceSHA256": "3f1f24b61ff1bbc455065f9f48debd8b1837dff53f3f676d7ce4e4124eaea6d4",
+  "license": "MIT (original code and geometry only)",
+  "description": "Animated shared logical canvas spanning four surfaces, clipped dots and continuous wrap.",
+  "limitations": "Not the original SurfaceGuiWrapper API or boxing display.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/surface-display/Demo.server.luau"
+}

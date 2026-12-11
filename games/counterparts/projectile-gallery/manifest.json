@@ -1,0 +1,16 @@
+{
+  "id": "projectile-gallery",
+  "path": "games/counterparts/projectile-gallery/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0734",
+  "sourcePath": "2023/TheNexusAvenger - Projectile Replication Tests.rbxl",
+  "sourceSHA256": "fa1bd5fe538a8d1e5da4106ce488d37de81412c7a591e1bbe10eaa1e847e5d20",
+  "license": "MIT (original code and geometry only)",
+  "description": "Bounded server-controlled projectile target gallery, swept raycasts, score and lifetime cleanup.",
+  "limitations": "Fixed practice range instead of original VR weapons or replication API.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/projectile-gallery/Demo.server.luau"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chunk-neighborhood",
+  "path": "games/counterparts/chunk-neighborhood/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0605",
+  "sourcePath": "2016/TheNexusAvenger - Chunk Loading System.rbxl",
+  "sourceSHA256": "2ad0a99119e8c51d6572e7cf972860bb84803e62a34e0c32911edde00937b55b",
+  "license": "MIT (original code and geometry only)",
+  "description": "Deterministic per-client scenery streaming, nine-chunk budget, status display and cleanup.",
+  "limitations": "Server ground remains loaded; source's seven-node graph is replaced by a bounded grid.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/chunk-neighborhood/Demo.server.luau",
+  "clientSource": "games/counterparts/chunk-neighborhood/DemoClient.client.luau"
+}

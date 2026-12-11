@@ -41,16 +41,22 @@
       "catalog": "games/external/catalog.json",
       "kind": "external-game-adaptations",
       "committedPlaceCount": 4
+    },
+    {
+      "catalog": "games/counterparts/catalog.json",
+      "kind": "independent-mechanic-counterparts",
+      "committedPlaceCount": 8
     }
   ],
-  "totalCommittedPlaces": 58,
+  "totalCommittedPlaces": 66,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
     "gameplayAdaptations": 29,
     "historicalEnvironments": 22,
     "originalExamples": 3,
-    "externalGameAdaptations": 4
+    "externalGameAdaptations": 4,
+    "independentMechanicCounterparts": 8
   },
   "exactSourceAliases": 26,
   "representedSourceEntries": 70,
@@ -83,5 +89,7 @@
     "catalog": "games/original/catalog.json",
     "committedPlaceCount": 3
   },
-  "sourceDerivedPlaceCount": 51
+  "sourceDerivedPlaceCount": 51,
+  "independentCounterpartEntries": 8,
+  "sourceEntriesWithDerivativeOrCounterpart": 78
 }

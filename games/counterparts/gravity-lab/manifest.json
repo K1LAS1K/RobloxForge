@@ -1,0 +1,16 @@
+{
+  "id": "gravity-lab",
+  "path": "games/counterparts/gravity-lab/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0689",
+  "sourcePath": "2020/Khanovich - Simple Solar System Simulation.rbxl",
+  "sourceSHA256": "587901a9eb1222f83fda1676a9319ee4ec8e622d2381abb208d6f2ea1b84295c",
+  "license": "MIT (original code and geometry only)",
+  "description": "Five-body gravity toy model with softened forces, fixed substeps, pause and reset.",
+  "limitations": "Scaled educational simulation, not astronomically accurate.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/gravity-lab/Demo.server.luau"
+}

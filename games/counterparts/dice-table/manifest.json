@@ -1,0 +1,16 @@
+{
+  "id": "dice-table",
+  "path": "games/counterparts/dice-table/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0687",
+  "sourcePath": "2020/Gordon_RamsayJr - Roll The Dice!.rbxl",
+  "sourceSHA256": "e82b8280816aa7e0ee4982260d62f30670826ca41f1bab12894c183edc219d29",
+  "license": "MIT (original code and geometry only)",
+  "description": "Server RNG, animated six-sided die and visible face/result agreement.",
+  "limitations": "No purchases or gambling; new cube model.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/dice-table/Demo.server.luau"
+}
