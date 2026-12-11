@@ -60,3 +60,5 @@ The original Luau runner validates the full dependency graph and local test path
 [Forge Place](FORGE-PLACE.md): use a trusted Rojo CLI to build an original example into a local .rbxlx; no publishing or game execution.
 
 [Forge Dist](FORGE-DIST.md): assemble and verify original example distributions with source ZIPs, compiled places and checksums; CI uploads a downloadable artifact.
+
+CI-only `ci_fetch_rojo.py` verifies an official platform-specific pinned Rojo archive before extracting exactly the executable. Cross-platform tests use Windows x64 and macOS runners; no user-facing automatic installer.

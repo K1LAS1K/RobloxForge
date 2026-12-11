@@ -2,9 +2,9 @@ name: Compile original modules and run pure Luau tests
 on:
   push:
     branches: [main]
-    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_place.py','tools/forge_dist.py','tools/test_forge_dist.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_place.py','tools/forge_dist.py','tools/ci_fetch_rojo.py','tools/test_ci_fetch_rojo.py','tools/test_forge_dist.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   pull_request:
-    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_place.py','tools/forge_dist.py','tools/test_forge_dist.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_place.py','tools/forge_dist.py','tools/ci_fetch_rojo.py','tools/test_ci_fetch_rojo.py','tools/test_forge_dist.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -31,6 +31,7 @@ jobs:
           python3 -m unittest discover -s tools -p test_forge_cli.py
           python3 -m unittest discover -s tools -p test_forge_place.py
           python3 -m unittest discover -s tools -p test_forge_dist.py
+          python3 -m unittest discover -s tools -p test_ci_fetch_rojo.py
           python3 forge.py list
           python3 forge.py plan --genre arena
           python3 tools/forge_example.py build control-arena --output "$RUNNER_TEMP/control-arena.zip"
@@ -98,3 +99,33 @@ jobs:
           path: ${{ runner.temp }}/forge-dist/
           if-no-files-found: error
           retention-days: 30
+
+  cross-platform-build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-14]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Run cross-platform packaging fixture tests
+        run: |
+          python -m unittest discover -s tools -p 'test_forge*.py'
+          python -m unittest discover -s tools -p test_ci_fetch_rojo.py
+      - name: Test Windows launcher cancellation
+        if: runner.os == 'Windows'
+        env:
+          FORGE_NO_PAUSE: '1'
+        run: python -c "import subprocess; subprocess.run(['cmd.exe','/d','/c','forge-wizard.cmd'],input='q\n',text=True,check=True,timeout=30)"
+      - name: Fetch verified native Rojo and build all examples
+        shell: bash
+        run: |
+          exe="$RUNNER_TEMP/rojo"
+          if [ "$RUNNER_OS" = "Windows" ]; then exe="$RUNNER_TEMP/rojo.exe"; fi
+          python tools/ci_fetch_rojo.py --output "$exe"
+          python tools/forge_dist.py build --rojo "$exe" --output "$RUNNER_TEMP/forge-cross-platform"
+          python tools/forge_dist.py verify "$RUNNER_TEMP/forge-cross-platform"

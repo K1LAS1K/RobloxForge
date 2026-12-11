@@ -175,3 +175,7 @@ Use [the unified Forge CLI](tools/FORGE-CLI.md): `python forge.py list`, `python
 ## RobloxForge 2.0 — downloadable original example builds
 
 [Download instructions](tools/FORGE-DIST.md): CI assembles four built Roblox XML places with matching standalone source ZIPs, checksums and license into a downloadable Actions artifact (30-day retention). Forge Dist reproduces and checks the distribution locally. The 1.9 CI run 48700798638 confirmed all four Rojo builds and original tests. Version 2.0 marks the build-distribution milestone, not production or Studio certification. Five distribution tests added; no new imported games or runtime modules.
+
+## RobloxForge 2.1 — cross-platform build checks
+
+Adds a Windows x64 and macOS build matrix using official pinned Rojo release digests, Python fixture tests, and an explicit Windows launcher cancellation smoke test. Distribution text output uses LF on every platform. The 2.0 build artifact is available from [Actions run 48701435480](https://github.com/K1LAS1K/RobloxForge/actions/runs/48701435480). New platform CI results pending; no new modules, imported games or Studio gameplay certification.

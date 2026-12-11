@@ -10,3 +10,5 @@ To reproduce locally using a trusted installed Rojo 7.6.1:
     python tools/forge_dist.py verify dist
 
 The output directory must not exist. All builds finish in temporary storage before output creation. An I/O failure during final copy may leave a partial output directory; it is never automatically removed. The verifier checks exact file inventory, hashes and nested source ZIP manifests. Checksums are not signatures. No third-party imports are packaged.
+
+2.0 artifact verified available: [robloxforge-original-examples](https://github.com/K1LAS1K/RobloxForge/actions/runs/48701435480/artifacts/16482107171). 2.1 adds separate Windows and macOS build checks with pinned Rojo archives. The download remains the Linux-built distribution; Studio behavior is not tested by these builds.

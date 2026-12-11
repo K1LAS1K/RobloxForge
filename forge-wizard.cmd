@@ -15,5 +15,5 @@ if not errorlevel 1 (
 )
 set "FORGE_STATUS=%ERRORLEVEL%"
 echo.
-pause
+if not "%FORGE_NO_PAUSE%"=="1" pause
 exit /b %FORGE_STATUS%

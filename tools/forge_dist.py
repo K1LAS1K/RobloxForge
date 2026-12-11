@@ -61,7 +61,7 @@ def assemble(root, output, rojo=None, builder=build_place):
             "Use the matching .zip for editable Rojo source.\n"
             "No game was published. Rojo builds are not Studio playtests.\n"
             "The manifest and SHA256SUMS verify file integrity, not authenticity.\n",
-            encoding="utf-8")
+            encoding="utf-8", newline="\n")
         entries = [file_record(stage, p.name) for p in sorted(stage.iterdir())]
         index = {"schemaVersion": 1, "projectVersion": version, "examples": records,
                  "files": entries, "notice": "Build outputs only; Studio gameplay not verified."}
@@ -84,7 +84,11 @@ def assemble(root, output, rojo=None, builder=build_place):
 
 def check(folder):
     folder = Path(folder).resolve()
-    raw = (folder / "distribution.json").read_bytes()
+    manifest_path = folder / "distribution.json"
+    if manifest_path.is_symlink() or not manifest_path.is_file() or manifest_path.stat().st_size > 1024 * 1024:
+        raise ValueError("missing or oversized distribution manifest")
+    with manifest_path.open("rb") as stream:
+        raw = stream.read(1024 * 1024 + 1)
     if len(raw) > 1024 * 1024:
         raise ValueError("oversized distribution manifest")
     index = json.loads(raw, object_pairs_hook=unique_object)

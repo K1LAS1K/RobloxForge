@@ -46,6 +46,11 @@ class DistTests(unittest.TestCase):
             assemble(ROOT, self.path, builder=failed)
         self.assertFalse(self.path.exists())
 
+    def test_platform_independent_text(self):
+        assemble(ROOT, self.path, builder=self.builder)
+        for name in ("README.txt", "distribution.json", "SHA256SUMS"):
+            self.assertNotIn(b"\r\n", (self.path / name).read_bytes())
+
     def test_checksum_tampering(self):
         assemble(ROOT, self.path, builder=self.builder)
         (self.path / "SHA256SUMS").write_text("bad")
