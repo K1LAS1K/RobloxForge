@@ -111,3 +111,6 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [pvp particle pack](assets/models/pvp-particles/README.md): 55 profiles covering 92 source objects decoded from matched binary.
 
 [demon particle pack](assets/models/demon-particles/README.md): 326 profiles covering 572 source objects decoded from matched binary.
+
+## Archive re-review and gameplay restoration pass
+Current catalog: 58 standalone places, 51 source-derived physical files including variants; 70/818 represented source entries, 748 unmapped. Three new original-map variants: Rocket Arena, Haunted Mansion, Timmy and the Killbots. See [review](knowledge/games/archive-restoration-pass.md). These are partial original-mechanic adaptations, not full original restorations; Studio pending.

@@ -116,6 +116,16 @@
       "notes": "knowledge/games/full-static-scan.md",
       "scriptInstances": 215253,
       "readableNonemptySources": 212692
+    },
+    {
+      "id": "archive-restoration-pass",
+      "snapshot": "Seven resupplied ZIPs; matching recorded archive revisions",
+      "review": "semantic-review",
+      "scope": "Reopened seven archives; exact catalog counts reconciled; selected Rocket Arena, Haunted Mansion and Timmy and the Killbots source script bodies and slot hierarchy reviewed; three independent binary variants structurally verified. No runtime validation.",
+      "license": {
+        "status": "MIT source archive for three variants; no blanket license for historical collection or Additive Game"
+      },
+      "notes": "knowledge/games/archive-restoration-pass.md"
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "id": "rocket-arena-restoration",
+  "path": "games/restored/rocket-arena-restoration/Game.rbxl",
+  "kind": "partial-original-mechanic-restoration",
+  "source": "Roblox/Old-Open-Source-Levels",
+  "sourcePath": "ROBLOX/Miscellaneous/Rocket Arena.rbxl",
+  "sourceSHA256": "90ab441a9151a89c5d2e6dc15d318748a4ee19bf04f0d42eb10381e22731c637",
+  "baselinePath": "games/heritage/rocket-arena/Game.rbxl",
+  "baselineGitBlob": "b9e1b52089f823a86ce167935b5ec0c64f8279fe",
+  "outputGitBlob": "60c8a26a38903c84ddcfc0da8174a71337d3763f",
+  "outputBytes": 25689,
+  "changedChunks": [
+    "Script.Source",
+    "Script.Disabled"
+  ],
+  "enabledScripts": [
+    {
+      "index": 0,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 1,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 2,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 3,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 4,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 5,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 6,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 7,
+      "name": "Script",
+      "file": "Lava.server.luau"
+    },
+    {
+      "index": 8,
+      "name": "LeaderboardV3",
+      "file": "Arena.server.luau"
+    },
+    {
+      "index": 9,
+      "name": "Regenerate Castle",
+      "file": "BridgeReset.server.luau"
+    }
+  ],
+  "originalScriptSlots": 15,
+  "verification": "Offline binary chunk structure, exact replacement source and flags verified; Studio pending",
+  "license": "MIT source archive; see games/heritage/LICENSE; original replacement code MIT",
+  "description": "Original map, eight lava hazards, bridge reset, server-facing blaster and KO/death scoring. Legacy rocket launcher, wall builder and jetboots remain disabled."
+}
