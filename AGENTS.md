@@ -114,3 +114,5 @@ TowerUpgrade is private per pad, uses the original non-yielding coins ledger and
 TowerUpgrade sale requires current level/revision and a verified phase; engine cleanup follows successful ledger mutation. Revision is scoped to the state instance, not a global request token. EnemyProfile is fixed trusted configuration, not client input. No live balance or durable settlement guarantee.
 
 SplashTargets only selects authorized secondary IDs from trusted server-built candidates; recheck actual hit eligibility and apply each target's resistance. Keep cosmetic effects bounded and independent of damage decisions. Do not claim Studio or performance validation from compilation.
+
+FarmPlot/FarmSession require original private non-yielding CropPlot and ResourceLedger. Validate actor, session, slot, proximity and request budget before actions; revisions are instance-scoped. Configure only intended shop exchanges. Capacity failures must leave crops ready; no durable or offline farming claims.

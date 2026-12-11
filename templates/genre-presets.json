@@ -55,7 +55,8 @@
         "waypoint-cursor",
         "npc-decision",
         "wave-director",
-        "wave-plan"
+        "wave-plan",
+        "farm-session"
       ]
     },
     {
@@ -222,7 +223,8 @@
         "quest-reward",
         "daily-reward",
         "recurring-objectives",
-        "achievement-book"
+        "achievement-book",
+        "farm-session"
       ]
     },
     {
@@ -262,7 +264,8 @@
         "quest-reward",
         "daily-reward",
         "recurring-objectives",
-        "achievement-book"
+        "achievement-book",
+        "farm-session"
       ]
     }
   ]

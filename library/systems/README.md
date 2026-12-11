@@ -80,3 +80,5 @@ These are pure in-memory systems, not production trading or durable reward servi
 [Wave and tower targeting](DEFENSE.md): WaveDirector plus TowerTarget and pure defense composition test.
 
 TowerUpgrade adds bounded tier purchase and target-mode selection to the [defense contracts](DEFENSE.md).
+
+[Farming transactions and sessions](FARMING.md): private FarmPlot and FarmSession modules with fixed-price shop integration.

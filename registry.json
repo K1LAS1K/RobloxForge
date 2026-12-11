@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "4.4.0",
+  "projectVersion": "4.5.0",
   "modules": [
     {
       "id": "inventory",
@@ -1584,6 +1584,53 @@
       ],
       "summary": "Deterministic bounded area target selection excluding primary, dead and out-of-radius candidates.",
       "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "farm-plot",
+      "path": "library/systems/FarmPlot.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "crop-plot",
+        "resource-ledger"
+      ],
+      "test": "library/systems/FarmPlot.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(CropPlot,ledger,definitions)",
+        "snapshot(now)",
+        "plant(id,expectedRevision,now)",
+        "harvest(expectedRevision,now)"
+      ],
+      "summary": "Private crop planting and retryable harvest transactions with seed and inventory accounting.",
+      "docs": "library/systems/FARMING.md"
+    },
+    {
+      "id": "farm-session",
+      "path": "library/systems/FarmSession.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "farm-plot",
+        "crop-plot",
+        "resource-ledger",
+        "shop-catalog"
+      ],
+      "test": "library/systems/FarmSession.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(FarmPlot,CropPlot,ledger,shop,definitions,capacity)",
+        "snapshot(now)",
+        "plant(slot,id,expectedRevision,now)",
+        "harvest(slot,expectedRevision,now)",
+        "exchange(id,side,quantity)"
+      ],
+      "summary": "Bounded actor-owned farm slots and fixed-price shop integration.",
+      "docs": "library/systems/FARMING.md"
     }
   ],
   "planned": [

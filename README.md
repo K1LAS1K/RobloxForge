@@ -271,3 +271,7 @@ TowerUpgrade adds revision-checked 50% sale refunds, cap-safe failure handling a
 ## RobloxForge 4.4 — area targeting and defense feedback
 
 SplashTargets adds bounded deterministic secondary target selection, integrated into level-3 Crystal Defense turrets. Enemy health billboards, reusable neon shot visuals and resistance-aware splash damage improve feedback. 84 modules, one new pure CLI spec and updated wiring tests. 4.3 Linux/Windows and eight builds passed; macOS cancelled. Studio visual and gameplay validation pending.
+
+## RobloxForge 4.5 — farming transactions and sessions
+
+FarmPlot and FarmSession compose CropPlot, ResourceLedger and ShopCatalog into bounded private farm slots, seed debit, retryable capacity-safe harvest and fixed-price exchange. Two pure CLI specs, 86 modules and expanded farming/survival/open-world presets. 4.4 Linux/Windows tests and eight example builds passed; macOS cancelled. No durable/offline growth or engine farming example yet.
