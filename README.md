@@ -191,3 +191,7 @@ Two original server-owned systems support bounded NPC dialogue graphs, stale-cho
 ## RobloxForge 2.4 — NPC decisions and route progression
 
 [World primitives](library/world/README.md) add WaypointCursor and NpcDecision for deterministic bounded route progression, stalled movement detection and six NPC decision states. Two pure specs and a four-module composition spec; 63 registered modules and five expanded genre presets. 2.3 Linux tests/build and Windows build succeeded; macOS cancelled. No engine NPC controller, movement implementation, imported games or Studio gameplay testing.
+
+## RobloxForge 2.5 — Guard Escape example
+
+[Guard Escape](templates/guard-escape/README.md) wires original grid navigation, waypoint cursor and NPC decisions into a server-controlled kinematic sentinel, wall visibility, damage, escape objective and HUD. Fifth allowlisted example; included by the exporter, wizard, Rojo build and distribution tools. Two new wiring tests, 63 registered modules unchanged. 2.4 Linux tests/build and Windows build succeeded; macOS cancelled. 2.5 Rojo and Studio gameplay verification pending; no new archive imports.

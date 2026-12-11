@@ -22,8 +22,8 @@ class DistTests(unittest.TestCase):
     def test_complete_distribution(self):
         result = assemble(ROOT, self.path, builder=self.builder)
         self.assertEqual({x["id"] for x in result["examples"]}, set(EXAMPLES))
-        self.assertEqual(check(self.path)["filesVerified"], 10)
-        self.assertEqual(len(list(self.path.iterdir())), 12)
+        self.assertEqual(check(self.path)["filesVerified"], 2 * len(EXAMPLES) + 2)
+        self.assertEqual(len(list(self.path.iterdir())), 2 * len(EXAMPLES) + 4)
         with self.assertRaises(FileExistsError):
             assemble(ROOT, self.path, builder=self.builder)
 

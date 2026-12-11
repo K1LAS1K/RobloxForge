@@ -27,6 +27,11 @@ EXAMPLES = {
         "extra": {"templates/crystal-expedition/Expedition.server.luau": "server",
                   "templates/crystal-expedition/ExpeditionHUD.client.luau": "client"},
     },
+    "guard-escape": {
+        "modules": ("grid-path", "waypoint-cursor", "npc-decision"),
+        "extra": {"templates/guard-escape/GuardEscape.server.luau": "server",
+                  "templates/guard-escape/GuardHUD.client.luau": "client"},
+    },
     "control-arena": {
         "modules": ("capture-point", "team-roster", "team-score"),
         "extra": {"templates/control-arena/Arena.server.luau": "server",

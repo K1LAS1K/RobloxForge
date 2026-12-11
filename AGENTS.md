@@ -74,3 +74,5 @@ DialogueSession choice IDs are not action authorization. Validate current player
 Use GridPath only for bounded uniform-cost static grids and distinguish budget exhaustion from unreachable goals. SpatialIndex contains caller-owned 2D positions; update and remove actors explicitly. Validate server gameplay, line of sight, height and engine path traversal separately. Profile before scaling; no runtime performance claims from CLI tests.
 
 WaypointCursor reports sampled route progress or lack of improvement; it does not validate traversal or move an actor. NpcDecision emits intent only. Keep hit validation, movement, cooldowns, perception and target eligibility in trusted engine integration. Do not claim working NPC AI from pure state tests alone.
+
+Guard Escape illustrates original server-owned kinematic sentinel navigation. It is not a general Humanoid controller or competitive anti-cheat. Use its local Studio acceptance checklist and distinguish actual gameplay verification from Rojo compilation.
