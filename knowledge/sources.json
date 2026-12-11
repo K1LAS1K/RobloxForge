@@ -136,6 +136,16 @@
         "status": "Original authored examples MIT; exact upstream references MIT; original place rights unconfirmed"
       },
       "notes": "knowledge/games/counterpart-expansion.md"
+    },
+    {
+      "id": "archive-counterparts-pass-02",
+      "snapshot": "Historical archive c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Eight selected source behavior reviews and independently authored counterparts; exact file hashes recorded; no whole-place rights or runtime clearance.",
+      "license": {
+        "status": "Original new code/geometry MIT only"
+      },
+      "notes": "knowledge/games/counterpart-pass-02.md"
     }
   ]
 }

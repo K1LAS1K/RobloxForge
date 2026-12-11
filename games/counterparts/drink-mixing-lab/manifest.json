@@ -1,0 +1,17 @@
+{
+  "id": "drink-mixing-lab",
+  "path": "games/counterparts/drink-mixing-lab/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0736",
+  "sourcePath": "2023/TheNexusAvenger - VR Drink Demo.rbxl",
+  "sourceSHA256": "df6d9732a2b62693f5c893007e997f3a75dcee46901f9e62621e4400cc930b1e",
+  "license": "MIT (original code and geometry only)",
+  "description": "Bounded shared cup with colored liquid blending, fill height, ice indicator and reset; server-validated stations.",
+  "limitations": "Prompt-based drink simulation rather than tracked VR pouring, no original liquid mesh or assets.",
+  "sourceReview": "DrinkSource: fill volume and weighted color, raycast source; IceGiver: region-based ice effect.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/drink-mixing-lab/Demo.server.luau"
+}

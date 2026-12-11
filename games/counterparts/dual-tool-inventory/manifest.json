@@ -1,0 +1,18 @@
+{
+  "id": "dual-tool-inventory",
+  "path": "games/counterparts/dual-tool-inventory/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0735",
+  "sourcePath": "2023/TheNexusAvenger - Two-Handed VR Backpack.rbxl",
+  "sourceSHA256": "1db03305da3d7b8a23b2369ed443e44d1721ba9c55dbb48c60ebef372837aa29",
+  "license": "MIT (original code and geometry only)",
+  "description": "Server-granted cosmetic tools, two independently selectable visual slots, touch UI and Q/E keyboard switching.",
+  "limitations": "Two-slot non-VR demonstration; no actual VR hand tracking or replacement Roblox backpack.",
+  "sourceReview": "TwoHandedBackpackClientSetup: Q/E non-VR testing; Inventory: tracking containers and tools.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/dual-tool-inventory/Demo.server.luau",
+  "clientSource": "games/counterparts/dual-tool-inventory/DemoClient.client.luau"
+}

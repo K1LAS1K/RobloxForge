@@ -1,0 +1,17 @@
+{
+  "id": "motion-workshop",
+  "path": "games/counterparts/motion-workshop/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0712",
+  "sourcePath": "2021/TheNexusAvenger - Movement Tests.rbxl",
+  "sourceSHA256": "a771dc0064702b68ba9227d7e00882d3a6e7492b55f43b4352aff8b891098857",
+  "license": "MIT (original code and geometry only)",
+  "description": "Server-owned oscillating display, button door, proximity door and automatic two-floor elevator.",
+  "limitations": "Native tween demo instead of the original NexusMovement graph and replication module.",
+  "sourceReview": "SineDisplay, ServerButtonDoorDemo, ElevatorDemo and proximity door demo; replication resource dependencies excluded.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/motion-workshop/Demo.server.luau"
+}

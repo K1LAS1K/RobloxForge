@@ -1,0 +1,17 @@
+{
+  "id": "skate-training",
+  "path": "games/counterparts/skate-training/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0697",
+  "sourcePath": "2020/zKevin - Skate Demo.rbxl",
+  "sourceSHA256": "4afc49cd25fe3cb9e86d0222f6ed2d01811251b69f80b1619f7e46c46eeefc77",
+  "license": "MIT (original code and geometry only)",
+  "description": "Skate-themed movement course with server-controlled timed acceleration, jump pads, rails as scenery and checkpoint progress.",
+  "limitations": "Uses normal avatar controller; not the original custom skateboard physics, camera, tricks or models.",
+  "sourceReview": "char_step_mod: acceleration, steering, ground friction; input_mod: direction, crouch, jump and reset.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/skate-training/Demo.server.luau"
+}

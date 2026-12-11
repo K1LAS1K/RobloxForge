@@ -1,0 +1,18 @@
+{
+  "id": "card-set-lab",
+  "path": "games/counterparts/card-set-lab/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0727",
+  "sourcePath": "2022/stravant - Card Game Table Tests.rbxl",
+  "sourceSHA256": "f1b131b33bc0c74bfa95092a5134f8f6f273098db737ef7705d9bc0bb96884fb",
+  "license": "MIT (original code and geometry only)",
+  "description": "Private server-side seven-card hands, draw/discard, validated three-card rank sets, score and independent deck per player.",
+  "limitations": "Single-player set-building exercise, not complete Rummy or original AI/table replication; no gambling.",
+  "sourceReview": "RummyLogic and GameDriver: deck, river, hand, turn state, draw/discard, playable group and score.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/card-set-lab/Demo.server.luau",
+  "clientSource": "games/counterparts/card-set-lab/DemoClient.client.luau"
+}

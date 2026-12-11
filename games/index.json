@@ -45,10 +45,10 @@
     {
       "catalog": "games/counterparts/catalog.json",
       "kind": "independent-mechanic-counterparts",
-      "committedPlaceCount": 8
+      "committedPlaceCount": 16
     }
   ],
-  "totalCommittedPlaces": 66,
+  "totalCommittedPlaces": 74,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
@@ -56,7 +56,7 @@
     "historicalEnvironments": 22,
     "originalExamples": 3,
     "externalGameAdaptations": 4,
-    "independentMechanicCounterparts": 8
+    "independentMechanicCounterparts": 16
   },
   "exactSourceAliases": 26,
   "representedSourceEntries": 70,
@@ -90,6 +90,6 @@
     "committedPlaceCount": 3
   },
   "sourceDerivedPlaceCount": 51,
-  "independentCounterpartEntries": 8,
-  "sourceEntriesWithDerivativeOrCounterpart": 78
+  "independentCounterpartEntries": 16,
+  "sourceEntriesWithDerivativeOrCounterpart": 86
 }

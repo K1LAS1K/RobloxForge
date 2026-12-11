@@ -1,0 +1,18 @@
+{
+  "id": "controller-buttons",
+  "path": "games/counterparts/controller-buttons/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0645",
+  "sourcePath": "2017/TheNexusAvenger - Nexus's Button Class Example.rbxl",
+  "sourceSHA256": "d35c8aad72a921f8c5f5f750f7b00f1b47c4449ece93f1a5441ef6cdbe21621f",
+  "license": "MIT (original code and geometry only)",
+  "description": "Keyboard/gamepad/touch buttons with visual feedback and animated repositioning; focus and input handling.",
+  "limitations": "Independent native GUI, no original button class or gamepad spritesheet.",
+  "sourceReview": "LocalScript: custom colored button, gamepad bindings, click-driven position tween, separate surface buttons.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/controller-buttons/Demo.server.luau",
+  "clientSource": "games/counterparts/controller-buttons/DemoClient.client.luau"
+}

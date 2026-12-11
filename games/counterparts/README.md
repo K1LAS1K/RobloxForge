@@ -8,5 +8,13 @@
 - [zone-playground](zone-playground/Game.rbxlx): Three bounded regions, per-player enter/exit status and occupancy-driven sliding door.
 - [maze-lab](maze-lab/Game.rbxlx): Randomized DFS maze, 11-by-11 bounded grid, BFS shortest-path visualization and regeneration.
 - [projectile-gallery](projectile-gallery/Game.rbxlx): Bounded server-controlled projectile target gallery, swept raycasts, score and lifetime cleanup.
+- [controller-buttons](controller-buttons/Game.rbxlx): Keyboard/gamepad/touch buttons with visual feedback and animated repositioning; focus and input handling.
+- [skate-training](skate-training/Game.rbxlx): Skate-themed movement course with server-controlled timed acceleration, jump pads, rails as scenery and checkpoint progress.
+- [topbar-controls](topbar-controls/Game.rbxlx): Responsive local toolbar, mutually exclusive dropdown panels, animated counter and real character-health display.
+- [menu-transition](menu-transition/Game.rbxlx): Main menu with Start, Info, Credits, cosmetic preview, back navigation and guarded scene wipe transitions.
+- [motion-workshop](motion-workshop/Game.rbxlx): Server-owned oscillating display, button door, proximity door and automatic two-floor elevator.
+- [card-set-lab](card-set-lab/Game.rbxlx): Private server-side seven-card hands, draw/discard, validated three-card rank sets, score and independent deck per player.
+- [dual-tool-inventory](dual-tool-inventory/Game.rbxlx): Server-granted cosmetic tools, two independently selectable visual slots, touch UI and Q/E keyboard switching.
+- [drink-mixing-lab](drink-mixing-lab/Game.rbxlx): Bounded shared cup with colored liquid blending, fill height, ice indicator and reset; server-validated stations.
 
-Each independently authored example corresponds to a previously unmapped source row. Original maps and scripts not copied. The original derivative count remains 70/818; combined with 8 counterparts, 78/818 have a local derivative or counterpart. 740 remain without either. Original redistribution rights remain unconfirmed. Studio tests pending.
+16 independent examples and 70 original-derived source rows/aliases = 86/818 represented by a local place. 732 remain without either. These are not original restorations. Studio tests pending.

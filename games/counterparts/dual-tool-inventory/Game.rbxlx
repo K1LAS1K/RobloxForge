@@ -1,0 +1,55 @@
+<roblox version="4"><Item class="Workspace" referent="RBX3"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>160</X><Y>2</Y><Z>160</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282073662</Color3uint8></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283342444</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX4"><Properties><string name="Name">Demo</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored RobloxForge demonstration.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeDemo";world.Parent=workspace
+local function part(name,size,position,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=position;p.Color=color;p.Parent=world;return p
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(240,68);g.StudsOffset=Vector3.new(0,3,0);g.MaxDistance=70;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function root(player)
+ local c=player.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=9;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(player)
+  local r=root(player);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;11 or now-(last[player] or -math.huge)&lt;.5 then return end
+  last[player]=now;callback(player,r)
+ end)
+end
+local names={"Lantern","Compass","Flag"};local colors={Color3.fromRGB(240,185,75),Color3.fromRGB(65,174,200),Color3.fromRGB(210,92,100)}
+local function give(p,c)
+ local bag=p:WaitForChild("Backpack",10);if not bag or p.Character~=c then return end
+ for i,name in ipairs(names) do
+  if not bag:FindFirstChild(name) and not c:FindFirstChild(name) then
+   local t=Instance.new("Tool");t.Name=name;t.CanBeDropped=false
+   local handle=Instance.new("Part");handle.Name="Handle";handle.Size=Vector3.new(.7,1.2,.7);handle.Color=colors[i];handle.CanCollide=false;handle.Massless=true;handle.Parent=t;t.Parent=bag
+  end
+ end
+end
+local function setup(p) p.CharacterAdded:Connect(function(c) give(p,c) end);if p.Character then task.spawn(give,p,p.Character) end end
+Players.PlayerAdded:Connect(setup);for _,p in ipairs(Players:GetPlayers()) do setup(p) end
+</ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBX8"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX7"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX6"><Properties><string name="Name">DemoClient</string><bool name="Disabled">false</bool><ProtectedString name="Source">local Players=game:GetService("Players")
+local player=Players.LocalPlayer
+local gui=Instance.new("ScreenGui");gui.Name="ForgeDemo";gui.ResetOnSpawn=false;gui.Parent=player:WaitForChild("PlayerGui")
+local function box(parent,name,size,pos,text)
+ local t=Instance.new("TextButton");t.Name=name;t.Size=size;t.Position=pos;t.Text=text;t.TextScaled=true;t.TextWrapped=true;t.BackgroundColor3=Color3.fromRGB(41,65,91);t.TextColor3=Color3.new(1,1,1);t.Parent=parent
+ local corner=Instance.new("UICorner");corner.CornerRadius=UDim.new(0,8);corner.Parent=t;return t
+end
+
+local CAS=game:GetService("ContextActionService")
+local slots={1,2};local names={"Lantern","Compass","Flag"};local buttons={}
+local function cycle(i)
+ slots[i]=slots[i]%#names+1
+ if slots[i]==slots[3-i] then slots[i]=slots[i]%#names+1 end
+ for j,b in ipairs(buttons) do b.Text=(j==1 and "Left: " or "Right: ")..names[slots[j]] end
+end
+for i=1,2 do local b=box(gui,"Slot"..i,UDim2.fromOffset(160,54),UDim2.new(.5,(i-1)*170-165,.78,0),(i==1 and "Left: " or "Right: ")..names[slots[i]]);buttons[i]=b;b.Activated:Connect(function() cycle(i) end) end
+CAS:BindAction("ForgeLeftSlot",function(_,s) if s==Enum.UserInputState.Begin then cycle(1) end;return Enum.ContextActionResult.Sink end,false,Enum.KeyCode.Q)
+CAS:BindAction("ForgeRightSlot",function(_,s) if s==Enum.UserInputState.Begin then cycle(2) end;return Enum.ContextActionResult.Sink end,false,Enum.KeyCode.E)
+gui.Destroying:Connect(function() CAS:UnbindAction("ForgeLeftSlot");CAS:UnbindAction("ForgeRightSlot") end)
+</ProtectedString></Properties></Item></Item></Item></roblox>

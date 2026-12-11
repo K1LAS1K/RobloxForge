@@ -1,0 +1,18 @@
+{
+  "id": "menu-transition",
+  "path": "games/counterparts/menu-transition/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0708",
+  "sourcePath": "2021/Reignwolf - Menu Test.rbxl",
+  "sourceSHA256": "f48055cb9fc7dd3a830d2dc816e619658f63c2f7113d39d47ef2e16b474931bf",
+  "license": "MIT (original code and geometry only)",
+  "description": "Main menu with Start, Info, Credits, cosmetic preview, back navigation and guarded scene wipe transitions.",
+  "limitations": "Original graphics, text and shop are omitted; preview has no purchase functionality.",
+  "sourceReview": "StartButton, ShopButton, InfoButton, CreditsButton, BackToMenu: slide and cutscene-wash transitions.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/menu-transition/Demo.server.luau",
+  "clientSource": "games/counterparts/menu-transition/DemoClient.client.luau"
+}

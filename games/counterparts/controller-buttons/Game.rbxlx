@@ -1,0 +1,45 @@
+<roblox version="4"><Item class="Workspace" referent="RBX3"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>160</X><Y>2</Y><Z>160</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282073662</Color3uint8></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283342444</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX4"><Properties><string name="Name">Demo</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored RobloxForge demonstration.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeDemo";world.Parent=workspace
+local function part(name,size,position,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=position;p.Color=color;p.Parent=world;return p
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(240,68);g.StudsOffset=Vector3.new(0,3,0);g.MaxDistance=70;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function root(player)
+ local c=player.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=9;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(player)
+  local r=root(player);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;11 or now-(last[player] or -math.huge)&lt;.5 then return end
+  last[player]=now;callback(player,r)
+ end)
+end
+label(part("Input lab",Vector3.new(6,3,1),Vector3.new(0,2,-18),Color3.fromRGB(64,99,140)),"Try mouse, touch, keyboard or gamepad.")
+</ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBX8"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX7"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX6"><Properties><string name="Name">DemoClient</string><bool name="Disabled">false</bool><ProtectedString name="Source">local Players=game:GetService("Players")
+local player=Players.LocalPlayer
+local gui=Instance.new("ScreenGui");gui.Name="ForgeDemo";gui.ResetOnSpawn=false;gui.Parent=player:WaitForChild("PlayerGui")
+local function box(parent,name,size,pos,text)
+ local t=Instance.new("TextButton");t.Name=name;t.Size=size;t.Position=pos;t.Text=text;t.TextScaled=true;t.TextWrapped=true;t.BackgroundColor3=Color3.fromRGB(41,65,91);t.TextColor3=Color3.new(1,1,1);t.Parent=parent
+ local corner=Instance.new("UICorner");corner.CornerRadius=UDim.new(0,8);corner.Parent=t;return t
+end
+
+local TweenService=game:GetService("TweenService")
+local CAS=game:GetService("ContextActionService")
+local b=box(gui,"Demo",UDim2.fromOffset(160,64),UDim2.fromScale(.4,.35),"Activate [X]")
+local count=0;local rng=Random.new();local tween
+local function activate()
+ count+=1;b.Text=("Activated %d"):format(count);b.BackgroundColor3=Color3.fromHSV(rng:NextNumber(),.65,.7)
+ if tween then tween:Cancel() end
+ tween=TweenService:Create(b,TweenInfo.new(.25,Enum.EasingStyle.Quad),{Position=UDim2.fromScale(rng:NextNumber(.12,.55),rng:NextNumber(.25,.65))});tween:Play()
+end
+b.Activated:Connect(activate)
+CAS:BindAction("ForgeActivate",function(_,state) if state==Enum.UserInputState.Begin then activate() end;return Enum.ContextActionResult.Sink end,false,Enum.KeyCode.X,Enum.KeyCode.ButtonX)
+gui.Destroying:Connect(function() CAS:UnbindAction("ForgeActivate");if tween then tween:Cancel() end end)
+</ProtectedString></Properties></Item></Item></Item></roblox>
