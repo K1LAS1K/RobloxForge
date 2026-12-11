@@ -26,3 +26,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 
 ## Archive source-matched code
 [ZonePlus](third-party/zoneplus-source-match/README.md) (4 files) and [Projectile Replication](third-party/projectile-source-match/README.md) (5 files): exact normalized embedded-source matches to upstream MIT code, read in full and retained as inactive references. No runtime or whole-place clearance.
+
+[Nexus Witching Hour](third-party/witching-hour-source-match/README.md) and [VR locomotion](third-party/nexus-vr-source-match/README.md): three MIT source matches, inactive text with provenance.

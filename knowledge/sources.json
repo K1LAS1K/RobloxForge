@@ -157,6 +157,16 @@
         "status": "Creator public reuse permission; exact mirror identity and third-party rights unconfirmed; new runtime MIT"
       },
       "notes": "knowledge/games/scalewreck-rights-review.md"
+    },
+    {
+      "id": "nexus-archive-source-review",
+      "snapshot": "Historical library c2399c10ce929d0dee8b881645b9943ea67b2b1c and Additive Game 87c66c24d9a54eb8c2d53adc5f656b77b021f912",
+      "review": "semantic-review",
+      "scope": "Four source places reopened, two source geometry partial adaptations and two independent counterparts; three exact MIT source references inactive; direct historical duplicate groups rehashed.",
+      "license": {
+        "status": "Creator release or MIT upstream evidence for selected material only; independent authored code MIT; whole original place rights and runtime not cleared"
+      },
+      "notes": "knowledge/games/nexus-source-review.md"
     }
   ]
 }

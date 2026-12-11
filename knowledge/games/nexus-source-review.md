@@ -8,3 +8,5 @@ Four exact uploaded source files reopened. Roblox Battle 2018 creator's open-sou
 - [addition-challenge](../../games/counterparts/addition-challenge/Game.rbxlx): build/additive-game.rbxl; SHA-256 782dd43879b09930495ce614c7ba338fc069068781dbd2f89319d87e46b75502. Read README, MathUtils and GameManager server code: difficulty progression, speed bonus, streaks, problem requests and answers; new server-owned question IDs and bounds prevent replay and client-granted points. Independent educational game based on source mechanics; no original code, original GUI, persistent progress, power-up shop or assets. No license found in uploaded Additive Game archive.
 
 Coverage 78 source derivatives/aliases + 18 independent examples = 96/818; 722 remain. Physical places 84. Runtime tests pending.
+
+Three matching code files retained as inactive MIT reference text: DungeonAllocation, EnergyService, SmoothLocomotionController. They were read in full and not loaded by new games. Their dependencies are omitted; no runtime clearance.

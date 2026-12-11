@@ -1,0 +1,14 @@
+{
+  "sourceId": "uncopylocked-library:0670",
+  "upstream": "TheNexusAvenger/Nexus-VR-Character-Model",
+  "revision": "c6e3ad0a2213539460d14f00282f1ad0160e957a",
+  "license": "MIT",
+  "files": [
+    {
+      "upstreamPath": "src/Character/Controller/SmoothLocomotionController.luau",
+      "gitBlob": "9bb1255ae8710e84f07edf925a2fd80267543b13",
+      "path": "library/third-party/nexus-vr-source-match/src/Character/Controller/SmoothLocomotionController.luau.txt",
+      "review": "Read source in full; matches embedded source after newline normalization; inactive reference; external dependencies omitted."
+    }
+  ]
+}

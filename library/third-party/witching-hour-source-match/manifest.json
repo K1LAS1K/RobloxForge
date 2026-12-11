@@ -1,0 +1,20 @@
+{
+  "sourceId": "uncopylocked-library:0693",
+  "upstream": "TheNexusAvenger/Roblox-The-Witching-Hour-Remastered",
+  "revision": "8e516ae1e29c9232e0980c900370274af6f9b534",
+  "license": "MIT",
+  "files": [
+    {
+      "upstreamPath": "src/ReplicatedStorage/State/DungeonAllocation.lua",
+      "gitBlob": "a5ba291b7ff597e9bcca736bdeaccd1bfca6d2b8",
+      "path": "library/third-party/witching-hour-source-match/src/ReplicatedStorage/State/DungeonAllocation.lua.txt",
+      "review": "Read source in full; matches embedded source after newline normalization; inactive reference; external dependencies omitted."
+    },
+    {
+      "upstreamPath": "src/ServerScriptService/Service/EnergyService.lua",
+      "gitBlob": "1a99c6145464b52d2778c6afa73c3b90a1efebc9",
+      "path": "library/third-party/witching-hour-source-match/src/ServerScriptService/Service/EnergyService.lua.txt",
+      "review": "Read source in full; matches embedded source after newline normalization; inactive reference; external dependencies omitted."
+    }
+  ]
+}
