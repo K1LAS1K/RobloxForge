@@ -2,7 +2,9 @@ name: Compile original modules and run pure Luau tests
 on:
   push:
     branches: [main]
-    paths: ['library/**','src/**','registry.json','tools/test_luau.py','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','registry.json','tools/test_luau.py','tools/forge_pack.py','tools/test_forge_pack.py','.github/workflows/test-luau-library.yml']
+  pull_request:
+    paths: ['library/**','src/**','registry.json','tools/test_luau.py','tools/forge_pack.py','tools/test_forge_pack.py','.github/workflows/test-luau-library.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,6 +14,10 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Test offline module packaging
+        run: |
+          python3 -m unittest discover -s tools -p test_forge_pack.py
+          python3 tools/forge_pack.py resource-ledger cooldowns combo-state remote-router store-adapter --output "$RUNNER_TEMP/forge.zip"
       - name: Fetch and verify pinned official Luau CLI
         run: |
           curl --fail --location --max-time 90 --max-filesize 10000000 'https://github.com/luau-lang/luau/releases/download/0.749/luau-ubuntu.zip' -o "$RUNNER_TEMP/luau.zip"
