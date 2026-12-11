@@ -31,7 +31,8 @@
         "trade-invites",
         "quest-reward",
         "daily-reward",
-        "recurring-objectives"
+        "recurring-objectives",
+        "achievement-book"
       ]
     },
     {
@@ -67,7 +68,8 @@
         "remote-router",
         "value-label",
         "daily-reward",
-        "recurring-objectives"
+        "recurring-objectives",
+        "achievement-book"
       ]
     },
     {
@@ -85,7 +87,9 @@
         "value-label",
         "quest-reward",
         "daily-reward",
-        "recurring-objectives"
+        "recurring-objectives",
+        "achievement-book",
+        "scoreboard"
       ]
     },
     {
@@ -98,7 +102,8 @@
         "cooldowns",
         "result-session",
         "value-label",
-        "cosmetic-effects"
+        "cosmetic-effects",
+        "scoreboard"
       ]
     },
     {
@@ -121,7 +126,8 @@
         "event-schedule",
         "payload-schema",
         "capture-point",
-        "spatial-index"
+        "spatial-index",
+        "scoreboard"
       ]
     },
     {
@@ -152,7 +158,8 @@
         "round-state",
         "remote-router",
         "value-label",
-        "team-roster"
+        "team-roster",
+        "scoreboard"
       ]
     },
     {
@@ -202,7 +209,8 @@
         "value-label",
         "quest-reward",
         "daily-reward",
-        "recurring-objectives"
+        "recurring-objectives",
+        "achievement-book"
       ]
     },
     {
@@ -241,7 +249,8 @@
         "trade-invites",
         "quest-reward",
         "daily-reward",
-        "recurring-objectives"
+        "recurring-objectives",
+        "achievement-book"
       ]
     }
   ]

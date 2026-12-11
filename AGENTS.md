@@ -98,3 +98,5 @@ Use trusted integer Unix time for PeriodClock. DailyReward and RecurringObjectiv
 RewardStore uses a separate dedicated record and injected original RewardRecord/PeriodClock. Never combine its balance with a separate authoritative cached profile, expose arbitrary keys, or treat unknown-outcome as failed. Reconcile with storage and test actual DataStore behavior before production integration.
 
 RewardStore readFresh must be a server-injected cache-bypassing reader (DataStoreGetOptions.UseCache=false). Reconciliation reports observed periods, not request identity or final outcome proof. Never automatically refund or grant on earlier-period/absent results or treat failed reads as zero balances. Respect storage budgets.
+
+PlayerStats and Scoreboard changes must derive from trusted server events. AchievementBook assumes the original private PlayerStats and ResourceLedger; claim markers are in memory and resetting the object can repeat rewards. Do not claim global leaderboards, Roblox badges or durable settlement.

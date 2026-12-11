@@ -239,3 +239,7 @@ RewardRecord and RewardStore place fixed reward balance and period marker in one
 ## RobloxForge 3.6 — reward outcome reconciliation
 
 RewardStore adds an optional trusted cache-bypassing reader, detached balance observations and conservative period reconciliation. Reads and claims share the local per-key lock and 64-operation bound. Extended mock tests cover missing/corrupt data, read failures, concurrent operations, and lost-response verification. 74 modules unchanged. 3.5 Linux/Windows passed; macOS cancelled. No per-request receipt or live DataStore/Studio validation.
+
+## RobloxForge 3.7 — statistics, achievements and scoreboards
+
+PlayerStats, AchievementBook and Scoreboard add bounded atomic stat increments, fixed multi-stat milestones with retryable in-memory claims, and deterministic local score ordering. Three pure CLI specs, 77 registered modules and eight expanded genre selections. 3.6 Linux/Windows passed; macOS cancelled. No global leaderboard, BadgeService or durable reward integration; Studio pending.

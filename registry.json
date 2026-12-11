@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "3.6.0",
+  "projectVersion": "3.7.0",
   "modules": [
     {
       "id": "inventory",
@@ -1395,6 +1395,67 @@
       ],
       "summary": "Single-key reward adapter with injected cache-bypassing read and conservative period reconciliation.",
       "docs": "library/persistence/REWARD-STORE.md"
+    },
+    {
+      "id": "player-stats",
+      "path": "library/systems/PlayerStats.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/PlayerStats.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(caps,initial?)",
+        "snapshot()",
+        "increment(deltas)"
+      ],
+      "summary": "Bounded monotonic server-owned stat counters with atomic increments.",
+      "docs": "library/systems/ACHIEVEMENTS.md"
+    },
+    {
+      "id": "achievement-book",
+      "path": "library/systems/AchievementBook.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "player-stats",
+        "resource-ledger"
+      ],
+      "test": "library/systems/AchievementBook.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions,stats,ledger)",
+        "evaluate()",
+        "snapshot()",
+        "claim(id)"
+      ],
+      "summary": "Fixed multi-stat milestones and one in-memory reward claim per achievement.",
+      "docs": "library/systems/ACHIEVEMENTS.md"
+    },
+    {
+      "id": "scoreboard",
+      "path": "library/systems/Scoreboard.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/Scoreboard.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "set(id,score)",
+        "remove(id)",
+        "top(limit)",
+        "rank(id)",
+        "count()"
+      ],
+      "summary": "Bounded server-local ordered scores with deterministic tie resolution.",
+      "docs": "library/systems/ACHIEVEMENTS.md"
     }
   ],
   "planned": [

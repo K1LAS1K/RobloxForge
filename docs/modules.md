@@ -60,3 +60,5 @@ All original registered modules now have API signature metadata in registry.json
 [RewardRecord and RewardStore](../library/persistence/REWARD-STORE.md): strict single-key periodic reward transform and injected UpdateAsync example; separate schema and mock-only testing.
 
 RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing reader; observations do not establish per-request receipts or runtime guarantees.
+
+[PlayerStats, AchievementBook and Scoreboard](../library/systems/ACHIEVEMENTS.md): bounded stat batches, fixed milestone rewards and deterministic local rank ordering.
