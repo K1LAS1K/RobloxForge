@@ -8,3 +8,6 @@ This survey is independent of the coverage ledger; no scan result increments imp
 
 ## Recovery queue
 Run `python tools/plan_archive_recovery.py local-audit.json --output recovery-queue.json` after the offline audit. Joins every large-library source path and known hash, prioritizes named creator permission candidates and scriptless sources, separates malformed files and code signals, and never treats scan results as import approval. Queue execution pending in a local clone.
+
+## Second recovery pass queue result
+The local projected-ledger reproduction of the queue algorithm completed against the actual saved audit, with the ordered-path fingerprint and known source-hash fingerprint matching the current GitHub intake ledger. See `recovery-queue-summary.json`. 708 records remain without derivatives or counterparts: 10 creator-permission review, 25 scriptless rights review, 370 code and rights review, 281 lexical signal review, 22 parse quarantine. One of the original 23 malformed entries already has a separately tracked derivative. No automatic approval. The actual checked-in planner still requires execution from a full local clone.
