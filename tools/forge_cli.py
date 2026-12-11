@@ -11,6 +11,7 @@ from forge_example import EXAMPLES, generate_example
 from forge_verify import verify
 from forge_doctor import inspect
 from forge_place import build_place
+from forge_api import audit
 import subprocess
 import xml.etree.ElementTree as ET
 
@@ -102,6 +103,9 @@ def parser():
     place.add_argument("--example", choices=sorted(EXAMPLES), required=True)
     place.add_argument("--output", type=Path, required=True)
     place.add_argument("--rojo", type=Path)
+    api = sub.add_parser("api", help="Compare registered API names and arity to source declarations")
+    api.add_argument("modules", nargs="*")
+    api.add_argument("--check", action="store_true")
     sub.add_parser("wizard", help="Interactively export a source project")
     return p
 
@@ -126,6 +130,11 @@ def main(argv=None, root=ROOT):
         elif a.command in ("plan", "build"):
             result = export(root, genre=a.genre, example=a.example, modules=a.modules,
                             extras=a.add, name=a.name, output=getattr(a, "output", None))
+        elif a.command == "api":
+            result = audit(root, a.modules)
+            if a.check and result["issueCount"]:
+                print(json.dumps(result, indent=2))
+                return 1
         elif a.command == "place":
             result = build_place(root, a.example, a.output, a.rojo)
         elif a.command == "verify":

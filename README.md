@@ -215,3 +215,7 @@ TradeInvites adds recipient-only acceptance and decline, sender withdrawal, one 
 ## RobloxForge 3.0 — trade wire hardening and usability
 
 Six original examples built successfully in 2.9 on Linux and Windows, with [downloadable output](https://github.com/K1LAS1K/RobloxForge/actions/runs/48706938555/artifacts/16483124789). macOS cancelled. 3.0 adds TradeProtocol (69 modules), exact scalar validation and malformed-request rate charging, invitation cleanup, countdowns, stable peer selection and unsent-offer confirmation guard. One pure protocol spec and updated wiring tests. Not Studio or production certification; no persistent trading or imported games.
+
+## RobloxForge 3.1 — source-backed API evidence
+
+`python forge.py api --check` compares declared module API names and argument counts against actual original Luau declarations, with exact source line numbers and parameter annotations. Reports missing or ambiguous matches; lists unlisted named declarations separately. Four Python tests and CI gate. 69 modules unchanged. 3.0 Linux/Windows passed; macOS cancelled. Static evidence is not type checking, export reachability or Studio validation.

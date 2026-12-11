@@ -86,3 +86,5 @@ For player trading use a single TradeInvites/TradeCoordinator/TradeLedger chain 
 Trade Plaza is a fictional-resource in-memory demonstration. Actor identity comes from the actual server Player, not client payloads. Preserve bounded scalar requests, membership/revision checks, proximity and rate limits. Do not claim durable or production-safe settlement or Studio runtime validation.
 
 TradeProtocol is a fixed demo decoder, not authorization. Charge all admitted-player requests before parsing. Keep actor server-derived and retain eligibility, revision and ledger validation. UI checks are not security boundaries.
+
+Run `python forge.py api --check` before relying on registry signatures; optionally select module IDs. Read matched source lines and contracts before use. Name/arity evidence is not a Luau parser, type checker, runtime or complete export analysis. Explicit self is omitted in instance-call metadata. Never treat unlisted declarations as documented API.
