@@ -78,3 +78,5 @@ These are pure in-memory systems, not production trading or durable reward servi
 [Race guard primitives](RACE-GUARDS.md): bounded sampled horizontal motion and gate timing, private per attempt.
 
 [Wave and tower targeting](DEFENSE.md): WaveDirector plus TowerTarget and pure defense composition test.
+
+TowerUpgrade adds bounded tier purchase and target-mode selection to the [defense contracts](DEFENSE.md).

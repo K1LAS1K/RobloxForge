@@ -24,6 +24,9 @@
       },
       "Cooldowns": {
         "$path": "../../library/systems/Cooldowns.luau"
+      },
+      "TowerUpgrade": {
+        "$path": "../../library/systems/TowerUpgrade.luau"
       }
     },
     "StarterPlayer": {

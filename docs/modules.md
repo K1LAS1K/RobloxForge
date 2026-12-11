@@ -66,3 +66,5 @@ RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing read
 [RaceMotion and RaceGateTiming](../library/systems/RACE-GUARDS.md): sampled horizontal movement budget and ordered gate timing, not competitive anti-cheat.
 
 [WaveDirector and TowerTarget](../library/systems/DEFENSE.md): scheduled bounded reservations and deterministic eligible target selection; engine composition remains separate.
+
+[TowerUpgrade](../library/systems/DEFENSE.md): fixed tiers, shared ledger purchase and four target modes.

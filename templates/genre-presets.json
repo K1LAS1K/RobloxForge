@@ -150,7 +150,8 @@
         "npc-decision",
         "wave-director",
         "tower-target",
-        "cooldowns"
+        "cooldowns",
+        "tower-upgrade"
       ]
     },
     {

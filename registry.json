@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "4.1.0",
+  "projectVersion": "4.2.0",
   "modules": [
     {
       "id": "inventory",
@@ -1527,6 +1527,27 @@
         "select(origin,radius,mode,candidates)"
       ],
       "summary": "Deterministic bounded server candidate selection by progress, range or health.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "tower-upgrade",
+      "path": "library/systems/TowerUpgrade.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "resource-ledger"
+      ],
+      "test": "library/systems/TowerUpgrade.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,tiers)",
+        "snapshot()",
+        "upgrade(expectedLevel)",
+        "cycleMode()"
+      ],
+      "summary": "Bounded tower tier purchases and deterministic target-mode cycling with a private ledger.",
       "docs": "library/systems/DEFENSE.md"
     }
   ],

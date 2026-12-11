@@ -7,9 +7,10 @@ local Target=require(script.Parent.TowerTarget)
 local Vitality=require(script.Parent.Vitality)
 local Ledger=require(script.Parent.ResourceLedger)
 local Cooldowns=require(script.Parent.Cooldowns)
+local TowerUpgrade=require(script.Parent.TowerUpgrade)
 local MAX_WAVES,MAX_ENEMIES=5,24
 local LENGTH=110
-local PRICE=35
+local TIERS={{cost=35,damage=18,radius=27},{cost=45,damage=28,radius=31},{cost=65,damage=42,radius=36}}
 local world=Instance.new("Folder")
 world.Name="CrystalDefense";world.Parent=workspace
 local function block(name,pos,size,color,parent)
@@ -40,6 +41,9 @@ local function publish()
 	world:SetAttribute("Lives",lives)
 	world:SetAttribute("Coins",ledger.snapshot().coins)
 	world:SetAttribute("Towers",#towers)
+	local upgraded=0
+	for _,tower in towers do upgraded+=tower.state.snapshot().level-1 end
+	world:SetAttribute("Upgrades",upgraded)
 	world:SetAttribute("Seconds",if phase=="building" or phase=="victory" or phase=="defeat" then math.max(0,math.ceil(deadline-time())) else 0)
 	world:SetAttribute("Active",if director then director.snapshot(time()).active else 0)
 end
@@ -47,8 +51,13 @@ local function reset()
 	if director then director.cancel() end
 	runtime:ClearAllChildren()
 	table.clear(towers);table.clear(enemies)
-	for _,pad in pads do pad.prompt.Enabled=true;pad.part.Color=Color3.fromRGB(75,145,100) end
 	ledger=Ledger.new({coins=10000},{coins=105})
+	for _,pad in pads do
+		pad.state=TowerUpgrade.new(ledger,TIERS);pad.turret=nil
+		pad.prompt.Enabled=true;pad.prompt.ActionText="Build (35 coins)"
+		pad.prompt.ObjectText="Team turret";pad.modePrompt.Enabled=false
+		pad.part.Color=Color3.fromRGB(75,145,100)
+	end
 	director=nil;wave=0;lives=20;phase="waiting";deadline=0
 end
 local function aliveNear(player,part)
@@ -65,19 +74,52 @@ for i=1,8 do
 	local prompt=Instance.new("ProximityPrompt")
 	prompt.ActionText="Build (35 coins)";prompt.ObjectText="Team turret"
 	prompt.MaxActivationDistance=10;prompt.HoldDuration=0.25;prompt.Parent=pad
-	local info={part=pad,prompt=prompt}
+	local modePrompt=Instance.new("ProximityPrompt")
+	modePrompt.ActionText="Cycle target";modePrompt.ObjectText="first"
+	modePrompt.KeyboardKeyCode=Enum.KeyCode.Q;modePrompt.GamepadKeyCode=Enum.KeyCode.ButtonY
+	modePrompt.MaxActivationDistance=10;modePrompt.HoldDuration=0.25;modePrompt.Enabled=false
+	-- Separate prompt keys so both actions can be presented.
+	modePrompt.Exclusivity=Enum.ProximityPromptExclusivity.AlwaysShow
+	prompt.Exclusivity=Enum.ProximityPromptExclusivity.AlwaysShow
+	modePrompt.UIOffset=Vector2.new(0,64)
+	modePrompt.Parent=pad
+	local info={part=pad,prompt=prompt,modePrompt=modePrompt,state=TowerUpgrade.new(ledger,TIERS),turret=nil}
 	table.insert(pads,info)
-	prompt.Triggered:Connect(function(player)
+	local function permitted(player)
+		if phase~="building" and phase~="wave" then return false end
 		local now=time()
-		if phase~="building" and phase~="wave" then return end
-		if not aliveNear(player,pad) or now-(lastRequest[player] or -math.huge)<0.5 then return end
+		if not aliveNear(player,pad) or now-(lastRequest[player] or -math.huge)<0.5 then return false end
 		lastRequest[player]=now
-		if not prompt.Enabled or not ledger.apply({coins=-PRICE}) then return end
-		prompt.Enabled=false;pad.Color=Color3.fromRGB(60,90,140)
-		local turret=block("Turret"..i,pad.Position+Vector3.new(0,3,0),Vector3.new(4,5,4),Color3.fromRGB(70,160,255),runtime)
-		turret.CanCollide=false
-		table.insert(towers,{part=turret,clock=Cooldowns.new({fire=0.65})})
-		publish()
+		return true
+	end
+	local function refresh()
+		local s=info.state.snapshot()
+		prompt.Enabled=s.nextCost~=nil
+		prompt.ActionText=if s.nextCost then "Upgrade ("..s.nextCost.." coins)" else "Max level"
+		prompt.ObjectText="Turret Lv."..s.level
+		modePrompt.Enabled=true;modePrompt.ObjectText=s.mode
+		if info.turret then
+			info.turret.Color=Color3.fromHSV(0.58-(s.level-1)*0.08,0.75,1)
+			info.turret.Size=Vector3.new(4+s.level-1,5+s.level-1,4+s.level-1)
+			info.turret:SetAttribute("Level",s.level)
+			info.turret:SetAttribute("TargetMode",s.mode)
+		end
+	end
+	prompt.Triggered:Connect(function(player)
+		if not permitted(player) or not prompt.Enabled then return end
+		local level=info.state.snapshot().level
+		if not info.state.upgrade(level) then return end
+		if level==0 then
+			pad.Color=Color3.fromRGB(60,90,140)
+			local turret=block("Turret"..i,pad.Position+Vector3.new(0,3,0),Vector3.new(4,5,4),Color3.fromRGB(70,160,255),runtime)
+			turret.CanCollide=false;info.turret=turret
+			table.insert(towers,{part=turret,clock=Cooldowns.new({fire=0.65}),state=info.state})
+		end
+		refresh();publish()
+	end)
+	modePrompt.Triggered:Connect(function(player)
+		if not permitted(player) or not modePrompt.Enabled then return end
+		if info.state.cycleMode() then refresh() end
 	end)
 end
 Players.PlayerRemoving:Connect(function(player) lastRequest[player]=nil end)
@@ -106,7 +148,7 @@ local function endMatch(result,now)
 	for _,e in enemies do e.part:Destroy() end
 	table.clear(enemies)
 	director=nil;phase=result;deadline=now+12
-	for _,pad in pads do pad.prompt.Enabled=false end
+	for _,pad in pads do pad.prompt.Enabled=false;pad.modePrompt.Enabled=false end
 end
 local function step(now,dt)
 	if #Players:GetPlayers()==0 then
@@ -139,10 +181,11 @@ local function step(now,dt)
 			table.insert(candidates,{id=id,x=p.X,z=p.Z,progress=e.progress,health=e.health.snapshot().health})
 		end
 		local p=tower.part.Position
-		local id=Target.select({x=p.X,z=p.Z},27,"first",candidates)
+		local stats=tower.state.snapshot()
+		local id=Target.select({x=p.X,z=p.Z},stats.radius,stats.mode,candidates)
 		if id and tower.clock.tryUse("fire",now) then
 			local e=enemies[id]
-			local _,_,dead=e.health.damage(18,0)
+			local _,_,dead=e.health.damage(stats.damage,0)
 			if dead then resolve(id,"killed")
 			else e.part:SetAttribute("Health",e.health.snapshot().health) end
 		end

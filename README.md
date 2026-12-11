@@ -259,3 +259,7 @@ WaveDirector and TowerTarget add bounded scheduled reservations, terminal outcom
 ## RobloxForge 4.1 — Crystal Defense
 
 [Crystal Defense](templates/crystal-defense/README.md) is the eighth original Rojo example: cooperative fixed-pad turret purchases, shared currency, five deterministic waves, enemy health, base HP, automatic target selection, victory/defeat and reset. Six reusable modules, two wiring tests and CI compilation/distribution. 81 modules unchanged. 4.0 Linux/Windows passed; macOS cancelled. No Studio playtest or balancing certification.
+
+## RobloxForge 4.2 — tower upgrades and target controls
+
+TowerUpgrade adds bounded tier purchases, current-level validation, fixed damage/range and four target modes. Crystal Defense integrates three tiers and separate upgrade/target prompts, shared budget and reset-safe pad state. One new CLI spec, updated export tests, 82 modules. 4.1 Linux/Windows tests and eight example builds passed; macOS cancelled. Studio gameplay and balance pending.

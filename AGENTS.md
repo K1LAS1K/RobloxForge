@@ -108,3 +108,5 @@ RaceMotion/RaceGateTiming are sampled timing heuristics, not movement proof. Can
 Use WaveDirector reservations only within their owning wave; resolve every spawn, including failures, and clean engine instances on cancel. TowerTarget accepts server-built eligible candidates, not raw client data. Recheck target eligibility, line of sight and cooldown before damage. Finished wave accounting is not victory or reward authorization.
 
 Crystal Defense is an open-lane, fixed-pad cooperative in-memory example. Keep tower purchases, damage, enemy positions and team currency server-owned; no arbitrary client positions or economy writes. Shared spending and balance tuning need Studio tests before production use.
+
+TowerUpgrade is private per pad, uses the original non-yielding coins ledger and never authorizes gameplay on its own. Validate actor, pad, phase and request budget; reset state with the owning match. Crystal Defense target and spending controls are shared team decisions, not individual ownership.
