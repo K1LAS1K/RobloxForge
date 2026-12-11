@@ -1,6 +1,6 @@
 # Server-owned systems
 
-Three independent original Luau modules (MIT), no Roblox services, external assets, or network calls. Copy only selected modules; use one instance per player/actor and discard on removal. CLI specs are registered; Studio and live gameplay are pending.
+Original Luau modules (MIT), no Roblox services, external assets, or network calls. Copy only selected modules; use one instance per player/actor and discard on removal. CLI specs are registered; Studio and live gameplay are pending.
 
 | Module | API | Purpose |
 |---|---|---|
@@ -24,3 +24,11 @@ All three expose detached snapshots, no external dependencies, and independent p
 
 - [ResourceNode](ResourceNode.luau): `new(capacity,refillSeconds)`, `take(now)` consumes one unit if available, `snapshot(now)` returns stock and seconds until refill (nil/nil for invalid or backward timestamps). Refills to full at the depletion deadline, not incrementally. Use a trusted monotonic server clock. No scheduler or player authorization.
 - [ExpeditionState](ExpeditionState.luau): `new(Ledger,Objectives)` injects ResourceLedger and ObjectiveSet; `canCollect(kind)`, `collect(kind)`, `claim()`, `snapshot()`. Fixed 3 crystal / 2 ore goal and 25-coin exchange, one reward per in-memory session. Non-yielding private composition, not a persistent transaction. The game owns node/distance/cooldown checks and never forwards untrusted amounts. See the Crystal Expedition template for integration.
+
+## Economy, equipment and skill progression
+
+- [ShopCatalog](ShopCatalog.luau): `new(offers)`, `quote(id,side,quantity)` returns cost or nil and reason; `exchange(ledger,id,side,quantity)` applies trusted fixed prices to a private ResourceLedger. Offer fields: currency, item, buy, sell (zero sell disables selling). Quantity 1–100. Prices copied, resource pairs unique, sell <= buy for the same offer. A multi-currency/multi-offer economy still needs game-wide arbitrage review; not a stock or real-money system. Server must validate access to the shop, permitted offer IDs and rate limits.
+- [EquipmentLoadout](EquipmentLoadout.luau): `new(slots,itemSlots)`, `equip(item,owned)`, `unequip(slot)`, `reconcile(owned)`, `snapshot()`. One selected item type per slot; pass a trusted detached inventory snapshot. The game must reconcile immediately after every inventory change (e.g. sale), then recompute stats from server-owned definitions. No inventory transfer, equip animation or character attachment is performed. Do not trust client ownership tables.
+- [SkillTree](SkillTree.luau): `new(definitions,initial,cap)`, `grant(amount)`, `unlock(id)`, `snapshot()`. Definitions use {cost,requires}; max 128 skills, 32 prerequisites per skill, reject duplicates, missing nodes and cycles. Unlock once, only after prerequisite completion and sufficient points; grants reject overflow. No persistent unlock or respec. Only trusted server events grant points.
+
+[EconomyIntegration.spec.luau](EconomyIntegration.spec.luau) exercises buy/equip/sell/reconcile and skill unlocking using the original modules. It is run explicitly in the original-module CI workflow. These examples are in-memory and non-yielding, not durable transactions. Roblox Studio and production integration are separate checks.

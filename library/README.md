@@ -29,3 +29,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Multiplayer and quest systems](systems/README.md): PartyRoster, MatchQueue, ObjectiveSet. Standalone Rojo starters can be generated with [Forge Project](../tools/FORGE-PROJECT.md).
 
 [ResourceNode and ExpeditionState](systems/README.md): regenerating finite gathering nodes and a composed quest/reward example, used by the [Crystal Expedition template](../templates/crystal-expedition/README.md).
+
+[Economy, equipment and skill progression](systems/README.md#economy-equipment-and-skill-progression): fixed catalog exchanges, inventory-backed equipment, skill graph validation and cross-module CLI integration.

@@ -23,3 +23,5 @@ See [contracts and integration](../library/systems/README.md) for Cooldowns, Com
 [Multiplayer and objective contracts](../library/systems/README.md#multiplayer-and-objective-primitives): party, FIFO matching and multi-objective progress. In-server only; invitation, teleport and persistence integration are game-specific.
 
 [ResourceNode and ExpeditionState](../library/systems/README.md#gathering-and-composed-quest-example) expose server-only bounded resource replenishment and an in-memory fixed quest/reward composition. The caller owns eligibility and scheduling.
+
+[Economy, equipment and skills](../library/systems/README.md#economy-equipment-and-skill-progression): server fixed-price exchanges, ownership-backed selections and prerequisite graph; see caller authorization and reconciliation requirements.

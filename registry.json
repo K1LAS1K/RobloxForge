@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.7.0",
+  "projectVersion": "0.8.0",
   "modules": [
     {
       "id": "inventory",
@@ -530,6 +530,59 @@
         "canCollect(kind)",
         "collect(kind)",
         "claim()",
+        "snapshot()"
+      ]
+    },
+    {
+      "id": "shop-catalog",
+      "path": "library/systems/ShopCatalog.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "resource-ledger"
+      ],
+      "test": "library/systems/ShopCatalog.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(offers)",
+        "quote(id,side,quantity)",
+        "exchange(ledger,id,side,quantity)"
+      ]
+    },
+    {
+      "id": "equipment-loadout",
+      "path": "library/systems/EquipmentLoadout.luau",
+      "category": "inventory",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/EquipmentLoadout.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(slots,itemSlots)",
+        "equip(item,owned)",
+        "unequip(slot)",
+        "reconcile(owned)",
+        "snapshot()"
+      ]
+    },
+    {
+      "id": "skill-tree",
+      "path": "library/systems/SkillTree.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/SkillTree.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions,initial,cap)",
+        "grant(amount)",
+        "unlock(id)",
         "snapshot()"
       ]
     }

@@ -35,3 +35,6 @@ jobs:
         run: |
           "$RUNNER_TEMP/luau/luau-compile" templates/crystal-expedition/Expedition.server.luau > /dev/null
           "$RUNNER_TEMP/luau/luau-compile" templates/crystal-expedition/ExpeditionHUD.client.luau > /dev/null
+
+      - name: Run original economy composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/systems/EconomyIntegration.spec.luau'

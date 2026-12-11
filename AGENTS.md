@@ -42,3 +42,5 @@ Use `python tools/forge_pack.py MODULE_ID ...` to resolve dependencies and inspe
 For a fresh game project, use `python tools/forge_project.py MODULE_ID ... --output Starter.zip`. Extract in a new directory, run Rojo build, inspect exact instance locations and implement game-specific server/client composition. Never automatically expose private modules to clients.
 
 Use [Crystal Expedition](templates/crystal-expedition/README.md) as a small composition example for server-owned gathering, cooldown and quest rewards. Its Studio acceptance checklist is separate from pure-module and source-wiring checks; do not reuse it as production persistence or anti-cheat.
+
+For inventory-based shops use ShopCatalog with a private ResourceLedger; reconcile EquipmentLoadout after successful inventory changes before applying character stats. SkillTree grants and unlocks are server-owned and non-persistent. See economy integration spec; do not trust prices, ownership or skill points from client payloads.

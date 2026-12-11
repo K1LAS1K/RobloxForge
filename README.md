@@ -123,3 +123,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 0.7 — Crystal Expedition
 
 [Crystal Expedition](templates/crystal-expedition/README.md) is an original Rojo source starter combining shared replenishing nodes, private objectives, resource exchange, cooldown and a replicated HUD. Two new original modules (ResourceNode and ExpeditionState) bring the registry to 40 entries. Build the selected template from its project file; Studio playtest pending. No new standalone place file or source intake mapping is claimed.
+
+## RobloxForge 0.8 — economy, equipment and skill progression
+
+[ShopCatalog, EquipmentLoadout and SkillTree](library/systems/README.md#economy-equipment-and-skill-progression) provide fixed server-owned resource exchanges, ownership-checked equipment selection and bounded acyclic skill prerequisites. Includes an integration spec for purchasing, equipping, selling and reconciling ownership. Registry: 43 modules. CI and Studio verification pending; no new place or archive import.
