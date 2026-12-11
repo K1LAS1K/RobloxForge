@@ -8,11 +8,11 @@ class TradePlazaTests(unittest.TestCase):
     def test_export_authority(self):
         manifest, payload = generate_example(ROOT, "trade-plaza")
         self.assertEqual({m["id"] for m in manifest["modules"]},
-                         {"trade-ledger", "trade-session", "trade-coordinator", "trade-invites", "remote-budget"})
+                         {"trade-ledger", "trade-session", "trade-coordinator", "trade-invites", "remote-budget", "trade-protocol"})
         tree = json.loads(payload["default.project.json"])["tree"]
         self.assertEqual(tree["ReplicatedStorage"]["TradeRequest"]["$className"], "RemoteEvent")
         self.assertEqual(tree["ReplicatedStorage"]["TradeState"]["$className"], "RemoteEvent")
-        self.assertEqual(sum(m["authority"] == "server" for m in manifest["installed"]), 6)
+        self.assertEqual(sum(m["authority"] == "server" for m in manifest["installed"]), 7)
         self.assertEqual(sum(m["authority"] == "client" for m in manifest["installed"]), 1)
         self.assertTrue(all(m["path"] in payload for m in manifest["installed"]))
 

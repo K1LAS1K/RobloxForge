@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "2.9.0",
+  "projectVersion": "3.0.0",
   "modules": [
     {
       "id": "inventory",
@@ -1277,6 +1277,22 @@
       ],
       "summary": "Bounded recipient-authorized trade invitations with expiry and account generation checks.",
       "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-protocol",
+      "path": "library/security/TradeProtocol.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/TradeProtocol.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "parse(kind,...)"
+      ],
+      "summary": "Exact-arity scalar decoder for the fictional Trade Plaza wire contract.",
+      "docs": "library/security/TRADE-PROTOCOL.md"
     }
   ],
   "planned": [

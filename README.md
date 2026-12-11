@@ -211,3 +211,7 @@ TradeInvites adds recipient-only acceptance and decline, sender withdrawal, one 
 ## RobloxForge 2.9 — Trade Plaza example
 
 [Trade Plaza](templates/trade-plaza/README.md) integrates the original trade invitation, coordination, consent and ledger modules with bounded server RemoteEvent requests, proximity checks, fictional resources and a two-client HUD. Sixth allowlisted source example; distribution and Rojo build automatically include it. Two wiring tests and template script compilation. 68 registered modules unchanged. 2.8 Linux tests/build and Windows succeeded; macOS cancelled. Studio multiplayer verification pending; no archive import or real-money transactions.
+
+## RobloxForge 3.0 — trade wire hardening and usability
+
+Six original examples built successfully in 2.9 on Linux and Windows, with [downloadable output](https://github.com/K1LAS1K/RobloxForge/actions/runs/48706938555/artifacts/16483124789). macOS cancelled. 3.0 adds TradeProtocol (69 modules), exact scalar validation and malformed-request rate charging, invitation cleanup, countdowns, stable peer selection and unsent-offer confirmation guard. One pure protocol spec and updated wiring tests. Not Studio or production certification; no persistent trading or imported games.

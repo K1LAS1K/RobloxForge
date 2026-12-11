@@ -21,6 +21,9 @@
       },
       "RemoteBudget": {
         "$path": "../../library/security/RemoteBudget.luau"
+      },
+      "TradeProtocol": {
+        "$path": "../../library/security/TradeProtocol.luau"
       }
     },
     "ReplicatedStorage": {

@@ -33,7 +33,7 @@ EXAMPLES = {
                   "templates/guard-escape/GuardHUD.client.luau": "client"},
     },
     "trade-plaza": {
-        "modules": ("trade-invites", "remote-budget"),
+        "modules": ("trade-invites", "remote-budget", "trade-protocol"),
         "extra": {"templates/trade-plaza/TradePlaza.server.luau": "server",
                   "templates/trade-plaza/TradeHUD.client.luau": "client"},
     },

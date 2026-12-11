@@ -7,6 +7,7 @@ local Session=require(script.Parent.TradeSession)
 local Coordinator=require(script.Parent.TradeCoordinator)
 local Invites=require(script.Parent.TradeInvites)
 local Budget=require(script.Parent.RemoteBudget)
+local Protocol=require(script.Parent.TradeProtocol)
 local request=ReplicatedStorage:WaitForChild("TradeRequest") :: RemoteEvent
 local state=ReplicatedStorage:WaitForChild("TradeState") :: RemoteEvent
 local MAX=32
@@ -18,9 +19,6 @@ local ids={}
 local owners={}
 local notices={}
 local serial=0
-local function integer(n,lo,hi)
-	return type(n)=="number" and n%1==0 and n>=lo and n<=hi
-end
 local function live(player)
 	local character=player and player.Character
 	local root=character and character:FindFirstChild("HumanoidRootPart")
@@ -73,7 +71,7 @@ local function publish(player,id,now)
 		local peer=peerOf(snap,id)
 		if peer then
 			-- Never send sparse numeric-keyed maps or global membership to clients.
-			trade={id=tradeId,revision=snap.revision,peer=owners[peer] and owners[peer].Name or "Player",
+			trade={id=tradeId,revision=snap.revision,remaining=math.max(0,math.ceil(snap.deadline-now)),peer=owners[peer] and owners[peer].Name or "Player",
 				own=snap.offers[id],other=snap.offers[peer],approved=snap.approved[id]==true,
 				otherApproved=snap.approved[peer]==true}
 		end
@@ -81,17 +79,20 @@ local function publish(player,id,now)
 	local invite=nil
 	if invitation then
 		local peer=if invitation.sender==id then invitation.recipient else invitation.sender
-		invite={id=invitation.id,incoming=invitation.recipient==id,peer=owners[peer] and owners[peer].Name or "Player"}
+		invite={id=invitation.id,remaining=math.max(0,math.ceil(invitation.deadline-now)),incoming=invitation.recipient==id,peer=owners[peer] and owners[peer].Name or "Player"}
 	end
 	state:FireClient(player,{balance=balance,peers=peers,invite=invite,trade=trade,notice=notices[id] or ""})
 end
-local function action(player,kind,token,revision,ore,coins)
+local function action(player,...)
 	local id=ids[player]
-	if not id or player.Parent~=Players or type(kind)~="string" or #kind>16 then return end
+	if not id or player.Parent~=Players then return end
 	local now=time()
 	if not Budget.allow(budget,id,"trade",now) then return end
+	local decoded=Protocol.parse(...)
+	if not decoded then return end
+	local kind,token,revision,ore,coins=decoded.kind,decoded.token,decoded.revision,decoded.ore,decoded.coins
 	if kind=="refresh" then publish(player,id,now); return end
-	if not integer(token,1,2^53-1) then return end
+	if token==nil then return end
 	if kind=="invite" then
 		if not nearby(id,token) then message(id,"Move closer to a living player."); return end
 		local result,reason=invites.send(id,token,now)
@@ -117,9 +118,9 @@ local function action(player,kind,token,revision,ore,coins)
 			message(id,"Trade cancelled."); message(peer,"Trade cancelled.")
 			return
 		end
-		if not integer(revision,1,10000) then return end
+		if revision==nil then return end
 		if kind=="offer" then
-			if not integer(ore,0,100) or not integer(coins,0,1000) then return end
+			if ore==nil or coins==nil then return end
 			local offer={}
 			if ore>0 then offer.ore=ore end
 			if coins>0 then offer.coins=coins end
@@ -128,7 +129,8 @@ local function action(player,kind,token,revision,ore,coins)
 		else
 			local ok,reason=coordinator.accept(id,token,revision,now)
 			message(id,if ok and reason=="ok" then "Trade completed!" else reason)
-			if ok and reason=="ok" then message(peer,"Trade completed!") end
+			if ok and reason=="ok" then message(peer,"Trade completed!")
+			elseif not ok and coordinator.activeSession(id,now)==nil then message(peer,"Trade failed: "..reason) end
 		end
 	end
 end
@@ -139,6 +141,13 @@ task.spawn(function()
 		local now=time()
 		invites.count(now)
 		for id,player in owners do
+			local pending=invites.snapshot(id,now)
+			if pending and not nearby(pending.sender,pending.recipient) then
+				if invites.withdraw(pending.sender,pending.id,now) then
+					message(pending.sender,"Invitation cancelled: distance or respawn.")
+					message(pending.recipient,"Invitation cancelled: distance or respawn.")
+				end
+			end
 			local tradeId=coordinator.activeSession(id,now)
 			local snap=tradeId and coordinator.snapshot(id,tradeId,now)
 			local peer=snap and peerOf(snap,id)

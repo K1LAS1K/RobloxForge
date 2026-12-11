@@ -84,3 +84,5 @@ Use one private TradeCoordinator per TradeLedger. Its monotonic session IDs and 
 For player trading use a single TradeInvites/TradeCoordinator/TradeLedger chain and shared monotonic clock. Authenticate the sender/recipient action from server context, check eligibility on both send and accept, and enforce rate limits and invite preferences. Do not expose coordinator.open directly to clients or replicate activeSnapshot. No persistent guarantees.
 
 Trade Plaza is a fictional-resource in-memory demonstration. Actor identity comes from the actual server Player, not client payloads. Preserve bounded scalar requests, membership/revision checks, proximity and rate limits. Do not claim durable or production-safe settlement or Studio runtime validation.
+
+TradeProtocol is a fixed demo decoder, not authorization. Charge all admitted-player requests before parsing. Keep actor server-derived and retain eligibility, revision and ledger validation. UI checks are not security boundaries.

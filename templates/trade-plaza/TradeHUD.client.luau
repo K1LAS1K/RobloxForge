@@ -45,26 +45,59 @@ local confirm=widget("TextButton","Confirm displayed offer",34)
 local cancel=widget("TextButton","Cancel trade",34)
 local status=widget("TextLabel","",48)
 local current=nil
-local selected=1
+local selectedId=nil
+local editingTrade=nil
 local function quantities(value)
 	return string.format("%d ore / %d coins",value.ore or 0,value.coins or 0)
+end
+local function selectedPeer()
+	if not current then return nil end
+	for _,p in current.peers do if p.id==selectedId then return p end end
+	return nil
+end
+local function enable(button,enabled)
+	button.Active=enabled
+	button.AutoButtonColor=enabled
+	button.TextTransparency=if enabled then 0 else 0.5
+end
+local function draftMatches(t)
+	return t~=nil and tonumber(ore.Text)==(t.own.ore or 0) and tonumber(coins.Text)==(t.own.coins or 0)
 end
 local function draw()
 	if not current then return end
 	balance.Text="You own: "..quantities(current.balance)
-	if selected>#current.peers then selected=1 end
-	local target=current.peers[selected]
-	peer.Text=if target then "Nearby: "..target.name.." (tap to cycle)" else "No nearby players"
+	local target=selectedPeer()
+	if selectedId~=nil and not target then selectedId=nil end
+	peer.Text=if target then "Nearby: "..target.name.." (tap to cycle)" else (if #current.peers>0 then "Tap to select a nearby player" else "No nearby players")
 	local p=current.invite
-	incoming.Text=if p then (if p.incoming then "From: " else "Sent to: ")..p.peer else "No invitation"
+	incoming.Text=if p then (if p.incoming then "From: " else "Sent to: ")..p.peer..string.format(" (%ds)",p.remaining) else "No invitation"
 	local t=current.trade
-	offerInfo.Text=if t then string.format("With %s | Revision %d\nYou: %s%s\nThem: %s%s",t.peer,t.revision,quantities(t.own),if t.approved then " ✓" else "",quantities(t.other),if t.otherApproved then " ✓" else "") else "No active trade"
+	local nextId=t and t.id
+	if editingTrade~=nextId then
+		editingTrade=nextId
+		ore.Text=tostring(t and t.own.ore or 0)
+		coins.Text=tostring(t and t.own.coins or 0)
+	end
+	offerInfo.Text=if t then string.format("With %s | Rev %d | %ds\nYou: %s%s\nThem: %s%s",t.peer,t.revision,t.remaining,quantities(t.own),if t.approved then " ✓" else "",quantities(t.other),if t.otherApproved then " ✓" else "") else "No active trade"
 	status.Text=current.notice
+	enable(invite,target~=nil and p==nil and t==nil)
+	enable(join,p~=nil and p.incoming)
+	enable(decline,p~=nil)
+	enable(update,t~=nil)
+	enable(confirm,draftMatches(t) and not (t and t.approved))
+	enable(cancel,t~=nil)
+	confirm.Text=if t and not draftMatches(t) then "Set your edited offer first" elseif t and t.approved then "Waiting for partner" else "Confirm displayed offer"
 end
-peer.Activated:Connect(function() if current and #current.peers>0 then selected=selected%#current.peers+1; draw() end end)
+peer.Activated:Connect(function()
+	if not current or #current.peers==0 then return end
+	local index=0
+	for i,p in current.peers do if p.id==selectedId then index=i; break end end
+	selectedId=current.peers[index%#current.peers+1].id
+	draw()
+end)
 invite.Activated:Connect(function()
-	local target=current and current.peers[selected]
-	if target then request:FireServer("invite",target.id) end
+	local target=selectedPeer()
+	if target and not current.invite and not current.trade then request:FireServer("invite",target.id) end
 end)
 join.Activated:Connect(function()
 	local p=current and current.invite
@@ -77,15 +110,17 @@ end)
 update.Activated:Connect(function()
 	local t=current and current.trade
 	local a,b=tonumber(ore.Text),tonumber(coins.Text)
-	if t and a and b then request:FireServer("offer",t.id,t.revision,a,b) end
+	if t and a and b and a%1==0 and b%1==0 and a>=0 and a<=100 and b>=0 and b<=1000 then request:FireServer("offer",t.id,t.revision,a,b) end
 end)
 confirm.Activated:Connect(function()
 	local t=current and current.trade
-	if t then request:FireServer("confirm",t.id,t.revision) end
+	if t and not t.approved and draftMatches(t) then request:FireServer("confirm",t.id,t.revision) end
 end)
 cancel.Activated:Connect(function()
 	local t=current and current.trade
 	if t then request:FireServer("cancel",t.id) end
 end)
+ore:GetPropertyChangedSignal("Text"):Connect(draw)
+coins:GetPropertyChangedSignal("Text"):Connect(draw)
 state.OnClientEvent:Connect(function(nextState) current=nextState; draw() end)
 request:FireServer("refresh")
