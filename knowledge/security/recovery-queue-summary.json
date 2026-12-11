@@ -1,17 +1,17 @@
 {
   "revision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
-  "intakeCommit": "2b48a04b02822b091fde5f1d79924efc46351e74",
+  "intakeCommit": "8ef052c734f3457e6573c931faff346587e0614d",
   "entries": 779,
   "counts": {
     "creator-permission-review": 1,
     "scriptless-rights-review": 25,
-    "code-and-rights-review": 370,
-    "code-review-signals": 280,
+    "code-and-rights-review": 369,
+    "code-review-signals": 276,
     "parse-quarantine": 22,
     "independent-counterpart": 23,
-    "source-derived": 58
+    "source-derived": 63
   },
-  "remaining": 698,
-  "method": "Prior projected queue updated against four confirmed source IDs and matching SHA-256; no full planner rerun.",
-  "notice": "Review priority only; no safety or rights approval. Remaining named candidate Training Facility has explicit third-party map rights blocker."
+  "remaining": 693,
+  "method": "Prior local 116-entry-coverage queue checked for the nine newly mapped IDs across two passes; move four permission candidates, one code-and-rights review and four signal-review records to source-derived. No full planner rerun.",
+  "notice": "Review priority only; no safety or rights approval. Training Facility remains blocked by third-party rights."
 }

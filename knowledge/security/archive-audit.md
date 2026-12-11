@@ -14,3 +14,6 @@ The local projected-ledger reproduction of the queue algorithm completed against
 
 ## Updated queue
 Six confirmed new source-derived records moved from prior queue. 702 remain: 5 permission candidates, 25 scriptless rights review, 370 code and rights review, 280 signal review, 22 parse quarantine. New geometry verification: `python tools/verify_gamerkreep_geometry.py` in repository clone. Source manifests carry packed SHA-256; local source data FNV matched committed geometry. Full clone verifier and Studio execution pending.
+
+## Community creator-release recovery
+Five additional source-associated entries moved into the source-derived category; 693 unmatched records remain: 1 named permission candidate with third-party rights blocker, 25 scriptless rights review, 369 code and rights review, 276 signal review, 22 parse quarantine. Five XML files and their embedded scripts, block coordinates, rotation matrices, colors and packed fingerprints were checked from committed contents. Extended `tools/verify_gamerkreep_geometry.py` to cover `games/community-releases` and optional client scripts. Full local clone verifier and Studio pending.

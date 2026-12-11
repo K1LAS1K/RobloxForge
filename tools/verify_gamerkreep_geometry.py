@@ -1,4 +1,4 @@
-"""Verify new GamerKreep geometry manifests and XML without running game code."""
+"""Verify packed creator-release geometry manifests and XML without running game code."""
 import hashlib,json,re,struct
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -25,7 +25,7 @@ def check(m):
     require(fnv(data)==geometry["packedGeometryFNV1a"],"geometry fingerprint")
     tree=ET.parse(ROOT/m["path"]).getroot()
     instances=list(tree.iter("Item"))
-    require(all(x.attrib["class"] in {"Workspace","Model","Part","SpawnLocation","ServerScriptService","Script"} for x in instances),"unexpected instance")
+    require(all(x.attrib["class"] in {"Workspace","Model","Part","SpawnLocation","ServerScriptService","Script","StarterPlayer","StarterPlayerScripts","LocalScript"} for x in instances),"unexpected instance")
     blocks=[x for x in instances if x.attrib["class"]=="Part"]
     require(len(blocks)==len(parts),"XML block count")
     for node,row in zip(blocks,parts):
@@ -44,8 +44,14 @@ def check(m):
     src=scripts[0].find("Properties/ProtectedString[@name='Source']").text
     require(src==(ROOT/m["serverSource"]).read_text(encoding="utf-8"),"source embedding")
     require(not re.search(r"loadstring\s*\(|\brequire\s*\(|HttpService|DataStoreService|MarketplaceService|TeleportService|rbxassetid://",src),"prohibited capability")
+    clients=[x for x in instances if x.attrib["class"]=="LocalScript"]
+    require(len(clients)==int(bool(m.get("clientSource"))),"client script count")
+    if clients:
+        src=clients[0].find("Properties/ProtectedString[@name='Source']").text
+        require(src==(ROOT/m["clientSource"]).read_text(encoding="utf-8"),"client embedding")
+        require(not re.search(r"loadstring\s*\(|\brequire\s*\(|HttpService|DataStoreService|MarketplaceService|TeleportService|rbxassetid://",src),"prohibited client capability")
     return len(parts)
 def main():
-    entries=[m for m in read("games/gamerkreep/catalog.json")["games"] if "geometryPackedSHA256" in m or "rotationGeometryPackedSHA256" in m]
+    entries=[m for name in ("gamerkreep","community-releases") for m in read(f"games/{name}/catalog.json")["games"] if "geometryPackedSHA256" in m or "rotationGeometryPackedSHA256" in m]
     for m in entries:print(m["id"],check(m),"source blocks verified; Studio pending")
 if __name__=="__main__":main()
