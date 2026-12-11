@@ -25,7 +25,9 @@
         "dialogue-session",
         "faction-reputation",
         "grid-path",
-        "spatial-index"
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision"
       ]
     },
     {
@@ -43,7 +45,9 @@
         "remote-router",
         "value-label",
         "grid-path",
-        "spatial-index"
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision"
       ]
     },
     {
@@ -124,7 +128,9 @@
         "remote-router",
         "value-label",
         "grid-path",
-        "spatial-index"
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision"
       ]
     },
     {
@@ -154,7 +160,9 @@
         "value-label",
         "dialogue-session",
         "grid-path",
-        "spatial-index"
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision"
       ]
     },
     {
@@ -214,7 +222,9 @@
         "dialogue-session",
         "faction-reputation",
         "grid-path",
-        "spatial-index"
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision"
       ]
     }
   ]

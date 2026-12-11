@@ -72,3 +72,5 @@ Use Forge Dist to assemble only allowlisted original example builds. Record buil
 DialogueSession choice IDs are not action authorization. Validate current player/NPC/session, proximity, rate and quest prerequisites before accepting; keep action execution server-owned. FactionReputation applies bounded atomic changes within one reputation object only. Do not claim cross-module durability or Studio validation.
 
 Use GridPath only for bounded uniform-cost static grids and distinguish budget exhaustion from unreachable goals. SpatialIndex contains caller-owned 2D positions; update and remove actors explicitly. Validate server gameplay, line of sight, height and engine path traversal separately. Profile before scaling; no runtime performance claims from CLI tests.
+
+WaypointCursor reports sampled route progress or lack of improvement; it does not validate traversal or move an actor. NpcDecision emits intent only. Keep hit validation, movement, cooldowns, perception and target eligibility in trusted engine integration. Do not claim working NPC AI from pure state tests alone.

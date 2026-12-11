@@ -73,6 +73,9 @@ jobs:
       - name: Run original dialogue composition spec
         run: '"$RUNNER_TEMP/luau/luau" library/systems/DialogueComposition.spec.luau'
 
+      - name: Run original navigation composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/world/NavigationComposition.spec.luau'
+
       - name: Compile original control arena scripts
         run: |
           "$RUNNER_TEMP/luau/luau-compile" templates/control-arena/Arena.server.luau > /dev/null

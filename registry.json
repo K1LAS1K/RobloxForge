@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "2.3.0",
+  "projectVersion": "2.4.0",
   "modules": [
     {
       "id": "inventory",
@@ -1123,6 +1123,42 @@
         "query(x,z,radius,limit)"
       ],
       "summary": "Bounded spatial hash with deterministic radius queries and entity cleanup.",
+      "docs": "library/world/README.md"
+    },
+    {
+      "id": "waypoint-cursor",
+      "path": "library/world/WaypointCursor.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/WaypointCursor.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(points,tolerance,stallSeconds)",
+        "snapshot()",
+        "update(position,now)"
+      ],
+      "summary": "Bounded route cursor with waypoint arrival and lack-of-progress detection.",
+      "docs": "library/world/README.md"
+    },
+    {
+      "id": "npc-decision",
+      "path": "library/world/NpcDecision.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/NpcDecision.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(aggro,attack,leash,forgetSeconds)",
+        "snapshot()",
+        "step(observation,now)"
+      ],
+      "summary": "Deterministic NPC patrol, chase, attack, search, return and death decisions.",
       "docs": "library/world/README.md"
     }
   ],

@@ -44,3 +44,5 @@ All original registered modules now have API signature metadata in registry.json
 [Dialogue and reputation](../library/systems/README.md#dialogue-and-reputation): bounded branching NPC conversations and server-owned faction scores. No NPC engine, text filtering service integration, persistence or durable rewards.
 
 [GridPath and SpatialIndex](../library/world/README.md) supply bounded pure navigation and entity lookup; no engine controller or physics verification.
+
+[WaypointCursor and NpcDecision](../library/world/README.md#npc-decisions-and-route-progression) are bounded pure state utilities for navigation and NPC intent. The caller implements actual movement, perception and combat authorization.

@@ -187,3 +187,7 @@ Two original server-owned systems support bounded NPC dialogue graphs, stale-cho
 ## RobloxForge 2.3 — grid navigation and spatial queries
 
 [World primitives](library/world/README.md) add bounded deterministic shortest-path search and an entity spatial hash with radius queries. Two pure specs, six genre presets expanded, 61 registered modules. 2.2 Linux tests/build and Windows build succeeded; macOS was cancelled. 2.3 CI pending. No engine NPC controller, pathfinding service integration, imported games or Studio testing.
+
+## RobloxForge 2.4 — NPC decisions and route progression
+
+[World primitives](library/world/README.md) add WaypointCursor and NpcDecision for deterministic bounded route progression, stalled movement detection and six NPC decision states. Two pure specs and a four-module composition spec; 63 registered modules and five expanded genre presets. 2.3 Linux tests/build and Windows build succeeded; macOS cancelled. No engine NPC controller, movement implementation, imported games or Studio gameplay testing.
