@@ -1,0 +1,18 @@
+{
+  "id": "bomboozled",
+  "path": "games/scalewreck/bomboozled/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0723",
+  "sourcePath": "2022/ScalewreckTeam - Bomboozled.rbxl",
+  "sourceSHA256": "cee059a5f8d95f1bb448078e0e896e95c37d7d04b74caa8dbc2f1b8e7d30c03d",
+  "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+  "sourcePartsRetained": 7,
+  "originalScriptSlots": 26,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+  "verification": "Selected primitive geometry extracted from supplied binary; XML embedding checked; Studio pending",
+  "description": "Original two-level arena shell, intermission, hot-potato tag elimination and winner scoring.",
+  "limitations": "Original shop, badges, lobby decoration, animation, sounds and admin/data systems omitted; minimum two players.",
+  "review": "RoundModule and GameLogic: 15s intermission, 25s bomb countdown, contestant list, one holder eliminated each cycle.",
+  "serverSource": "games/scalewreck/bomboozled/Runtime.server.luau"
+}

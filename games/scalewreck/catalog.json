@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+  "games": [
+    {
+      "id": "bomboozled",
+      "path": "games/scalewreck/bomboozled/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0723",
+      "sourcePath": "2022/ScalewreckTeam - Bomboozled.rbxl",
+      "sourceSHA256": "cee059a5f8d95f1bb448078e0e896e95c37d7d04b74caa8dbc2f1b8e7d30c03d",
+      "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+      "sourcePartsRetained": 7,
+      "originalScriptSlots": 26,
+      "originalScriptsCopied": 0,
+      "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+      "verification": "Selected primitive geometry extracted from supplied binary; XML embedding checked; Studio pending",
+      "description": "Original two-level arena shell, intermission, hot-potato tag elimination and winner scoring.",
+      "limitations": "Original shop, badges, lobby decoration, animation, sounds and admin/data systems omitted; minimum two players.",
+      "review": "RoundModule and GameLogic: 15s intermission, 25s bomb countdown, contestant list, one holder eliminated each cycle.",
+      "serverSource": "games/scalewreck/bomboozled/Runtime.server.luau"
+    },
+    {
+      "id": "decay-world",
+      "path": "games/scalewreck/decay-world/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0724",
+      "sourcePath": "2022/ScalewreckTeam - Decay World.rbxl",
+      "sourceSHA256": "92befa0cdc95f028600b6203d0a2b015589956ee6bedd06dcc53308c7243db19",
+      "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+      "sourcePartsRetained": 5,
+      "originalScriptSlots": 24,
+      "originalScriptsCopied": 0,
+      "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+      "verification": "Selected primitive geometry extracted from supplied binary; XML embedding checked; Studio pending",
+      "description": "Original large walled arena and team-based NPC sandbox with spawn controls and cleanup.",
+      "limitations": "Simplified block bots, no original humanoid models, weapons, animations or pathfinding; original ceiling omitted.",
+      "review": "BotHandler, MainLogic and selected Puncher/Gunner/Jetpack module logic: team opposition, attacks, population and clear units.",
+      "serverSource": "games/scalewreck/decay-world/Runtime.server.luau"
+    },
+    {
+      "id": "robot-raid",
+      "path": "games/scalewreck/robot-raid/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0726",
+      "sourcePath": "2022/ScalewreckTeam - Robot Raid.rbxl",
+      "sourceSHA256": "68544af0ca59b2d842878de4d7ab87fb0dd73580a5b5cceafdcb4f020226623b",
+      "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+      "sourcePartsRetained": 6,
+      "originalScriptSlots": 66,
+      "originalScriptsCopied": 0,
+      "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+      "verification": "Selected primitive geometry extracted from supplied binary; XML embedding checked; Studio pending",
+      "description": "Selected original factory office geometry; co-op survival waves, server-owned target validation, bounded bots and hit scoring.",
+      "limitations": "One factory room and floor section, not the full map. Original weapon framework, teleport, purchases, persistence, rig assets and audio excluded.",
+      "review": "GameLogic, GameModule and RobotManual: cooperative waves and robot health, speed, damage presets; original external service dependencies excluded.",
+      "serverSource": "games/scalewreck/robot-raid/Runtime.server.luau"
+    }
+  ]
+}

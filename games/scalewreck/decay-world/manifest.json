@@ -1,0 +1,18 @@
+{
+  "id": "decay-world",
+  "path": "games/scalewreck/decay-world/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0724",
+  "sourcePath": "2022/ScalewreckTeam - Decay World.rbxl",
+  "sourceSHA256": "92befa0cdc95f028600b6203d0a2b015589956ee6bedd06dcc53308c7243db19",
+  "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+  "sourcePartsRetained": 5,
+  "originalScriptSlots": 24,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+  "verification": "Selected primitive geometry extracted from supplied binary; XML embedding checked; Studio pending",
+  "description": "Original large walled arena and team-based NPC sandbox with spawn controls and cleanup.",
+  "limitations": "Simplified block bots, no original humanoid models, weapons, animations or pathfinding; original ceiling omitted.",
+  "review": "BotHandler, MainLogic and selected Puncher/Gunner/Jetpack module logic: team opposition, attacks, population and clear units.",
+  "serverSource": "games/scalewreck/decay-world/Runtime.server.luau"
+}

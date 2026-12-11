@@ -1,0 +1,18 @@
+{
+  "id": "robot-raid",
+  "path": "games/scalewreck/robot-raid/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0726",
+  "sourcePath": "2022/ScalewreckTeam - Robot Raid.rbxl",
+  "sourceSHA256": "68544af0ca59b2d842878de4d7ab87fb0dd73580a5b5cceafdcb4f020226623b",
+  "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+  "sourcePartsRetained": 6,
+  "originalScriptSlots": 66,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+  "verification": "Selected primitive geometry extracted from supplied binary; XML embedding checked; Studio pending",
+  "description": "Selected original factory office geometry; co-op survival waves, server-owned target validation, bounded bots and hit scoring.",
+  "limitations": "One factory room and floor section, not the full map. Original weapon framework, teleport, purchases, persistence, rig assets and audio excluded.",
+  "review": "GameLogic, GameModule and RobotManual: cooperative waves and robot health, speed, damage presets; original external service dependencies excluded.",
+  "serverSource": "games/scalewreck/robot-raid/Runtime.server.luau"
+}

@@ -1,0 +1,63 @@
+<roblox version="4"><Item class="Workspace" referent="RBX8"><Properties><string name="Name">Workspace</string></Properties><Item class="Model" referent="RBX6"><Properties><string name="Name">RecoveredGeometry</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Grass</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>500</X><Y>32</Y><Z>500</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-15</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4289352960</Color3uint8></Properties></Item><Item class="Part" referent="RBX2"><Properties><string name="Name">EastWall</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>52</X><Y>185</Y><Z>500</Z></Vector3><CoordinateFrame name="CFrame"><X>276</X><Y>92.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284702562</Color3uint8></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">SouthWall</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>52</X><Y>185</Y><Z>500</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>92.5</Y><Z>-276</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284702562</Color3uint8></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">NorthWall</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>52</X><Y>185</Y><Z>500</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>92.5</Y><Z>276</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284702562</Color3uint8></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">WestWall</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>52</X><Y>185</Y><Z>500</Z></Vector3><CoordinateFrame name="CFrame"><X>-276</X><Y>92.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284702562</Color3uint8></Properties></Item></Item><Item class="SpawnLocation" referent="RBX7"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>8</X><Y>1</Y><Z>8</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>1.5</Y><Z>-24</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX10"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX9"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local rng=Random.new();local bots={};local count=0;local owned={}
+local colors={Color3.fromRGB(227,83,82),Color3.fromRGB(65,153,229)}
+local station=part("Population",Vector3.new(8,2,2),Vector3.new(0,2,-16),Color3.fromRGB(64,88,114));local text=label(station,"0 / 40 units")
+local function remove(p)
+ local b=bots[p];if not b then return end
+ bots[p]=nil;count-=1;owned[b.owner]=math.max(0,(owned[b.owner] or 1)-1);p:Destroy()
+end
+local function spawn(owner,team,kind)
+ if count&gt;=40 or (owned[owner] or 0)&gt;=12 then return end
+ local ranged=kind=="Ranged";local p=part(kind,Vector3.new(3,3,3),Vector3.new((team==1 and -1 or 1)*rng:NextNumber(10,35),2.5,rng:NextNumber(5,35)),colors[team]);p.CanCollide=false
+ bots[p]={owner=owner,team=team,hp=ranged and 60 or 100,range=ranged and 30 or 5,damage=ranged and 8 or 15,speed=ranged and 8 or 12,next=0};count+=1;owned[owner]=(owned[owner] or 0)+1
+end
+for team=1,2 do for i,kind in ipairs({"Melee","Ranged"}) do
+ local p=part((team==1 and "Red " or "Blue ")..kind,Vector3.new(7,1,6),Vector3.new((team==1 and -1 or 1)*12,1.5,-12+i*8),colors[team])
+ prompt(p,"Spawn unit",function(pl) spawn(pl,team,kind) end)
+end end
+prompt(part("Clear your units",Vector3.new(8,1,6),Vector3.new(0,1.5,-8),Color3.fromRGB(93,122,140)),"Clear",function(pl) for p,b in pairs(bots) do if b.owner==pl then remove(p) end end end)
+Players.PlayerRemoving:Connect(function(pl) for p,b in pairs(bots) do if b.owner==pl then remove(p) end end;owned[pl]=nil end)
+while world.Parent do
+ local dt=math.min(task.wait(.15),.3);local now=os.clock()
+ for p,b in pairs(bots) do
+  if not p.Parent or b.hp&lt;=0 then remove(p) else
+   local nearest,dist=nil,math.huge
+   for q,c in pairs(bots) do if c.team~=b.team and c.hp&gt;0 then local d=(q.Position-p.Position).Magnitude;if d&lt;dist then nearest,dist=q,d end end end
+   if nearest then
+    if dist&gt;b.range then local d=nearest.Position-p.Position;if d.Magnitude&gt;.01 then p.Position+=d.Unit*math.min(b.speed*dt,d.Magnitude) end
+    elseif now&gt;=b.next then b.next=now+.8;local target=bots[nearest];if target then target.hp-=b.damage;if target.hp&lt;=0 then remove(nearest) end end end
+   end
+  end
+ end
+ text.Text=("%d / 40 units | Red vs Blue"):format(count)
+end
+</ProtectedString></Properties></Item></Item></roblox>

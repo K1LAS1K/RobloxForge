@@ -8764,11 +8764,13 @@
       "path": "2022/ScalewreckTeam - Autophobia.rbxl",
       "assetReferenceOccurrences": 76,
       "distinctAssetIDs": 54,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator public reuse statement for named game (Dec 25 2024); exact official snapshot and third-party rights not established",
+      "review": "Source ZIP reopened, SHA-256 and script classes inspected; selected behavior review pending",
       "release": {
         "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "blocker": "geometry and gameplay recovery pending; no raw source upload",
+        "sourceSHA256": "f5b23866204532b61268b0d3a14023f4aee1136eb04d7361c5f23d43a8d82a13",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634"
       }
     },
     {
@@ -8776,11 +8778,15 @@
       "path": "2022/ScalewreckTeam - Bomboozled.rbxl",
       "assetReferenceOccurrences": 30,
       "distinctAssetIDs": 30,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam grants reuse of named game in Dec 25 2024 forum post; mirror identity and third-party assets not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics read, primitive geometry extracted; all original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/bomboozled/Game.rbxlx",
+        "sourceSHA256": "cee059a5f8d95f1bb448078e0e896e95c37d7d04b74caa8dbc2f1b8e7d30c03d",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/bomboozled/manifest.json"
       }
     },
     {
@@ -8788,11 +8794,15 @@
       "path": "2022/ScalewreckTeam - Decay World.rbxl",
       "assetReferenceOccurrences": 35,
       "distinctAssetIDs": 28,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam grants reuse of named game in Dec 25 2024 forum post; mirror identity and third-party assets not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics read, primitive geometry extracted; all original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/decay-world/Game.rbxlx",
+        "sourceSHA256": "92befa0cdc95f028600b6203d0a2b015589956ee6bedd06dcc53308c7243db19",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/decay-world/manifest.json"
       }
     },
     {
@@ -8800,11 +8810,13 @@
       "path": "2022/ScalewreckTeam - Empire Conquest.rbxl",
       "assetReferenceOccurrences": 69,
       "distinctAssetIDs": 65,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator public reuse statement for named game (Dec 25 2024); exact official snapshot and third-party rights not established",
+      "review": "Source ZIP reopened, SHA-256 and script classes inspected; selected behavior review pending",
       "release": {
         "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "blocker": "geometry and gameplay recovery pending; no raw source upload",
+        "sourceSHA256": "cd9227c6f5bbc6890eab6ab1f7da9bac889df8a59fe94292eaffcd1184dcf374",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634"
       }
     },
     {
@@ -8812,11 +8824,15 @@
       "path": "2022/ScalewreckTeam - Robot Raid.rbxl",
       "assetReferenceOccurrences": 410,
       "distinctAssetIDs": 133,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam grants reuse of named game in Dec 25 2024 forum post; mirror identity and third-party assets not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics read, primitive geometry extracted; all original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/robot-raid/Game.rbxlx",
+        "sourceSHA256": "68544af0ca59b2d842878de4d7ab87fb0dd73580a5b5cceafdcb4f020226623b",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/robot-raid/manifest.json"
       }
     },
     {
@@ -8944,11 +8960,13 @@
       "path": "2024/ScalewreckTeam - Tenfold.rbxl",
       "assetReferenceOccurrences": 202,
       "distinctAssetIDs": 107,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator public reuse statement for named game (Dec 25 2024); exact official snapshot and third-party rights not established",
+      "review": "Source ZIP reopened, SHA-256 and script classes inspected; selected behavior review pending",
       "release": {
         "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "blocker": "geometry and gameplay recovery pending; no raw source upload",
+        "sourceSHA256": "a9021af77561d3d408970b4f90eabf6717379bf7962630ab75e35fa84e497629",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634"
       }
     },
     {

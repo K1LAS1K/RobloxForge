@@ -1,0 +1,79 @@
+<roblox version="4"><Item class="Workspace" referent="RBX9"><Properties><string name="Name">Workspace</string></Properties><Item class="Model" referent="RBX7"><Properties><string name="Name">RecoveredGeometry</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">FactoryFloor</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>97</X><Y>1</Y><Z>225</Z></Vector3><CoordinateFrame name="CFrame"><X>-145.76</X><Y>5.5</Y><Z>120.48</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284702562</Color3uint8></Properties></Item><Item class="Part" referent="RBX2"><Properties><string name="Name">RoomWallNorth</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>39</X><Y>19</Y><Z>2</Z></Vector3><CoordinateFrame name="CFrame"><X>-174.76</X><Y>15.5</Y><Z>58.98</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293515994</Color3uint8></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">RoomWallEastTop</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1</X><Y>9</Y><Z>48</Z></Vector3><CoordinateFrame name="CFrame"><X>-155.76</X><Y>20.5</Y><Z>33.98</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293515994</Color3uint8></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">RoomWallEast</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1</X><Y>10</Y><Z>25</Z></Vector3><CoordinateFrame name="CFrame"><X>-155.76</X><Y>11</Y><Z>33.48</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293515994</Color3uint8></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">RoomWallSouth</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>39</X><Y>19</Y><Z>2</Z></Vector3><CoordinateFrame name="CFrame"><X>-174.76</X><Y>15.5</Y><Z>8.98</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293515994</Color3uint8></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">RoomWallWest</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1</X><Y>19</Y><Z>48</Z></Vector3><CoordinateFrame name="CFrame"><X>-193.76</X><Y>15.5</Y><Z>33.98</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4293515994</Color3uint8></Properties></Item></Item><Item class="SpawnLocation" referent="RBX8"><Properties><string name="Name">FactorySpawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>-175</X><Y>6.5</Y><Z>34</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX11"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX10"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local rng=Random.new();local bots={};local wave=0;local count=0
+local center=Vector3.new(-175,8,34)
+local board=part("Wave status",Vector3.new(6,2,1),Vector3.new(-175,10,14),Color3.fromRGB(61,89,125));local text=label(board,"Waiting")
+local function remove(p) if bots[p] then bots[p]=nil;count-=1;p:Destroy() end end
+local function setup(pl)
+ stat(pl,"Hits");stat(pl,"Robots")
+ local function give(c)
+  local h=c:WaitForChild("Humanoid",10);local bag=pl:WaitForChild("Backpack",10)
+  if not h or not bag or pl.Character~=c then return end
+  local tool=Instance.new("Tool");tool.Name="Practice Blaster";tool.RequiresHandle=false;tool.CanBeDropped=false
+  local last=-math.huge
+  tool.Activated:Connect(function()
+   local r=root(pl);local now=os.clock()
+   if not r or tool.Parent~=c or pl.Character~=c or now-last&lt;.45 then return end
+   last=now;local params=RaycastParams.new();params.FilterType=Enum.RaycastFilterType.Exclude;params.FilterDescendantsInstances={c}
+   local hit=workspace:Raycast(r.Position+Vector3.new(0,1,0),r.CFrame.LookVector*80,params)
+   local bot=hit and bots[hit.Instance]
+   if bot then stat(pl,"Hits").Value+=1;bot.hp-=25;if bot.hp&lt;=0 then stat(pl,"Robots").Value+=1;remove(hit.Instance) end end
+  end)
+  tool.Parent=bag
+ end
+ pl.CharacterAdded:Connect(give);if pl.Character then task.spawn(give,pl.Character) end
+end
+Players.PlayerAdded:Connect(setup);for _,p in ipairs(Players:GetPlayers()) do setup(p) end
+local function eligible()
+ local a={};for _,p in ipairs(Players:GetPlayers()) do local r,h=root(p);if r and math.abs(r.Position.X-center.X)&lt;18 and math.abs(r.Position.Z-center.Z)&lt;23 and math.abs(r.Position.Y-center.Y)&lt;12 then table.insert(a,{r=r,h=h}) end end;return a
+end
+local nextWave=0
+while world.Parent do
+ local dt=math.min(task.wait(.15),.3);local now=os.clock();local targets=eligible()
+ if #targets==0 then for p in pairs(bots) do remove(p) end;wave=0;nextWave=now+3;text.Text="Enter factory room"
+ else
+  if count==0 and now&gt;=nextWave then
+   wave+=1;local n=math.min(4+wave,14)
+   for i=1,n do local p=part("Robot",Vector3.new(3,3,3),center+Vector3.new(rng:NextNumber(-14,14),0,rng:NextNumber(-19,19)),Color3.fromRGB(225,99,76));p.CanCollide=false;p.CanTouch=false;bots[p]={hp=math.min(50+wave*10,250),attack=0,born=now};count+=1 end
+  end
+  for p,b in pairs(bots) do
+   if now-b.born&gt;100 then remove(p) else
+    local target,dist=nil,math.huge;for _,t in ipairs(targets) do local d=(t.r.Position-p.Position).Magnitude;if d&lt;dist then target,dist=t,d end end
+    if target then
+     if dist&gt;4 then local d=Vector3.new(target.r.Position.X-p.Position.X,0,target.r.Position.Z-p.Position.Z);if d.Magnitude&gt;.1 then local step=d.Unit*math.min(7*dt,d.Magnitude);local params=RaycastParams.new();params.FilterType=Enum.RaycastFilterType.Exclude;params.FilterDescendantsInstances={world,target.r.Parent};if not workspace:Raycast(p.Position,step,params) then p.Position+=step end end
+     elseif now&gt;=b.attack then b.attack=now+1;target.h:TakeDamage(10) end
+    end
+   end
+  end
+  if count==0 then if nextWave&lt;=now then nextWave=now+4 end;text.Text=("Wave %d complete"):format(wave) else text.Text=("Wave %d | %d robots"):format(wave,count) end
+ end
+end
+</ProtectedString></Properties></Item></Item></roblox>
