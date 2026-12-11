@@ -78,3 +78,5 @@ WaypointCursor reports sampled route progress or lack of improvement; it does no
 Guard Escape illustrates original server-owned kinematic sentinel navigation. It is not a general Humanoid controller or competitive anti-cheat. Use its local Studio acceptance checklist and distinguish actual gameplay verification from Rojo compilation.
 
 TradeLedger is a single authoritative in-memory multi-account object, separate from ResourceLedger. Cancel sessions before account removal/reuse; bind session generation and identity, validate consent and rate limits. QuestReward assumes the original private non-yielding ObjectiveSet and ResourceLedger contracts. Neither system is a persistent or real-money transaction service.
+
+Use one private TradeCoordinator per TradeLedger. Its monotonic session IDs and revisions are not authentication. Authorize invitation consent before open, derive actor from server connection, validate eligibility and rate limits; call disconnect before removing account and periodically purge via count(now). Account generations invalidate old TradeSession objects, but do not provide persistent exactly-once settlement.

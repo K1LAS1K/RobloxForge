@@ -28,7 +28,7 @@
         "spatial-index",
         "waypoint-cursor",
         "npc-decision",
-        "trade-session",
+        "trade-coordinator",
         "quest-reward"
       ]
     },
@@ -180,7 +180,7 @@
         "team-roster",
         "dialogue-session",
         "faction-reputation",
-        "trade-session"
+        "trade-coordinator"
       ]
     },
     {
@@ -230,7 +230,7 @@
         "spatial-index",
         "waypoint-cursor",
         "npc-decision",
-        "trade-session",
+        "trade-coordinator",
         "quest-reward"
       ]
     }

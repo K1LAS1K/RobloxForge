@@ -199,3 +199,7 @@ Two original server-owned systems support bounded NPC dialogue graphs, stale-cho
 ## RobloxForge 2.6 — in-memory trading and quest rewards
 
 TradeLedger, TradeSession and QuestReward provide bounded atomic two-account exchange, revision-checked mutual consent and retryable fixed objective rewards. Three pure CLI specs and five expanded genre presets; 66 registered modules. 2.5 Linux tests/build and Windows build succeeded; macOS cancelled. Five-example artifact available. No persistent trading, real-money exchange, imported games or Studio testing.
+
+## RobloxForge 2.7 — bounded trade coordination
+
+TradeCoordinator adds exclusive participant membership, fixed expiry, monotonic session IDs, participant-scoped access and disconnect cleanup. TradeLedger account generations invalidate existing TradeSession objects after account removal/reopen. New pure coordinator spec and account-reuse regression; 67 registered modules. 2.6 Linux tests/build and Windows build passed; macOS cancelled. No persistent trading, cross-server settlement or Studio runtime verification.

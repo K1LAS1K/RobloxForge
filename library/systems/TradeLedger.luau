@@ -16,10 +16,12 @@ function L.new(caps:{[string]:number},capacity:number)
 	end
 	assert(count>0,"resources")
 	local accounts:{[number]:{[string]:number}}={}
+	local generations:{[number]:number}={}
+	local serial=0
 	local total=0
 	local ledger={}
 	function ledger.open(id:number,initial:{[string]:number}):boolean
-		if not validId(id) or accounts[id] or total>=capacity or type(initial)~="table" or getmetatable(initial)~=nil then return false end
+		if not validId(id) or accounts[id] or total>=capacity or serial>=2^53-1 or type(initial)~="table" or getmetatable(initial)~=nil then return false end
 		local values:{[string]:number}={}
 		for key in limits do values[key]=0 end
 		local n=0
@@ -29,6 +31,8 @@ function L.new(caps:{[string]:number},capacity:number)
 			values[key]=value
 		end
 		accounts[id]=values
+		serial+=1
+		generations[id]=serial
 		total+=1
 		return true
 	end
@@ -36,9 +40,14 @@ function L.new(caps:{[string]:number},capacity:number)
 		if not validId(id) or not accounts[id] then return nil end
 		return table.clone(accounts[id])
 	end
+	function ledger.generation(id:number):number?
+		if not validId(id) then return nil end
+		return generations[id]
+	end
 	function ledger.remove(id:number):boolean
 		if not validId(id) or not accounts[id] then return false end
 		accounts[id]=nil
+		generations[id]=nil
 		total-=1
 		return true
 	end

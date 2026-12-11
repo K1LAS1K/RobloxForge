@@ -6,18 +6,29 @@ local function integer(n:any,lo:number,hi:number):boolean
 end
 function T.new(ledger:any,a:number,b:number)
 	assert(integer(a,1,2^53-1) and integer(b,1,2^53-1) and a~=b,"participants")
-	assert(ledger.snapshot(a)~=nil and ledger.snapshot(b)~=nil,"accounts")
+	local generationA,generationB=ledger.generation(a),ledger.generation(b)
+	assert(generationA~=nil and generationB~=nil,"accounts")
 	local offers:{[number]:{[string]:number}}={[a]={},[b]={}}
 	local approvals:{[number]:boolean}={}
 	local revision=1
 	local phase="open"
 	local function participant(id:any):boolean return id==a or id==b end
 	local session={}
+	local function current():boolean
+		if phase~="open" then return false end
+		if ledger.generation(a)~=generationA or ledger.generation(b)~=generationB then
+			phase="cancelled"
+			table.clear(approvals)
+			return false
+		end
+		return true
+	end
 	function session.snapshot()
+		current()
 		return {phase=phase,revision=revision,offers={[a]=table.clone(offers[a]),[b]=table.clone(offers[b])},approved=table.clone(approvals)}
 	end
 	function session.setOffer(id:number,expected:number,raw:any):(boolean,string)
-		if phase~="open" or not participant(id) or expected~=revision then return false,"stale" end
+		if not participant(id) or not current() or expected~=revision then return false,"stale" end
 		if type(raw)~="table" or getmetatable(raw)~=nil then return false,"offer" end
 		local copy:{[string]:number}={}
 		local count=0
@@ -36,7 +47,7 @@ function T.new(ledger:any,a:number,b:number)
 		return true,"ok"
 	end
 	function session.accept(id:number,expected:number):(boolean,string)
-		if phase~="open" or not participant(id) or expected~=revision then return false,"stale" end
+		if not participant(id) or not current() or expected~=revision then return false,"stale" end
 		if next(offers[a])==nil and next(offers[b])==nil then return false,"empty" end
 		approvals[id]=true
 		if not approvals[a] or not approvals[b] then return true,"waiting" end

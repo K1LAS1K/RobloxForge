@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "2.6.0",
+  "projectVersion": "2.7.0",
   "modules": [
     {
       "id": "inventory",
@@ -1176,7 +1176,8 @@
         "open(id,initial)",
         "snapshot(id)",
         "remove(id)",
-        "exchange(a,b,fromA,fromB)"
+        "exchange(a,b,fromA,fromB)",
+        "generation(id)"
       ],
       "summary": "Atomic single-server exchange of bounded resources between two accounts.",
       "docs": "library/systems/README.md"
@@ -1221,6 +1222,32 @@
         "claim()"
       ],
       "summary": "Retryable fixed in-memory quest reward claim after capacity validation.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-coordinator",
+      "path": "library/systems/TradeCoordinator.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "trade-ledger",
+        "trade-session"
+      ],
+      "test": "library/systems/TradeCoordinator.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,Session,capacity,ttl)",
+        "open(a,b,now)",
+        "snapshot(actor,id,now)",
+        "setOffer(actor,id,revision,offer,now)",
+        "accept(actor,id,revision,now)",
+        "cancel(actor,id,now)",
+        "disconnect(actor,now)",
+        "count(now)"
+      ],
+      "summary": "Bounded single-server trade directory with exclusive membership, expiry and session generation.",
       "docs": "library/systems/README.md"
     }
   ],
