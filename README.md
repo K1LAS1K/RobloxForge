@@ -223,3 +223,7 @@ Six original examples built successfully in 2.9 on Linux and Windows, with [down
 ## RobloxForge 3.2 — portable coding-agent context
 
 `python forge.py context --modules trade-invites --output TradeContext.zip` packages exact original source, transitive dependencies, deduplicated contracts, MIT license and source-backed API evidence. Genre selection also supported. Deterministic offline reference ZIP, not a runnable project; no unreviewed archive material or tests executed. Five Python tests and CI export/verify. 69 modules unchanged. 3.1 Linux/Windows and 243 registered API checks passed; macOS cancelled. Studio remains pending.
+
+## RobloxForge 3.3 — version and dependency impact reports
+
+Forge Changes snapshots registered module metadata, source/contract/test hashes and genre membership. Compare snapshots or a baseline with the current checkout; report additions/removals, API edits, authority changes, affected dependent modules and genres. Optional conservative review gate. Six Python tests and CI roundtrip. 69 modules unchanged. 3.2 Linux/Windows passed; macOS cancelled. No behavioral compatibility or Studio guarantees.

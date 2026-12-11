@@ -13,6 +13,7 @@ from forge_doctor import inspect
 from forge_place import build_place
 from forge_api import audit
 from forge_context import export_context
+from forge_changes import snapshot, write_snapshot, read_snapshot, compare
 import subprocess
 import xml.etree.ElementTree as ET
 
@@ -112,6 +113,12 @@ def parser():
     choice.add_argument("--modules", nargs="+")
     choice.add_argument("--genre")
     ctx.add_argument("--output", type=Path)
+    snap = sub.add_parser("snapshot", help="Record registered module metadata and hashes")
+    snap.add_argument("--output", type=Path)
+    diff = sub.add_parser("diff", help="Compare module snapshots and declared dependency impact")
+    diff.add_argument("before", type=Path)
+    diff.add_argument("after", type=Path, nargs="?")
+    diff.add_argument("--check", action="store_true")
     sub.add_parser("wizard", help="Interactively export a source project")
     return p
 
@@ -136,6 +143,15 @@ def main(argv=None, root=ROOT):
         elif a.command in ("plan", "build"):
             result = export(root, genre=a.genre, example=a.example, modules=a.modules,
                             extras=a.add, name=a.name, output=getattr(a, "output", None))
+        elif a.command == "snapshot":
+            result = snapshot(root)
+            if a.output:
+                write_snapshot(a.output, result)
+        elif a.command == "diff":
+            result = compare(read_snapshot(a.before), read_snapshot(a.after) if a.after else snapshot(root))
+            if a.check and result["reviewRequired"]:
+                print(json.dumps(result, indent=2))
+                return 1
         elif a.command == "context":
             result = export_context(root, modules=a.modules, genre=a.genre, output=a.output)
         elif a.command == "api":
@@ -155,7 +171,7 @@ def main(argv=None, root=ROOT):
     except (EOFError, KeyboardInterrupt):
         print("\nCancelled.")
         return 130
-    except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.SubprocessError, ET.ParseError, __import__("zipfile").BadZipFile) as exc:
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, RecursionError, subprocess.SubprocessError, ET.ParseError, __import__("zipfile").BadZipFile) as exc:
         p.exit(2, f"forge: {exc}\n")
     print(json.dumps(result, indent=2))
     return 0

@@ -21,3 +21,5 @@ Use `python forge.py doctor DIRECTORY` before editing an extracted genre/module 
 To create a place file directly from an authored example, install Rojo 7.6.1 and run `python forge.py place --example control-arena --output ControlArena.rbxlx`. See [Forge Place](FORGE-PLACE.md) for scope and limitations.
 
 For an offline source-and-contract reference packet, use `python forge.py context --modules trade-invites --output TradeContext.zip` or `python forge.py context --genre rpg --output RPGContext.zip`. Omit output to inspect the manifest only. See [Forge Context](FORGE-CONTEXT.md); this is not a Rojo starter.
+
+Capture a module baseline with `python forge.py snapshot --output baseline.json`; compare to the current checkout via `python forge.py diff baseline.json --check` or provide a second snapshot. See [Forge Changes](FORGE-CHANGES.md). No automatic migrations or file edits.
