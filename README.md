@@ -163,3 +163,7 @@ All 50 registered modules now have declared API signatures. Three original core 
 ## RobloxForge 1.7 — standalone example exporter
 
 [Forge Example](tools/FORGE-EXAMPLE.md) packages four original templates as independent Rojo source ZIPs with existing game scripts, module dependencies, original license, local model assets where needed, rewritten paths and SHA-256 manifests. Five Python tests; all four examples exported and verified in CI. No new modules or imported games, no Rojo/Studio runtime verification.
+
+## RobloxForge 1.8 — one-command quick start
+
+Use [the unified Forge CLI](tools/FORGE-CLI.md): `python forge.py list`, `python forge.py search QUERY`, `python forge.py wizard`, or `python forge.py build --example control-arena --output Arena.zip`. Windows users can launch the interactive menu by double-clicking forge-wizard.cmd. All exports remain offline and source-only. Six Python tests; no new runtime modules or imported games. Windows launcher and Studio execution remain unverified.

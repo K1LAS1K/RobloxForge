@@ -54,3 +54,5 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 The original Luau runner validates the full dependency graph and local test paths before executing anything, deduplicates shared specs, and reports module coverage separately from unique spec count. Test its orchestration with `python -m unittest discover -s tools -p test_luau_runner.py`.
 
 [Forge Example](FORGE-EXAMPLE.md): export four original wired example projects as independent source ZIPs with local dependencies and hash manifests.
+
+[Unified Forge CLI](FORGE-CLI.md): one entry point for listing, discovery, planning, export and verification, with a Windows interactive launcher.
