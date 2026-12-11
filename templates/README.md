@@ -20,3 +20,5 @@ Use [Forge Example](../tools/FORGE-EXAMPLE.md) to export framework-starter, grid
 [Checkpoint Rally](checkpoint-rally/README.md): original timed two-lap checkpoint course and local scoreboard; Studio pending.
 
 [Crystal Defense](crystal-defense/README.md): cooperative fixed-pad defense, five waves, shared economy and HUD; Studio pending.
+
+[Harvest Valley](harvest-valley/README.md): eight private farms, crop growth, market and personal HUD; Studio pending.

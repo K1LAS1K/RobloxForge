@@ -275,3 +275,7 @@ SplashTargets adds bounded deterministic secondary target selection, integrated 
 ## RobloxForge 4.5 — farming transactions and sessions
 
 FarmPlot and FarmSession compose CropPlot, ResourceLedger and ShopCatalog into bounded private farm slots, seed debit, retryable capacity-safe harvest and fixed-price exchange. Two pure CLI specs, 86 modules and expanded farming/survival/open-world presets. 4.4 Linux/Windows tests and eight example builds passed; macOS cancelled. No durable/offline growth or engine farming example yet.
+
+## RobloxForge 4.6 — Harvest Valley
+
+[Harvest Valley](templates/harvest-valley/README.md) is the ninth original Rojo example: eight private farms, four beds per player, wheat/berry growth, seed purchases, produce sales, growing crop visuals and personal HUD. Five reusable modules, two static export tests and CI compilation/distribution. 86 modules unchanged. 4.5 Linux/Windows passed; macOS cancelled. No Studio gameplay or durable storage verification.

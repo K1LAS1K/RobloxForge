@@ -12,3 +12,5 @@ Supported examples: framework-starter, grid-world (three local static models), c
 Unlike Forge Genre, which exports unconnected reusable modules, Forge Example preserves each authored template's existing game scripts. Only original reviewed templates are supported; no general Rojo project importer. Forge Doctor is for generated module starters, not these examples. Rojo builds and Studio behavior must still be tested separately.
 
 Version 4.1 adds `crystal-defense` as the eighth original example.
+
+Version 4.6 adds `harvest-valley` as the ninth original example.

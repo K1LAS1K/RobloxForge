@@ -20,3 +20,5 @@ The output directory must not exist. All builds finish in temporary storage befo
 3.8 adds Checkpoint Rally as the seventh example.
 
 Version 4.1 adds `crystal-defense` as the eighth original example.
+
+Version 4.6 adds `harvest-valley` as the ninth original example.

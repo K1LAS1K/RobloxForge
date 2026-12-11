@@ -13,3 +13,5 @@ Supported examples: framework-starter, grid-world, crystal-expedition, control-a
 Verification update: Actions run [48700798638](https://github.com/K1LAS1K/RobloxForge/actions/runs/48700798638) successfully built all four original examples with Rojo 7.6.1. Studio gameplay remains unverified. For downloadable distributions see [Forge Dist](FORGE-DIST.md).
 
 Version 4.1 adds `crystal-defense` as the eighth original example.
+
+Version 4.6 adds `harvest-valley` as the ninth original example.

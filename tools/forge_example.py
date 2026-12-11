@@ -47,6 +47,11 @@ EXAMPLES = {
         "extra": {"templates/crystal-defense/Defense.server.luau": "server",
                   "templates/crystal-defense/DefenseHUD.client.luau": "client"},
     },
+    "harvest-valley": {
+        "modules": ("farm-session",),
+        "extra": {"templates/harvest-valley/Harvest.server.luau": "server",
+                  "templates/harvest-valley/HarvestHUD.client.luau": "client"},
+    },
     "control-arena": {
         "modules": ("capture-point", "team-roster", "team-score"),
         "extra": {"templates/control-arena/Arena.server.luau": "server",
