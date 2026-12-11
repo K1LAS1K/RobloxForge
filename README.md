@@ -207,3 +207,7 @@ TradeCoordinator adds exclusive participant membership, fixed expiry, monotonic 
 ## RobloxForge 2.8 — trade invitation consent
 
 TradeInvites adds recipient-only acceptance and decline, sender withdrawal, one pending invitation per participant, expiry, account-incarnation checks and one-time handoff to TradeCoordinator. One integrated pure CLI spec, 68 registered modules, three expanded genre selections. 2.7 Linux tests/build and Windows build passed; macOS cancelled. No remote transport, persistent trading or Studio tests.
+
+## RobloxForge 2.9 — Trade Plaza example
+
+[Trade Plaza](templates/trade-plaza/README.md) integrates the original trade invitation, coordination, consent and ledger modules with bounded server RemoteEvent requests, proximity checks, fictional resources and a two-client HUD. Sixth allowlisted source example; distribution and Rojo build automatically include it. Two wiring tests and template script compilation. 68 registered modules unchanged. 2.8 Linux tests/build and Windows succeeded; macOS cancelled. Studio multiplayer verification pending; no archive import or real-money transactions.

@@ -14,3 +14,5 @@ Choose one template for a new project. These are not a monolithic RobloxForge ga
 Use [Forge Example](../tools/FORGE-EXAMPLE.md) to export framework-starter, grid-world, crystal-expedition or control-arena without copying the entire repository. The resulting project retains the existing game wiring and includes only allowlisted local files. Studio verification remains pending.
 
 [Guard Escape](guard-escape/README.md): original sentinel evasion source game with static obstacle navigation, patrol/chase/search, close-range damage and exit objective. Included in Forge Example and Forge Place; Studio pending.
+
+[Trade Plaza](trade-plaza/README.md): original two-client fictional-resource trading demo with invitations, revisions, consent, bounded remote requests and HUD; Studio pending.

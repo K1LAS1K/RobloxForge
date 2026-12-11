@@ -32,6 +32,11 @@ EXAMPLES = {
         "extra": {"templates/guard-escape/GuardEscape.server.luau": "server",
                   "templates/guard-escape/GuardHUD.client.luau": "client"},
     },
+    "trade-plaza": {
+        "modules": ("trade-invites", "remote-budget"),
+        "extra": {"templates/trade-plaza/TradePlaza.server.luau": "server",
+                  "templates/trade-plaza/TradeHUD.client.luau": "client"},
+    },
     "control-arena": {
         "modules": ("capture-point", "team-roster", "team-score"),
         "extra": {"templates/control-arena/Arena.server.luau": "server",

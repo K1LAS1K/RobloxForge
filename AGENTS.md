@@ -82,3 +82,5 @@ TradeLedger is a single authoritative in-memory multi-account object, separate f
 Use one private TradeCoordinator per TradeLedger. Its monotonic session IDs and revisions are not authentication. Authorize invitation consent before open, derive actor from server connection, validate eligibility and rate limits; call disconnect before removing account and periodically purge via count(now). Account generations invalidate old TradeSession objects, but do not provide persistent exactly-once settlement.
 
 For player trading use a single TradeInvites/TradeCoordinator/TradeLedger chain and shared monotonic clock. Authenticate the sender/recipient action from server context, check eligibility on both send and accept, and enforce rate limits and invite preferences. Do not expose coordinator.open directly to clients or replicate activeSnapshot. No persistent guarantees.
+
+Trade Plaza is a fictional-resource in-memory demonstration. Actor identity comes from the actual server Player, not client payloads. Preserve bounded scalar requests, membership/revision checks, proximity and rate limits. Do not claim durable or production-safe settlement or Studio runtime validation.

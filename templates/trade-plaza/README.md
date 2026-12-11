@@ -1,0 +1,7 @@
+# Trade Plaza
+
+Original MIT multiplayer source example. Start a Studio local server with two clients. Players receive different demo ore/coin balances. Stand within 24 studs, choose a nearby player, send an invitation, accept it, enter ore and coin quantities, set offers, and both confirm the displayed revision. Offer edits clear approvals. Successful exchange updates both private server balances; distance, death, disconnect or expiry cancels an active trade. Invitation expiry is 20 seconds, trade expiry 90 seconds.
+
+Build: `python forge.py place --example trade-plaza --output TradePlaza.rbxlx`.
+
+The server allocates positive ephemeral actor IDs, binds requests to the actual Player argument, validates bounded scalar values and session membership, checks distance and alive state before consent/settlement, applies a shared two-per-second token budget with burst five, and publishes participant-scoped state. Maximum 32 admitted players; additional players receive no demo account. No arbitrary client prices or account IDs for the acting player. The two currencies are fictional and reset on leave; no Robux, real money, persistence, receipts, cross-server transfers or production anti-cheat. Nearby-player discovery uses server-observed positions, not independently verified movement. UI is a compact demonstration, not a polished marketplace. Studio acceptance pending: two-client consent, offer edits, stale confirmations, settlement, capacity refusal, expiry, walking away, respawn, disconnect and mobile layout.

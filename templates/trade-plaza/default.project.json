@@ -1,0 +1,80 @@
+{
+  "name": "TradePlaza",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "TradePlaza": {
+        "$path": "TradePlaza.server.luau"
+      },
+      "TradeLedger": {
+        "$path": "../../library/systems/TradeLedger.luau"
+      },
+      "TradeSession": {
+        "$path": "../../library/systems/TradeSession.luau"
+      },
+      "TradeCoordinator": {
+        "$path": "../../library/systems/TradeCoordinator.luau"
+      },
+      "TradeInvites": {
+        "$path": "../../library/systems/TradeInvites.luau"
+      },
+      "RemoteBudget": {
+        "$path": "../../library/security/RemoteBudget.luau"
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "TradeRequest": {
+        "$className": "RemoteEvent"
+      },
+      "TradeState": {
+        "$className": "RemoteEvent"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "TradeHUD": {
+          "$path": "TradeHUD.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            80,
+            2,
+            80
+          ],
+          "Position": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            12,
+            1,
+            12
+          ],
+          "Position": [
+            0,
+            0.5,
+            0
+          ]
+        }
+      }
+    }
+  }
+}
