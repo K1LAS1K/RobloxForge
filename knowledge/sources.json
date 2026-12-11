@@ -177,6 +177,17 @@
         "status": "Creator reuse evidence for selected showcase material; off-platform distribution scope and mirror identity not established; new code MIT"
       },
       "notes": "knowledge/games/showcase-review.md"
+    },
+    {
+      "id": "gamerkreep-source-review",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "upstream": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "review": "semantic-review",
+      "scope": "Three source binaries, 86 selected source primitives, 138 original script slots excluded; thirteen further named-game candidates",
+      "license": {
+        "status": "Creator reuse statement for own material; mirror identity and embedded third-party rights unconfirmed; new runtime MIT"
+      },
+      "notes": "knowledge/games/gamerkreep-source-review.md"
     }
   ]
 }
