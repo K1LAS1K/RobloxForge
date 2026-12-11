@@ -44,3 +44,5 @@ For a fresh game project, use `python tools/forge_project.py MODULE_ID ... --out
 Use [Crystal Expedition](templates/crystal-expedition/README.md) as a small composition example for server-owned gathering, cooldown and quest rewards. Its Studio acceptance checklist is separate from pure-module and source-wiring checks; do not reuse it as production persistence or anti-cheat.
 
 For inventory-based shops use ShopCatalog with a private ResourceLedger; reconcile EquipmentLoadout after successful inventory changes before applying character stats. SkillTree grants and unlocks are server-owned and non-persistent. See economy integration spec; do not trust prices, ownership or skill points from client payloads.
+
+When composing combat, select Vitality, StatusEffects and ThreatTable from the [combat contracts](library/combat/SYSTEMS.md). Do not treat state utilities as hit verification, movement enforcement or an NPC runtime. Apply server-authorized actions and use one authoritative health state.

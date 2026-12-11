@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.8.0",
+  "projectVersion": "0.9.0",
   "modules": [
     {
       "id": "inventory",
@@ -583,6 +583,61 @@
         "new(definitions,initial,cap)",
         "grant(amount)",
         "unlock(id)",
+        "snapshot()"
+      ]
+    },
+    {
+      "id": "status-effects",
+      "path": "library/combat/StatusEffects.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/StatusEffects.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "apply(id,now)",
+        "remove(id,now)",
+        "snapshot(now)",
+        "speedMultiplier(now)"
+      ]
+    },
+    {
+      "id": "threat-table",
+      "path": "library/combat/ThreatTable.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/ThreatTable.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity,lifetime)",
+        "add(id,amount,now)",
+        "remove(id)",
+        "best(now,eligible)",
+        "snapshot(now)",
+        "clear()"
+      ]
+    },
+    {
+      "id": "vitality",
+      "path": "library/combat/Vitality.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/Vitality.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(maxHealth,maxShield)",
+        "damage(amount,resistance)",
+        "heal(amount)",
+        "restoreShield(amount)",
         "snapshot()"
       ]
     }

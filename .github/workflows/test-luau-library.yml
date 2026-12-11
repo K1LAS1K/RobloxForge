@@ -38,3 +38,6 @@ jobs:
 
       - name: Run original economy composition spec
         run: '"$RUNNER_TEMP/luau/luau" library/systems/EconomyIntegration.spec.luau'
+
+      - name: Run original combat composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/combat/CombatComposition.spec.luau'

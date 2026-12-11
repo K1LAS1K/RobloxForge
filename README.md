@@ -127,3 +127,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 0.8 — economy, equipment and skill progression
 
 [ShopCatalog, EquipmentLoadout and SkillTree](library/systems/README.md#economy-equipment-and-skill-progression) provide fixed server-owned resource exchanges, ownership-checked equipment selection and bounded acyclic skill prerequisites. Includes an integration spec for purchasing, equipping, selling and reconciling ownership. Registry: 43 modules. CI and Studio verification pending; no new place or archive import.
+
+## RobloxForge 0.9 — combat and NPC state
+
+[Combat state primitives](library/combat/SYSTEMS.md) add Vitality (health, shield, resistance), StatusEffects (bounded stacks, expiration and movement modifiers), and ThreatTable (bounded NPC threat ranking and target eligibility). Three pure specs and a CombatRules composition spec; 46 registry entries. CLI/Studio verification are distinct. No new source-place import or NPC runtime/pathfinding.

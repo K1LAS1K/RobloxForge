@@ -31,3 +31,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [ResourceNode and ExpeditionState](systems/README.md): regenerating finite gathering nodes and a composed quest/reward example, used by the [Crystal Expedition template](../templates/crystal-expedition/README.md).
 
 [Economy, equipment and skill progression](systems/README.md#economy-equipment-and-skill-progression): fixed catalog exchanges, inventory-backed equipment, skill graph validation and cross-module CLI integration.
+
+[Combat and NPC primitives](combat/SYSTEMS.md): private vitality, timed effect stacking, bounded threat ranking and composition tests.
