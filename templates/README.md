@@ -18,3 +18,5 @@ Use [Forge Example](../tools/FORGE-EXAMPLE.md) to export framework-starter, grid
 [Trade Plaza](trade-plaza/README.md): original two-client fictional-resource trading demo with invitations, revisions, consent, bounded remote requests and HUD; Studio pending.
 
 [Checkpoint Rally](checkpoint-rally/README.md): original timed two-lap checkpoint course and local scoreboard; Studio pending.
+
+[Crystal Defense](crystal-defense/README.md): cooperative fixed-pad defense, five waves, shared economy and HUD; Studio pending.

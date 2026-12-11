@@ -1,0 +1,165 @@
+--!strict
+-- Original cooperative fixed-pad defense. One private match per server.
+local Players=game:GetService("Players")
+local Wave=require(script.Parent.WavePlan)
+local Director=require(script.Parent.WaveDirector)
+local Target=require(script.Parent.TowerTarget)
+local Vitality=require(script.Parent.Vitality)
+local Ledger=require(script.Parent.ResourceLedger)
+local Cooldowns=require(script.Parent.Cooldowns)
+local MAX_WAVES,MAX_ENEMIES=5,24
+local LENGTH=110
+local PRICE=35
+local world=Instance.new("Folder")
+world.Name="CrystalDefense";world.Parent=workspace
+local function block(name,pos,size,color,parent)
+	local p=Instance.new("Part")
+	p.Name=name;p.Anchored=true;p.Position=pos;p.Size=size;p.Color=color
+	p.TopSurface=Enum.SurfaceType.Smooth;p.BottomSurface=Enum.SurfaceType.Smooth
+	p.Parent=parent
+	return p
+end
+local road=block("EnemyLane",Vector3.new(0,0.15,0),Vector3.new(LENGTH,0.3,10),Color3.fromRGB(65,72,85),world)
+road.CanCollide=false
+local base=block("Crystal",Vector3.new(59,4,0),Vector3.new(6,8,6),Color3.fromRGB(70,210,255),world)
+base.Material=Enum.Material.Neon
+local runtime=Instance.new("Folder")
+runtime.Name="Actors";runtime.Parent=world
+local pads={}
+local towers={}
+local enemies={}
+local lastRequest={}
+local ledger=Ledger.new({coins=10000},{coins=105})
+local director=nil
+local wave,lives=0,20
+local phase="waiting"
+local deadline=0
+local function publish()
+	world:SetAttribute("Phase",phase)
+	world:SetAttribute("Wave",wave)
+	world:SetAttribute("Lives",lives)
+	world:SetAttribute("Coins",ledger.snapshot().coins)
+	world:SetAttribute("Towers",#towers)
+	world:SetAttribute("Seconds",if phase=="building" or phase=="victory" or phase=="defeat" then math.max(0,math.ceil(deadline-time())) else 0)
+	world:SetAttribute("Active",if director then director.snapshot(time()).active else 0)
+end
+local function reset()
+	if director then director.cancel() end
+	runtime:ClearAllChildren()
+	table.clear(towers);table.clear(enemies)
+	for _,pad in pads do pad.prompt.Enabled=true;pad.part.Color=Color3.fromRGB(75,145,100) end
+	ledger=Ledger.new({coins=10000},{coins=105})
+	director=nil;wave=0;lives=20;phase="waiting";deadline=0
+end
+local function aliveNear(player,part)
+	local c=player.Character
+	local h=c and c:FindFirstChildOfClass("Humanoid")
+	local root=c and c:FindFirstChild("HumanoidRootPart")
+	return player.Parent==Players and h and h.Health>0 and root and root:IsA("BasePart")
+		and c:IsDescendantOf(workspace) and (root.Position-part.Position).Magnitude<=12
+end
+for i=1,8 do
+	local x=-42+((i-1)%4)*28
+	local z=if i<=4 then -13 else 13
+	local pad=block("Pad"..i,Vector3.new(x,0.5,z),Vector3.new(7,1,7),Color3.fromRGB(75,145,100),world)
+	local prompt=Instance.new("ProximityPrompt")
+	prompt.ActionText="Build (35 coins)";prompt.ObjectText="Team turret"
+	prompt.MaxActivationDistance=10;prompt.HoldDuration=0.25;prompt.Parent=pad
+	local info={part=pad,prompt=prompt}
+	table.insert(pads,info)
+	prompt.Triggered:Connect(function(player)
+		local now=time()
+		if phase~="building" and phase~="wave" then return end
+		if not aliveNear(player,pad) or now-(lastRequest[player] or -math.huge)<0.5 then return end
+		lastRequest[player]=now
+		if not prompt.Enabled or not ledger.apply({coins=-PRICE}) then return end
+		prompt.Enabled=false;pad.Color=Color3.fromRGB(60,90,140)
+		local turret=block("Turret"..i,pad.Position+Vector3.new(0,3,0),Vector3.new(4,5,4),Color3.fromRGB(70,160,255),runtime)
+		turret.CanCollide=false
+		table.insert(towers,{part=turret,clock=Cooldowns.new({fire=0.65})})
+		publish()
+	end)
+end
+Players.PlayerRemoving:Connect(function(player) lastRequest[player]=nil end)
+local function spawn(spec)
+	local pos=Vector3.new(-LENGTH/2,2,0)
+	local color=if spec.kind=="boss" then Color3.fromRGB(190,70,210) elseif spec.kind=="fast" then Color3.fromRGB(245,165,50) else Color3.fromRGB(220,70,80)
+	local p=block("Enemy"..spec.id,pos,Vector3.new(3,3,3),color,runtime)
+	p.CanCollide=false;p.CanTouch=false;p.Material=Enum.Material.SmoothPlastic
+	local hp=Vitality.new(spec.health,0)
+	p:SetAttribute("Health",spec.health)
+	enemies[spec.id]={part=p,health=hp,progress=0,speed=if spec.kind=="fast" then 13 elseif spec.kind=="boss" then 5 else 8}
+end
+local function resolve(id,outcome)
+	local e=enemies[id]
+	if not e then return end
+	assert(director.resolve(id,outcome),"wave reservation mismatch")
+	e.part:Destroy();enemies[id]=nil
+	if outcome=="escaped" then lives=math.max(0,lives-1)
+	else
+		local cash=ledger.snapshot().coins
+		if cash<10000 then ledger.apply({coins=math.min(6,10000-cash)}) end
+	end
+end
+local function endMatch(result,now)
+	if director then director.cancel() end
+	for _,e in enemies do e.part:Destroy() end
+	table.clear(enemies)
+	director=nil;phase=result;deadline=now+12
+	for _,pad in pads do pad.prompt.Enabled=false end
+end
+local function step(now,dt)
+	if #Players:GetPlayers()==0 then
+		if phase~="waiting" then reset() end
+		return
+	end
+	if phase=="waiting" then phase="building";deadline=now+15 end
+	if phase=="victory" or phase=="defeat" then
+		if now>=deadline then reset() end
+		return
+	end
+	if phase=="building" then
+		if now<deadline then return end
+		wave+=1;director=Director.new(Wave.plan(wave),now,MAX_ENEMIES);phase="wave"
+	end
+	for _,spec in director.take(now,4) do spawn(spec) end
+	local escaped={}
+	for id,e in enemies do
+		e.progress=math.min(LENGTH,e.progress+e.speed*dt)
+		e.part.Position=Vector3.new(-LENGTH/2+e.progress,2,0)
+		if e.progress>=LENGTH then table.insert(escaped,id) end
+	end
+	for _,id in escaped do resolve(id,"escaped") end
+	if lives<=0 then endMatch("defeat",now);return end
+	-- Rebuild eligible candidates for each shot to exclude already defeated enemies.
+	for _,tower in towers do
+		local candidates={}
+		for id,e in enemies do
+			local p=e.part.Position
+			table.insert(candidates,{id=id,x=p.X,z=p.Z,progress=e.progress,health=e.health.snapshot().health})
+		end
+		local p=tower.part.Position
+		local id=Target.select({x=p.X,z=p.Z},27,"first",candidates)
+		if id and tower.clock.tryUse("fire",now) then
+			local e=enemies[id]
+			local _,_,dead=e.health.damage(18,0)
+			if dead then resolve(id,"killed")
+			else e.part:SetAttribute("Health",e.health.snapshot().health) end
+		end
+	end
+	if director.snapshot(now).phase=="finished" then
+		director=nil
+		if wave>=MAX_WAVES then endMatch("victory",now)
+		else phase="building";deadline=now+8;ledger.apply({coins=20}) end
+	end
+end
+publish()
+task.spawn(function()
+	local last=time()
+	while true do
+		local now=time()
+		step(now,math.clamp(now-last,0,0.25));last=now
+		publish()
+		task.wait(0.1)
+	end
+end)

@@ -1,0 +1,9 @@
+# Crystal Defense
+
+Original MIT cooperative fixed-pad tower defense example. One team per server, 105 starting coins, eight purchasable turret pads (35 coins each), 15-second initial build phase, five deterministic waves with eight-second intermissions, 20 base HP, six coins per defeated enemy and 20 between waves. Turrets automatically target the furthest-progressed living enemy within XZ range. The fifth wave includes a boss. Victory/defeat resets after 12 seconds; an empty server resets the match. All state is in memory.
+
+Build: `python forge.py place --example crystal-defense --output CrystalDefense.rbxlx`.
+
+Reuses WavePlan, WaveDirector, TowerTarget, Vitality, ResourceLedger and Cooldowns. The server owns anchored NPC positions, turret placement, shared economy, hit resolution and wave accounting. ProximityPrompt purchase requires an alive nearby player, local rate limit, unoccupied fixed pad and sufficient funds. No arbitrary placement, client-supplied damage, RemoteEvents, free-form navigation, upgrades, individual ownership, persistence or real-money purchases. Shared team spending is intentionally cooperative; a teammate can spend the common budget. Movement is sampled kinematic motion, and target range is horizontal; no terrain occlusion in this open course. No balancing or gameplay verification claimed.
+
+Studio acceptance pending: purchase from correct distance, repeated purchase and inadequate balance, two players competing for one pad, enemy movement and health, wave transitions, base damage, defeat/victory/reset, empty server cleanup and HUD. Rojo/source wiring checks are not Studio playtests.

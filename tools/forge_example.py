@@ -42,6 +42,11 @@ EXAMPLES = {
         "extra": {"templates/checkpoint-rally/Rally.server.luau": "server",
                   "templates/checkpoint-rally/RallyHUD.client.luau": "client"},
     },
+    "crystal-defense": {
+        "modules": ("wave-plan", "wave-director", "tower-target", "vitality", "resource-ledger", "cooldowns"),
+        "extra": {"templates/crystal-defense/Defense.server.luau": "server",
+                  "templates/crystal-defense/DefenseHUD.client.luau": "client"},
+    },
     "control-arena": {
         "modules": ("capture-point", "team-roster", "team-score"),
         "extra": {"templates/control-arena/Arena.server.luau": "server",

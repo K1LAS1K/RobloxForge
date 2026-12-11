@@ -255,3 +255,7 @@ RaceMotion and RaceGateTiming add bounded sampled movement and gate interval che
 ## RobloxForge 4.0 — wave and tower targeting primitives
 
 WaveDirector and TowerTarget add bounded scheduled reservations, terminal outcome accounting and deterministic range/progress/health target selection. Two pure specs and one defense composition spec with WavePlan, Vitality and Cooldowns. 81 modules, expanded tower-defense/survival/racing presets. 3.9 Linux/Windows tests and seven builds passed; macOS cancelled. No engine tower-defense runtime or Studio certification.
+
+## RobloxForge 4.1 — Crystal Defense
+
+[Crystal Defense](templates/crystal-defense/README.md) is the eighth original Rojo example: cooperative fixed-pad turret purchases, shared currency, five deterministic waves, enemy health, base HP, automatic target selection, victory/defeat and reset. Six reusable modules, two wiring tests and CI compilation/distribution. 81 modules unchanged. 4.0 Linux/Windows passed; macOS cancelled. No Studio playtest or balancing certification.

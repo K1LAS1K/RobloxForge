@@ -106,3 +106,5 @@ Checkpoint Rally is a casual server-sampled position demo. Do not claim legitima
 RaceMotion/RaceGateTiming are sampled timing heuristics, not movement proof. Cancel only the attempt on invalid observations; do not ban players based on these checks. Calibrate in Studio. Wizard tests should select examples by current menu identity, not fixed index.
 
 Use WaveDirector reservations only within their owning wave; resolve every spawn, including failures, and clean engine instances on cancel. TowerTarget accepts server-built eligible candidates, not raw client data. Recheck target eligibility, line of sight and cooldown before damage. Finished wave accounting is not victory or reward authorization.
+
+Crystal Defense is an open-lane, fixed-pad cooperative in-memory example. Keep tower purchases, damage, enemy positions and team currency server-owned; no arbitrary client positions or economy writes. Shared spending and balance tuning need Studio tests before production use.

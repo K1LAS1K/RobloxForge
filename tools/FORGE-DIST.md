@@ -18,3 +18,5 @@ The output directory must not exist. All builds finish in temporary storage befo
 2.9 adds Trade Plaza as the sixth example; earlier distributions contain fewer examples.
 
 3.8 adds Checkpoint Rally as the seventh example.
+
+Version 4.1 adds `crystal-defense` as the eighth original example.
