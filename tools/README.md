@@ -56,3 +56,5 @@ The original Luau runner validates the full dependency graph and local test path
 [Forge Example](FORGE-EXAMPLE.md): export four original wired example projects as independent source ZIPs with local dependencies and hash manifests.
 
 [Unified Forge CLI](FORGE-CLI.md): one entry point for listing, discovery, planning, export and verification, with a Windows interactive launcher.
+
+[Forge Place](FORGE-PLACE.md): use a trusted Rojo CLI to build an original example into a local .rbxlx; no publishing or game execution.

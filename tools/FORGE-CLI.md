@@ -17,3 +17,5 @@ Windows: double-click `forge-wizard.cmd` in the repository root, choose an examp
 The plan command prints the exact source-project manifest without writing anything. Existing output files are never overwritten. Examples keep authored game wiring; genre/module exports contain selected modules but do not automatically connect them to gameplay. Extract to a new empty folder and run `rojo build default.project.json -o Game.rbxlx` with a trusted Rojo installation. Open the result in Studio for local testing. The list command only detects whether a Rojo executable is on PATH; it does not verify or execute it.
 
 Use `python forge.py doctor DIRECTORY` before editing an extracted genre/module starter. It intentionally does not support authored examples or modified projects. Verification is an integrity check, not a source signature or engine validation. The original individual tools remain available and backward compatible.
+
+To create a place file directly from an authored example, install Rojo 7.6.1 and run `python forge.py place --example control-arena --output ControlArena.rbxlx`. See [Forge Place](FORGE-PLACE.md) for scope and limitations.

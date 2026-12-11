@@ -167,3 +167,7 @@ All 50 registered modules now have declared API signatures. Three original core 
 ## RobloxForge 1.8 — one-command quick start
 
 Use [the unified Forge CLI](tools/FORGE-CLI.md): `python forge.py list`, `python forge.py search QUERY`, `python forge.py wizard`, or `python forge.py build --example control-arena --output Arena.zip`. Windows users can launch the interactive menu by double-clicking forge-wizard.cmd. All exports remain offline and source-only. Six Python tests; no new runtime modules or imported games. Windows launcher and Studio execution remain unverified.
+
+## RobloxForge 1.9 — reproducible original place builds
+
+[Forge Place](tools/FORGE-PLACE.md) builds allowlisted original examples to .rbxlx with locally installed Rojo 7.6.1. The CI workflow verifies the official Linux release archive SHA-256 and builds all four examples. Five fixture tests cover output creation, version checks, invalid outputs and no overwrite. Rojo/CI results pending; Studio gameplay is a distinct test. No new runtime module or archive import.

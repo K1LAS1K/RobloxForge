@@ -10,6 +10,9 @@ from forge_project import generate
 from forge_example import EXAMPLES, generate_example
 from forge_verify import verify
 from forge_doctor import inspect
+from forge_place import build_place
+import subprocess
+import xml.etree.ElementTree as ET
 
 
 def overview(root):
@@ -95,6 +98,10 @@ def parser():
     v.add_argument("archive", type=Path)
     d = sub.add_parser("doctor", help="Inspect pristine generated module starter")
     d.add_argument("directory", type=Path)
+    place = sub.add_parser("place", help="Build an original example with installed Rojo")
+    place.add_argument("--example", choices=sorted(EXAMPLES), required=True)
+    place.add_argument("--output", type=Path, required=True)
+    place.add_argument("--rojo", type=Path)
     sub.add_parser("wizard", help="Interactively export a source project")
     return p
 
@@ -119,6 +126,8 @@ def main(argv=None, root=ROOT):
         elif a.command in ("plan", "build"):
             result = export(root, genre=a.genre, example=a.example, modules=a.modules,
                             extras=a.add, name=a.name, output=getattr(a, "output", None))
+        elif a.command == "place":
+            result = build_place(root, a.example, a.output, a.rojo)
         elif a.command == "verify":
             result = verify(a.archive)
         elif a.command == "doctor":
@@ -129,7 +138,7 @@ def main(argv=None, root=ROOT):
     except (EOFError, KeyboardInterrupt):
         print("\nCancelled.")
         return 130
-    except (OSError, ValueError, KeyError, TypeError, RuntimeError, __import__("zipfile").BadZipFile) as exc:
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError, subprocess.SubprocessError, ET.ParseError, __import__("zipfile").BadZipFile) as exc:
         p.exit(2, f"forge: {exc}\n")
     print(json.dumps(result, indent=2))
     return 0

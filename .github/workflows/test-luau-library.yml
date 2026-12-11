@@ -2,9 +2,9 @@ name: Compile original modules and run pure Luau tests
 on:
   push:
     branches: [main]
-    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_place.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   pull_request:
-    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_place.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,6 +29,7 @@ jobs:
           python3 -m unittest discover -s tools -p test_control_arena.py
           python3 -m unittest discover -s tools -p test_forge_example.py
           python3 -m unittest discover -s tools -p test_forge_cli.py
+          python3 -m unittest discover -s tools -p test_forge_place.py
           python3 forge.py list
           python3 forge.py plan --genre arena
           python3 tools/forge_example.py build control-arena --output "$RUNNER_TEMP/control-arena.zip"
@@ -71,3 +72,21 @@ jobs:
         run: |
           "$RUNNER_TEMP/luau/luau-compile" templates/control-arena/Arena.server.luau > /dev/null
           "$RUNNER_TEMP/luau/luau-compile" templates/control-arena/ArenaHUD.client.luau > /dev/null
+
+  build-original-examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch and verify official pinned Rojo
+        run: |
+          curl --fail --location --max-time 90 --max-filesize 10000000 'https://github.com/rojo-rbx/rojo/releases/download/v7.6.1/rojo-7.6.1-linux-x86_64.zip' -o "$RUNNER_TEMP/rojo.zip"
+          echo "a9542a713036897fdbd0173e7a105ea409658333133c949025fcb6f1a7ca909d  $RUNNER_TEMP/rojo.zip" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/rojo"
+          unzip -j "$RUNNER_TEMP/rojo.zip" rojo -d "$RUNNER_TEMP/rojo"
+          chmod +x "$RUNNER_TEMP/rojo/rojo"
+      - name: Build all four original examples from standalone source
+        run: |
+          for example in framework-starter grid-world crystal-expedition control-arena; do
+            python3 forge.py place --example "$example" --rojo "$RUNNER_TEMP/rojo/rojo" --output "$RUNNER_TEMP/$example.rbxlx"
+          done

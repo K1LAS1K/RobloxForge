@@ -64,3 +64,5 @@ Use [Control Arena](templates/control-arena/README.md) as a casual team-mode int
 For an authored playable-source example rather than a blank genre starter, use `python tools/forge_example.py list` and `python tools/forge_example.py build EXAMPLE --output Example.zip`. Verify with Forge Verify and build in a fresh directory. The explicit source allowlist is not a generic importer; do not extend it to unreviewed assets. No Studio validation is implied.
 
 Use the [unified Forge CLI](tools/FORGE-CLI.md) for common workflows. `python forge.py plan --genre GENRE` is read-only; `build` requires a new output ZIP. The wizard never publishes or installs tools. Preserve the existing individual command interfaces.
+
+Use `python forge.py place --example EXAMPLE --output Game.rbxlx` with trusted Rojo 7.6.1 for original example builds. Report actual build success separately from Studio playtests. Never execute or publish unreviewed imported places.
