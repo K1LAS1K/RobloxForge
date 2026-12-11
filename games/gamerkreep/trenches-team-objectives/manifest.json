@@ -1,0 +1,19 @@
+{
+  "id": "trenches-team-objectives",
+  "path": "games/gamerkreep/trenches-team-objectives/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0718",
+  "sourcePath": "2022/GamerOkami - Trenches at home.rbxl",
+  "sourceSHA256": "f43ec2a2956f893221a0b0cd1bbeabfa9c5fa82d833775ccb4d62d7738387153",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 5,
+  "originalScriptSlots": 7,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new runtime MIT; third-party rights not established",
+  "description": "Source baseplate and perimeter, new cover lanes, two teams and timed objective occupation scoring.",
+  "limitations": "Original terrain, weapon scripts and classes not restored; independent non-weapon objective game.",
+  "sourceReview": "Creator describes small team-deathmatch map and classes. Archive has seven original script slots; all omitted. Source geometry only.",
+  "verification": "Source binary reopened and geometry extracted with original rotations; packed data fingerprint and XML embedding checked; Studio pending",
+  "rotationGeometryPackedSHA256": "d9a331f44166673d1619f821abeba52e59fee16fe5c814302c4f2c112e89ec24",
+  "serverSource": "games/gamerkreep/trenches-team-objectives/Runtime.server.luau"
+}

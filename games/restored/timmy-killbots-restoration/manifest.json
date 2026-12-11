@@ -1,0 +1,27 @@
+{
+  "id": "timmy-killbots-restoration",
+  "path": "games/restored/timmy-killbots-restoration/Game.rbxl",
+  "kind": "partial-original-mechanic-restoration",
+  "source": "Roblox/Old-Open-Source-Levels",
+  "sourcePath": "ROBLOX/Shedletsky/Timmy and the Killbots.rbxl",
+  "sourceSHA256": "d3691b2ae98428a1f529e612d18dd99c00f14fb63df58fc7f8bc7bf632175236",
+  "baselinePath": "games/heritage/timmy-and-the-killbots/Game.rbxl",
+  "baselineGitBlob": "c2b363b5e1361eb415e61bb646f8178ebe8b0b23",
+  "outputGitBlob": "1c9f33112a505afab6bbe2df984bf332b2c85aaf",
+  "outputBytes": 20089,
+  "changedChunks": [
+    "Script.Source",
+    "Script.Disabled"
+  ],
+  "enabledScripts": [
+    {
+      "index": 5,
+      "name": "KillbotFactory",
+      "file": "Survival.server.luau"
+    }
+  ],
+  "originalScriptSlots": 15,
+  "verification": "Offline binary chunk structure, exact replacement source and flags verified; Studio pending",
+  "license": "MIT source archive; see games/heritage/LICENSE; original replacement code MIT",
+  "description": "Original map, bounded eight-bot pursuit survival loop, server-facing blaster, bot kills and survival time. Legacy projectiles, physics bots, tools and wall builder remain disabled."
+}

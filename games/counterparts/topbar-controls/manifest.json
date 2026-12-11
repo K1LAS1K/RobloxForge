@@ -1,0 +1,18 @@
+{
+  "id": "topbar-controls",
+  "path": "games/counterparts/topbar-controls/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0703",
+  "sourcePath": "2021/Nanoblox (ForeverHD) - TopbarPlus v2 Playground.rbxl",
+  "sourceSHA256": "c9cc34204c2e98371501cae510eb72c25225eae906cf0e168543614e690581bf",
+  "license": "MIT (original code and geometry only)",
+  "description": "Responsive local toolbar, mutually exclusive dropdown panels, animated counter and real character-health display.",
+  "limitations": "Not the full TopbarPlus API; no marketplace actions or local health mutation.",
+  "sourceReview": "TopbarPlusClient: icon menus and number spinner; HealthChanger: demonstration health animation; legacy purchase-related dependencies excluded.",
+  "verification": "Generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/topbar-controls/Demo.server.luau",
+  "clientSource": "games/counterparts/topbar-controls/DemoClient.client.luau"
+}

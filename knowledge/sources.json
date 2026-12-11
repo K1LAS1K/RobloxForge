@@ -116,6 +116,88 @@
       "notes": "knowledge/games/full-static-scan.md",
       "scriptInstances": 215253,
       "readableNonemptySources": 212692
+    },
+    {
+      "id": "archive-restoration-pass",
+      "snapshot": "Seven resupplied ZIPs; matching recorded archive revisions",
+      "review": "semantic-review",
+      "scope": "Reopened seven archives; exact catalog counts reconciled; selected Rocket Arena, Haunted Mansion and Timmy and the Killbots source script bodies and slot hierarchy reviewed; three independent binary variants structurally verified. No runtime validation.",
+      "license": {
+        "status": "MIT source archive for three variants; no blanket license for historical collection or Additive Game"
+      },
+      "notes": "knowledge/games/archive-restoration-pass.md"
+    },
+    {
+      "id": "archive-counterparts-and-matches",
+      "snapshot": "Historical library c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Eight independently implemented mechanic counterparts for previously unmapped source entries; nine selected exact MIT source matches retained as inactive text. No original place redistribution or Studio validation.",
+      "license": {
+        "status": "Original authored examples MIT; exact upstream references MIT; original place rights unconfirmed"
+      },
+      "notes": "knowledge/games/counterpart-expansion.md"
+    },
+    {
+      "id": "archive-counterparts-pass-02",
+      "snapshot": "Historical archive c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Eight selected source behavior reviews and independently authored counterparts; exact file hashes recorded; no whole-place rights or runtime clearance.",
+      "license": {
+        "status": "Original new code/geometry MIT only"
+      },
+      "notes": "knowledge/games/counterpart-pass-02.md"
+    },
+    {
+      "id": "scalewreck-creator-permission",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "upstream": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+      "review": "semantic-review",
+      "scope": "Six binaries and selected mechanics reviewed, six partial source geometry derivatives, no original scripts or media imported",
+      "license": {
+        "status": "Creator public reuse permission; exact mirror identity and third-party rights unconfirmed; new runtime MIT"
+      },
+      "notes": "knowledge/games/scalewreck-rights-review.md"
+    },
+    {
+      "id": "nexus-archive-source-review",
+      "snapshot": "Historical library c2399c10ce929d0dee8b881645b9943ea67b2b1c and Additive Game 87c66c24d9a54eb8c2d53adc5f656b77b021f912",
+      "review": "semantic-review",
+      "scope": "Four source places reopened, two source geometry partial adaptations and two independent counterparts; three exact MIT source references inactive; direct historical duplicate groups rehashed.",
+      "license": {
+        "status": "Creator release or MIT upstream evidence for selected material only; independent authored code MIT; whole original place rights and runtime not cleared"
+      },
+      "notes": "knowledge/games/nexus-source-review.md"
+    },
+    {
+      "id": "official-showcase-review-and-counterparts",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Four exact archive entries opened; selected source excerpts inspected; 18 source primitive blocks retained in two showcase adaptations, two independent counterparts; no original script slots copied",
+      "license": {
+        "status": "Creator reuse evidence for selected showcase material; off-platform distribution scope and mirror identity not established; new code MIT"
+      },
+      "notes": "knowledge/games/showcase-review.md"
+    },
+    {
+      "id": "gamerkreep-source-review",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "upstream": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "review": "semantic-review",
+      "scope": "Three source binaries, 86 selected source primitives, 138 original script slots excluded; thirteen further named-game candidates",
+      "license": {
+        "status": "Creator reuse statement for own material; mirror identity and embedded third-party rights unconfirmed; new runtime MIT"
+      },
+      "notes": "knowledge/games/gamerkreep-source-review.md"
+    },
+    {
+      "id": "community-creator-releases-review",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Five creator-associated source geometry subsets, new local runtimes, no source executable slots; third-party asset rights and mirror identity unconfirmed",
+      "license": {
+        "status": "Named public creator release permission; new code MIT"
+      },
+      "notes": "knowledge/games/community-release-review.md"
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "id": "autophobia",
+  "path": "games/scalewreck/autophobia/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0722",
+  "sourcePath": "2022/ScalewreckTeam - Autophobia.rbxl",
+  "sourceSHA256": "f5b23866204532b61268b0d3a14023f4aee1136eb04d7361c5f23d43a8d82a13",
+  "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+  "sourcePartsRetained": 6,
+  "originalScriptSlots": 34,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+  "verification": "Selected source primitive geometry; XML embedding checked; Studio pending",
+  "description": "Selected abandoned neighborhood template, bounded repeated neighborhoods, notes and changing light.",
+  "limitations": "Finite five-by-five grid, no original houses, assets or infinite generation.",
+  "review": "EventHandler: 116-stud chunk templates, paper scatter, abandonment and far-land variation; DaylightCycle.",
+  "serverSource": "games/scalewreck/autophobia/Runtime.server.luau"
+}

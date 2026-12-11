@@ -35,3 +35,9 @@ Three existing historical environments now have local interaction gameplay: 16 g
 
 ## Current update: four Ruddev source-associated files
 The four nested entries now map to actual committed .rbxlx place derivatives. Exact supplied source hashes and embedded MIT notices checked; creator's release allows modification/republication but licensed audio and original animation excluded. Snapshot identity vs original creator download remains unconfirmed. 42 physical files cover 68 source entries including aliases; 750 unmapped. See [current machine-readable totals](index.json) and [Ruddev collection](../ruddev/README.md).
+
+## Archive re-review and gameplay restoration pass
+Current catalog: 58 standalone places, 51 source-derived physical files including variants; 70/818 represented source entries, 748 unmapped. Three new original-map variants: Rocket Arena, Haunted Mansion, Timmy and the Killbots. See [review](../../knowledge/games/archive-restoration-pass.md). These are partial original-mechanic adaptations, not full original restorations; Studio pending.
+
+## Creator-authorized recovery
+[Six partial source-associated adaptations](../scalewreck/README.md): 76/818 source-derived rows or aliases, 16 separate counterparts, 92/818 combined, 726 remaining; 80 physical places on branch. Not full restorations. Studio pending.

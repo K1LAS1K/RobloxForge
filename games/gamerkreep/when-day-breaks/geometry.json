@@ -1,0 +1,66 @@
+{
+  "sourceSHA256": "65e11fbd0e5ea64fc1773ffe2c9856b62f497830b0c05c2bd80fe14f173d6a29",
+  "fields": [
+    "name",
+    "x",
+    "y",
+    "z",
+    "sx",
+    "sy",
+    "sz",
+    "r",
+    "g",
+    "b"
+  ],
+  "parts": [
+    [
+      "Baseplate",
+      0,
+      -8,
+      0,
+      2048,
+      16,
+      2048,
+      86,
+      86,
+      86
+    ],
+    [
+      "Wall1",
+      -38.5,
+      15,
+      92,
+      1,
+      30,
+      26,
+      163,
+      162,
+      165
+    ],
+    [
+      "Platform",
+      -47.929,
+      2,
+      62,
+      11.857,
+      4,
+      26,
+      163,
+      162,
+      165
+    ],
+    [
+      "Wall2",
+      -39.5,
+      15,
+      92,
+      1,
+      30,
+      26,
+      163,
+      162,
+      165
+    ]
+  ],
+  "note": "Selected actual anchored collidable identity-rotation block primitives. Coordinates rounded to .001; names simplified."
+}

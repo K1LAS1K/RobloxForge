@@ -60,6 +60,13 @@ def build(root=ROOT,verify_hashes=False):
         add("module","registry.json",module,module["path"],module.get("category","framework"))
     intake=load(root,"games/intake/index.json")
     entries=[]
+    counterparts={}
+    if intake.get("independentCounterpartCatalog"):
+        manifest=intake["independentCounterpartCatalog"]
+        for m in load(root,manifest)["games"]:
+            if m["sourceId"] in counterparts or m["path"] not in used:
+                raise ValueError("duplicate or unindexed counterpart")
+            counterparts[m["sourceId"]]=m
     for spec in intake["sourceCatalogs"]:
         data=load(root,spec["path"])["entries"]
         if len(data)!=spec["count"]:raise ValueError("intake count mismatch")
@@ -67,11 +74,16 @@ def build(root=ROOT,verify_hashes=False):
             release=item.get("release",{})
             path=release.get("path")
             if path and path not in used:raise ValueError("unindexed intake derivative: "+path)
-            entries.append(dict(id=item["id"],source=item["path"],archive=spec["source"],release=release,rights=item.get("rights")))
+            counterpart=counterparts.pop(item["id"],{})
+            if counterpart and (path or counterpart["sourcePath"]!=item["path"]):raise ValueError("overlapping or mismatched counterpart")
+            entries.append(dict(id=item["id"],source=item["path"],archive=spec["source"],release=release,counterpart=counterpart,rights=item.get("rights")))
     if len(entries)!=intake["totalPlaceEntries"] or len({x["id"] for x in entries})!=len(entries):
         raise ValueError("intake identity/count mismatch")
     mapped=sum(bool(e["release"].get("path")) for e in entries)
     if mapped!=intake["representedSourceEntries"]:raise ValueError("intake mapped count mismatch")
+    independent=sum(bool(e["counterpart"].get("path")) for e in entries)
+    if counterparts or independent!=intake.get("independentCounterpartEntries",0):raise ValueError("counterpart count mismatch")
+    if mapped+independent!=intake.get("sourceEntriesWithDerivativeOrCounterpart",mapped):raise ValueError("combined count mismatch")
     return rows,entries
 
 def query(rows,term="",kind=None,category=None):
@@ -93,7 +105,7 @@ def main():
     if a.intake and (a.kind or a.category):p.error("intake does not use local kind/category filters")
     rows,intake=build(verify_hashes=a.verify_hashes)
     counts={k:sum(r["kind"]==k for r in rows) for k in ("asset","game","module")}
-    result=dict(counts=counts,sourceEntries=len(intake),mappedEntries=sum(bool(e["release"].get("path")) for e in intake))
+    result=dict(counts=counts,sourceEntries=len(intake),mappedEntries=sum(bool(e["release"].get("path")) for e in intake),independentCounterpartEntries=sum(bool(e["counterpart"].get("path")) for e in intake),combinedEntries=sum(bool(e["release"].get("path") or e["counterpart"].get("path")) for e in intake))
     if a.output:
         # The explicit output path is a local caller choice; do not download or modify any source.
         a.output.write_text(json.dumps(dict(**result,local=rows,intake=intake),indent=2,ensure_ascii=False)+"\n",encoding="utf-8")

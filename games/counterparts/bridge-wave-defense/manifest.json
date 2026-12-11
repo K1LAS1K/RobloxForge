@@ -1,0 +1,18 @@
+{
+  "id": "bridge-wave-defense",
+  "path": "games/counterparts/bridge-wave-defense/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0656",
+  "sourcePath": "2018/Davidii - Bridge Defense.rbxl",
+  "sourceSHA256": "c7ea1e28f4638a634806a145c00bc7acb95dd9bfaa88ea8a66f58dcc1a3761e7",
+  "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "license": "MIT (new code and geometry only)",
+  "description": "Cooperative bridge defense with bounded robot waves, defense-line integrity, server raycast blaster, proportional damage scoring and reset.",
+  "limitations": "Independent block arena, no original models, explosive or laser framework, store or live services.",
+  "sourceReview": "Read MakeRobot, GameScript and SpawnScript: robots move toward defense line, increasing difficulty, per-player damage contribution and waves.",
+  "verification": "Generated XML and embedded source check; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/bridge-wave-defense/Runtime.server.luau"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "sky-castle-tower",
+  "path": "games/community-releases/sky-castle-tower/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0714",
+  "sourcePath": "2022/BADGRAPHIX Creations (BADGRAPHIX) - Sky of Secrets Castle Kit.rbxl",
+  "sourceSHA256": "afa7eef556b17bb13c9ef5836290d8fdc940ab23f7d0fb31301fe6cf49bf886f",
+  "creatorEvidence": "https://devforum.roblox.com/t/badgraphix-creations-full-resource-repository/456989",
+  "credit": "BADGRAPHIX",
+  "sourcePartsRetained": 73,
+  "originalScriptSlots": 113,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse statement for named material; independently authored code MIT; third-party asset rights and exact mirror identity unconfirmed",
+  "description": "Original tower kit geometry with a new elevated key-and-door exploration route, checkpoints and timed completion.",
+  "limitations": "Castle kit subset only, missing terrain and other kit objects; new route runs beside the tower, no original procedural castle, badges or store.",
+  "sourceReview": "Embedded README explains castle groups, key spots and door spots. Selected activateBridges excerpt read; all original scripts excluded.",
+  "verification": "Source primitives packed locally; FNV checked; Studio pending",
+  "rotationGeometryPackedSHA256": "3796504393d4812886a193eb6ef3e23b94780fb2e0326bf5f2c4bb6768fbd479",
+  "serverSource": "games/community-releases/sky-castle-tower/Runtime.server.luau"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "noob-defense",
+  "path": "games/gamerkreep/noob-defense/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0637",
+  "sourcePath": "2017/HD Studios - Noob Defense.rbxl",
+  "sourceSHA256": "f8acd081e8f4190037cf1f0aa577efad047e8afad7462f83a38947f4be68d0e1",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 20,
+  "originalScriptSlots": 406,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Original ground and 18 maze walls, new bounded tower defense: shared base health, timed waves, personal cash, tower construction, upgrades and sell.",
+  "limitations": "A new practice lane elevated above the retained terrain; original pathing, towers, NPCs, shops and other places not restored.",
+  "sourceReview": "Read EnemyControl, CoreEnemyFunctions, GameEvents and GameGUIScript excerpts: wall health 150, first wave 45 seconds, subsequent spacing 10 seconds, tower placement/upgrades, boss waves. Source includes legacy economy and marketplace dependencies.",
+  "verification": "Selected source primitive coordinates; XML embedding checked; Studio pending",
+  "serverSource": "games/gamerkreep/noob-defense/Runtime.server.luau"
+}

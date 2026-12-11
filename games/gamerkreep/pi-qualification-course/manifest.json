@@ -1,0 +1,19 @@
+{
+  "id": "pi-qualification-course",
+  "path": "games/gamerkreep/pi-qualification-course/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0706",
+  "sourcePath": "2021/Phoenix Imperium - PI Qualification Course.rbxl",
+  "sourceSHA256": "225338b559207a3071396bd9d97368693bb849720d372e9f7eaf410d953186e0",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 47,
+  "originalScriptSlots": 65,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Original 47 course blocks, checkpoint timing, new connecting paths and personal bests.",
+  "limitations": "Only identity-rotation anchored collidable blocks; original moving hazards, other shapes and merit/admin system not included. Added side paths for missing terrain.",
+  "sourceReview": "Creator release describes a qualification obby and timed speedruns; archive hierarchy contains Checkpoints, Stages and End. Original 65 script slots excluded.",
+  "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
+  "geometryPackedSHA256": "7e061bfda1d451cdd6581e472c38e695f4ac6be914d4d58793faa8c6d1562e2a",
+  "serverSource": "games/gamerkreep/pi-qualification-course/Runtime.server.luau"
+}

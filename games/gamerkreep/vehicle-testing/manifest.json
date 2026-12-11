@@ -1,0 +1,18 @@
+{
+  "id": "vehicle-testing",
+  "path": "games/gamerkreep/vehicle-testing/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0732",
+  "sourcePath": "2023/GamerOkami - Vehicle Testing.rbxl",
+  "sourceSHA256": "f3446bc6cd047383f14b68b0c0761e03239c4cfd53765a1f597b487c0133acef",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 9,
+  "originalScriptSlots": 74,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Selected source road segments and crossing signal blocks; bounded server-controlled test shuttle, fuel level, headlights and automatic crossing stop.",
+  "limitations": "Single guided test vehicle, not original train, full road network, radio, custom physics or meshes. New bridging deck fills gaps between selected road sections.",
+  "sourceReview": "Decoded source road and signal hierarchy; creator release describes fuel, radios, lights and train issues. Source geometry selected, original scripts excluded.",
+  "verification": "Selected source primitive coordinates checked; XML embedded source checked; Studio pending",
+  "serverSource": "games/gamerkreep/vehicle-testing/Runtime.server.luau"
+}

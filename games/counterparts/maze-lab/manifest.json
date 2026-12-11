@@ -1,0 +1,16 @@
+{
+  "id": "maze-lab",
+  "path": "games/counterparts/maze-lab/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0702",
+  "sourcePath": "2021/MadMatt10125 - Maze Generater and Path Finder.rbxl",
+  "sourceSHA256": "eb162007fd9a56d0a2dac3b2d2426d7ee6d925ddf33bf98a6f7a541ac80144a8",
+  "license": "MIT (original code and geometry only)",
+  "description": "Randomized DFS maze, 11-by-11 bounded grid, BFS shortest-path visualization and regeneration.",
+  "limitations": "New shared server map, not original GUI or Dijkstra display.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/maze-lab/Demo.server.luau"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "naval-harbor-course",
+  "path": "games/gamerkreep/naval-harbor-course/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0716",
+  "sourcePath": "2022/GamerOkami - Naval warfare at home.rbxl",
+  "sourceSHA256": "782fdc183a731b8a7af45200409662de687402193cf981c233c6bf449c0ff330",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 30,
+  "originalScriptSlots": 191,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new runtime MIT; third-party rights not established",
+  "description": "Source lobby and bedrock, route voting, guided harbor shuttle, timed trips and completion scores.",
+  "limitations": "No original islands, ships, airplane physics, combat or persistence. New deck and guided vehicle in a practice area.",
+  "sourceReview": "GameManager excerpt includes map voting, ship regeneration and external data dependency. All original slots excluded.",
+  "verification": "Source binary reopened and geometry extracted with original rotations; packed data fingerprint and XML embedding checked; Studio pending",
+  "rotationGeometryPackedSHA256": "b6c763cb3d454405c81a7466faea42df2b48490cd40c0c84687d27d64a351496",
+  "serverSource": "games/gamerkreep/naval-harbor-course/Runtime.server.luau"
+}

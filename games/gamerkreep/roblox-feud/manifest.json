@@ -1,0 +1,18 @@
+{
+  "id": "roblox-feud",
+  "path": "games/gamerkreep/roblox-feud/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0717",
+  "sourcePath": "2022/GamerOkami - Roblox Feud.rbxl",
+  "sourceSHA256": "c80b25cdd43563184ee7c05432d73e8ba2531c716f9d6f72d6d2097b576d6d6d",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 12,
+  "originalScriptSlots": 5,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Selected original stage and scoreboard blocks, two-team timed buzzer quiz, server-side answer validation, question cycling and team scores.",
+  "limitations": "New questions and multiple-choice format; original host/admin editing, free-text survey mechanics, UI and media omitted.",
+  "sourceReview": "Read GameGui, GameModule and GameManager excerpts: board, score, buzzer state and remote state changes. No original remote or scripts enabled.",
+  "verification": "Selected source primitive coordinates checked; XML embedded source checked; Studio pending",
+  "serverSource": "games/gamerkreep/roblox-feud/Runtime.server.luau"
+}

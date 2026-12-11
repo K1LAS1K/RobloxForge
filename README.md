@@ -111,3 +111,36 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [pvp particle pack](assets/models/pvp-particles/README.md): 55 profiles covering 92 source objects decoded from matched binary.
 
 [demon particle pack](assets/models/demon-particles/README.md): 326 profiles covering 572 source objects decoded from matched binary.
+
+## Archive re-review and gameplay restoration pass
+Current catalog: 58 standalone places, 51 source-derived physical files including variants; 70/818 represented source entries, 748 unmapped. Three new original-map variants: Rocket Arena, Haunted Mansion, Timmy and the Killbots. See [review](knowledge/games/archive-restoration-pass.md). These are partial original-mechanic adaptations, not full original restorations; Studio pending.
+
+## Archive coverage pass 02
+[Independent counterpart catalog](games/counterparts/README.md): 16 independent mechanic examples plus 70 source-derived records or aliases = 86 of 818 associated with local place files; 732 have neither. 74 physical places in this branch. These counts do not imply original-game fidelity or Studio verification. Use `python tools/library_catalog.py --intake --limit 10000` to see both release and counterpart status separately.
+
+## Creator-authorized recovery
+[Six partial source-associated adaptations](games/scalewreck/README.md): 76/818 source-derived rows or aliases, 16 separate counterparts, 92/818 combined, 726 remaining; 80 physical places on branch. Not full restorations. Studio pending.
+
+## Creator source review and math / locomotion examples
+[New review](knowledge/games/nexus-source-review.md): 78 source-derived rows or aliases and 18 independent counterparts, 96/818 combined. 722 have neither. 84 places in this branch. No Studio runtime test or complete original restoration claim.
+
+## Showcase and puzzle review
+[Official showcase adaptations](games/official-showcases/README.md) and [independent examples](games/counterparts/README.md): 80 original-derived records or aliases + 20 independent counterparts = 100/818 combined. 718 remain; 88 places in this branch. Not complete original restorations.
+
+## Archive-wide audit and four independent examples
+[Static security survey](knowledge/security/archive-audit.md) hashed all 779 large-library records (756 parsed, 23 failed). [Counterpart catalog](games/counterparts/README.md): 80 source-derived/alias records + 24 independent counterparts = 104/818; 714 remaining, 92 physical files. No Studio clearance or full original-game restoration.
+
+## GamerKreep source recovery
+[Three partial source-associated adaptations](games/gamerkreep/README.md): 83 source-derived/alias rows and 24 independent counterparts, 107/818 combined, 711 remaining. 95 physical files. Studio pending.
+
+## GamerKreep second recovery pass
+[Six source-associated partial adaptations](games/gamerkreep/README.md); 86 source-derived/alias rows + 24 counterparts = 110/818. 708 remaining, 98 physical places. Studio pending.
+
+## Expanded source geometry recovery
+Six more [GamerKreep partial adaptations](games/gamerkreep/README.md) preserve 590 selected original blocks, omit 3,931 original executable slots and use new code. 92 source-derived/alias records + 24 independent counterparts = 116/818 combined; 702 have neither, 104 physical places. Studio pending, not full restorations.
+
+## Rotation-preserving recovery
+Four additional [GamerKreep partial source adaptations](games/gamerkreep/README.md): 195 selected blocks, including original rotations; 1,560 original executable slots excluded. 96 source-derived/alias entries + 24 independent counterparts = 120/818. 698 have neither; 108 physical places. Studio and full original restorations pending.
+
+## Community creator releases
+[Five new partial source adaptations](games/community-releases/README.md): 101 source-derived/alias rows + 24 independent counterparts = 125/818; 693 remaining; 113 places. Studio pending.

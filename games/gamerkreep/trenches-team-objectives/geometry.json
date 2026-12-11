@@ -1,0 +1,111 @@
+{
+  "sourceSHA256": "f43ec2a2956f893221a0b0cd1bbeabfa9c5fa82d833775ccb4d62d7738387153",
+  "selection": "All five anchored collidable block Part primitives in Workspace/Baseplate including rotated perimeter",
+  "packedGeometrySHA256": "d9a331f44166673d1619f821abeba52e59fee16fe5c814302c4f2c112e89ec24",
+  "packedGeometryFNV1a": 3137112213,
+  "fields": [
+    "name",
+    "x",
+    "y",
+    "z",
+    "sx",
+    "sy",
+    "sz",
+    "r",
+    "g",
+    "b",
+    "rotationIndex"
+  ],
+  "rotationMatrices": [
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  ],
+  "parts": [
+    [
+      "Source_1",
+      0,
+      0,
+      0,
+      512,
+      24,
+      512,
+      91,
+      93,
+      105,
+      0
+    ],
+    [
+      "Source_2",
+      0,
+      47.986,
+      -252.16,
+      512,
+      75.367,
+      7.68,
+      91,
+      93,
+      105,
+      0
+    ],
+    [
+      "Source_3",
+      0,
+      47.986,
+      251.458,
+      512,
+      75.367,
+      7.68,
+      91,
+      93,
+      105,
+      0
+    ],
+    [
+      "Source_4",
+      -250.19,
+      49.684,
+      1.074,
+      512,
+      75.367,
+      7.68,
+      91,
+      93,
+      105,
+      1
+    ],
+    [
+      "Source_5",
+      244.839,
+      49.684,
+      1.074,
+      512,
+      75.367,
+      7.68,
+      91,
+      93,
+      105,
+      1
+    ]
+  ],
+  "note": "Source positions and sizes rounded to .001 studs, matrix entries rounded to .000001. Original anchored collidable block primitives only; names simplified. Packed hash covers numeric parts and rotation indices, not matrix table itself."
+}

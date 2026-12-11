@@ -7730,11 +7730,15 @@
       "path": "2017/HD Studios - Noob Defense.rbxl",
       "assetReferenceOccurrences": 423,
       "distinctAssetIDs": 106,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep public reuse announcement; selected primitives only; third-party rights and exact mirror identity not cleared",
+      "review": "Read EnemyControl, CoreEnemyFunctions, GameEvents and GameGUIScript excerpts: wall health 150, first wave 45 seconds, subsequent spacing 10 seconds, tower placement/upgrades, boss waves. Source includes legacy economy and marketplace dependencies.; original scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/noob-defense/Game.rbxlx",
+        "sourceSHA256": "f8acd081e8f4190037cf1f0aa577efad047e8afad7462f83a38947f4be68d0e1",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/noob-defense/manifest.json"
       }
     },
     {
@@ -7850,11 +7854,15 @@
       "path": "2017/Tuning Studios - MechaCubes [GAME].rbxl",
       "assetReferenceOccurrences": 316,
       "distinctAssetIDs": 79,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Full README_game reviewed: server authority, wave mechanics, tower and map paths, original admin custom commands. Original assets, scripts and commands not imported.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/mechacubes-defense/Game.rbxlx",
+        "sourceSHA256": "e24616b83fee784ac7deea098ebd73ac9743b43dbf73145006dc44ce31421a97",
+        "creatorEvidence": "https://www.roblox.com/games/868962670/MechaCubes",
+        "studio": "not tested",
+        "manifest": "games/community-releases/mechacubes-defense/manifest.json"
       }
     },
     {
@@ -7862,11 +7870,15 @@
       "path": "2017/Tuning Studios - MechaCubes [LOBBY].rbxl",
       "assetReferenceOccurrences": 25,
       "distinctAssetIDs": 8,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Full embedded README_hub reviewed: two-place hub/game architecture, teleport IDs, shared assets and creator release permission. All source scripts excluded.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/mechacubes-lobby/Game.rbxlx",
+        "sourceSHA256": "5bea198466f254f26fa3c8e47a84c6bf91a52b4ed8aaaf702efa2a8960af82bb",
+        "creatorEvidence": "https://www.roblox.com/games/868962670/MechaCubes",
+        "studio": "not tested",
+        "manifest": "games/community-releases/mechacubes-lobby/manifest.json"
       }
     },
     {
@@ -7982,11 +7994,15 @@
       "path": "2018/GamerOkami - CHESS & CHECKERS.rbxl",
       "assetReferenceOccurrences": 223,
       "distinctAssetIDs": 20,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep 2024-03-18 reuse announcement; selected primitives only, exact mirror identity and third-party rights not independently verified",
+      "review": "All 64 tile centers, sizes, square colors and equivalent rotations verified against decoded source. Creator release describes manual movement, rotation and reset; original script slots excluded.; original executable slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/chess-checkers/Game.rbxlx",
+        "sourceSHA256": "05ae3460831723e3b15136a3b69cc2210eb88f671e1cbd6f055690125a615458",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/chess-checkers/manifest.json"
       }
     },
     {
@@ -8006,11 +8022,15 @@
       "path": "2018/Nexus Development (TheNexusAvenger) - Roblox Battles 2018 Edition.rbxl",
       "assetReferenceOccurrences": 497,
       "distinctAssetIDs": 162,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator open-source release / MIT project evidence; exact mirror identity and all embedded asset rights not established; selected primitive geometry only",
+      "review": "Read embedded GameTypes and MainGameScript: 8-second map preview, 5-minute default round, weapon and team lifecycle, KingOfTheHill and other modes. Excluded all 179 Script/LocalScript/ModuleScript slots.; all original script slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/creator-examples/roblox-battle-2018/Game.rbxlx",
+        "sourceSHA256": "9e693c4219b4857e28e3493221e4afce18833643d1cc43da139341e9ef78ccc3",
+        "studio": "not tested",
+        "creatorEvidence": "https://devforum.roblox.com/t/roblox-battle-2018-edition-an-open-sourced-2018-game/168765",
+        "manifest": "games/creator-examples/roblox-battle-2018/manifest.json"
       }
     },
     {
@@ -8222,11 +8242,15 @@
       "path": "2019/HD Studios - Robbing Simulator.rbxl",
       "assetReferenceOccurrences": 5550,
       "distinctAssetIDs": 319,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep public reuse announcement; selected primitives only; third-party rights and exact mirror identity not cleared",
+      "review": "Read Robbery script excerpts: cooldowns, range checks, collection delay and wanted-system dependencies. Creator reports mostly free-modeled city; only selected simple primitives retained, exact official file identity not established.; original scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/robbing-simulator/Game.rbxlx",
+        "sourceSHA256": "8b386615c7b8b14c56c6f263e92616eb708d3c5d18e9183dab313cf693a54dd6",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/robbing-simulator/manifest.json"
       }
     },
     {
@@ -8282,11 +8306,15 @@
       "path": "2020/BADGRAPHIX Creations (BADGRAPHIX) - Project Forward (Unfinished).rbxl",
       "assetReferenceOccurrences": 2015,
       "distinctAssetIDs": 134,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Read MovableBoxes and StickyMovingParts excerpts: collision-aware pushes, moving platform transform, original per-frame connection issue. New bounded server movement.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/project-forward-track/Game.rbxlx",
+        "sourceSHA256": "745c633bce5936dc0e11b976b62e245ebe678d7f745cf106e7ca589597f6f253",
+        "creatorEvidence": "https://devforum.roblox.com/t/badgraphix-creations-full-resource-repository/456989",
+        "studio": "not tested",
+        "manifest": "games/community-releases/project-forward-track/manifest.json"
       }
     },
     {
@@ -8325,11 +8353,15 @@
       "path": "2020/GamerOkami - Trucking Mania.rbxl",
       "assetReferenceOccurrences": 1193,
       "distinctAssetIDs": 58,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "CargoStats and InventoryCore source excerpts inspected: cargo recipes, sale prices, persistence/marketplace dependencies excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/trucking-mania/Game.rbxlx",
+        "sourceSHA256": "cc0037971c8b82d648618aff7cfe15443d441fd8028c1d801a5241d23eb33ef3",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/trucking-mania/manifest.json"
       }
     },
     {
@@ -8409,11 +8441,15 @@
       "path": "2020/Nexus Development ( TheNexusAvenger) - The Witching Hour Remastered.rbxl",
       "assetReferenceOccurrences": 1032,
       "distinctAssetIDs": 377,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator open-source release / MIT project evidence; exact mirror identity and all embedded asset rights not established; selected primitive geometry only",
+      "review": "Embedded GameScript, LocalDungeonController, EnergyService, DungeonAllocation and Attacks read; normalized source Git hashes match MIT creator project. Energy maximum 100, sword cooldown 0.7 and pumpkin energy cost 40 preserved as reviewed gameplay settings.; all original script slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/creator-examples/witching-hour-dungeon/Game.rbxlx",
+        "sourceSHA256": "85c9845d7f9e9a8a19d42365b01fda5a6fd6ea9d73911c7eee04ed8157c051d6",
+        "studio": "not tested",
+        "creatorEvidence": "https://github.com/TheNexusAvenger/Roblox-The-Witching-Hour-Remastered/tree/8e516ae1e29c9232e0980c900370274af6f9b534",
+        "manifest": "games/creator-examples/witching-hour-dungeon/manifest.json"
       }
     },
     {
@@ -8445,11 +8481,15 @@
       "path": "2020/bigbadbob234 - GoodBlockGame.rbxl",
       "assetReferenceOccurrences": 252,
       "distinctAssetIDs": 123,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Rotris excerpt inspected: 11x23 board, seven tetrominoes, hold and focus; mainServer and third-party audio README inspected. Author explicitly grants broad reuse.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/good-block-game/Game.rbxlx",
+        "sourceSHA256": "f4c0ad9756869621a213761d8aa09882f31f88fcabc3bcdfdfbc315a36fdbf12",
+        "creatorEvidence": "https://devforum.roblox.com/t/uncopylocked-tetris-like-game/938411",
+        "studio": "not tested",
+        "manifest": "games/community-releases/good-block-game/manifest.json"
       }
     },
     {
@@ -8469,11 +8509,15 @@
       "path": "2021/Alpha Strike Group - 'Beyond the Dark' - Vistech Showcase.rbxl",
       "assetReferenceOccurrences": 65300,
       "distinctAssetIDs": 1865,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator showcase reuse evidence for selected primitive geometry; official mirror identity and external redistribution scope not independently established",
+      "review": "Door_Script, PlayerProgressTrackerClient and BlackHoleFlareOcclusion excerpts read: proximity door tween, discovery UI and raycast visual occlusion. All 314 original script slots excluded.; original scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/official-showcases/beyond-dark-station/Game.rbxlx",
+        "sourceSHA256": "3cc58e32c7016f95c0f26f1265665d156d5f341d98a5a372dfa4b9cf49eda1a4",
+        "studio": "not tested",
+        "creatorEvidence": "https://devforum.roblox.com/t/beyond-the-dark-a-vistech-showcase/1517795 ; https://create.roblox.com/docs/resources/beyond-the-dark",
+        "manifest": "games/official-showcases/beyond-dark-station/manifest.json"
       }
     },
     {
@@ -8481,11 +8525,15 @@
       "path": "2021/Alpha Strike Group - The Mystery of Duvall Drive.rbxl",
       "assetReferenceOccurrences": 140763,
       "distinctAssetIDs": 3004,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator showcase reuse evidence for selected primitive geometry; official mirror identity and external redistribution scope not independently established",
+      "review": "MissionsLogicClient, DoorManager and RitualSupport source excerpts read: mission counters, tween doors and seal dropoff. All 345 original executable slots excluded.; original scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/official-showcases/duvall-lobby-mystery/Game.rbxlx",
+        "sourceSHA256": "20af69c3a6119cb6f0e01e5f487748ee9a458d3c04865604941cd748f892c182",
+        "studio": "not tested",
+        "creatorEvidence": "https://devforum.roblox.com/t/the-mystery-of-duvall-drive-a-vistech-showcase/1976263",
+        "manifest": "games/official-showcases/duvall-lobby-mystery/manifest.json"
       }
     },
     {
@@ -8493,11 +8541,15 @@
       "path": "2021/GamerOkami - Linhaven.rbxl",
       "assetReferenceOccurrences": 33034,
       "distinctAssetIDs": 445,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "InventoryLocalCore, InventoryServerCore and ZombieAI inspected: item slots and day/night NPC settings. Creator identifies buildings as authored material; all original executable slots excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/linhaven/Game.rbxlx",
+        "sourceSHA256": "35519cdc5c38f1de42b7809ca1af496ce512367a2394e4f6ca141f1dd7129b67",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/linhaven/manifest.json"
       }
     },
     {
@@ -8505,11 +8557,15 @@
       "path": "2021/GamerOkami - Waterloo at home.rbxl",
       "assetReferenceOccurrences": 19943,
       "distinctAssetIDs": 2581,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "GameManager excerpt read: 45 minute game time and 1000 starting score, team ticket updates. New shortened ticket round and no original code.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/waterloo-bridge-crossing/Game.rbxlx",
+        "sourceSHA256": "8fea4023dab448aaf8accafb2c2d09e84edfb61c1dc0d65bf382194d9b67b9a8",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/waterloo-bridge-crossing/manifest.json"
       }
     },
     {
@@ -8572,11 +8628,15 @@
       "path": "2021/Phoenix Imperium - PI Qualification Course.rbxl",
       "assetReferenceOccurrences": 12,
       "distinctAssetIDs": 2,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "Creator release describes a qualification obby and timed speedruns; archive hierarchy contains Checkpoints, Stages and End. Original 65 script slots excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/pi-qualification-course/Game.rbxlx",
+        "sourceSHA256": "225338b559207a3071396bd9d97368693bb849720d372e9f7eaf410d953186e0",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/pi-qualification-course/manifest.json"
       }
     },
     {
@@ -8668,11 +8728,15 @@
       "path": "2022/BADGRAPHIX Creations (BADGRAPHIX) - Sky of Secrets Castle Kit.rbxl",
       "assetReferenceOccurrences": 2547,
       "distinctAssetIDs": 215,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Embedded README explains castle groups, key spots and door spots. Selected activateBridges excerpt read; all original scripts excluded.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/sky-castle-tower/Game.rbxlx",
+        "sourceSHA256": "afa7eef556b17bb13c9ef5836290d8fdc940ab23f7d0fb31301fe6cf49bf886f",
+        "creatorEvidence": "https://devforum.roblox.com/t/badgraphix-creations-full-resource-repository/456989",
+        "studio": "not tested",
+        "manifest": "games/community-releases/sky-castle-tower/manifest.json"
       }
     },
     {
@@ -8680,11 +8744,15 @@
       "path": "2022/GamerOkami - Kings Landing.rbxl",
       "assetReferenceOccurrences": 3555,
       "distinctAssetIDs": 298,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "ShopCore and Inventory excerpts read: market categories, purchase flow and persisted inventory. New session inventory; no original datastore or code.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/kings-landing/Game.rbxlx",
+        "sourceSHA256": "7a86a9048b4bb2f75b878786a1b27129ae8faacf5081ae21300dc27393fc9ba9",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/kings-landing/manifest.json"
       }
     },
     {
@@ -8692,11 +8760,15 @@
       "path": "2022/GamerOkami - Naval warfare at home.rbxl",
       "assetReferenceOccurrences": 1230,
       "distinctAssetIDs": 226,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "GameManager excerpt includes map voting, ship regeneration and external data dependency. All original slots excluded.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/naval-harbor-course/Game.rbxlx",
+        "sourceSHA256": "782fdc183a731b8a7af45200409662de687402193cf981c233c6bf449c0ff330",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/naval-harbor-course/manifest.json"
       }
     },
     {
@@ -8704,11 +8776,15 @@
       "path": "2022/GamerOkami - Roblox Feud.rbxl",
       "assetReferenceOccurrences": 47,
       "distinctAssetIDs": 15,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep 2024-03-18 reuse announcement; selected primitives only, exact mirror identity and third-party rights not independently verified",
+      "review": "Read GameGui, GameModule and GameManager excerpts: board, score, buzzer state and remote state changes. No original remote or scripts enabled.; original executable slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/roblox-feud/Game.rbxlx",
+        "sourceSHA256": "c80b25cdd43563184ee7c05432d73e8ba2531c716f9d6f72d6d2097b576d6d6d",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/roblox-feud/manifest.json"
       }
     },
     {
@@ -8716,11 +8792,15 @@
       "path": "2022/GamerOkami - Trenches at home.rbxl",
       "assetReferenceOccurrences": 14,
       "distinctAssetIDs": 7,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "Creator describes small team-deathmatch map and classes. Archive has seven original script slots; all omitted. Source geometry only.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/trenches-team-objectives/Game.rbxlx",
+        "sourceSHA256": "f43ec2a2956f893221a0b0cd1bbeabfa9c5fa82d833775ccb4d62d7738387153",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/trenches-team-objectives/manifest.json"
       }
     },
     {
@@ -8764,11 +8844,15 @@
       "path": "2022/ScalewreckTeam - Autophobia.rbxl",
       "assetReferenceOccurrences": 76,
       "distinctAssetIDs": 54,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam public reuse permission dated 2024-12-25; mirror identity and third-party asset rights not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics and primitive geometry reviewed; original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/autophobia/Game.rbxlx",
+        "sourceSHA256": "f5b23866204532b61268b0d3a14023f4aee1136eb04d7361c5f23d43a8d82a13",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/autophobia/manifest.json"
       }
     },
     {
@@ -8776,11 +8860,15 @@
       "path": "2022/ScalewreckTeam - Bomboozled.rbxl",
       "assetReferenceOccurrences": 30,
       "distinctAssetIDs": 30,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam grants reuse of named game in Dec 25 2024 forum post; mirror identity and third-party assets not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics read, primitive geometry extracted; all original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/bomboozled/Game.rbxlx",
+        "sourceSHA256": "cee059a5f8d95f1bb448078e0e896e95c37d7d04b74caa8dbc2f1b8e7d30c03d",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/bomboozled/manifest.json"
       }
     },
     {
@@ -8788,11 +8876,15 @@
       "path": "2022/ScalewreckTeam - Decay World.rbxl",
       "assetReferenceOccurrences": 35,
       "distinctAssetIDs": 28,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam grants reuse of named game in Dec 25 2024 forum post; mirror identity and third-party assets not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics read, primitive geometry extracted; all original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/decay-world/Game.rbxlx",
+        "sourceSHA256": "92befa0cdc95f028600b6203d0a2b015589956ee6bedd06dcc53308c7243db19",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/decay-world/manifest.json"
       }
     },
     {
@@ -8800,11 +8892,15 @@
       "path": "2022/ScalewreckTeam - Empire Conquest.rbxl",
       "assetReferenceOccurrences": 69,
       "distinctAssetIDs": 65,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam public reuse permission dated 2024-12-25; mirror identity and third-party asset rights not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics and primitive geometry reviewed; original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/empire-conquest/Game.rbxlx",
+        "sourceSHA256": "cd9227c6f5bbc6890eab6ab1f7da9bac889df8a59fe94292eaffcd1184dcf374",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/empire-conquest/manifest.json"
       }
     },
     {
@@ -8812,11 +8908,15 @@
       "path": "2022/ScalewreckTeam - Robot Raid.rbxl",
       "assetReferenceOccurrences": 410,
       "distinctAssetIDs": 133,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam grants reuse of named game in Dec 25 2024 forum post; mirror identity and third-party assets not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics read, primitive geometry extracted; all original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/robot-raid/Game.rbxlx",
+        "sourceSHA256": "68544af0ca59b2d842878de4d7ab87fb0dd73580a5b5cceafdcb4f020226623b",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/robot-raid/manifest.json"
       }
     },
     {
@@ -8848,11 +8948,15 @@
       "path": "2023/GamerOkami - Camden at home.rbxl",
       "assetReferenceOccurrences": 8631,
       "distinctAssetIDs": 702,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "Creator describes construction, classes and flag spawning. GameManager excerpt includes version and messaging/datastore dependencies. None imported.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/camden-fort-relay/Game.rbxlx",
+        "sourceSHA256": "92aa4a0ba9f663f0a93c621e6af5152c452a0cda163d6916279b39b4c1f99984",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/camden-fort-relay/manifest.json"
       }
     },
     {
@@ -8860,11 +8964,15 @@
       "path": "2023/GamerOkami - Las Vegas at home.rbxl",
       "assetReferenceOccurrences": 7567,
       "distinctAssetIDs": 519,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Read GameData, BlackjackLocalCore and ThreeCardPokerLocalCore excerpts; source Card module explicitly attributed to third party AlberTajuelo. All original executable slots and card assets excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/las-vegas-arcade/Game.rbxlx",
+        "sourceSHA256": "22402dfd3e1509cc7297d6d4d9e15f694cbfcf4e0b22b9228674b643827245a4",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/las-vegas-arcade/manifest.json"
       }
     },
     {
@@ -8872,11 +8980,15 @@
       "path": "2023/GamerOkami - SCPF Site 103.rbxl",
       "assetReferenceOccurrences": 12567,
       "distinctAssetIDs": 219,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry, full mirror identity and third-party rights unconfirmed",
+      "review": "TeamInfo, RadioAccess, TeamAccess, Door/LargeDoor and GameMananger excerpts: role access and RFID doors. Group and radio dependencies omitted.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/site-103/Game.rbxlx",
+        "sourceSHA256": "6920bb36e49f375973f8da1845f916dc8cba16ddca35eb6600d05489930ebbc9",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/site-103/manifest.json"
       }
     },
     {
@@ -8884,11 +8996,15 @@
       "path": "2023/GamerOkami - Vehicle Testing.rbxl",
       "assetReferenceOccurrences": 316,
       "distinctAssetIDs": 60,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep 2024-03-18 reuse announcement; selected primitives only, exact mirror identity and third-party rights not independently verified",
+      "review": "Decoded source road and signal hierarchy; creator release describes fuel, radios, lights and train issues. Source geometry selected, original scripts excluded.; original executable slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/vehicle-testing/Game.rbxlx",
+        "sourceSHA256": "f3446bc6cd047383f14b68b0c0761e03239c4cfd53765a1f597b487c0133acef",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/vehicle-testing/manifest.json"
       }
     },
     {
@@ -8896,11 +9012,15 @@
       "path": "2023/GamerOkami - When Day Breaks.rbxl",
       "assetReferenceOccurrences": 36,
       "distinctAssetIDs": 19,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep public reuse announcement; selected primitives only; third-party rights and exact mirror identity not cleared",
+      "review": "Read DeathBySun excerpt: Lighting, humanoid transformation, animation and sound. All three original scripts excluded.; original scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/when-day-breaks/Game.rbxlx",
+        "sourceSHA256": "65e11fbd0e5ea64fc1773ffe2c9856b62f497830b0c05c2bd80fe14f173d6a29",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/when-day-breaks/manifest.json"
       }
     },
     {
@@ -8944,11 +9064,15 @@
       "path": "2024/ScalewreckTeam - Tenfold.rbxl",
       "assetReferenceOccurrences": 202,
       "distinctAssetIDs": 107,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator ScalewreckTeam public reuse permission dated 2024-12-25; mirror identity and third-party asset rights not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics and primitive geometry reviewed; original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/tenfold/Game.rbxlx",
+        "sourceSHA256": "a9021af77561d3d408970b4f90eabf6717379bf7962630ab75e35fa84e497629",
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/tenfold/manifest.json"
       }
     },
     {

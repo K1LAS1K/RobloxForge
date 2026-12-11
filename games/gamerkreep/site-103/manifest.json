@@ -1,0 +1,19 @@
+{
+  "id": "site-103",
+  "path": "games/gamerkreep/site-103/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0731",
+  "sourcePath": "2023/GamerOkami - SCPF Site 103.rbxl",
+  "sourceSHA256": "6920bb36e49f375973f8da1845f916dc8cba16ddca35eb6600d05489930ebbc9",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 47,
+  "originalScriptSlots": 77,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Original facility floor and wall segments, server-owned security clearance, doors, role selection and diagnostic objectives.",
+  "limitations": "Small source facility section; no original radio, moderation, external group ranks, weapon kit or full map.",
+  "sourceReview": "TeamInfo, RadioAccess, TeamAccess, Door/LargeDoor and GameMananger excerpts: role access and RFID doors. Group and radio dependencies omitted.",
+  "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
+  "geometryPackedSHA256": "17a08adce5841f273426c9b94c6284d92e2cca2bce90a2eb999acade5841a697",
+  "serverSource": "games/gamerkreep/site-103/Runtime.server.luau"
+}

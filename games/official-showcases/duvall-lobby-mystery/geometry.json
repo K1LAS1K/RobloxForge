@@ -1,0 +1,115 @@
+{
+  "sourceSHA256": "20af69c3a6119cb6f0e01e5f487748ee9a458d3c04865604941cd748f892c182",
+  "fields": [
+    "name",
+    "x",
+    "y",
+    "z",
+    "sx",
+    "sy",
+    "sz",
+    "r",
+    "g",
+    "b"
+  ],
+  "selection": "Workspace/Content/Lobby/Lobby/Room/Room/",
+  "parts": [
+    [
+      "Lobby Floor",
+      -6520.017,
+      0.901,
+      35.372,
+      89.464,
+      1,
+      150.718,
+      218,
+      134,
+      122
+    ],
+    [
+      "Collider",
+      -6505.298,
+      10.912,
+      1.902,
+      3.24,
+      7.156,
+      21.027,
+      163,
+      162,
+      165
+    ],
+    [
+      "Lobby Floor Rail",
+      -6465.892,
+      14.607,
+      32.53,
+      0.978,
+      1.862,
+      156.402,
+      159,
+      161,
+      172
+    ],
+    [
+      "Lobby Upper Floor",
+      -6470.142,
+      15.037,
+      32.53,
+      9.307,
+      1,
+      156.402,
+      159,
+      161,
+      172
+    ],
+    [
+      "Lobby Ceiling",
+      -6512.332,
+      31.376,
+      34.617,
+      94.569,
+      11.152,
+      169.452,
+      91,
+      93,
+      105
+    ],
+    [
+      "Lobby North Wall",
+      -6512.644,
+      10.277,
+      114.98,
+      93.946,
+      53.35,
+      9.09,
+      91,
+      93,
+      105
+    ],
+    [
+      "Lobby South Wall",
+      -6512.515,
+      10.277,
+      -45.101,
+      94.204,
+      53.35,
+      9.09,
+      91,
+      93,
+      105
+    ],
+    [
+      "Lobby High Collider",
+      -6512.332,
+      25.631,
+      70.902,
+      94.569,
+      22.644,
+      96.883,
+      91,
+      93,
+      105
+    ]
+  ],
+  "note": "Only anchored collidable block primitives with rotation ID 2 (identity); coordinates rounded to 0.001. Collider colors retained; full meshes and terrain excluded."
+}

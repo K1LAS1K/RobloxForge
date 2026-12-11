@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "duvall-lobby-mystery",
+      "path": "games/official-showcases/duvall-lobby-mystery/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0699",
+      "sourcePath": "2021/Alpha Strike Group - The Mystery of Duvall Drive.rbxl",
+      "sourceSHA256": "20af69c3a6119cb6f0e01e5f487748ee9a458d3c04865604941cd748f892c182",
+      "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "license": "Creator showcase reuse evidence for selected material; new code MIT; no third-party asset rights implied",
+      "description": "Selected original lobby collision geometry; cooperative three-seal puzzle, per-player discovery, shared ritual door, repeatable session reset.",
+      "limitations": "New simplified lobby mission; not the original mansion, assets, story or full ritual chain. Original collider appearance is only a primitive approximation.",
+      "sourceReview": "MissionsLogicClient, DoorManager and RitualSupport source excerpts read: mission counters, tween doors and seal dropoff. All 345 original executable slots excluded.",
+      "verification": "Generated allowlisted XML and source embedding; Studio pending",
+      "originalSourceCopied": false,
+      "originalMapCopied": true,
+      "externalAssets": false,
+      "serverSource": "games/official-showcases/duvall-lobby-mystery/Runtime.server.luau",
+      "sourcePartsRetained": 8,
+      "originalScriptSlots": 345,
+      "creatorEvidence": "https://devforum.roblox.com/t/the-mystery-of-duvall-drive-a-vistech-showcase/1976263"
+    },
+    {
+      "id": "beyond-dark-station",
+      "path": "games/official-showcases/beyond-dark-station/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0698",
+      "sourcePath": "2021/Alpha Strike Group - 'Beyond the Dark' - Vistech Showcase.rbxl",
+      "sourceSHA256": "3cc58e32c7016f95c0f26f1265665d156d5f341d98a5a372dfa4b9cf49eda1a4",
+      "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "license": "Creator showcase reuse evidence for selected material; new code MIT; no third-party asset rights implied",
+      "description": "Selected source pre-engine-room panels, new station deck and diagnostic terminals, discovery tracker, automatic twin sliding airlock.",
+      "limitations": "Primitive educational station section, not the original mesh-rich station, characters, black-hole effects or event system. Only ten source blocks retained.",
+      "sourceReview": "Door_Script, PlayerProgressTrackerClient and BlackHoleFlareOcclusion excerpts read: proximity door tween, discovery UI and raycast visual occlusion. All 314 original script slots excluded.",
+      "verification": "Generated allowlisted XML and source embedding; Studio pending",
+      "originalSourceCopied": false,
+      "originalMapCopied": true,
+      "externalAssets": false,
+      "serverSource": "games/official-showcases/beyond-dark-station/Runtime.server.luau",
+      "sourcePartsRetained": 10,
+      "originalScriptSlots": 314,
+      "creatorEvidence": "https://devforum.roblox.com/t/beyond-the-dark-a-vistech-showcase/1517795 ; https://create.roblox.com/docs/resources/beyond-the-dark"
+    }
+  ]
+}

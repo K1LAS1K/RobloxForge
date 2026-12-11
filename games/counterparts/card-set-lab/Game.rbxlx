@@ -1,0 +1,71 @@
+<roblox version="4"><Item class="Workspace" referent="RBX3"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>160</X><Y>2</Y><Z>160</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282073662</Color3uint8></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-25</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283342444</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX4"><Properties><string name="Name">Demo</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored RobloxForge demonstration.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeDemo";world.Parent=workspace
+local function part(name,size,position,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=position;p.Color=color;p.Parent=world;return p
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(240,68);g.StudsOffset=Vector3.new(0,3,0);g.MaxDistance=70;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function root(player)
+ local c=player.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=9;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(player)
+  local r=root(player);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;11 or now-(last[player] or -math.huge)&lt;.5 then return end
+  last[player]=now;callback(player,r)
+ end)
+end
+local remote=Instance.new("RemoteEvent");remote.Name="ForgeCardLab";remote.Parent=game:GetService("ReplicatedStorage")
+local tablePart=part("Card table",Vector3.new(12,2,8),Vector3.new(0,1,-12),Color3.fromRGB(58,114,85));label(tablePart,"Card Lab: walk near the table, draw, discard or meld a set.")
+local states={};local rng=Random.new()
+local function newState()
+ local deck={};for suit=1,4 do for rank=1,13 do table.insert(deck,{suit=suit,rank=rank}) end end
+ for i=#deck,2,-1 do local j=rng:NextInteger(1,i);deck[i],deck[j]=deck[j],deck[i] end
+ local hand={};for i=1,7 do hand[i]=table.remove(deck) end
+ return {deck=deck,hand=hand,drawn=false,score=0,rev=0,last=-math.huge}
+end
+local function send(p,s) remote:FireClient(p,s.hand,s.drawn,s.score,#s.deck,s.rev) end
+remote.OnServerEvent:Connect(function(p,action,rev,index)
+ local r=root(p);if not r or (r.Position-tablePart.Position).Magnitude&gt;14 then return end
+ local s=states[p];if not s then s=newState();states[p]=s end
+ local now=os.clock();if now-s.last&lt;.25 then return end;s.last=now
+ if action=="View" then send(p,s);return end
+ if type(rev)~="number" or rev~=s.rev then send(p,s);return end
+ if action=="Reset" then local oldRev=s.rev;s=newState();s.rev=oldRev;s.last=now;states[p]=s
+ elseif action=="Draw" and not s.drawn and #s.deck&gt;0 and #s.hand&lt;8 then table.insert(s.hand,table.remove(s.deck));s.drawn=true
+ elseif action=="Discard" and s.drawn and type(index)=="number" and index%1==0 and s.hand[index] then table.remove(s.hand,index);s.drawn=false
+ elseif action=="Meld" and s.drawn and type(index)=="number" and index%1==0 and s.hand[index] then
+  local rank=s.hand[index].rank;local matching={}
+  for i,c in ipairs(s.hand) do if c.rank==rank then table.insert(matching,i) end end
+  if #matching&lt;3 then send(p,s);return end
+  for i=#matching,1,-1 do table.remove(s.hand,matching[i]) end
+  s.score+=#matching;s.drawn=false
+ else send(p,s);return end
+ s.rev+=1;send(p,s)
+end)
+Players.PlayerRemoving:Connect(function(p) states[p]=nil end)
+</ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBX8"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX7"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX6"><Properties><string name="Name">DemoClient</string><bool name="Disabled">false</bool><ProtectedString name="Source">local Players=game:GetService("Players")
+local player=Players.LocalPlayer
+local gui=Instance.new("ScreenGui");gui.Name="ForgeDemo";gui.ResetOnSpawn=false;gui.Parent=player:WaitForChild("PlayerGui")
+local function box(parent,name,size,pos,text)
+ local t=Instance.new("TextButton");t.Name=name;t.Size=size;t.Position=pos;t.Text=text;t.TextScaled=true;t.TextWrapped=true;t.BackgroundColor3=Color3.fromRGB(41,65,91);t.TextColor3=Color3.new(1,1,1);t.Parent=parent
+ local corner=Instance.new("UICorner");corner.CornerRadius=UDim.new(0,8);corner.Parent=t;return t
+end
+
+local remote=game:GetService("ReplicatedStorage"):WaitForChild("ForgeCardLab",15);if not remote then return end
+local rev=0;local selected=1;local buttons={}
+local status=box(gui,"Status",UDim2.fromOffset(320,45),UDim2.fromOffset(12,100),"Approach table and press View")
+for i=1,8 do local b=box(gui,"Card"..i,UDim2.fromScale(.105,.12),UDim2.fromScale(.055+(i-1)*.112,.57),"-");buttons[i]=b;b.Activated:Connect(function() selected=i;for j,c in ipairs(buttons) do c.BackgroundColor3=j==i and Color3.fromRGB(69,143,142) or Color3.fromRGB(41,65,91) end end) end
+for i,a in ipairs({"View","Draw","Discard","Meld","Reset"}) do local b=box(gui,a,UDim2.fromScale(.17,.07),UDim2.fromScale(.055+(i-1)*.18,.73),a);b.Activated:Connect(function() remote:FireServer(a,rev,selected) end) end
+local suits={"S","H","D","C"}
+remote.OnClientEvent:Connect(function(hand,drawn,score,left,r)
+ rev=r;for i,b in ipairs(buttons) do local c=hand[i];b.Text=c and (suits[c.suit].." "..c.rank) or "-";b.Visible=c~=nil end
+ status.Text=("Score %d | Deck %d | %s"):format(score,left,drawn and "Discard or meld" or "Draw")
+end)
+</ProtectedString></Properties></Item></Item></Item></roblox>

@@ -1,0 +1,18 @@
+{
+  "id": "chess-checkers",
+  "path": "games/gamerkreep/chess-checkers/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0658",
+  "sourcePath": "2018/GamerOkami - CHESS & CHECKERS.rbxl",
+  "sourceSHA256": "05ae3460831723e3b15136a3b69cc2210eb88f671e1cbd6f055690125a615458",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 65,
+  "originalScriptSlots": 59,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Original complete 64-square board and baseplate; two-player checkers with mandatory capture, chained jumps, kings, turns and win detection.",
+  "limitations": "Checkers only; original chess, pieces, lobby decorations and legacy HopperBin scripts not imported. No full game claim.",
+  "sourceReview": "All 64 tile centers, sizes, square colors and equivalent rotations verified against decoded source. Creator release describes manual movement, rotation and reset; original script slots excluded.",
+  "verification": "Selected source primitive coordinates checked; XML embedded source checked; Studio pending",
+  "serverSource": "games/gamerkreep/chess-checkers/Runtime.server.luau"
+}

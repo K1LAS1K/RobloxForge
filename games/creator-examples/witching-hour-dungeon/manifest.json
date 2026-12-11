@@ -1,0 +1,22 @@
+{
+  "id": "witching-hour-dungeon",
+  "path": "games/creator-examples/witching-hour-dungeon/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0693",
+  "sourcePath": "2020/Nexus Development ( TheNexusAvenger) - The Witching Hour Remastered.rbxl",
+  "sourceSHA256": "85c9845d7f9e9a8a19d42365b01fda5a6fd6ea9d73911c7eee04ed8157c051d6",
+  "sourceArchive": "Biggest_Uncopylocked_Roblox_Games_Library-main(1).zip",
+  "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "license": "Creator open-source release or MIT source project; new runtime MIT; no third-party media rights implied",
+  "description": "Original spawn plate, bounded instanced dungeons, server-owned energy, sword and ranged attack, room completion and rewards.",
+  "limitations": "Original map generation assets, NPC rigs, quests, inventory and dependencies omitted. New primitive dungeon, not the original Halloween game. Source project's license is MIT; mirror identity and third-party rights unconfirmed.",
+  "sourceReview": "Embedded GameScript, LocalDungeonController, EnergyService, DungeonAllocation and Attacks read; normalized source Git hashes match MIT creator project. Energy maximum 100, sword cooldown 0.7 and pumpkin energy cost 40 preserved as reviewed gameplay settings.",
+  "verification": "Fresh allowlisted XML and exact embedded source checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": true,
+  "externalAssets": false,
+  "serverSource": "games/creator-examples/witching-hour-dungeon/Runtime.server.luau",
+  "sourcePartsRetained": 1,
+  "originalScriptSlots": 143,
+  "creatorEvidence": "https://github.com/TheNexusAvenger/Roblox-The-Witching-Hour-Remastered/tree/8e516ae1e29c9232e0980c900370274af6f9b534"
+}

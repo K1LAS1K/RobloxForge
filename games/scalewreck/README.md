@@ -1,0 +1,10 @@
+# ScalewreckTeam source-associated partial adaptations
+
+[Creator permission](https://devforum.roblox.com/t/uncopylocked-old-games/3318634). Selected original primitive geometry and independent code only; original mirror identity and embedded third-party rights not established. Studio pending.
+
+- [bomboozled](bomboozled/Game.rbxlx): Original two-level arena shell, intermission, hot-potato tag elimination and winner scoring. (7 source parts). Original shop, badges, lobby decoration, animation, sounds and admin/data systems omitted; minimum two players.
+- [decay-world](decay-world/Game.rbxlx): Original large walled arena and team-based NPC sandbox with spawn controls and cleanup. (5 source parts). Simplified block bots, no original humanoid models, weapons, animations or pathfinding; original ceiling omitted.
+- [robot-raid](robot-raid/Game.rbxlx): Selected original factory office geometry; co-op survival waves, server-owned target validation, bounded bots and hit scoring. (6 source parts). One factory room and floor section, not the full map. Original weapon framework, teleport, purchases, persistence, rig assets and audio excluded.
+- [autophobia](autophobia/Game.rbxlx): Selected abandoned neighborhood template, bounded repeated neighborhoods, notes and changing light. (6 source parts). Finite five-by-five grid, no original houses, assets or infinite generation.
+- [empire-conquest](empire-conquest/Game.rbxlx): Original placement floor and water-plane geometry, four player capitals, income, farm upgrades, troop recruitment and capture points. (2 source parts). Compact strategy sandbox, no original unit AI, full map or cosmetics. Water remains a solid simplified part.
+- [tenfold](tenfold/Game.rbxlx): Original table and baseplate, ten phase solo practice, private hands and combination validation. (5 source parts). Solo exercise, not original 2–6-player card game. No wild/skip cards or multiplayer turns. Phase 10 uses original display text rather than conflicting numeric fields.

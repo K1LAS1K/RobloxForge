@@ -1,0 +1,18 @@
+{
+  "id": "empire-conquest",
+  "path": "games/scalewreck/empire-conquest/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0725",
+  "sourcePath": "2022/ScalewreckTeam - Empire Conquest.rbxl",
+  "sourceSHA256": "cd9227c6f5bbc6890eab6ab1f7da9bac889df8a59fe94292eaffcd1184dcf374",
+  "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+  "sourcePartsRetained": 2,
+  "originalScriptSlots": 26,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+  "verification": "Selected source primitive geometry; XML embedding checked; Studio pending",
+  "description": "Original placement floor and water-plane geometry, four player capitals, income, farm upgrades, troop recruitment and capture points.",
+  "limitations": "Compact strategy sandbox, no original unit AI, full map or cosmetics. Water remains a solid simplified part.",
+  "review": "RoundModule: map selection, capital ownership, starting troops and 60 cash.",
+  "serverSource": "games/scalewreck/empire-conquest/Runtime.server.luau"
+}

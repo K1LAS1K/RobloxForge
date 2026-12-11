@@ -1,0 +1,52 @@
+{
+  "id": "haunted-mansion-restoration",
+  "path": "games/restored/haunted-mansion-restoration/Game.rbxl",
+  "kind": "partial-original-mechanic-restoration",
+  "source": "Roblox/Old-Open-Source-Levels",
+  "sourcePath": "ROBLOX/Shedletsky/Haunted Mansion.rbxl",
+  "sourceSHA256": "aa62032f243096418c63d802819d73db0f3ed2fed59a0b95b63f9f19de193f06",
+  "baselinePath": "games/heritage/haunted-mansion/Game.rbxl",
+  "baselineGitBlob": "4ed308b7eae8a695115b2d273c1d8c067560265a",
+  "outputGitBlob": "70547e94bc083b90e1be76a66a6144fe34d1d525",
+  "outputBytes": 59695,
+  "changedChunks": [
+    "Script.Source",
+    "Script.Disabled"
+  ],
+  "enabledScripts": [
+    {
+      "index": 0,
+      "name": "Storm",
+      "file": "Storm.server.luau"
+    },
+    {
+      "index": 1,
+      "name": "Leaderboard",
+      "file": "Exploration.server.luau"
+    },
+    {
+      "index": 3,
+      "name": "WitchBrew",
+      "file": "Cauldron.server.luau"
+    },
+    {
+      "index": 4,
+      "name": "RegenerateFurniture",
+      "file": "ResetFurniture.server.luau"
+    },
+    {
+      "index": 5,
+      "name": "RegenerateScenery",
+      "file": "ResetScenery.server.luau"
+    },
+    {
+      "index": 6,
+      "name": "RegenerateWindows",
+      "file": "ResetWindows.server.luau"
+    }
+  ],
+  "originalScriptSlots": 16,
+  "verification": "Offline binary chunk structure, exact replacement source and flags verified; Studio pending",
+  "license": "MIT source archive; see games/heritage/LICENSE; original replacement code MIT",
+  "description": "Original map, slow atmospheric transitions, room exploration score, cauldron heal/cosmetic effect, three scenery reset loops. Legacy weapon and teleport scripts remain disabled."
+}

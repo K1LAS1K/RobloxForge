@@ -109,3 +109,9 @@ MIT Dewan Mukto, supplied archive. 92 emitter instances grouped into 55 native s
 
 ## DemonHunting_20240717_04.rbxl particle profiles
 MIT Dewan Mukto, supplied archive. 572 emitter instances grouped into 326 native settings profiles. Exact source hashes, local license and original references included; no texture media copied.
+
+## Archive source matches
+ZonePlus: MIT, Ben Horton (2021), license in `library/third-party/zoneplus-source-match/LICENSE`. Projectile Replication: MIT, Innovation Inc Thermal Power Plant (2022), license in `library/third-party/projectile-source-match/LICENSE`. Selected inactive excerpts; no whole-place or media rights implied.
+
+## Nexus archive source matches
+Three exact matched inactive reference files from TheNexusAvenger's Witching Hour Remastered and Nexus VR Character Model MIT repositories. Original license and pinned provenance under `library/third-party/witching-hour-source-match` and `library/third-party/nexus-vr-source-match`. No original place or asset rights implied.

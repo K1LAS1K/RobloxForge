@@ -1,0 +1,52 @@
+<roblox version="4"><Item class="Workspace" referent="RBX3"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>160</X><Y>2</Y><Z>160</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282073662</Color3uint8></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-32</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283342444</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX4"><Properties><string name="Name">Demo</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original RobloxForge sample; no external assets or dependencies.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeDemo";world.Parent=workspace
+local function part(name,size,pos,color,parent)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=parent or world;return p
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(280,70);g.StudsOffset=Vector3.new(0,3,0);g.MaxDistance=80;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(18,28,45);t.TextColor3=Color3.new(1,1,1);t.TextWrapped=true;t.TextScaled=true;t.Text=msg;t.Parent=g;return t
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if r and h and h.Health&gt;0 then return r end
+end
+local function prompt(p,action,fn)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.HoldDuration=.15;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.8 then return end
+  last[pl]=now;fn(pl,r)
+ end)
+end
+label(part("Guide",Vector3.new(6,3,1),Vector3.new(0,2,-23),Color3.fromRGB(75,110,155)),"Walk around: scenery loads locally.")
+</ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBX8"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX7"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX6"><Properties><string name="Name">DemoClient</string><bool name="Disabled">false</bool><ProtectedString name="Source">local p=game:GetService("Players").LocalPlayer
+local folder=Instance.new("Folder");folder.Name="LocalDecor";folder.Parent=workspace
+local gui=Instance.new("ScreenGui");gui.ResetOnSpawn=false;gui.Parent=p:WaitForChild("PlayerGui")
+local label=Instance.new("TextLabel");label.Size=UDim2.fromOffset(240,40);label.Position=UDim2.fromOffset(16,80);label.TextScaled=true;label.Parent=gui
+local cells={}
+while folder.Parent do
+ local r=p.Character and p.Character:FindFirstChild("HumanoidRootPart");local wanted={}
+ if r then
+  local x,z=math.floor(r.Position.X/20+.5),math.floor(r.Position.Z/20+.5)
+  for a=math.max(-3,x-1),math.min(3,x+1) do for b=math.max(-3,z-1),math.min(3,z+1) do wanted[a..":"..b]={a,b} end end
+ end
+ for k,f in pairs(cells) do if not wanted[k] then f:Destroy();cells[k]=nil end end
+ local count=0
+ for k,c in pairs(wanted) do
+  count+=1
+  if not cells[k] then
+   local f=Instance.new("Folder");f.Name=k;f.Parent=folder;cells[k]=f
+   local rng=Random.new((c[1]+4)*1009+(c[2]+4)*197)
+   for i=1,7 do
+    local t=Instance.new("Part");t.Anchored=true;t.CanCollide=false;t.CanTouch=false;t.CanQuery=false
+    local h=rng:NextNumber(2,8);t.Size=Vector3.new(2,h,2);t.Position=Vector3.new(c[1]*20+rng:NextNumber(-8,8),h/2,c[2]*20+rng:NextNumber(-8,8));t.Color=Color3.fromHSV(.3,.5,rng:NextNumber(.4,.9));t.Parent=f
+   end
+  end
+ end
+ label.Text=("Chunks %d/9 | %d props"):format(count,count*7)
+ task.wait(.3)
+end
+</ProtectedString></Properties></Item></Item></Item></roblox>

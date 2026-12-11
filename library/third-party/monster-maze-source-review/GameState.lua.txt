@@ -1,0 +1,33 @@
+local gameState = {}
+
+gameState.roundFinished=false
+gameState.anyWinners=false
+gameState.level=1
+
+local winners = {}
+local bossPresent = false
+
+function gameState.addWinner(playerID)
+	if not winners[playerID] then 
+		winners[playerID]=true
+	end
+end
+
+function gameState.clearWinners()
+	winners = {}
+	gameState.anyWinners = false
+end
+
+function gameState.checkWinner(playerID)
+	return winners[playerID]
+end
+
+function gameState.setBoss(value)
+	bossPresent=value
+end
+
+function gameState.checkBoss()
+	return bossPresent
+end
+
+return gameState

@@ -107,3 +107,12 @@ Three existing binary derivatives now include original local replacements on 45 
 [Packt original-layout Obby](restored/packt-obby-original-layout/README.md) keeps original geometry and session-based gameplay with external integrations disabled.
 
 [Desert Bus adaptation](external/desert-bus-adaptation/README.md): original bus/road/lobby geometry, new server-authoritative driving simulation.
+
+## Archive re-review and gameplay restoration pass
+Current catalog: 58 standalone places, 51 source-derived physical files including variants; 70/818 represented source entries, 748 unmapped. Three new original-map variants: Rocket Arena, Haunted Mansion, Timmy and the Killbots. See [review](../knowledge/games/archive-restoration-pass.md). These are partial original-mechanic adaptations, not full original restorations; Studio pending.
+
+## Creator-authorized recovery
+[Six partial source-associated adaptations](scalewreck/README.md): 76/818 source-derived rows or aliases, 16 separate counterparts, 92/818 combined, 726 remaining; 80 physical places on branch. Not full restorations. Studio pending.
+
+## Official showcase additions
+[Two partial showcase adaptations](official-showcases/README.md) and [20 independent counterparts](counterparts/README.md). 80 source-derived/alias records, 100 combined, 718 without either. 88 physical places on branch; Studio pending.

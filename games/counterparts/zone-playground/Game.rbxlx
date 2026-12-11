@@ -1,0 +1,52 @@
+<roblox version="4"><Item class="Workspace" referent="RBX3"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>160</X><Y>2</Y><Z>160</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4282073662</Color3uint8></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">SpawnLocation</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-32</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283342444</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX4"><Properties><string name="Name">Demo</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Original RobloxForge sample; no external assets or dependencies.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeDemo";world.Parent=workspace
+local function part(name,size,pos,color,parent)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=parent or world;return p
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(280,70);g.StudsOffset=Vector3.new(0,3,0);g.MaxDistance=80;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(18,28,45);t.TextColor3=Color3.new(1,1,1);t.TextWrapped=true;t.TextScaled=true;t.Text=msg;t.Parent=g;return t
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if r and h and h.Health&gt;0 then return r end
+end
+local function prompt(p,action,fn)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.HoldDuration=.15;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.8 then return end
+  last[pl]=now;fn(pl,r)
+ end)
+end
+local TweenService=game:GetService("TweenService")
+local zones={{"Meadow",-25,Color3.fromRGB(78,170,108)},{"Ice",0,Color3.fromRGB(65,159,221)},{"Amber",25,Color3.fromRGB(219,145,65)}}
+for _,z in ipairs(zones) do label(part(z[1],Vector3.new(22,.2,24),Vector3.new(z[2],.1,5),z[3]),z[1]) end
+local door=part("Door",Vector3.new(10,8,1),Vector3.new(0,4,20),Color3.fromRGB(65,85,120))
+local closed=door.CFrame;local open=false;local tween
+while world.Parent do
+ local occupied=false
+ for _,p in ipairs(Players:GetPlayers()) do
+  local r=root(p);local name="Outside"
+  if r then
+   for _,z in ipairs(zones) do if math.abs(r.Position.X-z[2])&lt;=11 and math.abs(r.Position.Z-5)&lt;=12 and r.Position.Y&lt;9 then name=z[1];break end end
+   if math.abs(r.Position.X)&lt;7 and math.abs(r.Position.Z-20)&lt;10 and r.Position.Y&lt;10 then occupied=true end
+  end
+  if p:GetAttribute("ForgeZone")~=name then p:SetAttribute("ForgeZone",name) end
+ end
+ if occupied~=open then
+  open=occupied;if tween then tween:Cancel() end
+  if open then door.CanCollide=false end
+  tween=TweenService:Create(door,TweenInfo.new(.45),{CFrame=closed*CFrame.new(open and 11 or 0,0,0)})
+  local current=tween;current.Completed:Once(function(s) if current==tween and not open and s==Enum.PlaybackState.Completed then door.CanCollide=true end end);current:Play()
+ end
+ task.wait(.2)
+end
+</ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBX8"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX7"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX6"><Properties><string name="Name">DemoClient</string><bool name="Disabled">false</bool><ProtectedString name="Source">local p=game:GetService("Players").LocalPlayer
+local g=Instance.new("ScreenGui");g.ResetOnSpawn=false;g.Parent=p:WaitForChild("PlayerGui")
+local t=Instance.new("TextLabel");t.Size=UDim2.fromOffset(220,40);t.Position=UDim2.fromOffset(16,80);t.TextScaled=true;t.Parent=g
+local function update() t.Text="Region: "..(p:GetAttribute("ForgeZone") or "Outside") end
+p:GetAttributeChangedSignal("ForgeZone"):Connect(update);update()
+</ProtectedString></Properties></Item></Item></Item></roblox>

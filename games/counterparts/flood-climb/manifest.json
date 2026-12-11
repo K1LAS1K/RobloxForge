@@ -1,0 +1,18 @@
+{
+  "id": "flood-climb",
+  "path": "games/counterparts/flood-climb/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0771",
+  "sourcePath": "Unknown/Escape the flood.rbxl",
+  "sourceSHA256": "7737989cd14424b503d07854e4c7703d49a3feb9638876ef620f457db6c34a8e",
+  "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "license": "MIT (new code and geometry only)",
+  "description": "Timed rising-water obstacle course with checkpoint climbs, bounded temporary personal platforms and server-validated finish.",
+  "limitations": "Independent course, no legacy recursive tool loop, client-created parts, global deletion or original map.",
+  "sourceReview": "Read legacy Local Gui and Main: ice bridge creation and speed display. Archive contains 666 executable slots including blank Anti-Lag scripts; none copied.",
+  "verification": "Generated XML and embedded source check; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/flood-climb/Runtime.server.luau"
+}

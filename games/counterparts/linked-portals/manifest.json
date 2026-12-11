@@ -1,0 +1,16 @@
+{
+  "id": "linked-portals",
+  "path": "games/counterparts/linked-portals/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0676",
+  "sourcePath": "2019/EgoMoose - Teleportation portal demo.rbxl",
+  "sourceSHA256": "59343c2178a6326d8ac39ead8ec1873776f4617b240017ad11b4f0366fcd2794",
+  "license": "MIT (original code and geometry only)",
+  "description": "Linked gates with server proximity validation, relative orientation and bounded velocity transfer.",
+  "limitations": "Prompt-based transport; no original camera or recursive viewport.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/linked-portals/Demo.server.luau"
+}

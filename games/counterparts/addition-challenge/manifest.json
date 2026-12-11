@@ -1,0 +1,20 @@
+{
+  "id": "addition-challenge",
+  "path": "games/counterparts/addition-challenge/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "additive-game:0001",
+  "sourcePath": "build/additive-game.rbxl",
+  "sourceSHA256": "782dd43879b09930495ce614c7ba338fc069068781dbd2f89319d87e46b75502",
+  "sourceArchive": "roblox-additive-game-main.zip",
+  "sourceRevision": "87c66c24d9a54eb8c2d53adc5f656b77b021f912",
+  "license": "MIT (original authored code and geometry only)",
+  "description": "Five math modes, server-generated addition problems, progressive difficulty, score, streaks, time limits and private session state.",
+  "limitations": "Independent educational game based on source mechanics; no original code, original GUI, persistent progress, power-up shop or assets. No license found in uploaded Additive Game archive.",
+  "sourceReview": "Read README, MathUtils and GameManager server code: difficulty progression, speed bonus, streaks, problem requests and answers; new server-owned question IDs and bounds prevent replay and client-granted points.",
+  "verification": "Fresh allowlisted XML and exact embedded source checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/addition-challenge/Runtime.server.luau",
+  "clientSource": "games/counterparts/addition-challenge/Client.client.luau"
+}

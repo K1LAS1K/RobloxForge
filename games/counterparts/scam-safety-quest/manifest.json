@@ -1,0 +1,18 @@
+{
+  "id": "scam-safety-quest",
+  "path": "games/counterparts/scam-safety-quest/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0694",
+  "sourcePath": "2020/Roblox Resources (CreatorKnowledge) - Beat the Scammers!.rbxl",
+  "sourceSHA256": "318e9bb721b3cb6b7ce59d6cbb38c5104c6c9e69ea12bc1ce0ebef83364d9b7b",
+  "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "license": "MIT (new code and geometry only)",
+  "description": "Five fictional security scenarios, choice-based learning, private once-only clue and shield scoring, completion tracker.",
+  "limitations": "New scenarios and primitive map; no real scam links, original dialogue framework, badges or media.",
+  "sourceReview": "Read ScoreManager, ShieldTouched and PlayerSetup from actual archive: reliable/unreliable items, per-player discovery and shield counts.",
+  "verification": "Generated XML and embedded source check; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/scam-safety-quest/Runtime.server.luau"
+}

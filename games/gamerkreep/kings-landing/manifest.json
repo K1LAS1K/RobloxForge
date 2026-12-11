@@ -1,0 +1,19 @@
+{
+  "id": "kings-landing",
+  "path": "games/gamerkreep/kings-landing/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0715",
+  "sourcePath": "2022/GamerOkami - Kings Landing.rbxl",
+  "sourceSHA256": "7a86a9048b4bb2f75b878786a1b27129ae8faacf5081ae21300dc27393fc9ba9",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 76,
+  "originalScriptSlots": 818,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Source shed and dock primitives, small medieval supply market, harvest, delivery, capacity upgrades and healing.",
+  "limitations": "Only selected building geometry and independent economy. No original city terrain, media, weapons, character clothing or persistent inventory.",
+  "sourceReview": "ShopCore and Inventory excerpts read: market categories, purchase flow and persisted inventory. New session inventory; no original datastore or code.",
+  "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
+  "geometryPackedSHA256": "5e41221c45da40da9874405519b9a5ecd9da6beb963f5b537c92acb19fa81d0b",
+  "serverSource": "games/gamerkreep/kings-landing/Runtime.server.luau"
+}

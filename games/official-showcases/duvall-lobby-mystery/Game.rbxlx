@@ -1,0 +1,55 @@
+<roblox version="4"><Item class="Workspace" referent="RBX11"><Properties><string name="Name">Workspace</string></Properties><Item class="Model" referent="RBX9"><Properties><string name="Name">RecoveredGeometry</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Lobby Floor</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>89.464</X><Y>1</Y><Z>150.718</Z></Vector3><CoordinateFrame name="CFrame"><X>-6520.017</X><Y>0.901</Y><Z>35.372</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4292511354</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX2"><Properties><string name="Name">Collider</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>3.24</X><Y>7.156</Y><Z>21.027</Z></Vector3><CoordinateFrame name="CFrame"><X>-6505.298</X><Y>10.912</Y><Z>1.902</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">Lobby Floor Rail</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.978</X><Y>1.862</Y><Z>156.402</Z></Vector3><CoordinateFrame name="CFrame"><X>-6465.892</X><Y>14.607</Y><Z>32.53</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288651692</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Lobby Upper Floor</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>9.307</X><Y>1</Y><Z>156.402</Z></Vector3><CoordinateFrame name="CFrame"><X>-6470.142</X><Y>15.037</Y><Z>32.53</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288651692</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Lobby Ceiling</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>94.569</X><Y>11.152</Y><Z>169.452</Z></Vector3><CoordinateFrame name="CFrame"><X>-6512.332</X><Y>31.376</Y><Z>34.617</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Lobby North Wall</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>93.946</X><Y>53.35</Y><Z>9.09</Z></Vector3><CoordinateFrame name="CFrame"><X>-6512.644</X><Y>10.277</Y><Z>114.98</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX7"><Properties><string name="Name">Lobby South Wall</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>94.204</X><Y>53.35</Y><Z>9.09</Z></Vector3><CoordinateFrame name="CFrame"><X>-6512.515</X><Y>10.277</Y><Z>-45.101</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX8"><Properties><string name="Name">Lobby High Collider</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>94.569</X><Y>22.644</Y><Z>96.883</Z></Vector3><CoordinateFrame name="CFrame"><X>-6512.332</X><Y>25.631</Y><Z>70.902</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item></Item><Item class="SpawnLocation" referent="RBX10"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>-6520.017</X><Y>2</Y><Z>35.372</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX13"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX12"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local TweenService=game:GetService("TweenService")
+local center=Vector3.new(-6520.017,1.401,35.372)
+local function at(x,y,z) return center+Vector3.new(x,y,z) end
+local board=part("Mission board",Vector3.new(8,3,1),at(0,3,-18),Color3.fromRGB(75,58,91));local text=label(board,"Restore three seals")
+local door=part("Ritual door",Vector3.new(12,10,2),at(0,5,55),Color3.fromRGB(104,78,59))
+local base=door.CFrame;local sealed={};local count=0;local phase=0;local completed=false;local busy=false
+local colors={Color3.fromRGB(221,95,78),Color3.fromRGB(89,163,210),Color3.fromRGB(143,192,106)}
+for i=1,3 do
+ local altar=part("Seal "..i,Vector3.new(5,2,5),at((i-2)*24,1,-2+i*13),colors[i]);label(altar,"Recover seal "..i)
+ prompt(altar,"Recover",function(pl)
+  if sealed[i] or completed or busy then return end
+  sealed[i]=true;count+=1;altar.Material=Enum.Material.Neon;stat(pl,"Seals").Value+=1;text.Text=("Seals recovered %d / 3"):format(count)
+  if count==3 then completed=true;door.CanCollide=false;TweenService:Create(door,TweenInfo.new(1),{CFrame=base*CFrame.new(0,12,0)}):Play();text.Text="Ritual complete: enter exit" end
+ end)
+end
+local exit=part("Exit",Vector3.new(8,1,6),at(0,.5,62),Color3.fromRGB(91,151,119))
+local credited=setmetatable({},{__mode="k"})
+prompt(exit,"Finish",function(pl) if completed and credited[pl]~=phase then credited[pl]=phase;stat(pl,"Mysteries").Value+=1 end end)
+local reset=part("Reset ritual",Vector3.new(6,1,6),at(-24,.5,-20),Color3.fromRGB(104,110,126))
+prompt(reset,"Reset",function()
+ if not completed or busy then return end;busy=true;phase+=1;sealed={};count=0;completed=false;text.Text="Restore three seals"
+ for _,p in ipairs(world:GetChildren()) do if p:IsA("BasePart") and p.Name:match("^Seal ") then p.Material=Enum.Material.Plastic end end
+ local t=TweenService:Create(door,TweenInfo.new(1),{CFrame=base});t:Play();t.Completed:Wait();door.CanCollide=true;busy=false
+end)
+</ProtectedString></Properties></Item></Item></roblox>

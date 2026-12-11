@@ -1,0 +1,17 @@
+{
+  "id": "zone-playground",
+  "path": "games/counterparts/zone-playground/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0690",
+  "sourcePath": "2020/Nanoblox (ForeverHD) - ZonePlus Playground.rbxl",
+  "sourceSHA256": "eb6afbe70a125888914887fd32ca5c499104d367eb88137ca24ae0a1694a9548",
+  "license": "MIT (original code and geometry only)",
+  "description": "Three bounded regions, per-player enter/exit status and occupancy-driven sliding door.",
+  "limitations": "Independent box checks; does not include full ZonePlus library or bike assets.",
+  "verification": "generated XML and source embedding checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/zone-playground/Demo.server.luau",
+  "clientSource": "games/counterparts/zone-playground/DemoClient.client.luau"
+}

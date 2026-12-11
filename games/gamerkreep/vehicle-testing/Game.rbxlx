@@ -1,0 +1,59 @@
+<roblox version="4"><Item class="Workspace" referent="RBX12"><Properties><string name="Name">Workspace</string></Properties><Item class="Model" referent="RBX10"><Properties><string name="Name">RecoveredGeometry</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">RoadSouth</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>40</X><Y>0.2</Y><Z>1099.19</Z></Vector3><CoordinateFrame name="CFrame"><X>-44</X><Y>0.1</Y><Z>-526.595</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4278190080</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX2"><Properties><string name="Name">RoadCrossingSouth</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>40</X><Y>0.2</Y><Z>40</Z></Vector3><CoordinateFrame name="CFrame"><X>-43.999</X><Y>0.1</Y><Z>-1096.19</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4278190080</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">RoadEnd</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>40</X><Y>0.2</Y><Z>240</Z></Vector3><CoordinateFrame name="CFrame"><X>-44</X><Y>0.1</Y><Z>-1292</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4278190080</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">RoadCrossingNorth</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>40</X><Y>0.2</Y><Z>40</Z></Vector3><CoordinateFrame name="CFrame"><X>-43</X><Y>0.1</Y><Z>143</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4278190080</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">RoadNorth</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>40</X><Y>0.2</Y><Z>1099.19</Z></Vector3><CoordinateFrame name="CFrame"><X>-43</X><Y>0.1</Y><Z>712.595</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4278190080</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">CrossingMiddle</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>40</X><Y>0.6</Y><Z>28</Z></Vector3><CoordinateFrame name="CFrame"><X>-44</X><Y>0.3</Y><Z>93</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4278190080</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX7"><Properties><string name="Name">SignalBase</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>3</X><Y>1</Y><Z>2</Z></Vector3><CoordinateFrame name="CFrame"><X>-23.5</X><Y>0.7</Y><Z>134.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4290822083</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX8"><Properties><string name="Name">SignalSupport</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>2</X><Y>2</Y><Z>2</Z></Vector3><CoordinateFrame name="CFrame"><X>-23</X><Y>2.2</Y><Z>134.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4290822083</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX9"><Properties><string name="Name">SignalBase2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>3</X><Y>1</Y><Z>3</Z></Vector3><CoordinateFrame name="CFrame"><X>-23.5</X><Y>0.5</Y><Z>134.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4290822083</Color3uint8><token name="shape">1</token></Properties></Item></Item><Item class="SpawnLocation" referent="RBX11"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>-44</X><Y>0.7</Y><Z>-10</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX14"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX13"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local trackX=-44;local z=-10;local speed=0;local fuel=100;local driver=nil;local running=false;local lights=false
+part("New connecting lane",Vector3.new(40,.2,180),Vector3.new(trackX,.09,80),Color3.fromRGB(25,25,25))
+local cart=part("Test shuttle",Vector3.new(7,2,12),Vector3.new(trackX,1.6,z),Color3.fromRGB(65,125,178));cart.CanCollide=false
+local lamp=Instance.new("SpotLight");lamp.Face=Enum.NormalId.Back;lamp.Range=35;lamp.Brightness=2;lamp.Enabled=false;lamp.Parent=cart
+local seat=Instance.new("Seat");seat.Name="Driver";seat.Anchored=true;seat.CanCollide=false;seat.Size=Vector3.new(2,1,2);seat.CFrame=CFrame.new(cart.Position+Vector3.new(0,1.5,0));seat.Parent=world
+local status=label(cart,"Sit to drive")
+local signal=part("Crossing signal",Vector3.new(2,4,2),Vector3.new(-23,3,134.5),Color3.fromRGB(70,180,100));signal.CanCollide=false
+local controls=part("Shuttle control",Vector3.new(3,1,3),cart.Position+Vector3.new(3,1,0),Color3.fromRGB(70,145,111));controls.CanCollide=false
+local lightControl=part("Lights",Vector3.new(2,1,2),cart.Position+Vector3.new(-3,1,0),Color3.fromRGB(218,181,68));lightControl.CanCollide=false
+local function occupant()
+ local h=seat.Occupant;return h and Players:GetPlayerFromCharacter(h.Parent)
+end
+prompt(controls,"Start / stop",function(pl) if occupant()==pl then running=not running end end)
+prompt(lightControl,"Toggle lights",function(pl) if occupant()==pl then lights=not lights;lamp.Enabled=lights end end)
+local pump=part("Refuel",Vector3.new(5,4,4),Vector3.new(trackX+10,2,-10),Color3.fromRGB(69,155,111));label(pump,"Refuel near start")
+prompt(pump,"Refuel",function(pl) if math.abs(z+10)&lt;20 and speed&lt;1 and occupant()==pl then fuel=100 end end)
+local elapsed=0
+while world.Parent do
+ local dt=math.min(task.wait(.1),.2);elapsed+=dt;local p=occupant()
+ if p~=driver then driver=p;running=false end
+ local red=math.floor(elapsed/9)%2==0;signal.Color=red and Color3.fromRGB(210,65,65) or Color3.fromRGB(70,180,100)
+ local blocked=red and z&gt;=100 and z&lt;135
+ local target=driver and running and fuel&gt;0 and not blocked and z&lt;285 and 24 or 0
+ speed=math.max(0,speed+math.clamp(target-speed,-30*dt,12*dt));z=math.min(285,z+speed*dt);fuel=math.max(0,fuel-speed*dt*.04)
+ cart.Position=Vector3.new(trackX,1.6,z);seat.CFrame=CFrame.new(cart.Position+Vector3.new(0,1.5,0));controls.Position=cart.Position+Vector3.new(3,1,0);lightControl.Position=cart.Position+Vector3.new(-3,1,0)
+ status.Text=("Speed %.0f | Fuel %.0f%% | %s"):format(speed,fuel,blocked and "Red signal" or running and "Running" or "Stopped")
+ if z&gt;=285 and speed&lt;1 then if driver then stat(driver,"Trips").Value+=1 end;running=false;z=-10;fuel=math.max(fuel,10) end
+end
+</ProtectedString></Properties></Item></Item></roblox>
