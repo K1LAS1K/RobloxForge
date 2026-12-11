@@ -64,3 +64,5 @@ The original Luau runner validates the full dependency graph and local test path
 CI-only `ci_fetch_rojo.py` verifies an official platform-specific pinned Rojo archive before extracting exactly the executable. Cross-platform tests use Windows x64 and macOS runners; no user-facing automatic installer.
 
 `python tools/forge_api.py [MODULE ...] --check` audits declared names/arity against original source; exact declaration lines, annotations, unlisted functions and mismatches in JSON. Also available as `python forge.py api --check`. Narrow static scanner only; does not verify types, optionality, dynamic exports or gameplay.
+
+[Forge Context](FORGE-CONTEXT.md) packages selected original source, dependencies, exact API evidence and deduplicated contracts for coding agents without executing code.

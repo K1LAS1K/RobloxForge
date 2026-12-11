@@ -19,3 +19,5 @@ The plan command prints the exact source-project manifest without writing anythi
 Use `python forge.py doctor DIRECTORY` before editing an extracted genre/module starter. It intentionally does not support authored examples or modified projects. Verification is an integrity check, not a source signature or engine validation. The original individual tools remain available and backward compatible.
 
 To create a place file directly from an authored example, install Rojo 7.6.1 and run `python forge.py place --example control-arena --output ControlArena.rbxlx`. See [Forge Place](FORGE-PLACE.md) for scope and limitations.
+
+For an offline source-and-contract reference packet, use `python forge.py context --modules trade-invites --output TradeContext.zip` or `python forge.py context --genre rpg --output RPGContext.zip`. Omit output to inspect the manifest only. See [Forge Context](FORGE-CONTEXT.md); this is not a Rojo starter.

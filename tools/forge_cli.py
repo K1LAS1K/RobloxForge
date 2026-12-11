@@ -12,6 +12,7 @@ from forge_verify import verify
 from forge_doctor import inspect
 from forge_place import build_place
 from forge_api import audit
+from forge_context import export_context
 import subprocess
 import xml.etree.ElementTree as ET
 
@@ -106,6 +107,11 @@ def parser():
     api = sub.add_parser("api", help="Compare registered API names and arity to source declarations")
     api.add_argument("modules", nargs="*")
     api.add_argument("--check", action="store_true")
+    ctx = sub.add_parser("context", help="Export selected original source and contract references")
+    choice = ctx.add_mutually_exclusive_group(required=True)
+    choice.add_argument("--modules", nargs="+")
+    choice.add_argument("--genre")
+    ctx.add_argument("--output", type=Path)
     sub.add_parser("wizard", help="Interactively export a source project")
     return p
 
@@ -130,6 +136,8 @@ def main(argv=None, root=ROOT):
         elif a.command in ("plan", "build"):
             result = export(root, genre=a.genre, example=a.example, modules=a.modules,
                             extras=a.add, name=a.name, output=getattr(a, "output", None))
+        elif a.command == "context":
+            result = export_context(root, modules=a.modules, genre=a.genre, output=a.output)
         elif a.command == "api":
             result = audit(root, a.modules)
             if a.check and result["issueCount"]:

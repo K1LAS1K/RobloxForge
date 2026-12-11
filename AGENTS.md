@@ -88,3 +88,5 @@ Trade Plaza is a fictional-resource in-memory demonstration. Actor identity come
 TradeProtocol is a fixed demo decoder, not authorization. Charge all admitted-player requests before parsing. Keep actor server-derived and retain eligibility, revision and ledger validation. UI checks are not security boundaries.
 
 Run `python forge.py api --check` before relying on registry signatures; optionally select module IDs. Read matched source lines and contracts before use. Name/arity evidence is not a Luau parser, type checker, runtime or complete export analysis. Explicit self is omitted in instance-call metadata. Never treat unlisted declarations as documented API.
+
+Use `python forge.py context --modules MODULE ... --output Context.zip` or `--genre GENRE` for a bounded offline reference packet. Read context-index.json and actual source/contracts; test paths refer to the full repository. Reference ZIPs are not installable projects or type/runtime verification. Never execute imported third-party code or assume documentation links outside the packet are included.

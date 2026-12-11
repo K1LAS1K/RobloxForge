@@ -219,3 +219,7 @@ Six original examples built successfully in 2.9 on Linux and Windows, with [down
 ## RobloxForge 3.1 — source-backed API evidence
 
 `python forge.py api --check` compares declared module API names and argument counts against actual original Luau declarations, with exact source line numbers and parameter annotations. Reports missing or ambiguous matches; lists unlisted named declarations separately. Four Python tests and CI gate. 69 modules unchanged. 3.0 Linux/Windows passed; macOS cancelled. Static evidence is not type checking, export reachability or Studio validation.
+
+## RobloxForge 3.2 — portable coding-agent context
+
+`python forge.py context --modules trade-invites --output TradeContext.zip` packages exact original source, transitive dependencies, deduplicated contracts, MIT license and source-backed API evidence. Genre selection also supported. Deterministic offline reference ZIP, not a runnable project; no unreviewed archive material or tests executed. Five Python tests and CI export/verify. 69 modules unchanged. 3.1 Linux/Windows and 243 registered API checks passed; macOS cancelled. Studio remains pending.
