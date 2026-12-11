@@ -1,0 +1,29 @@
+{
+  "upstream": "1ForeverHD/ZonePlus",
+  "sourceId": "uncopylocked-library:0690",
+  "sourceSHA256": "eb6afbe70a125888914887fd32ca5c499104d367eb88137ca24ae0a1694a9548",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "gitBlob": "25a97165384ec5104ce242054a9caa93cc7e8931"
+    },
+    {
+      "path": "src/Zone/Enum/Accuracy.lua",
+      "gitBlob": "c3eb5c8d6f94fe53eed1f34e2fcc4e4e2badd935"
+    },
+    {
+      "path": "src/Zone/Enum/Detection.lua",
+      "gitBlob": "7f495d334a556b1b7b6af182af8c50fd29219b9b"
+    },
+    {
+      "path": "src/Zone/Enum/init.lua",
+      "gitBlob": "a6bda60aed3da9cccf954b6308073aca9c120331"
+    },
+    {
+      "path": "src/Zone/ZoneController/CollectiveWorldModel.lua",
+      "gitBlob": "8b2cc4361e215f0e0ec2fc80231780c9b1941857"
+    }
+  ],
+  "review": "Four exact embedded source matches after CRLF normalization; read in full, inactive text only; no runtime or original place rights verification"
+}
