@@ -17,3 +17,5 @@ Original MIT, pure non-yielding Luau, independent of Roblox services. All state 
 5. Use a monotonic server clock in seconds (e.g. time() in a single server session); never accept client clocks. No persistence, respawn scheduler, periodic damage or cross-server state.
 
 All snapshots are detached. Individual specs and CombatComposition.spec.luau cover shield/resistance, death, stacking, exact expiry, tie-breaking, capacity, invalid inputs and an example of composition with CombatRules. CLI compilation and tests are distinct from Roblox Studio or multiplayer verification.
+
+TowerTarget selects from bounded server-built XZ candidates; see [defense contracts](../systems/DEFENSE.md). Selection is not hit verification.

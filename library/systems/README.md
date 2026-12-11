@@ -76,3 +76,5 @@ These are pure in-memory systems, not production trading or durable reward servi
 [Statistics, achievements and scoreboards](ACHIEVEMENTS.md): PlayerStats, AchievementBook and Scoreboard. Server-only bounded local state; no persistent rewards or global ranking.
 
 [Race guard primitives](RACE-GUARDS.md): bounded sampled horizontal motion and gate timing, private per attempt.
+
+[Wave and tower targeting](DEFENSE.md): WaveDirector plus TowerTarget and pure defense composition test.

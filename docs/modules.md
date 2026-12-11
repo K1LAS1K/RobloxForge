@@ -64,3 +64,5 @@ RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing read
 [PlayerStats, AchievementBook and Scoreboard](../library/systems/ACHIEVEMENTS.md): bounded stat batches, fixed milestone rewards and deterministic local rank ordering.
 
 [RaceMotion and RaceGateTiming](../library/systems/RACE-GUARDS.md): sampled horizontal movement budget and ordered gate timing, not competitive anti-cheat.
+
+[WaveDirector and TowerTarget](../library/systems/DEFENSE.md): scheduled bounded reservations and deterministic eligible target selection; engine composition remains separate.

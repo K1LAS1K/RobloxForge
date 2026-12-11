@@ -104,3 +104,5 @@ PlayerStats and Scoreboard changes must derive from trusted server events. Achie
 Checkpoint Rally is a casual server-sampled position demo. Do not claim legitimate movement verification, persistent ranking or Studio gameplay from source wiring/serialization tests.
 
 RaceMotion/RaceGateTiming are sampled timing heuristics, not movement proof. Cancel only the attempt on invalid observations; do not ban players based on these checks. Calibrate in Studio. Wizard tests should select examples by current menu identity, not fixed index.
+
+Use WaveDirector reservations only within their owning wave; resolve every spawn, including failures, and clean engine instances on cancel. TowerTarget accepts server-built eligible candidates, not raw client data. Recheck target eligibility, line of sight and cooldown before damage. Finished wave accounting is not victory or reward authorization.

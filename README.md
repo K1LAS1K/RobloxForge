@@ -251,3 +251,7 @@ PlayerStats, AchievementBook and Scoreboard add bounded atomic stat increments, 
 ## RobloxForge 3.9 — race guard primitives and CLI regression fix
 
 RaceMotion and RaceGateTiming add bounded sampled movement and gate interval checks to Checkpoint Rally; 79 modules, two pure CLI specs. Corrects the wizard test's hardcoded menu index after adding the seventh example. 3.8 seven-example Linux/Windows builds succeeded, Linux test failed on menu order; macOS cancelled. 3.9 verification pending. No competitive anti-cheat or Studio validation.
+
+## RobloxForge 4.0 — wave and tower targeting primitives
+
+WaveDirector and TowerTarget add bounded scheduled reservations, terminal outcome accounting and deterministic range/progress/health target selection. Two pure specs and one defense composition spec with WavePlan, Vitality and Cooldowns. 81 modules, expanded tower-defense/survival/racing presets. 3.9 Linux/Windows tests and seven builds passed; macOS cancelled. No engine tower-defense runtime or Studio certification.

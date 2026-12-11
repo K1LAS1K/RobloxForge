@@ -1,0 +1,9 @@
+# Wave and tower targeting primitives
+
+Original MIT server-only pure state utilities.
+
+- WaveDirector.new(plan,start,capacity): accepts 1–256 sorted nonnegative time offsets, positive health and bounded kind labels; copies definitions. take(now,budget) returns due reservation records with unique IDs within that wave, respecting outstanding capacity and caller budget. Every reservation must be resolved exactly once as killed, escaped or spawn-failed. A failed spawn is terminal, not automatically retried; caller decides whether that counts as a successful game wave. snapshot reports pending, active and outcome counts; finished means exhausted reservations, not victory. cancel stops further reservations and accounting; caller must destroy any outstanding engine instances. IDs are scoped to one wave object; never route old events to a new wave.
+- TowerTarget.select(origin,radius,mode,candidates): validates up to 1000 unique positive safe integer IDs and finite XZ, progress and health. Excludes dead and out-of-range candidates, then selects maximum progress (first), minimum progress (last), minimum XZ distance (nearest) or maximum current health (strongest); ties use smaller ID. Invalid arrays reject rather than partially selecting. Caller supplies authorized candidate set, checks actual line of sight, height, team, tower ownership and current target before damage.
+- DefenseComposition.spec combines WavePlan, WaveDirector, TowerTarget, Vitality and Cooldowns using a synthetic fixed-location enemy simulation. This is an executable pure composition test, not an engine gameplay test.
+
+Use one private non-yielding state per wave and a monotonic server clock. Build runtime instances and path traversal separately; clean up on cancel, death and disconnect. No automatic spawn, tower placement, networking, physics, reward grant, persistence or Studio verification.

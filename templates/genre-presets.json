@@ -52,7 +52,9 @@
         "grid-path",
         "spatial-index",
         "waypoint-cursor",
-        "npc-decision"
+        "npc-decision",
+        "wave-director",
+        "wave-plan"
       ]
     },
     {
@@ -132,7 +134,7 @@
     },
     {
       "id": "tower-defense",
-      "description": "Wave planning, bounded spawn and economy; placement and pathfinding are not included.",
+      "description": "Wave planning and reservations, deterministic targeting and economy; placement, path traversal and engine runtime remain game-specific.",
       "modules": [
         "wave-plan",
         "spawn-budget",
@@ -145,7 +147,10 @@
         "grid-path",
         "spatial-index",
         "waypoint-cursor",
-        "npc-decision"
+        "npc-decision",
+        "wave-director",
+        "tower-target",
+        "cooldowns"
       ]
     },
     {
@@ -159,7 +164,9 @@
         "remote-router",
         "value-label",
         "team-roster",
-        "scoreboard"
+        "scoreboard",
+        "race-motion",
+        "race-gate-timing"
       ]
     },
     {

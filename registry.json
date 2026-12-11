@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "3.9.0",
+  "projectVersion": "4.0.0",
   "modules": [
     {
       "id": "inventory",
@@ -1492,6 +1492,42 @@
       ],
       "summary": "Ordered gate intervals with independent first-segment minimum time.",
       "docs": "library/systems/RACE-GUARDS.md"
+    },
+    {
+      "id": "wave-director",
+      "path": "library/systems/WaveDirector.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/WaveDirector.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(plan,start,capacity)",
+        "take(now,budget)",
+        "resolve(id,outcome)",
+        "snapshot(now)",
+        "cancel()"
+      ],
+      "summary": "Bounded per-wave spawn reservations and completion accounting.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "tower-target",
+      "path": "library/combat/TowerTarget.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/TowerTarget.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "select(origin,radius,mode,candidates)"
+      ],
+      "summary": "Deterministic bounded server candidate selection by progress, range or health.",
+      "docs": "library/systems/DEFENSE.md"
     }
   ],
   "planned": [
