@@ -11,3 +11,11 @@ Three independent original Luau modules (MIT), no Roblox services, external asse
 Server integration: authenticate the player, validate the action and ownership, check the game's actual distance/target and rate limits, then use a trusted server clock. Only server code chooses ability IDs, costs, deltas, and eligible combo hits. Never pass a client payload straight to apply or hit. Cooldowns are not authorization; do not consume one before all other eligibility checks unless that is intended. These objects are in-memory, not cross-server or durable. For persistence see ../persistence/README.md.
 
 Example: construct a ledger with caps {coins = 1000, ore = 100} and initial {coins = 50}; a server-approved purchase can apply {coins = -10, ore = 1} in one non-yielding call. Replicate a detached snapshot, not the ledger object.
+
+## Multiplayer and objective primitives
+
+- [PartyRoster](PartyRoster.luau): `new(owner,capacity)`, leader-only add/transfer, self-leave or leader remove, deterministic oldest-member succession. Empty parties are closed. The game must verify invitations/consent, player identities and exclusive membership across parties; discard empty rosters. Positive real user IDs only.
+- [MatchQueue](MatchQueue.luau): `new(capacity)`, join/leave/count/snapshot/take(size). FIFO, duplicate prevention, all-or-nothing insufficient batch, bounded 1000 players. The caller must check eligibility, remove disconnected players and handle assignment failures; no cross-server MemoryStore or teleporting.
+- [ObjectiveSet](ObjectiveSet.luau): `new(targets)`, record/snapshot/complete/claim/isClaimed. Up to 64 objectives with capped positive integer increments, completion and in-memory one-time claim. Only use trusted validated events. Claim does not grant rewards; integrate a transactional/idempotent persistent reward flow separately. No durable exactly-once guarantee.
+
+All three expose detached snapshots, no external dependencies, and independent pure Luau specs. Studio runtime is pending.

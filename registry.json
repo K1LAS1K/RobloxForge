@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.5.0",
+  "projectVersion": "0.6.0",
   "modules": [
     {
       "id": "inventory",
@@ -436,6 +436,64 @@
         "new(caps,initial?)",
         "apply(deltas)",
         "snapshot()"
+      ]
+    },
+    {
+      "id": "party-roster",
+      "path": "library/systems/PartyRoster.luau",
+      "category": "multiplayer",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/PartyRoster.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(owner,capacity)",
+        "snapshot()",
+        "leader()",
+        "contains(id)",
+        "add(actor,id)",
+        "transfer(actor,id)",
+        "remove(actor,id)"
+      ]
+    },
+    {
+      "id": "match-queue",
+      "path": "library/systems/MatchQueue.luau",
+      "category": "matchmaking",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/MatchQueue.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "count()",
+        "snapshot()",
+        "join(id)",
+        "leave(id)",
+        "take(size)"
+      ]
+    },
+    {
+      "id": "objective-set",
+      "path": "library/systems/ObjectiveSet.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ObjectiveSet.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(targets)",
+        "snapshot()",
+        "record(id,amount)",
+        "complete()",
+        "claim()",
+        "isClaimed()"
       ]
     }
   ],

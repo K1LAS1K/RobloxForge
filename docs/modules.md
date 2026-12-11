@@ -19,3 +19,5 @@ The four modules in [library/gameplay-kit](../library/gameplay-kit/README.md) ar
 
 ## Server-owned systems (independent examples)
 See [contracts and integration](../library/systems/README.md) for Cooldowns, ComboState and ResourceLedger. Each is isolated in-memory state; trusted inputs and game-specific authorization remain the caller's responsibility. CLI specs registered; Studio pending.
+
+[Multiplayer and objective contracts](../library/systems/README.md#multiplayer-and-objective-primitives): party, FIFO matching and multi-objective progress. In-server only; invitation, teleport and persistence integration are game-specific.

@@ -115,3 +115,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 0.5 — reusable toolkit and offline module bundles
 
 [Server-owned systems](library/systems/README.md) adds Cooldowns, ComboState and ResourceLedger: three independent, bounded mechanics with CLI specs (Studio pending). Registry now contains 35 modules. [Forge Pack](tools/FORGE-PACK.md) resolves selected modules and dependencies, checks authority boundaries, and exports a local ZIP with license and SHA-256 manifest. Example: `python tools/forge_pack.py remote-router store-adapter --output forge.zip`. No new place or archive coverage is claimed. [Reopened-source notes](knowledge/security/toolkit-source-review-2026-12.md).
+
+## RobloxForge 0.6 — multiplayer primitives and standalone project generator
+
+[Forge Project](tools/FORGE-PROJECT.md) creates a standalone Rojo starter ZIP with selected modules, dependency resolution, a baseplate/spawn and separate server/shared/client locations. [PartyRoster, MatchQueue and ObjectiveSet](library/systems/README.md) add bounded server-owned party membership, in-server FIFO matching and multi-objective progress. Registry: 38 modules. CLI test candidates included; Rojo build and Studio playtest pending. No new source-place imports.

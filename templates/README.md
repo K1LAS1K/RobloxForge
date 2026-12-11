@@ -1,2 +1,5 @@
 # Independent templates
 Choose one template for a new project. These are not a monolithic RobloxForge game. [Framework starter](framework-starter/README.md) demonstrates core modules; [Grid world](grid-world/README.md) is a procedural map starter. Full game examples and their review status live under [games/](../games/README.md).
+
+## Generated starters
+[Forge Project](../tools/FORGE-PROJECT.md) creates a standalone Rojo project on demand from registered modules. The baseplate/spawn starter does not execute selected gameplay modules automatically.

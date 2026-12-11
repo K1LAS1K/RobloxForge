@@ -1,0 +1,20 @@
+local O = require("./ObjectiveSet")
+local targets = {kills = 2, ore = 5}
+local q = O.new(targets)
+targets.kills = 100
+assert(not q.claim())
+assert(q.record("kills", 10))
+assert(not q.record("kills", 1))
+assert(not q.complete())
+assert(not q.record("ore", -1))
+assert(not q.record("unknown", 5))
+assert(q.record("ore", 2))
+local snapshot = q.snapshot()
+snapshot.ore = 5
+assert(not q.complete() and q.snapshot().ore == 2)
+assert(q.record("ore", 3))
+assert(q.complete() and q.claim() and q.isClaimed())
+assert(not q.claim() and not q.record("ore", 1))
+assert(not pcall(O.new, {}))
+assert(not pcall(O.new, {bad = math.huge}))
+print("ObjectiveSet OK")
