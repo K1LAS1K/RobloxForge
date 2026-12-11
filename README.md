@@ -139,3 +139,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 1.1 — bundle verification and persistence helpers
 
 [Forge Verify](tools/FORGE-VERIFY.md) verifies source ZIP integrity without extraction. [SaveSchedule and ProfileMigration](library/persistence/README.md) add bounded autosave scheduling and a pure example schema conversion. Registry: 50 entries. No automatic live DataStore writes or Studio runtime validation; no new archive imports.
+
+## RobloxForge 1.2 — agent discovery and starter inspection
+
+[Forge Discover and Forge Doctor](tools/FORGE-DISCOVERY.md) provide deterministic module discovery across all 50 original registered modules, with exact local paths, summaries, contract links, declared APIs, dependencies and genre membership. Doctor compares a pristine extracted starter to the current trusted generator and registry; it rejects unexpected or modified files. Nine Python tests added. No new runtime module or archive import, no Studio execution.

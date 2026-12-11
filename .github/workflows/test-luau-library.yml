@@ -2,9 +2,9 @@ name: Compile original modules and run pure Luau tests
 on:
   push:
     branches: [main]
-    paths: ['library/**','src/**','templates/crystal-expedition/**','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/crystal-expedition/**','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   pull_request:
-    paths: ['library/**','src/**','templates/crystal-expedition/**','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/crystal-expedition/**','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,6 +20,9 @@ jobs:
           python3 -m unittest discover -s tools -p test_forge_project.py
           python3 -m unittest discover -s tools -p test_forge_genre.py
           python3 -m unittest discover -s tools -p test_forge_verify.py
+          python3 -m unittest discover -s tools -p test_forge_discover.py
+          python3 -m unittest discover -s tools -p test_forge_doctor.py
+          python3 tools/forge_discover.py --genre rpg --authority server
           python3 tools/forge_genre.py build farming --output "$RUNNER_TEMP/farm.zip"
           python3 -m unittest discover -s tools -p test_expedition_template.py
           python3 tools/forge_project.py party-roster match-queue objective-set value-label prop-sampler --output "$RUNNER_TEMP/starter.zip"
@@ -27,6 +30,8 @@ jobs:
           python3 tools/forge_verify.py "$RUNNER_TEMP/forge.zip"
           python3 tools/forge_verify.py "$RUNNER_TEMP/starter.zip"
           python3 tools/forge_verify.py "$RUNNER_TEMP/farm.zip"
+          python3 -m zipfile -e "$RUNNER_TEMP/farm.zip" "$RUNNER_TEMP/farm-starter"
+          python3 tools/forge_doctor.py "$RUNNER_TEMP/farm-starter"
       - name: Fetch and verify pinned official Luau CLI
         run: |
           curl --fail --location --max-time 90 --max-filesize 10000000 'https://github.com/luau-lang/luau/releases/download/0.749/luau-ubuntu.zip' -o "$RUNNER_TEMP/luau.zip"

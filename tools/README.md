@@ -48,3 +48,5 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 [Forge Genre](FORGE-GENRE.md): list, plan and build curated module starters for 13 genres, with optional extra module IDs.
 
 [Forge Verify](FORGE-VERIFY.md): verify generated ZIP member names, counts, sizes and hashes offline without extracting or executing content.
+
+[Forge Discover and Forge Doctor](FORGE-DISCOVERY.md): offline ranked module metadata search and exact pristine starter inspection against the trusted local registry.
