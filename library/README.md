@@ -27,3 +27,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Server-owned systems](systems/README.md): cooldowns, combo streaks and atomic resource transactions, with separate pure CLI specs. Select them using [Forge Pack](../tools/FORGE-PACK.md).
 
 [Multiplayer and quest systems](systems/README.md): PartyRoster, MatchQueue, ObjectiveSet. Standalone Rojo starters can be generated with [Forge Project](../tools/FORGE-PROJECT.md).
+
+[ResourceNode and ExpeditionState](systems/README.md): regenerating finite gathering nodes and a composed quest/reward example, used by the [Crystal Expedition template](../templates/crystal-expedition/README.md).

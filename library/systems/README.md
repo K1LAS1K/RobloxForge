@@ -19,3 +19,8 @@ Example: construct a ledger with caps {coins = 1000, ore = 100} and initial {coi
 - [ObjectiveSet](ObjectiveSet.luau): `new(targets)`, record/snapshot/complete/claim/isClaimed. Up to 64 objectives with capped positive integer increments, completion and in-memory one-time claim. Only use trusted validated events. Claim does not grant rewards; integrate a transactional/idempotent persistent reward flow separately. No durable exactly-once guarantee.
 
 All three expose detached snapshots, no external dependencies, and independent pure Luau specs. Studio runtime is pending.
+
+## Gathering and composed quest example
+
+- [ResourceNode](ResourceNode.luau): `new(capacity,refillSeconds)`, `take(now)` consumes one unit if available, `snapshot(now)` returns stock and seconds until refill (nil/nil for invalid or backward timestamps). Refills to full at the depletion deadline, not incrementally. Use a trusted monotonic server clock. No scheduler or player authorization.
+- [ExpeditionState](ExpeditionState.luau): `new(Ledger,Objectives)` injects ResourceLedger and ObjectiveSet; `canCollect(kind)`, `collect(kind)`, `claim()`, `snapshot()`. Fixed 3 crystal / 2 ore goal and 25-coin exchange, one reward per in-memory session. Non-yielding private composition, not a persistent transaction. The game owns node/distance/cooldown checks and never forwards untrusted amounts. See the Crystal Expedition template for integration.

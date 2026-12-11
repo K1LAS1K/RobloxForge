@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.6.0",
+  "projectVersion": "0.7.0",
   "modules": [
     {
       "id": "inventory",
@@ -494,6 +494,43 @@
         "complete()",
         "claim()",
         "isClaimed()"
+      ]
+    },
+    {
+      "id": "resource-node",
+      "path": "library/systems/ResourceNode.luau",
+      "category": "world-interaction",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ResourceNode.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity,refillSeconds)",
+        "snapshot(now)",
+        "take(now)"
+      ]
+    },
+    {
+      "id": "expedition-state",
+      "path": "library/systems/ExpeditionState.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "resource-ledger",
+        "objective-set"
+      ],
+      "test": "library/systems/ExpeditionState.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(Ledger,Objectives)",
+        "canCollect(kind)",
+        "collect(kind)",
+        "claim()",
+        "snapshot()"
       ]
     }
   ],

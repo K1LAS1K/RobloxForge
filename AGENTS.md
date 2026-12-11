@@ -40,3 +40,5 @@ Use `tools/review_queue.py` on the complete local audit to group exact file alia
 Use `python tools/forge_pack.py MODULE_ID ...` to resolve dependencies and inspect authority and paths before copying. Optional `--output bundle.zip` produces a source-only ZIP with manifest and license. It does not install anything in Studio. Check module-specific contracts and test selected code; do not confuse CLI specs with runtime verification.
 
 For a fresh game project, use `python tools/forge_project.py MODULE_ID ... --output Starter.zip`. Extract in a new directory, run Rojo build, inspect exact instance locations and implement game-specific server/client composition. Never automatically expose private modules to clients.
+
+Use [Crystal Expedition](templates/crystal-expedition/README.md) as a small composition example for server-owned gathering, cooldown and quest rewards. Its Studio acceptance checklist is separate from pure-module and source-wiring checks; do not reuse it as production persistence or anti-cheat.

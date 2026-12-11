@@ -119,3 +119,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 0.6 — multiplayer primitives and standalone project generator
 
 [Forge Project](tools/FORGE-PROJECT.md) creates a standalone Rojo starter ZIP with selected modules, dependency resolution, a baseplate/spawn and separate server/shared/client locations. [PartyRoster, MatchQueue and ObjectiveSet](library/systems/README.md) add bounded server-owned party membership, in-server FIFO matching and multi-objective progress. Registry: 38 modules. CLI test candidates included; Rojo build and Studio playtest pending. No new source-place imports.
+
+## RobloxForge 0.7 — Crystal Expedition
+
+[Crystal Expedition](templates/crystal-expedition/README.md) is an original Rojo source starter combining shared replenishing nodes, private objectives, resource exchange, cooldown and a replicated HUD. Two new original modules (ResourceNode and ExpeditionState) bring the registry to 40 entries. Build the selected template from its project file; Studio playtest pending. No new standalone place file or source intake mapping is claimed.
