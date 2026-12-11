@@ -117,3 +117,6 @@ Current catalog: 58 standalone places, 51 source-derived physical files includin
 
 ## Archive coverage pass 02
 [Independent counterpart catalog](games/counterparts/README.md): 16 independent mechanic examples plus 70 source-derived records or aliases = 86 of 818 associated with local place files; 732 have neither. 74 physical places in this branch. These counts do not imply original-game fidelity or Studio verification. Use `python tools/library_catalog.py --intake --limit 10000` to see both release and counterpart status separately.
+
+## Creator-authorized recovery
+[Six partial source-associated adaptations](games/scalewreck/README.md): 76/818 source-derived rows or aliases, 16 separate counterparts, 92/818 combined, 726 remaining; 80 physical places on branch. Not full restorations. Studio pending.

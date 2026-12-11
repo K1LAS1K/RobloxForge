@@ -8764,13 +8764,15 @@
       "path": "2022/ScalewreckTeam - Autophobia.rbxl",
       "assetReferenceOccurrences": 76,
       "distinctAssetIDs": 54,
-      "rights": "Creator public reuse statement for named game (Dec 25 2024); exact official snapshot and third-party rights not established",
-      "review": "Source ZIP reopened, SHA-256 and script classes inspected; selected behavior review pending",
+      "rights": "Creator ScalewreckTeam public reuse permission dated 2024-12-25; mirror identity and third-party asset rights not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics and primitive geometry reviewed; original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "geometry and gameplay recovery pending; no raw source upload",
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/autophobia/Game.rbxlx",
         "sourceSHA256": "f5b23866204532b61268b0d3a14023f4aee1136eb04d7361c5f23d43a8d82a13",
-        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634"
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/autophobia/manifest.json"
       }
     },
     {
@@ -8810,13 +8812,15 @@
       "path": "2022/ScalewreckTeam - Empire Conquest.rbxl",
       "assetReferenceOccurrences": 69,
       "distinctAssetIDs": 65,
-      "rights": "Creator public reuse statement for named game (Dec 25 2024); exact official snapshot and third-party rights not established",
-      "review": "Source ZIP reopened, SHA-256 and script classes inspected; selected behavior review pending",
+      "rights": "Creator ScalewreckTeam public reuse permission dated 2024-12-25; mirror identity and third-party asset rights not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics and primitive geometry reviewed; original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "geometry and gameplay recovery pending; no raw source upload",
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/empire-conquest/Game.rbxlx",
         "sourceSHA256": "cd9227c6f5bbc6890eab6ab1f7da9bac889df8a59fe94292eaffcd1184dcf374",
-        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634"
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/empire-conquest/manifest.json"
       }
     },
     {
@@ -8960,13 +8964,15 @@
       "path": "2024/ScalewreckTeam - Tenfold.rbxl",
       "assetReferenceOccurrences": 202,
       "distinctAssetIDs": 107,
-      "rights": "Creator public reuse statement for named game (Dec 25 2024); exact official snapshot and third-party rights not established",
-      "review": "Source ZIP reopened, SHA-256 and script classes inspected; selected behavior review pending",
+      "rights": "Creator ScalewreckTeam public reuse permission dated 2024-12-25; mirror identity and third-party asset rights not independently cleared; selected primitive geometry only",
+      "review": "Selected source mechanics and primitive geometry reviewed; original executable scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "geometry and gameplay recovery pending; no raw source upload",
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/scalewreck/tenfold/Game.rbxlx",
         "sourceSHA256": "a9021af77561d3d408970b4f90eabf6717379bf7962630ab75e35fa84e497629",
-        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634"
+        "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+        "studio": "not tested",
+        "manifest": "games/scalewreck/tenfold/manifest.json"
       }
     },
     {

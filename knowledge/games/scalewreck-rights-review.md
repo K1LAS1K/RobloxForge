@@ -11,3 +11,10 @@ All six actual binary entries reopened from archive revision c2399c10ce929d0dee8
 Three other named candidates remain unpublished, despite permission evidence. Autophobia generates chunks from stored templates; Empire Conquest has map templates and external service dependencies; Tenfold has custom card logic and media. Full restoration and runtime tests pending.
 
 Coverage: 73/818 source-derived rows including aliases, 16 independent counterparts, 89 combined, 729 remaining. 77 physical files in this branch.
+
+## Completion of six-candidate first-pass adaptations
+- uncopylocked-library:0722: EventHandler: 116-stud chunk templates, paper scatter, abandonment and far-land variation; DaylightCycle. 6 selected source parts. Finite five-by-five grid, no original houses, assets or infinite generation.
+- uncopylocked-library:0725: RoundModule: map selection, capital ownership, starting troops and 60 cash. 2 selected source parts. Compact strategy sandbox, no original unit AI, full map or cosmetics. Water remains a solid simplified part.
+- uncopylocked-library:0737: RoundModule and Phases: rank sets, runs, color sets, turn completion and ten challenges. 5 selected source parts. Solo exercise, not original 2–6-player card game. No wild/skip cards or multiplayer turns. Phase 10 uses original display text rather than conflicting numeric fields.
+
+Current coverage: 76 source-derived rows, 16 counterparts, 92/818 combined; 726 remain. 80 physical files. Previous three-pending paragraph superseded. No Studio test.

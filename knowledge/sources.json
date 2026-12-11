@@ -146,6 +146,17 @@
         "status": "Original new code/geometry MIT only"
       },
       "notes": "knowledge/games/counterpart-pass-02.md"
+    },
+    {
+      "id": "scalewreck-creator-permission",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "upstream": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+      "review": "semantic-review",
+      "scope": "Six binaries and selected mechanics reviewed, six partial source geometry derivatives, no original scripts or media imported",
+      "license": {
+        "status": "Creator public reuse permission; exact mirror identity and third-party rights unconfirmed; new runtime MIT"
+      },
+      "notes": "knowledge/games/scalewreck-rights-review.md"
     }
   ]
 }

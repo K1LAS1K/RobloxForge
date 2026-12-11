@@ -1,0 +1,18 @@
+{
+  "id": "tenfold",
+  "path": "games/scalewreck/tenfold/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0737",
+  "sourcePath": "2024/ScalewreckTeam - Tenfold.rbxl",
+  "sourceSHA256": "a9021af77561d3d408970b4f90eabf6717379bf7962630ab75e35fa84e497629",
+  "creatorPermission": "https://devforum.roblox.com/t/uncopylocked-old-games/3318634",
+  "sourcePartsRetained": 5,
+  "originalScriptSlots": 27,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse permission; new runtime MIT; no third-party assets included",
+  "verification": "Selected source primitive geometry; XML embedding checked; Studio pending",
+  "description": "Original table and baseplate, ten phase solo practice, private hands and combination validation.",
+  "limitations": "Solo exercise, not original 2–6-player card game. No wild/skip cards or multiplayer turns. Phase 10 uses original display text rather than conflicting numeric fields.",
+  "review": "RoundModule and Phases: rank sets, runs, color sets, turn completion and ten challenges.",
+  "serverSource": "games/scalewreck/tenfold/Runtime.server.luau"
+}
