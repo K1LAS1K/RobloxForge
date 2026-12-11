@@ -1,0 +1,18 @@
+{
+  "id": "robbing-simulator",
+  "path": "games/gamerkreep/robbing-simulator/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0678",
+  "sourcePath": "2019/HD Studios - Robbing Simulator.rbxl",
+  "sourceSHA256": "8b386615c7b8b14c56c6f263e92616eb708d3c5d18e9183dab313cf693a54dd6",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 10,
+  "originalScriptSlots": 1905,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+  "description": "Selected source bank primitives, arcade token retrieval challenges, timed collection, deposit, cooldown and session-only upgrade economy.",
+  "limitations": "Fictional simplified game loop, no original city, police AI, weapons, monetization, third-party models or real-world techniques.",
+  "sourceReview": "Read Robbery script excerpts: cooldowns, range checks, collection delay and wanted-system dependencies. Creator reports mostly free-modeled city; only selected simple primitives retained, exact official file identity not established.",
+  "verification": "Selected source primitive coordinates; XML embedding checked; Studio pending",
+  "serverSource": "games/gamerkreep/robbing-simulator/Runtime.server.luau"
+}

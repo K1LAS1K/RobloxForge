@@ -2,20 +2,6 @@
   "notice": "Candidate list only, no coverage credit. The creator warns of old backdoors and third-party assets.",
   "candidates": [
     {
-      "sourceId": "uncopylocked-library:0637",
-      "path": "2017/HD Studios - Noob Defense.rbxl",
-      "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
-    },
-    {
-      "sourceId": "uncopylocked-library:0678",
-      "path": "2019/HD Studios - Robbing Simulator.rbxl",
-      "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
-    },
-    {
       "sourceId": "uncopylocked-library:0700",
       "path": "2021/GamerOkami - Linhaven.rbxl",
       "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
@@ -81,13 +67,6 @@
     {
       "sourceId": "uncopylocked-library:0731",
       "path": "2023/GamerOkami - SCPF Site 103.rbxl",
-      "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
-    },
-    {
-      "sourceId": "uncopylocked-library:0733",
-      "path": "2023/GamerOkami - When Day Breaks.rbxl",
       "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
       "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
       "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
