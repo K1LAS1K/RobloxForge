@@ -8,6 +8,7 @@ local Vitality=require(script.Parent.Vitality)
 local Ledger=require(script.Parent.ResourceLedger)
 local Cooldowns=require(script.Parent.Cooldowns)
 local TowerUpgrade=require(script.Parent.TowerUpgrade)
+local EnemyProfile=require(script.Parent.EnemyProfile)
 local MAX_WAVES,MAX_ENEMIES=5,24
 local LENGTH=110
 local TIERS={{cost=35,damage=18,radius=27},{cost=45,damage=28,radius=31},{cost=65,damage=42,radius=36}}
@@ -55,7 +56,7 @@ local function reset()
 	for _,pad in pads do
 		pad.state=TowerUpgrade.new(ledger,TIERS);pad.turret=nil
 		pad.prompt.Enabled=true;pad.prompt.ActionText="Build (35 coins)"
-		pad.prompt.ObjectText="Team turret";pad.modePrompt.Enabled=false
+		pad.prompt.ObjectText="Team turret";pad.modePrompt.Enabled=false;pad.sellPrompt.Enabled=false
 		pad.part.Color=Color3.fromRGB(75,145,100)
 	end
 	director=nil;wave=0;lives=20;phase="waiting";deadline=0
@@ -83,7 +84,13 @@ for i=1,8 do
 	prompt.Exclusivity=Enum.ProximityPromptExclusivity.AlwaysShow
 	modePrompt.UIOffset=Vector2.new(0,64)
 	modePrompt.Parent=pad
-	local info={part=pad,prompt=prompt,modePrompt=modePrompt,state=TowerUpgrade.new(ledger,TIERS),turret=nil}
+	local sellPrompt=Instance.new("ProximityPrompt")
+	sellPrompt.ActionText="Sell";sellPrompt.ObjectText="Team turret"
+	sellPrompt.KeyboardKeyCode=Enum.KeyCode.R;sellPrompt.GamepadKeyCode=Enum.KeyCode.ButtonX
+	sellPrompt.MaxActivationDistance=10;sellPrompt.HoldDuration=0.6
+	sellPrompt.Exclusivity=Enum.ProximityPromptExclusivity.AlwaysShow
+	sellPrompt.UIOffset=Vector2.new(0,128);sellPrompt.Enabled=false;sellPrompt.Parent=pad
+	local info={part=pad,prompt=prompt,modePrompt=modePrompt,sellPrompt=sellPrompt,state=TowerUpgrade.new(ledger,TIERS),turret=nil}
 	table.insert(pads,info)
 	local function permitted(player)
 		if phase~="building" and phase~="wave" then return false end
@@ -98,6 +105,7 @@ for i=1,8 do
 		prompt.ActionText=if s.nextCost then "Upgrade ("..s.nextCost.." coins)" else "Max level"
 		prompt.ObjectText="Turret Lv."..s.level
 		modePrompt.Enabled=true;modePrompt.ObjectText=s.mode
+		sellPrompt.Enabled=phase=="building";sellPrompt.ActionText="Sell (+"..s.sellValue.." coins)"
 		if info.turret then
 			info.turret.Color=Color3.fromHSV(0.58-(s.level-1)*0.08,0.75,1)
 			info.turret.Size=Vector3.new(4+s.level-1,5+s.level-1,4+s.level-1)
@@ -107,8 +115,9 @@ for i=1,8 do
 	end
 	prompt.Triggered:Connect(function(player)
 		if not permitted(player) or not prompt.Enabled then return end
-		local level=info.state.snapshot().level
-		if not info.state.upgrade(level) then return end
+		local previous=info.state.snapshot()
+		local level=previous.level
+		if not info.state.upgrade(level,previous.revision) then return end
 		if level==0 then
 			pad.Color=Color3.fromRGB(60,90,140)
 			local turret=block("Turret"..i,pad.Position+Vector3.new(0,3,0),Vector3.new(4,5,4),Color3.fromRGB(70,160,255),runtime)
@@ -121,26 +130,41 @@ for i=1,8 do
 		if not permitted(player) or not modePrompt.Enabled then return end
 		if info.state.cycleMode() then refresh() end
 	end)
+	sellPrompt.Triggered:Connect(function(player)
+		if phase~="building" or not sellPrompt.Enabled or not permitted(player) then return end
+		local current=info.state.snapshot()
+		if not info.state.sell(current.level,current.revision) then return end
+		for index,tower in ipairs(towers) do
+			if tower.state==info.state then table.remove(towers,index);break end
+		end
+		if info.turret then info.turret:Destroy();info.turret=nil end
+		pad.Color=Color3.fromRGB(75,145,100)
+		prompt.Enabled=true;prompt.ActionText="Build (35 coins)";prompt.ObjectText="Team turret"
+		modePrompt.Enabled=false;sellPrompt.Enabled=false
+		publish()
+	end)
 end
 Players.PlayerRemoving:Connect(function(player) lastRequest[player]=nil end)
 local function spawn(spec)
 	local pos=Vector3.new(-LENGTH/2,2,0)
-	local color=if spec.kind=="boss" then Color3.fromRGB(190,70,210) elseif spec.kind=="fast" then Color3.fromRGB(245,165,50) else Color3.fromRGB(220,70,80)
+	local profile=assert(EnemyProfile.get(spec.kind),"enemy profile")
+	local color=if spec.kind=="armored" then Color3.fromRGB(95,110,125) elseif spec.kind=="boss" then Color3.fromRGB(190,70,210) elseif spec.kind=="fast" then Color3.fromRGB(245,165,50) else Color3.fromRGB(220,70,80)
 	local p=block("Enemy"..spec.id,pos,Vector3.new(3,3,3),color,runtime)
 	p.CanCollide=false;p.CanTouch=false;p.Material=Enum.Material.SmoothPlastic
 	local hp=Vitality.new(spec.health,0)
 	p:SetAttribute("Health",spec.health)
-	enemies[spec.id]={part=p,health=hp,progress=0,speed=if spec.kind=="fast" then 13 elseif spec.kind=="boss" then 5 else 8}
+	p:SetAttribute("Kind",spec.kind)
+	enemies[spec.id]={part=p,health=hp,progress=0,profile=profile}
 end
 local function resolve(id,outcome)
 	local e=enemies[id]
 	if not e then return end
 	assert(director.resolve(id,outcome),"wave reservation mismatch")
 	e.part:Destroy();enemies[id]=nil
-	if outcome=="escaped" then lives=math.max(0,lives-1)
+	if outcome=="escaped" then lives=math.max(0,lives-e.profile.baseDamage)
 	else
 		local cash=ledger.snapshot().coins
-		if cash<10000 then ledger.apply({coins=math.min(6,10000-cash)}) end
+		if cash<10000 then ledger.apply({coins=math.min(e.profile.reward,10000-cash)}) end
 	end
 end
 local function endMatch(result,now)
@@ -148,7 +172,7 @@ local function endMatch(result,now)
 	for _,e in enemies do e.part:Destroy() end
 	table.clear(enemies)
 	director=nil;phase=result;deadline=now+12
-	for _,pad in pads do pad.prompt.Enabled=false;pad.modePrompt.Enabled=false end
+	for _,pad in pads do pad.prompt.Enabled=false;pad.modePrompt.Enabled=false;pad.sellPrompt.Enabled=false end
 end
 local function step(now,dt)
 	if #Players:GetPlayers()==0 then
@@ -162,12 +186,20 @@ local function step(now,dt)
 	end
 	if phase=="building" then
 		if now<deadline then return end
-		wave+=1;director=Director.new(Wave.plan(wave),now,MAX_ENEMIES);phase="wave"
+		wave+=1
+		local plan=Wave.plan(wave)
+		if wave>=4 then
+			for index,entry in ipairs(plan) do
+				if entry.kind=="normal" and index%3==0 then entry.kind="armored" end
+			end
+		end
+		director=Director.new(plan,now,MAX_ENEMIES);phase="wave"
+		for _,pad in pads do pad.sellPrompt.Enabled=false end
 	end
 	for _,spec in director.take(now,4) do spawn(spec) end
 	local escaped={}
 	for id,e in enemies do
-		e.progress=math.min(LENGTH,e.progress+e.speed*dt)
+		e.progress=math.min(LENGTH,e.progress+e.profile.speed*dt)
 		e.part.Position=Vector3.new(-LENGTH/2+e.progress,2,0)
 		if e.progress>=LENGTH then table.insert(escaped,id) end
 	end
@@ -185,7 +217,7 @@ local function step(now,dt)
 		local id=Target.select({x=p.X,z=p.Z},stats.radius,stats.mode,candidates)
 		if id and tower.clock.tryUse("fire",now) then
 			local e=enemies[id]
-			local _,_,dead=e.health.damage(stats.damage,0)
+			local _,_,dead=e.health.damage(stats.damage,e.profile.resistance)
 			if dead then resolve(id,"killed")
 			else e.part:SetAttribute("Health",e.health.snapshot().health) end
 		end
@@ -193,7 +225,10 @@ local function step(now,dt)
 	if director.snapshot(now).phase=="finished" then
 		director=nil
 		if wave>=MAX_WAVES then endMatch("victory",now)
-		else phase="building";deadline=now+8;ledger.apply({coins=20}) end
+		else
+			phase="building";deadline=now+8;ledger.apply({coins=20})
+			for _,pad in pads do pad.sellPrompt.Enabled=pad.state.snapshot().level>0 end
+		end
 	end
 end
 publish()

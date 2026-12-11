@@ -43,7 +43,7 @@ EXAMPLES = {
                   "templates/checkpoint-rally/RallyHUD.client.luau": "client"},
     },
     "crystal-defense": {
-        "modules": ("wave-plan", "wave-director", "tower-target", "vitality", "resource-ledger", "cooldowns", "tower-upgrade"),
+        "modules": ("wave-plan", "wave-director", "tower-target", "vitality", "resource-ledger", "cooldowns", "tower-upgrade", "enemy-profile"),
         "extra": {"templates/crystal-defense/Defense.server.luau": "server",
                   "templates/crystal-defense/DefenseHUD.client.luau": "client"},
     },

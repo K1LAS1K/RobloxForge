@@ -9,12 +9,12 @@ class DefenseTests(unittest.TestCase):
         manifest, payload = generate_example(ROOT, "crystal-defense")
         self.assertEqual({m["id"] for m in manifest["modules"]},
                          {"wave-plan", "wave-director", "tower-target", "vitality",
-                          "resource-ledger", "cooldowns", "tower-upgrade"})
+                          "resource-ledger", "cooldowns", "tower-upgrade", "enemy-profile"})
         tree = json.loads(payload["default.project.json"])["tree"]
         self.assertEqual(set(tree["ServerScriptService"]) - {"$className"},
                          {"Defense", "WavePlan", "WaveDirector", "TowerTarget",
-                          "Vitality", "ResourceLedger", "Cooldowns", "TowerUpgrade"})
-        self.assertEqual(sum(m["authority"] == "server" for m in manifest["installed"]), 8)
+                          "Vitality", "ResourceLedger", "Cooldowns", "TowerUpgrade", "EnemyProfile"})
+        self.assertEqual(sum(m["authority"] == "server" for m in manifest["installed"]), 9)
         self.assertEqual(sum(m["authority"] == "client" for m in manifest["installed"]), 1)
         self.assertNotIn("ReplicatedStorage", tree)
 

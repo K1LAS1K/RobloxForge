@@ -14,7 +14,7 @@ text.Font=Enum.Font.Gotham;text.TextSize=17;text.TextWrapped=true
 text.TextXAlignment=Enum.TextXAlignment.Left;text.TextYAlignment=Enum.TextYAlignment.Top;text.Parent=panel
 local fields={"Phase","Wave","Lives","Coins","Towers","Upgrades","Active","Seconds"}
 local function draw()
-	text.Text=string.format("CRYSTAL DEFENSE\n%s | Wave %d/5 | %ds\nBase HP: %d | Team coins: %d\nTowers: %d/8 | Upgrades: %d | Enemies: %d\nBuild / upgrade on pads. Q cycles targeting.\nProtect the crystal!",
+	text.Text=string.format("CRYSTAL DEFENSE\n%s | Wave %d/5 | %ds\nBase HP: %d | Team coins: %d\nTowers: %d/8 | Upgrades: %d | Enemies: %d\nBuild / upgrade: E | Target: Q\nSell: R (between waves only). Protect the crystal!",
 		world:GetAttribute("Phase") or "waiting",world:GetAttribute("Wave") or 0,world:GetAttribute("Seconds") or 0,
 		world:GetAttribute("Lives") or 20,world:GetAttribute("Coins") or 0,world:GetAttribute("Towers") or 0,world:GetAttribute("Upgrades") or 0,world:GetAttribute("Active") or 0)
 end

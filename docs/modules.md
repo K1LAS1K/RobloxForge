@@ -68,3 +68,5 @@ RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing read
 [WaveDirector and TowerTarget](../library/systems/DEFENSE.md): scheduled bounded reservations and deterministic eligible target selection; engine composition remains separate.
 
 [TowerUpgrade](../library/systems/DEFENSE.md): fixed tiers, shared ledger purchase and four target modes.
+
+[EnemyProfile and TowerUpgrade sales](../library/systems/DEFENSE.md): fixed enemy archetypes and revision-checked partial refunds.

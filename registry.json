@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "4.2.0",
+  "projectVersion": "4.3.0",
   "modules": [
     {
       "id": "inventory",
@@ -1544,10 +1544,29 @@
       "api": [
         "new(ledger,tiers)",
         "snapshot()",
-        "upgrade(expectedLevel)",
-        "cycleMode()"
+        "upgrade(expectedLevel,expectedRevision?)",
+        "cycleMode()",
+        "sell(expectedLevel,expectedRevision)"
       ],
-      "summary": "Bounded tower tier purchases and deterministic target-mode cycling with a private ledger.",
+      "summary": "Bounded tower purchases, revision-checked sale refunds and target mode cycling.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "enemy-profile",
+      "path": "library/combat/EnemyProfile.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "vitality"
+      ],
+      "test": "library/combat/EnemyProfile.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "get(kind)"
+      ],
+      "summary": "Fixed defense enemy profiles with speed, damage resistance, base damage and reward.",
       "docs": "library/systems/DEFENSE.md"
     }
   ],

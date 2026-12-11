@@ -263,3 +263,7 @@ WaveDirector and TowerTarget add bounded scheduled reservations, terminal outcom
 ## RobloxForge 4.2 — tower upgrades and target controls
 
 TowerUpgrade adds bounded tier purchases, current-level validation, fixed damage/range and four target modes. Crystal Defense integrates three tiers and separate upgrade/target prompts, shared budget and reset-safe pad state. One new CLI spec, updated export tests, 82 modules. 4.1 Linux/Windows tests and eight example builds passed; macOS cancelled. Studio gameplay and balance pending.
+
+## RobloxForge 4.3 — tower sales and enemy archetypes
+
+TowerUpgrade adds revision-checked 50% sale refunds, cap-safe failure handling and rebuildable pads. Crystal Defense permits sales only between waves and uses EnemyProfile for armored/boss resistance, speed, base damage and reward. 83 modules, one new CLI spec, expanded sale tests and updated example wiring. 4.2 Linux/Windows and eight builds passed; macOS cancelled. Studio playtest and balance pending.

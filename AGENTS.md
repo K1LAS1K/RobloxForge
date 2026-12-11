@@ -110,3 +110,5 @@ Use WaveDirector reservations only within their owning wave; resolve every spawn
 Crystal Defense is an open-lane, fixed-pad cooperative in-memory example. Keep tower purchases, damage, enemy positions and team currency server-owned; no arbitrary client positions or economy writes. Shared spending and balance tuning need Studio tests before production use.
 
 TowerUpgrade is private per pad, uses the original non-yielding coins ledger and never authorizes gameplay on its own. Validate actor, pad, phase and request budget; reset state with the owning match. Crystal Defense target and spending controls are shared team decisions, not individual ownership.
+
+TowerUpgrade sale requires current level/revision and a verified phase; engine cleanup follows successful ledger mutation. Revision is scoped to the state instance, not a global request token. EnemyProfile is fixed trusted configuration, not client input. No live balance or durable settlement guarantee.

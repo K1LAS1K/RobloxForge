@@ -1,0 +1,12 @@
+local E=require("./EnemyProfile")
+local V=require("./Vitality")
+assert(E.get("normal").speed==8 and E.get("fast").speed==13)
+assert(E.get("boss").baseDamage==4)
+local a=E.get("armored")
+local h=V.new(100,0)
+local lost=h.damage(20,a.resistance)
+assert(math.abs(lost-13)<1e-8)
+a.resistance=1
+assert(E.get("armored").resistance==0.35)
+assert(E.get("unknown")==nil and E.get({})==nil)
+print("EnemyProfile OK")

@@ -151,7 +151,8 @@
         "wave-director",
         "tower-target",
         "cooldowns",
-        "tower-upgrade"
+        "tower-upgrade",
+        "enemy-profile"
       ]
     },
     {

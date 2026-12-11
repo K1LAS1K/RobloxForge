@@ -27,6 +27,9 @@
       },
       "TowerUpgrade": {
         "$path": "../../library/systems/TowerUpgrade.luau"
+      },
+      "EnemyProfile": {
+        "$path": "../../library/combat/EnemyProfile.luau"
       }
     },
     "StarterPlayer": {
