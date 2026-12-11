@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "games": [
+    {
+      "id": "chess-checkers",
+      "path": "games/gamerkreep/chess-checkers/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0658",
+      "sourcePath": "2018/GamerOkami - CHESS & CHECKERS.rbxl",
+      "sourceSHA256": "05ae3460831723e3b15136a3b69cc2210eb88f671e1cbd6f055690125a615458",
+      "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "sourcePartsRetained": 65,
+      "originalScriptSlots": 59,
+      "originalScriptsCopied": 0,
+      "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+      "description": "Original complete 64-square board and baseplate; two-player checkers with mandatory capture, chained jumps, kings, turns and win detection.",
+      "limitations": "Checkers only; original chess, pieces, lobby decorations and legacy HopperBin scripts not imported. No full game claim.",
+      "sourceReview": "All 64 tile centers, sizes, square colors and equivalent rotations verified against decoded source. Creator release describes manual movement, rotation and reset; original script slots excluded.",
+      "verification": "Selected source primitive coordinates checked; XML embedded source checked; Studio pending",
+      "serverSource": "games/gamerkreep/chess-checkers/Runtime.server.luau"
+    },
+    {
+      "id": "roblox-feud",
+      "path": "games/gamerkreep/roblox-feud/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0717",
+      "sourcePath": "2022/GamerOkami - Roblox Feud.rbxl",
+      "sourceSHA256": "c80b25cdd43563184ee7c05432d73e8ba2531c716f9d6f72d6d2097b576d6d6d",
+      "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "sourcePartsRetained": 12,
+      "originalScriptSlots": 5,
+      "originalScriptsCopied": 0,
+      "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+      "description": "Selected original stage and scoreboard blocks, two-team timed buzzer quiz, server-side answer validation, question cycling and team scores.",
+      "limitations": "New questions and multiple-choice format; original host/admin editing, free-text survey mechanics, UI and media omitted.",
+      "sourceReview": "Read GameGui, GameModule and GameManager excerpts: board, score, buzzer state and remote state changes. No original remote or scripts enabled.",
+      "verification": "Selected source primitive coordinates checked; XML embedded source checked; Studio pending",
+      "serverSource": "games/gamerkreep/roblox-feud/Runtime.server.luau"
+    },
+    {
+      "id": "vehicle-testing",
+      "path": "games/gamerkreep/vehicle-testing/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0732",
+      "sourcePath": "2023/GamerOkami - Vehicle Testing.rbxl",
+      "sourceSHA256": "f3446bc6cd047383f14b68b0c0761e03239c4cfd53765a1f597b487c0133acef",
+      "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "sourcePartsRetained": 9,
+      "originalScriptSlots": 74,
+      "originalScriptsCopied": 0,
+      "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+      "description": "Selected source road segments and crossing signal blocks; bounded server-controlled test shuttle, fuel level, headlights and automatic crossing stop.",
+      "limitations": "Single guided test vehicle, not original train, full road network, radio, custom physics or meshes. New bridging deck fills gaps between selected road sections.",
+      "sourceReview": "Decoded source road and signal hierarchy; creator release describes fuel, radios, lights and train issues. Source geometry selected, original scripts excluded.",
+      "verification": "Selected source primitive coordinates checked; XML embedded source checked; Studio pending",
+      "serverSource": "games/gamerkreep/vehicle-testing/Runtime.server.luau"
+    }
+  ]
+}

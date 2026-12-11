@@ -7982,11 +7982,15 @@
       "path": "2018/GamerOkami - CHESS & CHECKERS.rbxl",
       "assetReferenceOccurrences": 223,
       "distinctAssetIDs": 20,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep 2024-03-18 reuse announcement; selected primitives only, exact mirror identity and third-party rights not independently verified",
+      "review": "All 64 tile centers, sizes, square colors and equivalent rotations verified against decoded source. Creator release describes manual movement, rotation and reset; original script slots excluded.; original executable slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/chess-checkers/Game.rbxlx",
+        "sourceSHA256": "05ae3460831723e3b15136a3b69cc2210eb88f671e1cbd6f055690125a615458",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/chess-checkers/manifest.json"
       }
     },
     {
@@ -8720,11 +8724,15 @@
       "path": "2022/GamerOkami - Roblox Feud.rbxl",
       "assetReferenceOccurrences": 47,
       "distinctAssetIDs": 15,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep 2024-03-18 reuse announcement; selected primitives only, exact mirror identity and third-party rights not independently verified",
+      "review": "Read GameGui, GameModule and GameManager excerpts: board, score, buzzer state and remote state changes. No original remote or scripts enabled.; original executable slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/roblox-feud/Game.rbxlx",
+        "sourceSHA256": "c80b25cdd43563184ee7c05432d73e8ba2531c716f9d6f72d6d2097b576d6d6d",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/roblox-feud/manifest.json"
       }
     },
     {
@@ -8920,11 +8928,15 @@
       "path": "2023/GamerOkami - Vehicle Testing.rbxl",
       "assetReferenceOccurrences": 316,
       "distinctAssetIDs": 60,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in GamerKreep 2024-03-18 reuse announcement; selected primitives only, exact mirror identity and third-party rights not independently verified",
+      "review": "Decoded source road and signal hierarchy; creator release describes fuel, radios, lights and train issues. Source geometry selected, original scripts excluded.; original executable slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/vehicle-testing/Game.rbxlx",
+        "sourceSHA256": "f3446bc6cd047383f14b68b0c0761e03239c4cfd53765a1f597b487c0133acef",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/vehicle-testing/manifest.json"
       }
     },
     {

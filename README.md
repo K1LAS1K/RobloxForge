@@ -129,3 +129,6 @@ Current catalog: 58 standalone places, 51 source-derived physical files includin
 
 ## Archive-wide audit and four independent examples
 [Static security survey](knowledge/security/archive-audit.md) hashed all 779 large-library records (756 parsed, 23 failed). [Counterpart catalog](games/counterparts/README.md): 80 source-derived/alias records + 24 independent counterparts = 104/818; 714 remaining, 92 physical files. No Studio clearance or full original-game restoration.
+
+## GamerKreep source recovery
+[Three partial source-associated adaptations](games/gamerkreep/README.md): 83 source-derived/alias rows and 24 independent counterparts, 107/818 combined, 711 remaining. 95 physical files. Studio pending.
