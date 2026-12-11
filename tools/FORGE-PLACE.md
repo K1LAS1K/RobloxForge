@@ -9,3 +9,5 @@ Use --rojo PATH if the executable is not on PATH. The tool requires the selected
 Open the resulting file in Roblox Studio for gameplay testing. The CI build job uses the official Linux x86_64 release ZIP, pinned to its published SHA-256 digest a9542a713036897fdbd0173e7a105ea409658333133c949025fcb6f1a7ca909d. It builds all four original templates. A successful build is a serialization check, not evidence of playable multiplayer or Studio compatibility. Local Windows execution remains separate.
 
 Supported examples: framework-starter, grid-world, crystal-expedition, control-arena. Arbitrary source ZIPs and third-party games are not accepted.
+
+Verification update: Actions run [48700798638](https://github.com/K1LAS1K/RobloxForge/actions/runs/48700798638) successfully built all four original examples with Rojo 7.6.1. Studio gameplay remains unverified. For downloadable distributions see [Forge Dist](FORGE-DIST.md).

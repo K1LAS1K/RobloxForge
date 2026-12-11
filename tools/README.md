@@ -58,3 +58,5 @@ The original Luau runner validates the full dependency graph and local test path
 [Unified Forge CLI](FORGE-CLI.md): one entry point for listing, discovery, planning, export and verification, with a Windows interactive launcher.
 
 [Forge Place](FORGE-PLACE.md): use a trusted Rojo CLI to build an original example into a local .rbxlx; no publishing or game execution.
+
+[Forge Dist](FORGE-DIST.md): assemble and verify original example distributions with source ZIPs, compiled places and checksums; CI uploads a downloadable artifact.

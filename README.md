@@ -171,3 +171,7 @@ Use [the unified Forge CLI](tools/FORGE-CLI.md): `python forge.py list`, `python
 ## RobloxForge 1.9 — reproducible original place builds
 
 [Forge Place](tools/FORGE-PLACE.md) builds allowlisted original examples to .rbxlx with locally installed Rojo 7.6.1. The CI workflow verifies the official Linux release archive SHA-256 and builds all four examples. Five fixture tests cover output creation, version checks, invalid outputs and no overwrite. Rojo/CI results pending; Studio gameplay is a distinct test. No new runtime module or archive import.
+
+## RobloxForge 2.0 — downloadable original example builds
+
+[Download instructions](tools/FORGE-DIST.md): CI assembles four built Roblox XML places with matching standalone source ZIPs, checksums and license into a downloadable Actions artifact (30-day retention). Forge Dist reproduces and checks the distribution locally. The 1.9 CI run 48700798638 confirmed all four Rojo builds and original tests. Version 2.0 marks the build-distribution milestone, not production or Studio certification. Five distribution tests added; no new imported games or runtime modules.

@@ -1,0 +1,12 @@
+# Download original RobloxForge examples
+
+Open the repository's [Actions runs](https://github.com/K1LAS1K/RobloxForge/actions/workflows/test-luau-library.yml), choose a successful run containing the build-original-examples job, and download the robloxforge-original-examples artifact. GitHub login may be required; artifacts expire after 30 days. This is not a tagged release or live Roblox experience.
+
+The artifact contains four .rbxlx files and their matching editable source ZIPs, LICENSE, README.txt, distribution.json and SHA256SUMS. Open a place in Studio and test locally. No game was published. Do not mistake successful Rojo serialization for runtime multiplayer validation.
+
+To reproduce locally using a trusted installed Rojo 7.6.1:
+
+    python tools/forge_dist.py build --output dist
+    python tools/forge_dist.py verify dist
+
+The output directory must not exist. All builds finish in temporary storage before output creation. An I/O failure during final copy may leave a partial output directory; it is never automatically removed. The verifier checks exact file inventory, hashes and nested source ZIP manifests. Checksums are not signatures. No third-party imports are packaged.
