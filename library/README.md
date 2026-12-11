@@ -23,3 +23,6 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Reviewed Packt references](third-party/packt-reviewed-reference/README.md): twelve additional exact uploaded source examples, inactive format with review notes.
 
 [DesertTrip](gameplay/DesertTrip.luau): pure bounded vehicle trip simulation and CLI spec.
+
+## World-system expansion
+[Five independent modules](../docs/reusable/world-systems.md): ActionFence, SpatialIndex, BarterSession, SessionLease and ProximityGate. Registry now lists 37 modules; new CLI specs are registered, execution pending. No donor files or assets imported.

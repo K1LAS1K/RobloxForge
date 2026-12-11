@@ -163,6 +163,54 @@
       ],
       "status": "planned",
       "verification": "not implemented"
+    },
+    {
+      "id": "durable-barter",
+      "sources": [
+        "owner-world-system-patterns"
+      ],
+      "authority": "server",
+      "contract": "Cross-profile escrow, idempotent recovery and disconnect reconciliation",
+      "tests": [
+        "disconnect",
+        "concurrent actions",
+        "stale ownership",
+        "recovery"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "lease-backed-store",
+      "sources": [
+        "owner-world-system-patterns"
+      ],
+      "authority": "server",
+      "contract": "Schema-aware lease integration, confirmed ownership, bounded renewal and shutdown",
+      "tests": [
+        "disconnect",
+        "concurrent actions",
+        "stale ownership",
+        "recovery"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
+    },
+    {
+      "id": "streamed-action-lifecycle",
+      "sources": [
+        "owner-world-system-patterns"
+      ],
+      "authority": "server",
+      "contract": "Integrate action fences and spatial candidate indexing with entity cleanup and Studio multiplayer testing",
+      "tests": [
+        "disconnect",
+        "concurrent actions",
+        "stale ownership",
+        "recovery"
+      ],
+      "status": "planned",
+      "verification": "not implemented"
     }
   ]
 }

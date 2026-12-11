@@ -111,3 +111,6 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [pvp particle pack](assets/models/pvp-particles/README.md): 55 profiles covering 92 source objects decoded from matched binary.
 
 [demon particle pack](assets/models/demon-particles/README.md): 326 profiles covering 572 source objects decoded from matched binary.
+
+## Reusable world-system patterns
+[Five new opt-in modules](docs/reusable/world-systems.md) for delayed combat, spatial indexing, barter, session ownership and proximity checks. All include pure Luau CLI specs and registry entries. No Studio or live DataStore validation yet.
