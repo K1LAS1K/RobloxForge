@@ -5,3 +5,5 @@ Choose one template for a new project. These are not a monolithic RobloxForge ga
 [Forge Project](../tools/FORGE-PROJECT.md) creates a standalone Rojo project on demand from registered modules. The baseplate/spawn starter does not execute selected gameplay modules automatically.
 
 [Crystal Expedition](crystal-expedition/README.md): original gathering/reward loop with four shared stations, per-player progress, cooldown and HUD. Rojo source starter; Studio pending.
+
+[13 genre selections](genre-presets.json) are available through [Forge Genre](../tools/FORGE-GENRE.md). The generated source starters contain modules, not a fully wired game loop.

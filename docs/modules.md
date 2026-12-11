@@ -27,3 +27,5 @@ See [contracts and integration](../library/systems/README.md) for Cooldowns, Com
 [Economy, equipment and skills](../library/systems/README.md#economy-equipment-and-skill-progression): server fixed-price exchanges, ownership-backed selections and prerequisite graph; see caller authorization and reconciliation requirements.
 
 [Combat/NPC contracts](../library/combat/SYSTEMS.md): Vitality, StatusEffects and ThreatTable. Integrate only after server authorization; exact expiry, bounded state and detached snapshots are specified.
+
+[Racing and farming contracts](../library/systems/README.md#racing-and-farming) describe race gate order, timeout and crop growth/harvest. Caller owns physical gate verification and plot/inventory authorization.

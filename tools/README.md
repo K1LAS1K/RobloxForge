@@ -44,3 +44,5 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 [Forge Pack](FORGE-PACK.md): dependency-aware, authority-checked export of selected original module sources with license and integrity manifest; dry-run by default. Run its fixture tests with `python -m unittest discover -s tools -p test_forge_pack.py`.
 
 [Forge Project](FORGE-PROJECT.md): generate a standalone Rojo ZIP from selected modules, with separated runtime authority and baseplate/spawn. Python fixture tests included.
+
+[Forge Genre](FORGE-GENRE.md): list, plan and build curated module starters for 13 genres, with optional extra module IDs.

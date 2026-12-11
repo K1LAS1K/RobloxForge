@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.9.0",
+  "projectVersion": "1.0.0",
   "modules": [
     {
       "id": "inventory",
@@ -639,6 +639,39 @@
         "heal(amount)",
         "restoreShield(amount)",
         "snapshot()"
+      ]
+    },
+    {
+      "id": "race-progress",
+      "path": "library/systems/RaceProgress.luau",
+      "category": "racing",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/RaceProgress.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(gates,laps,start,timeout)",
+        "pass(gate,now)",
+        "snapshot(now)"
+      ]
+    },
+    {
+      "id": "crop-plot",
+      "path": "library/systems/CropPlot.luau",
+      "category": "farming",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/CropPlot.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "plant(id,now)",
+        "snapshot(now)",
+        "harvest(now)"
       ]
     }
   ],

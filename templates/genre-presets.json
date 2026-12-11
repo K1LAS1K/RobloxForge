@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "presets": [
+    {
+      "id": "rpg",
+      "description": "Explore, fight, loot and advance; compose combat and persistence separately.",
+      "modules": [
+        "inventory",
+        "progression",
+        "resource-ledger",
+        "shop-catalog",
+        "equipment-loadout",
+        "skill-tree",
+        "objective-set",
+        "vitality",
+        "status-effects",
+        "threat-table",
+        "combat-rules",
+        "cooldowns",
+        "weighted-pool",
+        "party-roster",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "survival",
+      "description": "Gather, craft and maintain resources; building and survival simulation remain game-specific.",
+      "modules": [
+        "resource-node",
+        "resource-ledger",
+        "crafting-rules",
+        "inventory",
+        "sparse-voxel-grid",
+        "vitality",
+        "status-effects",
+        "cooldowns",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "tycoon",
+      "description": "Produce currency and purchase upgrades; plot ownership and runtime composition are not included.",
+      "modules": [
+        "tycoon-ledger",
+        "resource-ledger",
+        "shop-catalog",
+        "progression",
+        "cooldowns",
+        "claim-once",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "simulator",
+      "description": "Repeated actions, upgrade purchases and objective tracking.",
+      "modules": [
+        "resource-node",
+        "resource-ledger",
+        "progression",
+        "shop-catalog",
+        "skill-tree",
+        "cooldowns",
+        "objective-set",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "obby",
+      "description": "Sequential checkpoints and movement rules; author the actual obstacle course.",
+      "modules": [
+        "checkpoint-state",
+        "launch-pad-rules",
+        "portal-rules",
+        "cooldowns",
+        "result-session",
+        "value-label",
+        "cosmetic-effects"
+      ]
+    },
+    {
+      "id": "arena",
+      "description": "Round and combat primitives; implement teams, hit verification and match runtime.",
+      "modules": [
+        "round-state",
+        "match-queue",
+        "combat-rules",
+        "vitality",
+        "status-effects",
+        "cooldowns",
+        "spawn-budget",
+        "remote-router",
+        "spectator-roster",
+        "cosmetic-effects",
+        "value-label"
+      ]
+    },
+    {
+      "id": "tower-defense",
+      "description": "Wave planning, bounded spawn and economy; placement and pathfinding are not included.",
+      "modules": [
+        "wave-plan",
+        "spawn-budget",
+        "threat-table",
+        "resource-ledger",
+        "shop-catalog",
+        "vitality",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "racing",
+      "description": "Ordered lap/gate timing; author vehicles and server gate validation.",
+      "modules": [
+        "race-progress",
+        "result-session",
+        "match-queue",
+        "round-state",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "horror",
+      "description": "Objective and threat state; NPC navigation, puzzles and presentation are game-specific.",
+      "modules": [
+        "objective-set",
+        "resource-ledger",
+        "threat-table",
+        "vitality",
+        "status-effects",
+        "cooldowns",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "social",
+      "description": "Party and cosmetic selection primitives; no chat moderation or roleplay runtime.",
+      "modules": [
+        "party-roster",
+        "equipment-loadout",
+        "inventory",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "farming",
+      "description": "Timed crop plots and shop exchange; implement plot ownership and inventory transactions.",
+      "modules": [
+        "crop-plot",
+        "resource-ledger",
+        "shop-catalog",
+        "objective-set",
+        "cooldowns",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "puzzle",
+      "description": "Quiz, objective and round primitives; author puzzle content and scoring rules.",
+      "modules": [
+        "quiz-session",
+        "round-state",
+        "result-session",
+        "objective-set",
+        "remote-router",
+        "value-label"
+      ]
+    },
+    {
+      "id": "open-world",
+      "description": "Grid/voxel data and gathering; no production world streaming.",
+      "modules": [
+        "grid-plan",
+        "sparse-voxel-grid",
+        "resource-node",
+        "resource-ledger",
+        "objective-set",
+        "party-roster",
+        "remote-router",
+        "value-label"
+      ]
+    }
+  ]
+}

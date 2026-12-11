@@ -32,3 +32,8 @@ All three expose detached snapshots, no external dependencies, and independent p
 - [SkillTree](SkillTree.luau): `new(definitions,initial,cap)`, `grant(amount)`, `unlock(id)`, `snapshot()`. Definitions use {cost,requires}; max 128 skills, 32 prerequisites per skill, reject duplicates, missing nodes and cycles. Unlock once, only after prerequisite completion and sufficient points; grants reject overflow. No persistent unlock or respec. Only trusted server events grant points.
 
 [EconomyIntegration.spec.luau](EconomyIntegration.spec.luau) exercises buy/equip/sell/reconcile and skill unlocking using the original modules. It is run explicitly in the original-module CI workflow. These examples are in-memory and non-yielding, not durable transactions. Roblox Studio and production integration are separate checks.
+
+## Racing and farming
+
+- [RaceProgress](RaceProgress.luau): `new(gates,laps,start,timeout)`, `pass(gate,now)`, `snapshot(now)`. Sequential gate IDs start at 1; crossing the final gate completes a lap. Timeout is inclusive, finish duration is frozen, and backwards/invalid timestamps reject. The caller must validate actual gate overlaps, minimum travel time, race generation, vehicle and player eligibility. No leaderboard or vehicle controller.
+- [CropPlot](CropPlot.luau): `new(definitions)`, `plant(id,now)`, `snapshot(now)`, `harvest(now)`. Fixed crop duration and yield copied from trusted definitions; one crop per plot; ready at exact deadline, one harvest. Authorize plot ownership and distance, check inventory capacity and seed cost before mutation, deliver harvest in the same non-yielding trusted operation. Not a persistent transaction; no offline growth or real-money economy.

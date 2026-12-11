@@ -33,3 +33,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Economy, equipment and skill progression](systems/README.md#economy-equipment-and-skill-progression): fixed catalog exchanges, inventory-backed equipment, skill graph validation and cross-module CLI integration.
 
 [Combat and NPC primitives](combat/SYSTEMS.md): private vitality, timed effect stacking, bounded threat ranking and composition tests.
+
+[RaceProgress and CropPlot](systems/README.md#racing-and-farming): ordered race gates/laps with timeout, and finite timestamp-driven crop growth. See [genre presets](../tools/FORGE-GENRE.md) for selection.

@@ -131,3 +131,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 0.9 — combat and NPC state
 
 [Combat state primitives](library/combat/SYSTEMS.md) add Vitality (health, shield, resistance), StatusEffects (bounded stacks, expiration and movement modifiers), and ThreatTable (bounded NPC threat ranking and target eligibility). Three pure specs and a CombatRules composition spec; 46 registry entries. CLI/Studio verification are distinct. No new source-place import or NPC runtime/pathfinding.
+
+## RobloxForge 1.0 — genre starters and new simulation primitives
+
+[Forge Genre](tools/FORGE-GENRE.md) selects from 13 curated genre presets and generates independent Rojo starter ZIPs using existing authority-aware tooling. Example: `python tools/forge_genre.py build rpg --output RPG.zip`. New RaceProgress and CropPlot modules include pure CLI specs; registry contains 48 entries. Version 1.0 identifies the library tooling milestone, not a production-ready game or runtime certification. No additional archive games imported.

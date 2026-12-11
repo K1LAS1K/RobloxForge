@@ -1,0 +1,17 @@
+local C = require("./CropPlot")
+local defs = {wheat = {duration = 5, yield = 3}, berry = {duration = 2, yield = 1}}
+local p = C.new(defs)
+defs.wheat.yield = 99
+assert(p.snapshot(0).phase == "empty")
+assert(not p.plant("missing", 0))
+assert(p.plant("wheat", 1) and not p.plant("berry", 2))
+assert(p.snapshot(3).remaining == 3)
+assert(p.harvest(5) == nil and p.snapshot(4) == nil)
+assert(p.snapshot(6).phase == "ready")
+local id, amount = p.harvest(6)
+assert(id == "wheat" and amount == 3)
+assert(p.harvest(6) == nil and p.snapshot(6).phase == "empty")
+assert(p.plant("berry", 7) and p.harvest(9) == "berry")
+assert(p.snapshot(math.huge) == nil)
+assert(not pcall(C.new, {bad = {duration = 0, yield = 1}}))
+print("CropPlot OK")

@@ -46,3 +46,5 @@ Use [Crystal Expedition](templates/crystal-expedition/README.md) as a small comp
 For inventory-based shops use ShopCatalog with a private ResourceLedger; reconcile EquipmentLoadout after successful inventory changes before applying character stats. SkillTree grants and unlocks are server-owned and non-persistent. See economy integration spec; do not trust prices, ownership or skill points from client payloads.
 
 When composing combat, select Vitality, StatusEffects and ThreatTable from the [combat contracts](library/combat/SYSTEMS.md). Do not treat state utilities as hit verification, movement enforcement or an NPC runtime. Apply server-authorized actions and use one authoritative health state.
+
+For genre-first development, use `python tools/forge_genre.py list` and `python tools/forge_genre.py plan GENRE`. Build a source starter with `python tools/forge_genre.py build GENRE --output Starter.zip`. Select only what the target game needs, review the missing features and test composition; presets do not claim full playable games.
