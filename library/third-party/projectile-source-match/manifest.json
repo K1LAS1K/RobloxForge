@@ -1,0 +1,33 @@
+{
+  "upstream": "IITPP-Roblox/Projectile-Replication",
+  "sourceId": "uncopylocked-library:0734",
+  "sourceSHA256": "fa1bd5fe538a8d1e5da4106ce488d37de81412c7a591e1bbe10eaa1e847e5d20",
+  "license": "MIT",
+  "files": [
+    {
+      "path": "LICENSE",
+      "gitBlob": "612ea48ed1f2215f834381d50717fae7fc1bc874"
+    },
+    {
+      "path": "src/Projectile.luau",
+      "gitBlob": "2a5bfe3ec4457e8ffe4b80d2ae50e60975d05e7b"
+    },
+    {
+      "path": "src/ProjectileUpdateLoop.luau",
+      "gitBlob": "60a6b861ad5f149c3cfef4e1ae7f5d85c8034a18"
+    },
+    {
+      "path": "src/Standard/LocalWeaponSetup/Common/Event.luau",
+      "gitBlob": "afd3f890fe3f2387ebb17b6ed29715e8a95c3d38"
+    },
+    {
+      "path": "src/Standard/LocalWeaponSetup/Input/BaseInput.luau",
+      "gitBlob": "1c370fa1feb598f58fd5b8010c2a141a68ec1693"
+    },
+    {
+      "path": "src/Standard/LocalWeaponSetup/Input/CombinedInput.luau",
+      "gitBlob": "c92c9e45d5b4474ebcf94d725e7624741a0d61f3"
+    }
+  ],
+  "review": "Five exact normalized source matches, read in full; inactive reference only. Missing dependencies, unbounded upstream update loop and engine integration not cleared for runtime."
+}

@@ -126,6 +126,16 @@
         "status": "MIT source archive for three variants; no blanket license for historical collection or Additive Game"
       },
       "notes": "knowledge/games/archive-restoration-pass.md"
+    },
+    {
+      "id": "archive-counterparts-and-matches",
+      "snapshot": "Historical library c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Eight independently implemented mechanic counterparts for previously unmapped source entries; nine selected exact MIT source matches retained as inactive text. No original place redistribution or Studio validation.",
+      "license": {
+        "status": "Original authored examples MIT; exact upstream references MIT; original place rights unconfirmed"
+      },
+      "notes": "knowledge/games/counterpart-expansion.md"
     }
   ]
 }
