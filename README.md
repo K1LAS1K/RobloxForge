@@ -114,3 +114,6 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 
 ## Archive re-review and gameplay restoration pass
 Current catalog: 58 standalone places, 51 source-derived physical files including variants; 70/818 represented source entries, 748 unmapped. Three new original-map variants: Rocket Arena, Haunted Mansion, Timmy and the Killbots. See [review](knowledge/games/archive-restoration-pass.md). These are partial original-mechanic adaptations, not full original restorations; Studio pending.
+
+## Archive coverage pass 02
+[Independent counterpart catalog](games/counterparts/README.md): 16 independent mechanic examples plus 70 source-derived records or aliases = 86 of 818 associated with local place files; 732 have neither. 74 physical places in this branch. These counts do not imply original-game fidelity or Studio verification. Use `python tools/library_catalog.py --intake --limit 10000` to see both release and counterpart status separately.

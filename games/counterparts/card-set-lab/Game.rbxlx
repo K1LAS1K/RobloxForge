@@ -37,7 +37,7 @@ remote.OnServerEvent:Connect(function(p,action,rev,index)
  local now=os.clock();if now-s.last&lt;.25 then return end;s.last=now
  if action=="View" then send(p,s);return end
  if type(rev)~="number" or rev~=s.rev then send(p,s);return end
- if action=="Reset" then s=newState();states[p]=s
+ if action=="Reset" then local oldRev=s.rev;s=newState();s.rev=oldRev;s.last=now;states[p]=s
  elseif action=="Draw" and not s.drawn and #s.deck&gt;0 and #s.hand&lt;8 then table.insert(s.hand,table.remove(s.deck));s.drawn=true
  elseif action=="Discard" and s.drawn and type(index)=="number" and index%1==0 and s.hand[index] then table.remove(s.hand,index);s.drawn=false
  elseif action=="Meld" and s.drawn and type(index)=="number" and index%1==0 and s.hand[index] then
