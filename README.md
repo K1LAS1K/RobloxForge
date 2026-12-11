@@ -135,3 +135,6 @@ Current catalog: 58 standalone places, 51 source-derived physical files includin
 
 ## GamerKreep second recovery pass
 [Six source-associated partial adaptations](games/gamerkreep/README.md); 86 source-derived/alias rows + 24 counterparts = 110/818. 708 remaining, 98 physical places. Studio pending.
+
+## Expanded source geometry recovery
+Six more [GamerKreep partial adaptations](games/gamerkreep/README.md) preserve 590 selected original blocks, omit 3,931 original executable slots and use new code. 92 source-derived/alias records + 24 independent counterparts = 116/818 combined; 702 have neither, 104 physical places. Studio pending, not full restorations.

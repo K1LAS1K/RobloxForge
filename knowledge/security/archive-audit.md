@@ -11,3 +11,6 @@ Run `python tools/plan_archive_recovery.py local-audit.json --output recovery-qu
 
 ## Second recovery pass queue result
 The local projected-ledger reproduction of the queue algorithm completed against the actual saved audit, with the ordered-path fingerprint and known source-hash fingerprint matching the current GitHub intake ledger. See `recovery-queue-summary.json`. 708 records remain without derivatives or counterparts: 10 creator-permission review, 25 scriptless rights review, 370 code and rights review, 281 lexical signal review, 22 parse quarantine. One of the original 23 malformed entries already has a separately tracked derivative. No automatic approval. The actual checked-in planner still requires execution from a full local clone.
+
+## Updated queue
+Six confirmed new source-derived records moved from prior queue. 702 remain: 5 permission candidates, 25 scriptless rights review, 370 code and rights review, 280 signal review, 22 parse quarantine. New geometry verification: `python tools/verify_gamerkreep_geometry.py` in repository clone. Source manifests carry packed SHA-256; local source data FNV matched committed geometry. Full clone verifier and Studio execution pending.

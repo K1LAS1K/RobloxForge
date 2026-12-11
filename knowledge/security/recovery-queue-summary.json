@@ -1,17 +1,17 @@
 {
   "revision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
-  "intakeCommit": "146c52418851fa423493dc9970f23e483c45bd04",
+  "intakeCommit": "4cf3de8e6cc984f989481a6a0e5a42df14279e11",
   "entries": 779,
   "counts": {
-    "creator-permission-review": 10,
+    "creator-permission-review": 5,
     "scriptless-rights-review": 25,
     "code-and-rights-review": 370,
-    "code-review-signals": 281,
+    "code-review-signals": 280,
     "parse-quarantine": 22,
     "independent-counterpart": 23,
-    "source-derived": 48
+    "source-derived": 54
   },
-  "remaining": 708,
-  "method": "Locally reproduced planner logic using the saved archive audit and the current GitHub ledger's projected IDs, release paths, counterpart IDs and permission candidates. Ordered path FNV-1a fingerprint and all 48 known source hash FNV-1a fingerprint matched. No full local clone or direct invocation of the committed planner claimed.",
-  "notice": "Review priority only, not safety or rights approval."
+  "remaining": 702,
+  "method": "Prior locally reproduced queue updated against six confirmed source IDs, exact archive SHA-256 and new repository paths. Not a full planner rerun.",
+  "notice": "Review priority only; no safety or rights approval."
 }
