@@ -4,8 +4,9 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 def read(p):return json.loads((ROOT/p).read_text(encoding="utf-8"))
-def pack(parts):
-    return b"".join(struct.pack("<6i3B",*(round(float(x)*1000) for x in p[1:7]),*p[7:10]) for p in parts)
+def pack(parts, rotated=False):
+    fmt="<6i4B" if rotated else "<6i3B"
+    return b"".join(struct.pack(fmt,*(round(float(x)*1000) for x in p[1:7]),*p[7:11 if rotated else 10]) for p in parts)
 def fnv(data):
     h=2166136261
     for b in data:h=((h^b)*16777619)&0xffffffff
@@ -17,8 +18,10 @@ def check(m):
     parts=geometry["parts"]
     require(len(parts)==m["sourcePartsRetained"],"geometry count")
     require(geometry["sourceSHA256"]==m["sourceSHA256"],"source hash")
-    data=pack(parts)
-    require(hashlib.sha256(data).hexdigest()==geometry["packedGeometrySHA256"]==m["geometryPackedSHA256"],"geometry SHA-256")
+    rotated="rotationMatrices" in geometry
+    data=pack(parts,rotated)
+    expected=m["rotationGeometryPackedSHA256"] if rotated else m["geometryPackedSHA256"]
+    require(hashlib.sha256(data).hexdigest()==geometry["packedGeometrySHA256"]==expected,"geometry SHA-256")
     require(fnv(data)==geometry["packedGeometryFNV1a"],"geometry fingerprint")
     tree=ET.parse(ROOT/m["path"]).getroot()
     instances=list(tree.iter("Item"))
@@ -33,7 +36,7 @@ def check(m):
         cf=get("CoordinateFrame","CFrame");size=get("Vector3","size")
         require([float(cf.find(a).text) for a in "XYZ"]==row[1:4],"position")
         require([float(size.find(a).text) for a in "XYZ"]==row[4:7],"size")
-        require([float(cf.find(f"R{i}{j}").text) for i in range(3) for j in range(3)]==[1,0,0,0,1,0,0,0,1],"rotation")
+        require([float(cf.find(f"R{i}{j}").text) for i in range(3) for j in range(3)]==(geometry["rotationMatrices"][row[10]] if rotated else [1,0,0,0,1,0,0,0,1]),"rotation")
         require(int(get("Color3uint8","Color3uint8").text)==0xff000000+row[7]*65536+row[8]*256+row[9],"color")
         require(get("token","shape").text=="1","shape")
     scripts=[x for x in instances if x.attrib["class"]=="Script"]
@@ -43,6 +46,6 @@ def check(m):
     require(not re.search(r"loadstring\s*\(|\brequire\s*\(|HttpService|DataStoreService|MarketplaceService|TeleportService|rbxassetid://",src),"prohibited capability")
     return len(parts)
 def main():
-    entries=[m for m in read("games/gamerkreep/catalog.json")["games"] if "geometryPackedSHA256" in m]
+    entries=[m for m in read("games/gamerkreep/catalog.json")["games"] if "geometryPackedSHA256" in m or "rotationGeometryPackedSHA256" in m]
     for m in entries:print(m["id"],check(m),"source blocks verified; Studio pending")
 if __name__=="__main__":main()
