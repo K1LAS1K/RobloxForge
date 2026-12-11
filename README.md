@@ -147,3 +147,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 1.3 — complete declared API index and test-runner coverage
 
 All 50 registered modules now have declared API signatures. Three original core specs cover Inventory, Progression and RateLimiter. The CLI runner validates registered source and test paths, executes shared specs once, and reports both unique specs and module coverage. 45 modules are associated with 43 pure CLI specs; engine-dependent tests are explicitly separated. New specs under src/server/Forge are excluded from the framework starter runtime. CI pending; no Studio verification or new archive imports.
+
+## RobloxForge 1.4 — session and payload security
+
+[Session security primitives](library/security/SESSION-SECURITY.md) add strict flat payload schemas, server-local session generation and ordered request handling, plus bounded recent-key deduplication. Three individual CLI specs and an original RemoteRouter composition spec; 53 registered modules. Not authentication, durable idempotency, or live transport certification. No new archive imports.

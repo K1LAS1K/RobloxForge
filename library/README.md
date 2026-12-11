@@ -37,3 +37,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [RaceProgress and CropPlot](systems/README.md#racing-and-farming): ordered race gates/laps with timeout, and finite timestamp-driven crop growth. See [genre presets](../tools/FORGE-GENRE.md) for selection.
 
 [Persistence helpers](persistence/README.md): bounded save scheduling and explicit sample schema migration. Live DataStore integration remains the game author's responsibility.
+
+[Session and payload security](security/SESSION-SECURITY.md): schema validation, generation/sequence checks, recent-key window and RemoteRouter composition example.

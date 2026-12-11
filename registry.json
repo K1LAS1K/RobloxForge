@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "1.3.0",
+  "projectVersion": "1.4.0",
   "modules": [
     {
       "id": "inventory",
@@ -913,6 +913,64 @@
       ],
       "summary": "Pure explicit example legacy schema migration.",
       "docs": "library/persistence/README.md"
+    },
+    {
+      "id": "payload-schema",
+      "path": "library/security/PayloadSchema.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/PayloadSchema.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "compile(definitions)",
+        "validate(raw)"
+      ],
+      "summary": "Compile strict flat scalar payload schemas and validate detached copies.",
+      "docs": "library/security/SESSION-SECURITY.md"
+    },
+    {
+      "id": "session-gate",
+      "path": "library/security/SessionGate.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/SessionGate.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "open(userId)",
+        "close(userId,generation)",
+        "accept(userId,generation,sequence)",
+        "snapshot(userId)",
+        "count()"
+      ],
+      "summary": "Bounded session generations and ordered request sequence validation.",
+      "docs": "library/security/SESSION-SECURITY.md"
+    },
+    {
+      "id": "replay-window",
+      "path": "library/security/ReplayWindow.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/ReplayWindow.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "contains(id)",
+        "accept(id)",
+        "count()",
+        "clear()"
+      ],
+      "summary": "Bounded recent request-key deduplication window.",
+      "docs": "library/security/SESSION-SECURITY.md"
     }
   ],
   "planned": [

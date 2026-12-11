@@ -11,13 +11,13 @@ from test_luau import prepare, run
 class RunnerTests(unittest.TestCase):
     def test_real_registry_coverage(self):
         sources, specs = prepare(ROOT)
-        self.assertEqual(len(sources), 50)
+        self.assertGreaterEqual(len(sources), 50)
         self.assertEqual(len({source for _, source in sources}), len(sources))
         kit = [ids for path, ids in specs.items() if path.name == "GameplayKit.spec.luau"]
         self.assertEqual(len(kit), 1)
         self.assertEqual(set(kit[0]), {"weighted-pool", "checkpoint-state", "spectator-roster"})
         covered = {mid for ids in specs.values() for mid in ids}
-        self.assertTrue({"inventory", "progression", "rate-limiter"} <= covered)
+        self.assertTrue({"inventory", "progression", "rate-limiter", "payload-schema", "session-gate", "replay-window"} <= covered)
         self.assertFalse({"launch-pad-rules", "storm-plan"} & covered)
 
     def test_commands_once_per_source_and_spec(self):

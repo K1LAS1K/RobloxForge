@@ -53,3 +53,6 @@ jobs:
 
       - name: Run original combat composition spec
         run: '"$RUNNER_TEMP/luau/luau" library/combat/CombatComposition.spec.luau'
+
+      - name: Run original session composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/security/SessionComposition.spec.luau'
