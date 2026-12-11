@@ -31,3 +31,6 @@ See [contracts and integration](../library/systems/README.md) for Cooldowns, Com
 [Racing and farming contracts](../library/systems/README.md#racing-and-farming) describe race gate order, timeout and crop growth/harvest. Caller owns physical gate verification and plot/inventory authorization.
 
 [Save scheduling and migration](../library/persistence/README.md#save-scheduling-and-migration) provides pure scheduling tickets and explicit example schema validation; no automatic DataStore operations.
+
+## Registry API index and CLI coverage
+All original registered modules now have API signature metadata in registry.json. Discover exact files and declared methods with forge_discover.py; read source for complete behavior. Inventory, Progression and RateLimiter now have pure CLI specs. RateLimiter remains dependent on a fixed server-defined action allowlist and caller cleanup; it is not the bounded RemoteBudget implementation. Engine datatype specs require an appropriate Roblox host and are not executed by the standard CLI.

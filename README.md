@@ -143,3 +143,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 1.2 — agent discovery and starter inspection
 
 [Forge Discover and Forge Doctor](tools/FORGE-DISCOVERY.md) provide deterministic module discovery across all 50 original registered modules, with exact local paths, summaries, contract links, declared APIs, dependencies and genre membership. Doctor compares a pristine extracted starter to the current trusted generator and registry; it rejects unexpected or modified files. Nine Python tests added. No new runtime module or archive import, no Studio execution.
+
+## RobloxForge 1.3 — complete declared API index and test-runner coverage
+
+All 50 registered modules now have declared API signatures. Three original core specs cover Inventory, Progression and RateLimiter. The CLI runner validates registered source and test paths, executes shared specs once, and reports both unique specs and module coverage. 45 modules are associated with 43 pure CLI specs; engine-dependent tests are explicitly separated. New specs under src/server/Forge are excluded from the framework starter runtime. CI pending; no Studio verification or new archive imports.

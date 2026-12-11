@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "1.2.0",
+  "projectVersion": "1.3.0",
   "modules": [
     {
       "id": "inventory",
@@ -17,7 +17,9 @@
         "snapshot()"
       ],
       "summary": "Bounded server stack inventory and item snapshots.",
-      "docs": "docs/modules.md"
+      "docs": "docs/modules.md",
+      "test": "src/server/Forge/Inventory.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "progression",
@@ -32,7 +34,9 @@
         "grant(xp, amount)"
       ],
       "summary": "Experience points and level calculation.",
-      "docs": "docs/modules.md"
+      "docs": "docs/modules.md",
+      "test": "src/server/Forge/Progression.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "rate-limiter",
@@ -48,7 +52,9 @@
         "clear(userId)"
       ],
       "summary": "Token bucket rate limiting by user and action.",
-      "docs": "docs/modules.md"
+      "docs": "docs/modules.md",
+      "test": "src/server/Forge/RateLimiter.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "prop-sampler",
@@ -59,7 +65,10 @@
       "verification": "studio-pending",
       "dependencies": [],
       "summary": "Pure keyframe interpolation for prop animation.",
-      "docs": "library/README.md"
+      "docs": "library/README.md",
+      "api": [
+        "sample(frames,time)"
+      ]
     },
     {
       "id": "combat-rules",
@@ -72,7 +81,11 @@
       "test": "library/combat/CombatRules.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Server attack eligibility, distance and damage rules.",
-      "docs": "library/combat/README.md"
+      "docs": "library/combat/README.md",
+      "api": [
+        "canAttack(now,nextAttack,distance,range,ownsTool,eligible,unobstructed)",
+        "damage(base,multiplier,health)"
+      ]
     },
     {
       "id": "armor-rules",
@@ -85,7 +98,12 @@
       "test": "library/gameplay/ArmorRules.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Armor absorption and delayed regeneration.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(capacity,now)",
+        "absorb(state,amount,now)",
+        "regenerate(state,now,dt)"
+      ]
     },
     {
       "id": "claim-once",
@@ -98,7 +116,11 @@
       "test": "library/gameplay/ClaimOnce.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Single claim guard for a validated reward.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new()",
+        "tryClaim(state,userId)"
+      ]
     },
     {
       "id": "grid-plan",
@@ -111,7 +133,10 @@
       "test": "library/gameplay/GridPlan.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Deterministic grid world generation plan.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "generate(width,depth,seed)"
+      ]
     },
     {
       "id": "launch-pad-rules",
@@ -123,7 +148,11 @@
       "dependencies": [],
       "test": "library/gameplay/LaunchPadRules.spec.luau",
       "summary": "Bounded launch pad eligibility and velocity rules.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "velocity(current,speed,eligible)"
+      ],
+      "testEnvironment": "roblox-engine"
     },
     {
       "id": "portal-rules",
@@ -136,7 +165,10 @@
       "test": "library/gameplay/PortalRules.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Portal eligibility and cooldown rules.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "resolve(def,actualPosition,eligible)"
+      ]
     },
     {
       "id": "round-state",
@@ -149,7 +181,14 @@
       "test": "library/gameplay/RoundState.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Elimination round generation, roster and timeout.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new()",
+        "start(state,ids,now,seconds,minimum,spawnCount)",
+        "eliminate(state,generation,id)",
+        "tick(state,now)",
+        "reset(state)"
+      ]
     },
     {
       "id": "spawn-budget",
@@ -162,7 +201,12 @@
       "test": "library/gameplay/SpawnBudget.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Bounded active spawn reservations and release.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(limit)",
+        "reserve(state)",
+        "release(state,id)"
+      ]
     },
     {
       "id": "storm-plan",
@@ -174,7 +218,13 @@
       "dependencies": [],
       "test": "library/gameplay/StormPlan.spec.luau",
       "summary": "Deterministic shrinking storm zone plan.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "stage(start,duration,center,radius,target,nextRadius)",
+        "sample(state,now)",
+        "outside(center,radius,pos)"
+      ],
+      "testEnvironment": "roblox-engine"
     },
     {
       "id": "weighted-loot",
@@ -187,7 +237,10 @@
       "test": "library/gameplay/WeightedLoot.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Weighted server loot selection.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "pick(entries,unit)"
+      ]
     },
     {
       "id": "result-session",
@@ -200,7 +253,12 @@
       "test": "library/security/ResultSession.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Server result session and replay guard.",
-      "docs": "library/README.md"
+      "docs": "library/README.md",
+      "api": [
+        "new()",
+        "record(state,correct,points)",
+        "finish(state)"
+      ]
     },
     {
       "id": "quiz-session",
@@ -213,7 +271,13 @@
       "test": "library/gameplay/QuizSession.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Finite server quiz session and answer validation.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new()",
+        "issue(state,now,draw)",
+        "submit(state,id,index,now)",
+        "expire(state,now)"
+      ]
     },
     {
       "id": "crafting-rules",
@@ -226,7 +290,10 @@
       "test": "library/gameplay/CraftingRules.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Atomic inventory transformation using trusted recipes.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "apply(bag,recipe,quantity,capacity)"
+      ]
     },
     {
       "id": "quest-progress",
@@ -239,7 +306,12 @@
       "test": "library/gameplay/QuestProgress.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Single objective progress and claim state.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(target)",
+        "record(state,amount)",
+        "claim(state)"
+      ]
     },
     {
       "id": "tycoon-ledger",
@@ -252,7 +324,12 @@
       "test": "library/gameplay/TycoonLedger.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Passive production currency and upgrades.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(now)",
+        "tick(state,now)",
+        "upgrade(state,now)"
+      ]
     },
     {
       "id": "profile-state",
@@ -265,7 +342,14 @@
       "test": "library/persistence/ProfileState.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Optimistic concurrency profile state and save tickets.",
-      "docs": "library/persistence/README.md"
+      "docs": "library/persistence/README.md",
+      "api": [
+        "fromRead(success,record)",
+        "replace(state,values)",
+        "begin(state)",
+        "transform(ticket,stored)",
+        "finish(state,ticket,result)"
+      ]
     },
     {
       "id": "remote-budget",
@@ -278,7 +362,12 @@
       "test": "library/security/RemoteBudget.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Bounded remote action token budget.",
-      "docs": "library/README.md"
+      "docs": "library/README.md",
+      "api": [
+        "new(rate,burst,maxPlayers,actions)",
+        "allow(state,userId,action,now)",
+        "remove(state,userId)"
+      ]
     },
     {
       "id": "value-label",
@@ -289,7 +378,10 @@
       "verification": "studio-pending",
       "dependencies": [],
       "summary": "Client UI value label binding.",
-      "docs": "library/ui/README.md"
+      "docs": "library/ui/README.md",
+      "api": [
+        "bind(value,label,formatValue)"
+      ]
     },
     {
       "id": "store-adapter",
@@ -304,7 +396,12 @@
       "test": "library/persistence/StoreAdapter.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Injected DataStore adapter with conflict handling.",
-      "docs": "library/persistence/README.md"
+      "docs": "library/persistence/README.md",
+      "api": [
+        "new(profile,store,waitFor,attempts?)",
+        "load(key)",
+        "save(key,state)"
+      ]
     },
     {
       "id": "remote-router",
@@ -319,7 +416,12 @@
       "test": "library/security/RemoteRouter.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Server remote dispatch, payload validation and rate limits.",
-      "docs": "library/security/REMOTE-ROUTER.md"
+      "docs": "library/security/REMOTE-ROUTER.md",
+      "api": [
+        "new(Budget,routes,maxPlayers)",
+        "dispatch(userId,action,raw,now)",
+        "remove(userId)"
+      ]
     },
     {
       "id": "wave-plan",
@@ -332,7 +434,10 @@
       "test": "library/gameplay/WavePlan.spec.luau",
       "testEnvironment": "luau-cli",
       "summary": "Deterministic tower defense enemy wave schedule.",
-      "docs": "library/gameplay/README.md"
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "plan(wave)"
+      ]
     },
     {
       "id": "weighted-pool",
@@ -366,7 +471,8 @@
       "dependencies": [],
       "test": "library/gameplay-kit/GameplayKit.spec.luau",
       "summary": "Sequential checkpoint progression.",
-      "docs": "library/gameplay-kit/README.md"
+      "docs": "library/gameplay-kit/README.md",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "spectator-roster",
@@ -382,7 +488,8 @@
       "dependencies": [],
       "test": "library/gameplay-kit/GameplayKit.spec.luau",
       "summary": "Client spectator roster cycling.",
-      "docs": "library/gameplay-kit/README.md"
+      "docs": "library/gameplay-kit/README.md",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "cosmetic-effects",

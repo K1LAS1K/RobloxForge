@@ -50,3 +50,5 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 [Forge Verify](FORGE-VERIFY.md): verify generated ZIP member names, counts, sizes and hashes offline without extracting or executing content.
 
 [Forge Discover and Forge Doctor](FORGE-DISCOVERY.md): offline ranked module metadata search and exact pristine starter inspection against the trusted local registry.
+
+The original Luau runner validates the full dependency graph and local test paths before executing anything, deduplicates shared specs, and reports module coverage separately from unique spec count. Test its orchestration with `python -m unittest discover -s tools -p test_luau_runner.py`.

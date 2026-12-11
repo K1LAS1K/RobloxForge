@@ -52,3 +52,5 @@ For genre-first development, use `python tools/forge_genre.py list` and `python 
 Verify generated ZIPs with `python tools/forge_verify.py Starter.zip` before extraction; a consistent manifest is not a signature or safety clearance. For persistence use explicit SaveSchedule ticket completion and quarantine ambiguous outcomes. ProfileMigration is a pure schema preview, not a live migration.
 
 Start module selection with `python tools/forge_discover.py QUERY`, optionally filter by genre, category or authority. Read the returned contract and exact module source before integration; registered APIs may be incomplete. Verify a freshly extracted starter with `python tools/forge_doctor.py DIRECTORY` before editing. Doctor is not a general project linter or runtime validator.
+
+Registry API metadata is now populated for all modules. Read implementation for semantics. The CLI runner distinguishes unique test files and registered module coverage; shared specs are executed once. Engine-dependent specs require a separate appropriate host, and neither CLI result is Studio verification.

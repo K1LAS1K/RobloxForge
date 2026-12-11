@@ -14,7 +14,7 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(self.info["presetCount"], 13)
         self.assertEqual(len({m["id"] for m in self.rows}), len(self.rows))
         self.assertTrue(all(len(m["sha256"]) == 64 and m["bytes"] > 0 for m in self.rows))
-        self.assertTrue(all(m["summary"] and m["docs"] for m in self.rows))
+        self.assertTrue(all(m["summary"] and m["docs"] and m["api"] for m in self.rows))
 
     def test_exact_and_dependency(self):
         match = search(self.rows, "shop catalog")[0]
