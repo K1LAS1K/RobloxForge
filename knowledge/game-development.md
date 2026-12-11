@@ -26,3 +26,6 @@ Start with a playable loop, an authoritative server state, an input/presentation
 - Use local UI previews and touch/gamepad bindings; provide readable text, configurable volume and visual feedback.
 - Test with two clients, invalid inputs, repeated requests, missing instances, lag, device emulation, and simulated save failures.
 - Use assets/manifest.json and knowledge/asset-ids.json to discover local vs remote resources. Import actual files manually or through reviewed tooling; do not assume IDs grant permission.
+
+## Curated module selections
+The 13 genres above now have concrete registered module selections in [genre-presets.json](../templates/genre-presets.json). Use [Forge Genre](../tools/FORGE-GENRE.md) to inspect dependencies and export a starter. The selections are original implementation guidance, not evidence that all genre features are complete. Each preset description identifies important missing game-specific composition.

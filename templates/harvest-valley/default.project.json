@@ -1,0 +1,80 @@
+{
+  "name": "HarvestValley",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Harvest": {
+        "$path": "Harvest.server.luau"
+      },
+      "FarmSession": {
+        "$path": "../../library/systems/FarmSession.luau"
+      },
+      "FarmPlot": {
+        "$path": "../../library/systems/FarmPlot.luau"
+      },
+      "CropPlot": {
+        "$path": "../../library/systems/CropPlot.luau"
+      },
+      "ResourceLedger": {
+        "$path": "../../library/systems/ResourceLedger.luau"
+      },
+      "ShopCatalog": {
+        "$path": "../../library/systems/ShopCatalog.luau"
+      },
+      "ObjectiveSet": {
+        "$path": "../../library/systems/ObjectiveSet.luau"
+      },
+      "QuestReward": {
+        "$path": "../../library/systems/QuestReward.luau"
+      },
+      "QuestChain": {
+        "$path": "../../library/systems/QuestChain.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "HarvestHUD": {
+          "$path": "HarvestHUD.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            164,
+            2,
+            120
+          ],
+          "Position": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            8,
+            1,
+            8
+          ],
+          "Position": [
+            0,
+            0.5,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

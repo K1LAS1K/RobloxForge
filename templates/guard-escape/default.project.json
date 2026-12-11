@@ -1,0 +1,65 @@
+{
+  "name": "GuardEscape",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "GuardEscape": {
+        "$path": "GuardEscape.server.luau"
+      },
+      "GridPath": {
+        "$path": "../../library/world/GridPath.luau"
+      },
+      "WaypointCursor": {
+        "$path": "../../library/world/WaypointCursor.luau"
+      },
+      "NpcDecision": {
+        "$path": "../../library/world/NpcDecision.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "GuardHUD": {
+          "$path": "GuardHUD.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            90,
+            2,
+            90
+          ],
+          "Position": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            6,
+            1,
+            6
+          ],
+          "Position": [
+            -40,
+            0.5,
+            40
+          ]
+        }
+      }
+    }
+  }
+}

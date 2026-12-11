@@ -2,7 +2,9 @@ name: Compile original modules and run pure Luau tests
 on:
   push:
     branches: [main]
-    paths: ['library/**','src/**','registry.json','tools/test_luau.py','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_api.py','tools/forge_context.py','tools/forge_changes.py','tools/test_forge_changes.py','tools/test_forge_context.py','tools/test_forge_api.py','tools/forge_place.py','tools/forge_dist.py','tools/ci_fetch_rojo.py','tools/test_ci_fetch_rojo.py','tools/test_forge_dist.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','templates/guard-escape/**','templates/trade-plaza/**','templates/checkpoint-rally/**','templates/crystal-defense/**','templates/harvest-valley/**','tools/test_forge_harvest.py','tools/test_forge_defense.py','tools/test_forge_rally.py','tools/test_forge_trade_plaza.py','tools/test_forge_guard_escape.py','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+  pull_request:
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/grid-world/**','assets/models/grid-world/**','tools/forge_example.py','forge.py','forge-wizard.cmd','tools/forge_cli.py','tools/forge_api.py','tools/forge_context.py','tools/forge_changes.py','tools/test_forge_changes.py','tools/test_forge_context.py','tools/test_forge_api.py','tools/forge_place.py','tools/forge_dist.py','tools/ci_fetch_rojo.py','tools/test_ci_fetch_rojo.py','tools/test_forge_dist.py','tools/test_forge_place.py','tools/test_forge_cli.py','tools/test_forge_example.py','templates/crystal-expedition/**','templates/control-arena/**','templates/guard-escape/**','templates/trade-plaza/**','templates/checkpoint-rally/**','templates/crystal-defense/**','templates/harvest-valley/**','tools/test_forge_harvest.py','tools/test_forge_defense.py','tools/test_forge_rally.py','tools/test_forge_trade_plaza.py','tools/test_forge_guard_escape.py','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -12,6 +14,48 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Test offline module packaging
+        run: |
+          python3 -m unittest discover -s tools -p test_forge_pack.py
+          python3 -m unittest discover -s tools -p test_forge_project.py
+          python3 -m unittest discover -s tools -p test_forge_genre.py
+          python3 -m unittest discover -s tools -p test_forge_verify.py
+          python3 -m unittest discover -s tools -p test_forge_discover.py
+          python3 -m unittest discover -s tools -p test_luau_runner.py
+          python3 -m unittest discover -s tools -p test_forge_doctor.py
+          python3 tools/forge_discover.py --genre rpg --authority server
+          python3 tools/forge_genre.py build farming --output "$RUNNER_TEMP/farm.zip"
+          python3 -m unittest discover -s tools -p test_expedition_template.py
+          python3 -m unittest discover -s tools -p test_control_arena.py
+          python3 -m unittest discover -s tools -p test_forge_example.py
+          python3 -m unittest discover -s tools -p test_forge_guard_escape.py
+          python3 -m unittest discover -s tools -p test_forge_trade_plaza.py
+          python3 -m unittest discover -s tools -p test_forge_rally.py
+          python3 -m unittest discover -s tools -p test_forge_defense.py
+          python3 -m unittest discover -s tools -p test_forge_harvest.py
+          python3 -m unittest discover -s tools -p test_forge_cli.py
+          python3 -m unittest discover -s tools -p test_forge_api.py
+          python3 forge.py api --check > "$RUNNER_TEMP/forge-api.json"
+          python3 -m unittest discover -s tools -p test_forge_context.py
+          python3 -m unittest discover -s tools -p test_forge_changes.py
+          python3 forge.py snapshot --output "$RUNNER_TEMP/forge-baseline.json"
+          python3 forge.py diff "$RUNNER_TEMP/forge-baseline.json" --check
+          python3 forge.py context --modules trade-invites --output "$RUNNER_TEMP/trade-context.zip"
+          python3 forge.py verify "$RUNNER_TEMP/trade-context.zip"
+          python3 -m unittest discover -s tools -p test_forge_place.py
+          python3 -m unittest discover -s tools -p test_forge_dist.py
+          python3 -m unittest discover -s tools -p test_ci_fetch_rojo.py
+          python3 forge.py list
+          python3 forge.py plan --genre arena
+          python3 tools/forge_example.py build control-arena --output "$RUNNER_TEMP/control-arena.zip"
+          python3 tools/forge_verify.py "$RUNNER_TEMP/control-arena.zip"
+          python3 tools/forge_project.py party-roster match-queue objective-set value-label prop-sampler --output "$RUNNER_TEMP/starter.zip"
+          python3 tools/forge_pack.py resource-ledger cooldowns combo-state remote-router store-adapter --output "$RUNNER_TEMP/forge.zip"
+          python3 tools/forge_verify.py "$RUNNER_TEMP/forge.zip"
+          python3 tools/forge_verify.py "$RUNNER_TEMP/starter.zip"
+          python3 tools/forge_verify.py "$RUNNER_TEMP/farm.zip"
+          python3 -m zipfile -e "$RUNNER_TEMP/farm.zip" "$RUNNER_TEMP/farm-starter"
+          python3 tools/forge_doctor.py "$RUNNER_TEMP/farm-starter"
       - name: Fetch and verify pinned official Luau CLI
         run: |
           curl --fail --location --max-time 90 --max-filesize 10000000 'https://github.com/luau-lang/luau/releases/download/0.749/luau-ubuntu.zip' -o "$RUNNER_TEMP/luau.zip"
@@ -21,3 +65,114 @@ jobs:
           chmod +x "$RUNNER_TEMP/luau/luau" "$RUNNER_TEMP/luau/luau-compile"
       - name: Compile and test registered original modules
         run: python3 tools/test_luau.py --luau "$RUNNER_TEMP/luau/luau" --compiler "$RUNNER_TEMP/luau/luau-compile"
+
+      - name: Compile original expedition template scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/crystal-expedition/Expedition.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/crystal-expedition/ExpeditionHUD.client.luau > /dev/null
+
+      - name: Run original economy composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/systems/EconomyIntegration.spec.luau'
+
+      - name: Run original combat composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/combat/CombatComposition.spec.luau'
+
+      - name: Run original session composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/security/SessionComposition.spec.luau'
+
+      - name: Run original team match composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/systems/TeamMatchComposition.spec.luau'
+
+      - name: Run original dialogue composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/systems/DialogueComposition.spec.luau'
+
+      - name: Run original defense composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/systems/DefenseComposition.spec.luau'
+
+      - name: Run original navigation composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/world/NavigationComposition.spec.luau'
+
+      - name: Compile original control arena scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/control-arena/Arena.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/control-arena/ArenaHUD.client.luau > /dev/null
+
+      - name: Compile original guard escape scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/guard-escape/GuardEscape.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/guard-escape/GuardHUD.client.luau > /dev/null
+
+      - name: Compile original trade plaza scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/trade-plaza/TradePlaza.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/trade-plaza/TradeHUD.client.luau > /dev/null
+
+      - name: Compile original checkpoint rally scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/checkpoint-rally/Rally.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/checkpoint-rally/RallyHUD.client.luau > /dev/null
+
+      - name: Compile original crystal defense scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/crystal-defense/Defense.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/crystal-defense/DefenseHUD.client.luau > /dev/null
+
+      - name: Compile original harvest valley scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/harvest-valley/Harvest.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/harvest-valley/HarvestHUD.client.luau > /dev/null
+
+  build-original-examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fetch and verify official pinned Rojo
+        run: |
+          curl --fail --location --max-time 90 --max-filesize 10000000 'https://github.com/rojo-rbx/rojo/releases/download/v7.6.1/rojo-7.6.1-linux-x86_64.zip' -o "$RUNNER_TEMP/rojo.zip"
+          echo "a9542a713036897fdbd0173e7a105ea409658333133c949025fcb6f1a7ca909d  $RUNNER_TEMP/rojo.zip" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/rojo"
+          unzip -j "$RUNNER_TEMP/rojo.zip" rojo -d "$RUNNER_TEMP/rojo"
+          chmod +x "$RUNNER_TEMP/rojo/rojo"
+      - name: Build all original examples and verify distribution
+        run: |
+          python3 tools/forge_dist.py build --rojo "$RUNNER_TEMP/rojo/rojo" --output "$RUNNER_TEMP/forge-dist"
+          python3 tools/forge_dist.py verify "$RUNNER_TEMP/forge-dist"
+          (cd "$RUNNER_TEMP/forge-dist" && sha256sum -c SHA256SUMS)
+      - name: Upload original example distribution
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: robloxforge-original-examples
+          path: ${{ runner.temp }}/forge-dist/
+          if-no-files-found: error
+          retention-days: 30
+
+  cross-platform-build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-14]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Run cross-platform packaging fixture tests
+        run: |
+          python -m unittest discover -s tools -p 'test_forge*.py'
+          python -m unittest discover -s tools -p test_ci_fetch_rojo.py
+      - name: Test Windows launcher cancellation
+        if: runner.os == 'Windows'
+        env:
+          FORGE_NO_PAUSE: '1'
+        run: python -c "import subprocess; subprocess.run(['cmd.exe','/d','/c','forge-wizard.cmd'],input='q\n',text=True,check=True,timeout=30)"
+      - name: Fetch verified native Rojo and build all examples
+        shell: bash
+        run: |
+          exe="$RUNNER_TEMP/rojo"
+          if [ "$RUNNER_OS" = "Windows" ]; then exe="$RUNNER_TEMP/rojo.exe"; fi
+          python tools/ci_fetch_rojo.py --output "$exe"
+          python tools/forge_dist.py build --rojo "$exe" --output "$RUNNER_TEMP/forge-cross-platform"
+          python tools/forge_dist.py verify "$RUNNER_TEMP/forge-cross-platform"

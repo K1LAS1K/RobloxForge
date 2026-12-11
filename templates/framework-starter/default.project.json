@@ -3,7 +3,22 @@
   "tree": {
     "$className": "DataModel",
     "ServerScriptService": {
-      "$path": "../../src/server"
+      "$className": "ServerScriptService",
+      "Forge": {
+        "$className": "Folder",
+        "Inventory": {
+          "$path": "../../src/server/Forge/Inventory.luau"
+        },
+        "Progression": {
+          "$path": "../../src/server/Forge/Progression.luau"
+        },
+        "RateLimiter": {
+          "$path": "../../src/server/Forge/RateLimiter.luau"
+        }
+      },
+      "SmokeTest": {
+        "$path": "../../src/server/SmokeTest.server.luau"
+      }
     },
     "Workspace": {
       "Baseplate": {

@@ -23,3 +23,23 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Reviewed Packt references](third-party/packt-reviewed-reference/README.md): twelve additional exact uploaded source examples, inactive format with review notes.
 
 [DesertTrip](gameplay/DesertTrip.luau): pure bounded vehicle trip simulation and CLI spec.
+
+[Server-owned systems](systems/README.md): cooldowns, combo streaks and atomic resource transactions, with separate pure CLI specs. Select them using [Forge Pack](../tools/FORGE-PACK.md).
+
+[Multiplayer and quest systems](systems/README.md): PartyRoster, MatchQueue, ObjectiveSet. Standalone Rojo starters can be generated with [Forge Project](../tools/FORGE-PROJECT.md).
+
+[ResourceNode and ExpeditionState](systems/README.md): regenerating finite gathering nodes and a composed quest/reward example, used by the [Crystal Expedition template](../templates/crystal-expedition/README.md).
+
+[Economy, equipment and skill progression](systems/README.md#economy-equipment-and-skill-progression): fixed catalog exchanges, inventory-backed equipment, skill graph validation and cross-module CLI integration.
+
+[Combat and NPC primitives](combat/SYSTEMS.md): private vitality, timed effect stacking, bounded threat ranking and composition tests.
+
+[RaceProgress and CropPlot](systems/README.md#racing-and-farming): ordered race gates/laps with timeout, and finite timestamp-driven crop growth. See [genre presets](../tools/FORGE-GENRE.md) for selection.
+
+[Persistence helpers](persistence/README.md): bounded save scheduling and explicit sample schema migration. Live DataStore integration remains the game author's responsibility.
+
+[Session and payload security](security/SESSION-SECURITY.md): schema validation, generation/sequence checks, recent-key window and RemoteRouter composition example.
+
+[Team play and timed events](systems/README.md#team-play-and-timed-events): bounded roster, deterministic assignment, team score targets and event windows.
+
+[World and navigation primitives](world/README.md): static grid shortest paths and bounded 2D entity radius queries.

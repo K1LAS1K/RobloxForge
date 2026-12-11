@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.4.0",
+  "projectVersion": "4.8.0",
   "modules": [
     {
       "id": "inventory",
@@ -15,7 +15,11 @@
         "add(itemId, amount)",
         "remove(itemId, amount)",
         "snapshot()"
-      ]
+      ],
+      "summary": "Bounded server stack inventory and item snapshots.",
+      "docs": "docs/modules.md",
+      "test": "src/server/Forge/Inventory.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "progression",
@@ -28,7 +32,11 @@
       "api": [
         "levelForXP(xp)",
         "grant(xp, amount)"
-      ]
+      ],
+      "summary": "Experience points and level calculation.",
+      "docs": "docs/modules.md",
+      "test": "src/server/Forge/Progression.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "rate-limiter",
@@ -42,7 +50,11 @@
         "new(rate, burst, clock?)",
         "allow(userId, action)",
         "clear(userId)"
-      ]
+      ],
+      "summary": "Token bucket rate limiting by user and action.",
+      "docs": "docs/modules.md",
+      "test": "src/server/Forge/RateLimiter.spec.luau",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "prop-sampler",
@@ -51,7 +63,12 @@
       "category": "animation",
       "status": "implemented-example",
       "verification": "studio-pending",
-      "dependencies": []
+      "dependencies": [],
+      "summary": "Pure keyframe interpolation for prop animation.",
+      "docs": "library/README.md",
+      "api": [
+        "sample(frames,time)"
+      ]
     },
     {
       "id": "combat-rules",
@@ -62,7 +79,13 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/combat/CombatRules.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Server attack eligibility, distance and damage rules.",
+      "docs": "library/combat/README.md",
+      "api": [
+        "canAttack(now,nextAttack,distance,range,ownsTool,eligible,unobstructed)",
+        "damage(base,multiplier,health)"
+      ]
     },
     {
       "id": "armor-rules",
@@ -73,7 +96,14 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/ArmorRules.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Armor absorption and delayed regeneration.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(capacity,now)",
+        "absorb(state,amount,now)",
+        "regenerate(state,now,dt)"
+      ]
     },
     {
       "id": "claim-once",
@@ -84,7 +114,13 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/ClaimOnce.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Single claim guard for a validated reward.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new()",
+        "tryClaim(state,userId)"
+      ]
     },
     {
       "id": "grid-plan",
@@ -95,7 +131,12 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/GridPlan.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Deterministic grid world generation plan.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "generate(width,depth,seed)"
+      ]
     },
     {
       "id": "launch-pad-rules",
@@ -105,7 +146,13 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/LaunchPadRules.spec.luau"
+      "test": "library/gameplay/LaunchPadRules.spec.luau",
+      "summary": "Bounded launch pad eligibility and velocity rules.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "velocity(current,speed,eligible)"
+      ],
+      "testEnvironment": "roblox-engine"
     },
     {
       "id": "portal-rules",
@@ -116,7 +163,12 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/PortalRules.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Portal eligibility and cooldown rules.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "resolve(def,actualPosition,eligible)"
+      ]
     },
     {
       "id": "round-state",
@@ -127,7 +179,16 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/RoundState.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Elimination round generation, roster and timeout.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new()",
+        "start(state,ids,now,seconds,minimum,spawnCount)",
+        "eliminate(state,generation,id)",
+        "tick(state,now)",
+        "reset(state)"
+      ]
     },
     {
       "id": "spawn-budget",
@@ -138,7 +199,14 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/SpawnBudget.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Bounded active spawn reservations and release.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(limit)",
+        "reserve(state)",
+        "release(state,id)"
+      ]
     },
     {
       "id": "storm-plan",
@@ -148,7 +216,15 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay/StormPlan.spec.luau"
+      "test": "library/gameplay/StormPlan.spec.luau",
+      "summary": "Deterministic shrinking storm zone plan.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "stage(start,duration,center,radius,target,nextRadius)",
+        "sample(state,now)",
+        "outside(center,radius,pos)"
+      ],
+      "testEnvironment": "roblox-engine"
     },
     {
       "id": "weighted-loot",
@@ -159,7 +235,12 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/WeightedLoot.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Weighted server loot selection.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "pick(entries,unit)"
+      ]
     },
     {
       "id": "result-session",
@@ -170,7 +251,14 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/security/ResultSession.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Server result session and replay guard.",
+      "docs": "library/README.md",
+      "api": [
+        "new()",
+        "record(state,correct,points)",
+        "finish(state)"
+      ]
     },
     {
       "id": "quiz-session",
@@ -181,7 +269,15 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/QuizSession.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Finite server quiz session and answer validation.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new()",
+        "issue(state,now,draw)",
+        "submit(state,id,index,now)",
+        "expire(state,now)"
+      ]
     },
     {
       "id": "crafting-rules",
@@ -192,7 +288,12 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/CraftingRules.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Atomic inventory transformation using trusted recipes.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "apply(bag,recipe,quantity,capacity)"
+      ]
     },
     {
       "id": "quest-progress",
@@ -203,7 +304,14 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/QuestProgress.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Single objective progress and claim state.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(target)",
+        "record(state,amount)",
+        "claim(state)"
+      ]
     },
     {
       "id": "tycoon-ledger",
@@ -214,7 +322,14 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/TycoonLedger.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Passive production currency and upgrades.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "new(now)",
+        "tick(state,now)",
+        "upgrade(state,now)"
+      ]
     },
     {
       "id": "profile-state",
@@ -225,7 +340,16 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/persistence/ProfileState.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Optimistic concurrency profile state and save tickets.",
+      "docs": "library/persistence/README.md",
+      "api": [
+        "fromRead(success,record)",
+        "replace(state,values)",
+        "begin(state)",
+        "transform(ticket,stored)",
+        "finish(state,ticket,result)"
+      ]
     },
     {
       "id": "remote-budget",
@@ -236,7 +360,14 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/security/RemoteBudget.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Bounded remote action token budget.",
+      "docs": "library/README.md",
+      "api": [
+        "new(rate,burst,maxPlayers,actions)",
+        "allow(state,userId,action,now)",
+        "remove(state,userId)"
+      ]
     },
     {
       "id": "value-label",
@@ -245,7 +376,12 @@
       "authority": "client",
       "status": "implemented-example",
       "verification": "studio-pending",
-      "dependencies": []
+      "dependencies": [],
+      "summary": "Client UI value label binding.",
+      "docs": "library/ui/README.md",
+      "api": [
+        "bind(value,label,formatValue)"
+      ]
     },
     {
       "id": "store-adapter",
@@ -258,7 +394,14 @@
         "profile-state"
       ],
       "test": "library/persistence/StoreAdapter.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Injected DataStore adapter with conflict handling.",
+      "docs": "library/persistence/README.md",
+      "api": [
+        "new(profile,store,waitFor,attempts?)",
+        "load(key)",
+        "save(key,state)"
+      ]
     },
     {
       "id": "remote-router",
@@ -271,7 +414,14 @@
         "remote-budget"
       ],
       "test": "library/security/RemoteRouter.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Server remote dispatch, payload validation and rate limits.",
+      "docs": "library/security/REMOTE-ROUTER.md",
+      "api": [
+        "new(Budget,routes,maxPlayers)",
+        "dispatch(userId,action,raw,now)",
+        "remove(userId)"
+      ]
     },
     {
       "id": "wave-plan",
@@ -282,7 +432,12 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay/WavePlan.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Deterministic tower defense enemy wave schedule.",
+      "docs": "library/gameplay/README.md",
+      "api": [
+        "plan(wave)"
+      ]
     },
     {
       "id": "weighted-pool",
@@ -297,7 +452,9 @@
       "verification": "studio-pending",
       "dependencies": [],
       "test": "library/gameplay-kit/GameplayKit.spec.luau",
-      "testEnvironment": "luau-cli"
+      "testEnvironment": "luau-cli",
+      "summary": "Validated weighted random selection pool.",
+      "docs": "library/gameplay-kit/README.md"
     },
     {
       "id": "checkpoint-state",
@@ -312,7 +469,10 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay-kit/GameplayKit.spec.luau"
+      "test": "library/gameplay-kit/GameplayKit.spec.luau",
+      "summary": "Sequential checkpoint progression.",
+      "docs": "library/gameplay-kit/README.md",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "spectator-roster",
@@ -326,7 +486,10 @@
       "status": "implemented-example",
       "verification": "studio-pending",
       "dependencies": [],
-      "test": "library/gameplay-kit/GameplayKit.spec.luau"
+      "test": "library/gameplay-kit/GameplayKit.spec.luau",
+      "summary": "Client spectator roster cycling.",
+      "docs": "library/gameplay-kit/README.md",
+      "testEnvironment": "luau-cli"
     },
     {
       "id": "cosmetic-effects",
@@ -339,7 +502,9 @@
       ],
       "status": "implemented-example",
       "verification": "studio-pending",
-      "dependencies": []
+      "dependencies": [],
+      "summary": "Bounded client cosmetic particles and tracers.",
+      "docs": "library/gameplay-kit/README.md"
     },
     {
       "id": "sparse-voxel-grid",
@@ -356,7 +521,9 @@
         "get(world,x,y,z)",
         "set(world,x,y,z,id)",
         "chunkCount(world)"
-      ]
+      ],
+      "summary": "Bounded sparse voxel chunk data structure.",
+      "docs": "library/voxel/README.md"
     },
     {
       "id": "soccer-match",
@@ -372,7 +539,9 @@
         "new(target)",
         "goal(state,team,round)",
         "restart(state)"
-      ]
+      ],
+      "summary": "Server soccer goal and match scoring state.",
+      "docs": "library/gameplay/README.md"
     },
     {
       "id": "desert-trip",
@@ -387,7 +556,1107 @@
       "api": [
         "new(target)",
         "step(state,dt,steer)"
-      ]
+      ],
+      "summary": "Finite vehicle trip simulation.",
+      "docs": "library/gameplay/README.md"
+    },
+    {
+      "id": "cooldowns",
+      "path": "library/systems/Cooldowns.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/Cooldowns.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(durations)",
+        "tryUse(id,now)",
+        "remaining(id,now)"
+      ],
+      "summary": "Per ability cooldown with monotonic server clock.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "combo-state",
+      "path": "library/systems/ComboState.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ComboState.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(window,maximum)",
+        "hit(now)",
+        "get(now)",
+        "reset(now)"
+      ],
+      "summary": "Capped timed combo streak.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "resource-ledger",
+      "path": "library/systems/ResourceLedger.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ResourceLedger.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(caps,initial?)",
+        "apply(deltas)",
+        "snapshot()"
+      ],
+      "summary": "Atomic multi resource integer balance changes.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "party-roster",
+      "path": "library/systems/PartyRoster.luau",
+      "category": "multiplayer",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/PartyRoster.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(owner,capacity)",
+        "snapshot()",
+        "leader()",
+        "contains(id)",
+        "add(actor,id)",
+        "transfer(actor,id)",
+        "remove(actor,id)"
+      ],
+      "summary": "Server party membership, leader and succession.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "match-queue",
+      "path": "library/systems/MatchQueue.luau",
+      "category": "matchmaking",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/MatchQueue.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "count()",
+        "snapshot()",
+        "join(id)",
+        "leave(id)",
+        "take(size)"
+      ],
+      "summary": "Bounded in server FIFO matchmaking queue.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "objective-set",
+      "path": "library/systems/ObjectiveSet.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ObjectiveSet.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(targets)",
+        "snapshot()",
+        "record(id,amount)",
+        "complete()",
+        "claim()",
+        "isClaimed()"
+      ],
+      "summary": "Multi objective quest progress and claim.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "resource-node",
+      "path": "library/systems/ResourceNode.luau",
+      "category": "world-interaction",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ResourceNode.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity,refillSeconds)",
+        "snapshot(now)",
+        "take(now)"
+      ],
+      "summary": "Shared finite gathering stock and regeneration.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "expedition-state",
+      "path": "library/systems/ExpeditionState.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "resource-ledger",
+        "objective-set"
+      ],
+      "test": "library/systems/ExpeditionState.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(Ledger,Objectives)",
+        "canCollect(kind)",
+        "collect(kind)",
+        "claim()",
+        "snapshot()"
+      ],
+      "summary": "Composed gathering quest and fixed reward exchange.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "shop-catalog",
+      "path": "library/systems/ShopCatalog.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "resource-ledger"
+      ],
+      "test": "library/systems/ShopCatalog.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(offers)",
+        "quote(id,side,quantity)",
+        "exchange(ledger,id,side,quantity)"
+      ],
+      "summary": "Fixed price item purchase and sale with private ledger.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "equipment-loadout",
+      "path": "library/systems/EquipmentLoadout.luau",
+      "category": "inventory",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/EquipmentLoadout.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(slots,itemSlots)",
+        "equip(item,owned)",
+        "unequip(slot)",
+        "reconcile(owned)",
+        "snapshot()"
+      ],
+      "summary": "Ownership checked equipment slots and reconciliation.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "skill-tree",
+      "path": "library/systems/SkillTree.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/SkillTree.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions,initial,cap)",
+        "grant(amount)",
+        "unlock(id)",
+        "snapshot()"
+      ],
+      "summary": "Skill point spending and acyclic prerequisites.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "status-effects",
+      "path": "library/combat/StatusEffects.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/StatusEffects.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "apply(id,now)",
+        "remove(id,now)",
+        "snapshot(now)",
+        "speedMultiplier(now)"
+      ],
+      "summary": "Timed effect stacks and speed modifiers.",
+      "docs": "library/combat/SYSTEMS.md"
+    },
+    {
+      "id": "threat-table",
+      "path": "library/combat/ThreatTable.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/ThreatTable.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity,lifetime)",
+        "add(id,amount,now)",
+        "remove(id)",
+        "best(now,eligible)",
+        "snapshot(now)",
+        "clear()"
+      ],
+      "summary": "NPC threat scores and eligible target ranking.",
+      "docs": "library/combat/SYSTEMS.md"
+    },
+    {
+      "id": "vitality",
+      "path": "library/combat/Vitality.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/Vitality.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(maxHealth,maxShield)",
+        "damage(amount,resistance)",
+        "heal(amount)",
+        "restoreShield(amount)",
+        "snapshot()"
+      ],
+      "summary": "Health, shield, resistance, healing and death state.",
+      "docs": "library/combat/SYSTEMS.md"
+    },
+    {
+      "id": "race-progress",
+      "path": "library/systems/RaceProgress.luau",
+      "category": "racing",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/RaceProgress.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(gates,laps,start,timeout)",
+        "pass(gate,now)",
+        "snapshot(now)"
+      ],
+      "summary": "Ordered race gates, laps and elapsed time.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "crop-plot",
+      "path": "library/systems/CropPlot.luau",
+      "category": "farming",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/CropPlot.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "plant(id,now)",
+        "snapshot(now)",
+        "accelerate(seconds,now)",
+        "harvest(now)"
+      ],
+      "summary": "Timed crop planting, growth and harvest.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "save-schedule",
+      "path": "library/persistence/SaveSchedule.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/SaveSchedule.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity,interval)",
+        "add(id,now)",
+        "remove(id)",
+        "take(now,budget)",
+        "finish(id,token,now,result)",
+        "count()"
+      ],
+      "summary": "Bounded autosave scheduling and completion tickets.",
+      "docs": "library/persistence/README.md"
+    },
+    {
+      "id": "profile-migration",
+      "path": "library/persistence/ProfileMigration.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/ProfileMigration.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "convert(record)"
+      ],
+      "summary": "Pure explicit example legacy schema migration.",
+      "docs": "library/persistence/README.md"
+    },
+    {
+      "id": "payload-schema",
+      "path": "library/security/PayloadSchema.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/PayloadSchema.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "compile(definitions)",
+        "validate(raw)"
+      ],
+      "summary": "Compile strict flat scalar payload schemas and validate detached copies.",
+      "docs": "library/security/SESSION-SECURITY.md"
+    },
+    {
+      "id": "session-gate",
+      "path": "library/security/SessionGate.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/SessionGate.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "open(userId)",
+        "close(userId,generation)",
+        "accept(userId,generation,sequence)",
+        "snapshot(userId)",
+        "count()"
+      ],
+      "summary": "Bounded session generations and ordered request sequence validation.",
+      "docs": "library/security/SESSION-SECURITY.md"
+    },
+    {
+      "id": "replay-window",
+      "path": "library/security/ReplayWindow.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/ReplayWindow.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "contains(id)",
+        "accept(id)",
+        "count()",
+        "clear()"
+      ],
+      "summary": "Bounded recent request-key deduplication window.",
+      "docs": "library/security/SESSION-SECURITY.md"
+    },
+    {
+      "id": "team-roster",
+      "path": "library/systems/TeamRoster.luau",
+      "category": "multiplayer",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/TeamRoster.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "teamOf(id)",
+        "assign(id,name)",
+        "autoAssign(id)",
+        "remove(id)",
+        "snapshot()"
+      ],
+      "summary": "Bounded team membership and deterministic capacity-aware assignment.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "team-score",
+      "path": "library/systems/TeamScore.luau",
+      "category": "rounds",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/TeamScore.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(teams,target,start,duration)",
+        "add(team,points,now)",
+        "snapshot(now)"
+      ],
+      "summary": "Finite team scoring with target, timeout and tie handling.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "event-schedule",
+      "path": "library/systems/EventSchedule.luau",
+      "category": "world-interaction",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/EventSchedule.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "status(id,now)",
+        "active(now)",
+        "nextBoundary(now)"
+      ],
+      "summary": "Explicit bounded event windows and next time boundary.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "capture-point",
+      "path": "library/systems/CapturePoint.luau",
+      "category": "multiplayer",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/CapturePoint.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(teams,captureSeconds,scoreSeconds)",
+        "step(occupancy,dt)",
+        "snapshot()"
+      ],
+      "summary": "Contested control point capture and bounded score accumulation.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "dialogue-session",
+      "path": "library/systems/DialogueSession.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/DialogueSession.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "compile(definitions)",
+        "open(start,maxSteps)",
+        "snapshot()",
+        "choose(expectedRevision,id)",
+        "close()"
+      ],
+      "summary": "Bounded branching NPC dialogue sessions with revision-checked choices.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "faction-reputation",
+      "path": "library/systems/FactionReputation.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/FactionReputation.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "get(id)",
+        "meets(id,threshold)",
+        "apply(deltas)",
+        "snapshot()"
+      ],
+      "summary": "Bounded faction reputation with atomic multi-faction changes.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "grid-path",
+      "path": "library/world/GridPath.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/GridPath.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(width,depth,blocked)",
+        "find(start,goal,budget)"
+      ],
+      "summary": "Bounded deterministic shortest path search on a static four-direction grid.",
+      "docs": "library/world/README.md"
+    },
+    {
+      "id": "spatial-index",
+      "path": "library/world/SpatialIndex.luau",
+      "category": "world-interaction",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/SpatialIndex.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(cellSize,capacity)",
+        "upsert(id,x,z)",
+        "remove(id)",
+        "count()",
+        "query(x,z,radius,limit)"
+      ],
+      "summary": "Bounded spatial hash with deterministic radius queries and entity cleanup.",
+      "docs": "library/world/README.md"
+    },
+    {
+      "id": "waypoint-cursor",
+      "path": "library/world/WaypointCursor.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/WaypointCursor.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(points,tolerance,stallSeconds)",
+        "snapshot()",
+        "update(position,now)"
+      ],
+      "summary": "Bounded route cursor with waypoint arrival and lack-of-progress detection.",
+      "docs": "library/world/README.md"
+    },
+    {
+      "id": "npc-decision",
+      "path": "library/world/NpcDecision.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/NpcDecision.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(aggro,attack,leash,forgetSeconds)",
+        "snapshot()",
+        "step(observation,now)"
+      ],
+      "summary": "Deterministic NPC patrol, chase, attack, search, return and death decisions.",
+      "docs": "library/world/README.md"
+    },
+    {
+      "id": "trade-ledger",
+      "path": "library/systems/TradeLedger.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/TradeLedger.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(caps,capacity)",
+        "open(id,initial)",
+        "snapshot(id)",
+        "remove(id)",
+        "exchange(a,b,fromA,fromB)",
+        "generation(id)"
+      ],
+      "summary": "Atomic single-server exchange of bounded resources between two accounts.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-session",
+      "path": "library/systems/TradeSession.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "trade-ledger"
+      ],
+      "test": "library/systems/TradeSession.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,a,b)",
+        "snapshot()",
+        "setOffer(id,expected,raw)",
+        "accept(id,expected)",
+        "cancel(id)"
+      ],
+      "summary": "Revision-checked two-party consent and atomic exchange via private TradeLedger.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "quest-reward",
+      "path": "library/systems/QuestReward.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "objective-set",
+        "resource-ledger"
+      ],
+      "test": "library/systems/QuestReward.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(objectives,ledger,rewards)",
+        "claim()"
+      ],
+      "summary": "Retryable fixed in-memory quest reward claim after capacity validation.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-coordinator",
+      "path": "library/systems/TradeCoordinator.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "trade-ledger",
+        "trade-session"
+      ],
+      "test": "library/systems/TradeCoordinator.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,Session,capacity,ttl)",
+        "open(a,b,now)",
+        "snapshot(actor,id,now)",
+        "setOffer(actor,id,revision,offer,now)",
+        "accept(actor,id,revision,now)",
+        "cancel(actor,id,now)",
+        "disconnect(actor,now)",
+        "count(now)",
+        "activeSession(actor,now)",
+        "activeSnapshot(now)"
+      ],
+      "summary": "Bounded single-server trade directory with exclusive membership, expiry and session generation.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-invites",
+      "path": "library/systems/TradeInvites.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "trade-ledger",
+        "trade-coordinator"
+      ],
+      "test": "library/systems/TradeInvites.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,coordinator,capacity,ttl)",
+        "send(sender,recipient,now)",
+        "snapshot(actor,now)",
+        "accept(actor,id,now)",
+        "decline(actor,id,now)",
+        "withdraw(actor,id,now)",
+        "disconnect(actor,now)",
+        "count(now)"
+      ],
+      "summary": "Bounded recipient-authorized trade invitations with expiry and account generation checks.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-protocol",
+      "path": "library/security/TradeProtocol.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/TradeProtocol.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "parse(kind,...)"
+      ],
+      "summary": "Exact-arity scalar decoder for the fictional Trade Plaza wire contract.",
+      "docs": "library/security/TRADE-PROTOCOL.md"
+    },
+    {
+      "id": "period-clock",
+      "path": "library/systems/PeriodClock.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/PeriodClock.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(anchor,seconds)",
+        "at(now)"
+      ],
+      "summary": "Fixed-duration period boundaries from trusted integer Unix seconds.",
+      "docs": "library/systems/PERIOD-REWARDS.md"
+    },
+    {
+      "id": "daily-reward",
+      "path": "library/systems/DailyReward.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "period-clock",
+        "resource-ledger"
+      ],
+      "test": "library/systems/DailyReward.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(clock,ledger,rewards,lastPeriod?)",
+        "snapshot(now)",
+        "claim(expectedPeriod,now)"
+      ],
+      "summary": "One retryable in-memory reward claim per fixed period.",
+      "docs": "library/systems/PERIOD-REWARDS.md"
+    },
+    {
+      "id": "recurring-objectives",
+      "path": "library/systems/RecurringObjectives.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "period-clock",
+        "objective-set",
+        "quest-reward",
+        "resource-ledger"
+      ],
+      "test": "library/systems/RecurringObjectives.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(clock,Objectives,Reward,ledger,targets,rewards)",
+        "snapshot(now)",
+        "record(expectedPeriod,id,amount,now)",
+        "claim(expectedPeriod,now)"
+      ],
+      "summary": "Fixed-period objective rotation with stale-event checks and private rewards.",
+      "docs": "library/systems/PERIOD-REWARDS.md"
+    },
+    {
+      "id": "reward-record",
+      "path": "library/persistence/RewardRecord.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/RewardRecord.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(cap,amount)",
+        "inspect(raw)",
+        "transform(raw,period)"
+      ],
+      "summary": "Strict dedicated record with atomic coin balance and last claimed period transform.",
+      "docs": "library/persistence/REWARD-STORE.md"
+    },
+    {
+      "id": "reward-store",
+      "path": "library/persistence/RewardStore.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "reward-record",
+        "period-clock"
+      ],
+      "test": "library/persistence/RewardStore.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(rules,clock,store,readFresh?)",
+        "claim(key,expectedPeriod,now)",
+        "read(key)",
+        "reconcile(key,period)"
+      ],
+      "summary": "Single-key reward adapter with injected cache-bypassing read and conservative period reconciliation.",
+      "docs": "library/persistence/REWARD-STORE.md"
+    },
+    {
+      "id": "player-stats",
+      "path": "library/systems/PlayerStats.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/PlayerStats.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(caps,initial?)",
+        "snapshot()",
+        "increment(deltas)"
+      ],
+      "summary": "Bounded monotonic server-owned stat counters with atomic increments.",
+      "docs": "library/systems/ACHIEVEMENTS.md"
+    },
+    {
+      "id": "achievement-book",
+      "path": "library/systems/AchievementBook.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "player-stats",
+        "resource-ledger"
+      ],
+      "test": "library/systems/AchievementBook.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions,stats,ledger)",
+        "evaluate()",
+        "snapshot()",
+        "claim(id)"
+      ],
+      "summary": "Fixed multi-stat milestones and one in-memory reward claim per achievement.",
+      "docs": "library/systems/ACHIEVEMENTS.md"
+    },
+    {
+      "id": "scoreboard",
+      "path": "library/systems/Scoreboard.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/Scoreboard.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity)",
+        "set(id,score)",
+        "remove(id)",
+        "top(limit)",
+        "rank(id)",
+        "count()"
+      ],
+      "summary": "Bounded server-local ordered scores with deterministic tie resolution.",
+      "docs": "library/systems/ACHIEVEMENTS.md"
+    },
+    {
+      "id": "race-motion",
+      "path": "library/systems/RaceMotion.luau",
+      "category": "racing",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/RaceMotion.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(position,start,speed,burst,maxGap)",
+        "sample(point,now)",
+        "snapshot()"
+      ],
+      "summary": "Conservative horizontal sampled motion budget with terminal invalid state.",
+      "docs": "library/systems/RACE-GUARDS.md"
+    },
+    {
+      "id": "race-gate-timing",
+      "path": "library/systems/RaceGateTiming.luau",
+      "category": "racing",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/RaceGateTiming.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(first,intervals,start)",
+        "pass(id,now)",
+        "snapshot()"
+      ],
+      "summary": "Ordered gate intervals with independent first-segment minimum time.",
+      "docs": "library/systems/RACE-GUARDS.md"
+    },
+    {
+      "id": "wave-director",
+      "path": "library/systems/WaveDirector.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/WaveDirector.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(plan,start,capacity)",
+        "take(now,budget)",
+        "resolve(id,outcome)",
+        "snapshot(now)",
+        "cancel()"
+      ],
+      "summary": "Bounded per-wave spawn reservations and completion accounting.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "tower-target",
+      "path": "library/combat/TowerTarget.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/TowerTarget.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "select(origin,radius,mode,candidates)"
+      ],
+      "summary": "Deterministic bounded server candidate selection by progress, range or health.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "tower-upgrade",
+      "path": "library/systems/TowerUpgrade.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "resource-ledger"
+      ],
+      "test": "library/systems/TowerUpgrade.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,tiers)",
+        "snapshot()",
+        "upgrade(expectedLevel,expectedRevision?)",
+        "cycleMode()",
+        "sell(expectedLevel,expectedRevision)"
+      ],
+      "summary": "Bounded tower purchases, revision-checked sale refunds and target mode cycling.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "enemy-profile",
+      "path": "library/combat/EnemyProfile.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "vitality"
+      ],
+      "test": "library/combat/EnemyProfile.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "get(kind)"
+      ],
+      "summary": "Fixed defense enemy profiles with speed, damage resistance, base damage and reward.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "splash-targets",
+      "path": "library/combat/SplashTargets.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/SplashTargets.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "select(center,radius,primary,limit,candidates)"
+      ],
+      "summary": "Deterministic bounded area target selection excluding primary, dead and out-of-radius candidates.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "farm-plot",
+      "path": "library/systems/FarmPlot.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "crop-plot",
+        "resource-ledger"
+      ],
+      "test": "library/systems/FarmPlot.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(CropPlot,ledger,definitions)",
+        "snapshot(now)",
+        "plant(id,expectedRevision,now)",
+        "water(expectedRevision,now)",
+        "harvest(expectedRevision,now)"
+      ],
+      "summary": "Private crop planting and retryable harvest transactions with seed and inventory accounting.",
+      "docs": "library/systems/FARMING.md"
+    },
+    {
+      "id": "farm-session",
+      "path": "library/systems/FarmSession.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "farm-plot",
+        "crop-plot",
+        "resource-ledger",
+        "shop-catalog"
+      ],
+      "test": "library/systems/FarmSession.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(FarmPlot,CropPlot,ledger,shop,definitions,capacity)",
+        "snapshot(now)",
+        "plant(slot,id,expectedRevision,now)",
+        "water(slot,expectedRevision,now)",
+        "harvest(slot,expectedRevision,now)",
+        "exchange(id,side,quantity)"
+      ],
+      "summary": "Bounded actor-owned farm slots and fixed-price shop integration.",
+      "docs": "library/systems/FARMING.md"
+    },
+    {
+      "id": "quest-chain",
+      "path": "library/systems/QuestChain.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "objective-set",
+        "quest-reward",
+        "resource-ledger"
+      ],
+      "test": "library/systems/QuestChain.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(Objectives,Reward,ledger,definitions)",
+        "snapshot()",
+        "record(event,amount)",
+        "claim(expectedIndex)"
+      ],
+      "summary": "Bounded sequential objective stages with one-time capacity-safe rewards.",
+      "docs": "library/systems/QUEST-CHAIN.md"
     }
   ],
   "planned": [

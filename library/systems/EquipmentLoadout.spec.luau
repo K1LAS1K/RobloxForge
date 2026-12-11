@@ -1,0 +1,21 @@
+local E = require("./EquipmentLoadout")
+local rules = {sword = "hand", axe = "hand", cap = "head"}
+local e = E.new({"hand", "head"}, rules)
+rules.sword = "head"
+assert(not e.equip("sword", {}))
+assert(not e.equip("missing", {missing = 1}))
+assert(not e.equip("sword", {sword = math.huge}))
+assert(e.equip("sword", {sword = 1}))
+assert(e.snapshot().hand == "sword")
+assert(e.equip("cap", {cap = 1}))
+assert(e.equip("axe", {axe = 1}))
+assert(e.snapshot().hand == "axe" and e.snapshot().head == "cap")
+local copy = e.snapshot()
+copy.hand = "bad"
+assert(e.snapshot().hand == "axe")
+assert(e.reconcile({cap = 1}) == 1)
+assert(e.snapshot().hand == nil and e.snapshot().head == "cap")
+assert(e.unequip("head") and not e.unequip("head"))
+assert(not pcall(E.new, {"hand", "hand"}, {}))
+assert(not pcall(E.new, {"hand"}, {cap = "head"}))
+print("EquipmentLoadout OK")

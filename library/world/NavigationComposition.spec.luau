@@ -1,0 +1,23 @@
+local Grid=require("./GridPath")
+local Waypoint=require("./WaypointCursor")
+local Spatial=require("./SpatialIndex")
+local Brain=require("./NpcDecision")
+local world=Grid.new(3,3,{{x=2,z=1}})
+local entities=Spatial.new(4,4)
+assert(entities.upsert(7,3,1))
+local hit=entities.query(1,1,8,1)[1]
+local npc=Brain.new(10,0.5,20,2)
+local phase,target=npc.step({alive=true,homeDistance=0,targetId=hit.id,targetDistance=math.sqrt(hit.distanceSquared),visible=true},0)
+assert(phase=="chase" and target==7)
+local path,reason=world.find({x=1,z=1},{x=3,z=1},9)
+assert(reason=="ok" and #path==5)
+local cursor=Waypoint.new(path,0.1,2)
+for i,p in ipairs(path) do
+	local result=cursor.update(p,i)
+	assert(result==(if i==#path then "finished" else "advanced"))
+end
+assert(npc.step({alive=true,homeDistance=2,targetId=7,targetDistance=0,visible=true},6)=="attack")
+assert(entities.remove(7))
+assert(npc.step({alive=true,homeDistance=2,visible=false},7)=="search")
+assert(npc.step({alive=true,homeDistance=2,visible=false},8)=="patrol")
+print("NavigationComposition OK")

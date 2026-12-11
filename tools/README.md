@@ -40,3 +40,31 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 
 ## Native ParticleEmitter extraction
 `python tools/extract_native_particles.py RobloxGames-main.zip output-particles --confirm-rights` reads original binary native settings, deduplicates profiles, creates standalone local `.rbxmx` previews and records all source indices and hashes. No source scripts, remote requests or textures, all emitters disabled and emission bounds enforced. Output is local only, requires rights confirmation; never automatically publish. The earlier local scan found 691 instances and 396 profiles across the three modern source games. All 396 source profiles now have committed native assets. Two infinite source rates and two duplicate-time source sequences were preserved in manifests and bounded/normalized in output. The generalized extractor has synthetic CI tests and published-payload checks; exact end-to-end CLI execution against the supplied ZIP and Studio rendering remain pending.
+
+[Forge Pack](FORGE-PACK.md): dependency-aware, authority-checked export of selected original module sources with license and integrity manifest; dry-run by default. Run its fixture tests with `python -m unittest discover -s tools -p test_forge_pack.py`.
+
+[Forge Project](FORGE-PROJECT.md): generate a standalone Rojo ZIP from selected modules, with separated runtime authority and baseplate/spawn. Python fixture tests included.
+
+[Forge Genre](FORGE-GENRE.md): list, plan and build curated module starters for 13 genres, with optional extra module IDs.
+
+[Forge Verify](FORGE-VERIFY.md): verify generated ZIP member names, counts, sizes and hashes offline without extracting or executing content.
+
+[Forge Discover and Forge Doctor](FORGE-DISCOVERY.md): offline ranked module metadata search and exact pristine starter inspection against the trusted local registry.
+
+The original Luau runner validates the full dependency graph and local test paths before executing anything, deduplicates shared specs, and reports module coverage separately from unique spec count. Test its orchestration with `python -m unittest discover -s tools -p test_luau_runner.py`.
+
+[Forge Example](FORGE-EXAMPLE.md): export four original wired example projects as independent source ZIPs with local dependencies and hash manifests.
+
+[Unified Forge CLI](FORGE-CLI.md): one entry point for listing, discovery, planning, export and verification, with a Windows interactive launcher.
+
+[Forge Place](FORGE-PLACE.md): use a trusted Rojo CLI to build an original example into a local .rbxlx; no publishing or game execution.
+
+[Forge Dist](FORGE-DIST.md): assemble and verify original example distributions with source ZIPs, compiled places and checksums; CI uploads a downloadable artifact.
+
+CI-only `ci_fetch_rojo.py` verifies an official platform-specific pinned Rojo archive before extracting exactly the executable. Cross-platform tests use Windows x64 and macOS runners; no user-facing automatic installer.
+
+`python tools/forge_api.py [MODULE ...] --check` audits declared names/arity against original source; exact declaration lines, annotations, unlisted functions and mismatches in JSON. Also available as `python forge.py api --check`. Narrow static scanner only; does not verify types, optionality, dynamic exports or gameplay.
+
+[Forge Context](FORGE-CONTEXT.md) packages selected original source, dependencies, exact API evidence and deduplicated contracts for coding agents without executing code.
+
+[Forge Changes](FORGE-CHANGES.md): deterministic module snapshots and conservative API, authority, source hash and dependency impact comparisons.

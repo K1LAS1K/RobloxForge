@@ -1,0 +1,22 @@
+local S=require("./PlayerStats")
+local L=require("./ResourceLedger")
+local A=require("./AchievementBook")
+local s=S.new({wins=10,ore=100})
+local l=L.new({coins=10},{coins=9})
+local defs={miner={requires={ore=5},rewards={coins=2}},champion={requires={wins=2,ore=5},rewards={coins=1}}}
+local a=A.new(defs,s,l)
+defs.miner.requires.ore=99
+assert(select(2,a.claim("miner"))=="locked")
+assert(s.increment({ore=5,wins=2}))
+local fresh=a.evaluate()
+assert(#fresh==2 and fresh[1]=="champion" and fresh[2]=="miner")
+assert(#a.evaluate()==0)
+assert(select(2,a.claim("miner"))=="capacity" and not a.snapshot().claimed.miner)
+assert(l.apply({coins=-3}))
+assert(a.claim("miner") and a.claim("champion"))
+assert(l.snapshot().coins==9)
+assert(select(2,a.claim("miner"))=="claimed")
+local snap=a.snapshot();snap.claimed.miner=false
+assert(a.snapshot().claimed.miner)
+assert(not pcall(A.new,{bad={requires={unknown=1},rewards={coins=1}}},s,l))
+print("AchievementBook OK")

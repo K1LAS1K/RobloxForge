@@ -1,0 +1,15 @@
+local G=require("./RaceGateTiming")
+local raw={1,2,3}
+local g=G.new(4,raw,10)
+raw[2]=100
+assert(select(2,g.pass(2,10))=="order")
+assert(select(2,g.pass(1,13))=="early")
+assert(g.pass(1,14))
+assert(select(2,g.pass(2,15))=="early")
+assert(g.pass(2,16))
+assert(g.pass(3,19))
+assert(g.snapshot().nextGate==1 and g.snapshot().earliest==20)
+assert(not g.pass(1,18))
+assert(g.pass(1,20))
+assert(not pcall(G.new,0,{[1]=1,[3]=3},0))
+print("RaceGateTiming OK")

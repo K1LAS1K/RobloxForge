@@ -1,0 +1,22 @@
+local W = require("./WaypointCursor")
+local points={{x=0,z=0},{x=3,z=0},{x=3,z=4}}
+local w=W.new(points,0.2,2)
+points[2].x=99
+assert(w.update({x=0,z=0},0)=="advanced")
+assert(w.snapshot().target.x==3)
+local copy=w.snapshot()
+copy.target.x=77
+assert(w.snapshot().target.x==3)
+assert(w.update({x=1,z=0},1)=="moving")
+assert(w.update({x=1,z=0},3)=="stalled")
+assert(w.snapshot().stalled)
+assert(w.update({x=2,z=0},4)=="moving")
+assert(not w.snapshot().stalled)
+assert(w.update({x=3,z=0},5)=="advanced")
+assert(w.update({x=3,z=4},4)=="invalid")
+assert(w.update({x=3,z=4},6)=="finished")
+assert(w.snapshot().finished and w.snapshot().target==nil)
+assert(w.update({x=0,z=0},7)=="finished")
+assert(not pcall(W.new,{},0.2,2))
+assert(not pcall(W.new,{{x=0/0,z=1}},0.2,2))
+print("WaypointCursor OK")

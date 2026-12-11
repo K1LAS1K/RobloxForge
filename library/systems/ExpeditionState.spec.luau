@@ -1,0 +1,17 @@
+local E = require("./ExpeditionState")
+local Ledger = require("./ResourceLedger")
+local Objectives = require("./ObjectiveSet")
+local p = E.new(Ledger, Objectives)
+assert(not p.claim() and not p.collect("coins"))
+for _ = 1, 3 do assert(p.collect("crystal")) end
+assert(not p.collect("crystal") and not p.claim())
+assert(p.collect("ore") and p.collect("ore"))
+assert(p.snapshot().complete and p.claim())
+local s = p.snapshot()
+assert(s.claimed and s.balances.coins == 25 and s.balances.ore == 0 and s.balances.crystal == 0)
+assert(s.progress.crystal == 3 and s.progress.ore == 2)
+assert(not p.claim() and not p.collect("ore"))
+s.balances.coins = 999
+assert(p.snapshot().balances.coins == 25)
+assert(E.new(Ledger, Objectives).snapshot().balances.coins == 0)
+print("ExpeditionState OK")

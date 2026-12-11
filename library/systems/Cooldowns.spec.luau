@@ -1,0 +1,16 @@
+local C = require("./Cooldowns")
+local rules = {dash = 2, heal = 5}
+local a, b = C.new(rules), C.new(rules)
+rules.dash = 0
+assert(a.tryUse("dash", 10))
+local ok, left = a.tryUse("dash", 11)
+assert(not ok and left == 1)
+assert(b.tryUse("dash", 11))
+assert(a.tryUse("heal", 11))
+assert(not a.tryUse("dash", 10))
+assert(not a.tryUse("missing", 100))
+assert(not a.tryUse("dash", 0/0))
+assert(a.tryUse("dash", 12))
+assert(a.remaining("heal", 12) == 4)
+assert(not pcall(C.new, {bad = -1}))
+print("Cooldowns OK")

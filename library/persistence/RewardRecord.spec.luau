@@ -1,0 +1,18 @@
+local R=require("./RewardRecord")
+local r=R.new(20,5)
+local a,reason=r.transform(nil,0)
+assert(reason=="applied" and a.coins==5 and a.lastPeriod==0 and a.revision==1)
+assert(select(2,r.transform(a,0))=="claimed-or-stale")
+local b=r.transform(a,2)
+assert(b.coins==10 and b.lastPeriod==2 and a.coins==5)
+assert(not r.transform(b,1))
+assert(not r.transform(b,0/0))
+assert(select(2,r.transform({schema=1,coins=0,lastPeriod=-1,revision=0},3))=="schema")
+local bad=table.clone(b); bad.extra=1
+assert(not r.inspect(bad))
+local c=r.transform(b,3)
+local d=r.transform(c,4)
+assert(d.coins==20 and select(2,r.transform(d,5))=="capacity")
+local copy=r.inspect(d);copy.coins=0
+assert(d.coins==20)
+print("RewardRecord OK")

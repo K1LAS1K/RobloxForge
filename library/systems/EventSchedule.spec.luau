@@ -1,0 +1,20 @@
+local E = require("./EventSchedule")
+local defs = {boss={start=10,finish=20}, harvest={start=15,finish=25}}
+local e = E.new(defs)
+defs.boss.finish = 99
+assert(e.status("boss",0) == "upcoming")
+assert(e.nextBoundary(0) == 10)
+assert(e.status("boss",10) == "active")
+assert(e.nextBoundary(10) == 15)
+local both = e.active(15)
+assert(#both == 2 and both[1] == "boss" and both[2] == "harvest")
+both[1] = "bad"
+assert(e.active(15)[1] == "boss")
+assert(e.status("boss",20) == "ended" and #e.active(20) == 1)
+assert(e.status("boss",19) == nil)
+assert(e.status("missing",20) == nil)
+assert(e.nextBoundary(20) == 25 and e.nextBoundary(25) == nil)
+assert(#e.active(25) == 0)
+assert(e.active(0/0) == nil)
+assert(not pcall(E.new,{bad={start=2,finish=2}}))
+print("EventSchedule OK")

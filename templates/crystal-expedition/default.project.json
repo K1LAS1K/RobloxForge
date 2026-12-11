@@ -1,0 +1,71 @@
+{
+  "name": "CrystalExpedition",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Expedition": {
+        "$path": "Expedition.server.luau"
+      },
+      "ResourceLedger": {
+        "$path": "../../library/systems/ResourceLedger.luau"
+      },
+      "ObjectiveSet": {
+        "$path": "../../library/systems/ObjectiveSet.luau"
+      },
+      "Cooldowns": {
+        "$path": "../../library/systems/Cooldowns.luau"
+      },
+      "ResourceNode": {
+        "$path": "../../library/systems/ResourceNode.luau"
+      },
+      "ExpeditionState": {
+        "$path": "../../library/systems/ExpeditionState.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "ExpeditionHUD": {
+          "$path": "ExpeditionHUD.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            100,
+            2,
+            100
+          ],
+          "Position": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            6,
+            1,
+            6
+          ],
+          "Position": [
+            0,
+            0.5,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

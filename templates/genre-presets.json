@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "presets": [
+    {
+      "id": "rpg",
+      "description": "Explore, fight, loot and advance; compose combat and persistence separately.",
+      "modules": [
+        "inventory",
+        "progression",
+        "resource-ledger",
+        "shop-catalog",
+        "equipment-loadout",
+        "skill-tree",
+        "objective-set",
+        "vitality",
+        "status-effects",
+        "threat-table",
+        "combat-rules",
+        "cooldowns",
+        "weighted-pool",
+        "party-roster",
+        "remote-router",
+        "value-label",
+        "event-schedule",
+        "dialogue-session",
+        "faction-reputation",
+        "grid-path",
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision",
+        "trade-invites",
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives",
+        "achievement-book",
+        "splash-targets",
+        "quest-chain"
+      ]
+    },
+    {
+      "id": "survival",
+      "description": "Gather, craft and maintain resources; building and survival simulation remain game-specific.",
+      "modules": [
+        "resource-node",
+        "resource-ledger",
+        "crafting-rules",
+        "inventory",
+        "sparse-voxel-grid",
+        "vitality",
+        "status-effects",
+        "cooldowns",
+        "remote-router",
+        "value-label",
+        "grid-path",
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision",
+        "wave-director",
+        "wave-plan",
+        "farm-session"
+      ]
+    },
+    {
+      "id": "tycoon",
+      "description": "Produce currency and purchase upgrades; plot ownership and runtime composition are not included.",
+      "modules": [
+        "tycoon-ledger",
+        "resource-ledger",
+        "shop-catalog",
+        "progression",
+        "cooldowns",
+        "claim-once",
+        "remote-router",
+        "value-label",
+        "daily-reward",
+        "recurring-objectives",
+        "achievement-book"
+      ]
+    },
+    {
+      "id": "simulator",
+      "description": "Repeated actions, upgrade purchases and objective tracking.",
+      "modules": [
+        "resource-node",
+        "resource-ledger",
+        "progression",
+        "shop-catalog",
+        "skill-tree",
+        "cooldowns",
+        "objective-set",
+        "remote-router",
+        "value-label",
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives",
+        "achievement-book",
+        "scoreboard",
+        "quest-chain"
+      ]
+    },
+    {
+      "id": "obby",
+      "description": "Sequential checkpoints and movement rules; author the actual obstacle course.",
+      "modules": [
+        "checkpoint-state",
+        "launch-pad-rules",
+        "portal-rules",
+        "cooldowns",
+        "result-session",
+        "value-label",
+        "cosmetic-effects",
+        "scoreboard"
+      ]
+    },
+    {
+      "id": "arena",
+      "description": "Round, team, score and combat primitives; implement hit verification and match runtime.",
+      "modules": [
+        "round-state",
+        "match-queue",
+        "combat-rules",
+        "vitality",
+        "status-effects",
+        "cooldowns",
+        "spawn-budget",
+        "remote-router",
+        "spectator-roster",
+        "cosmetic-effects",
+        "value-label",
+        "team-roster",
+        "team-score",
+        "event-schedule",
+        "payload-schema",
+        "capture-point",
+        "spatial-index",
+        "scoreboard",
+        "splash-targets"
+      ]
+    },
+    {
+      "id": "tower-defense",
+      "description": "Wave planning and reservations, deterministic targeting and economy; placement, path traversal and engine runtime remain game-specific.",
+      "modules": [
+        "wave-plan",
+        "spawn-budget",
+        "threat-table",
+        "resource-ledger",
+        "shop-catalog",
+        "vitality",
+        "remote-router",
+        "value-label",
+        "grid-path",
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision",
+        "wave-director",
+        "tower-target",
+        "cooldowns",
+        "tower-upgrade",
+        "enemy-profile",
+        "splash-targets"
+      ]
+    },
+    {
+      "id": "racing",
+      "description": "Ordered lap/gate timing; author vehicles and server gate validation.",
+      "modules": [
+        "race-progress",
+        "result-session",
+        "match-queue",
+        "round-state",
+        "remote-router",
+        "value-label",
+        "team-roster",
+        "scoreboard",
+        "race-motion",
+        "race-gate-timing"
+      ]
+    },
+    {
+      "id": "horror",
+      "description": "Objective and threat state; NPC navigation, puzzles and presentation are game-specific.",
+      "modules": [
+        "objective-set",
+        "resource-ledger",
+        "threat-table",
+        "vitality",
+        "status-effects",
+        "cooldowns",
+        "remote-router",
+        "value-label",
+        "dialogue-session",
+        "grid-path",
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision"
+      ]
+    },
+    {
+      "id": "social",
+      "description": "Party and cosmetic selection primitives; no chat moderation or roleplay runtime.",
+      "modules": [
+        "party-roster",
+        "equipment-loadout",
+        "inventory",
+        "remote-router",
+        "value-label",
+        "team-roster",
+        "dialogue-session",
+        "faction-reputation",
+        "trade-invites"
+      ]
+    },
+    {
+      "id": "farming",
+      "description": "Timed crop plots and shop exchange; implement plot ownership and inventory transactions.",
+      "modules": [
+        "crop-plot",
+        "resource-ledger",
+        "shop-catalog",
+        "objective-set",
+        "cooldowns",
+        "remote-router",
+        "value-label",
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives",
+        "achievement-book",
+        "farm-session",
+        "quest-chain"
+      ]
+    },
+    {
+      "id": "puzzle",
+      "description": "Quiz, objective and round primitives; author puzzle content and scoring rules.",
+      "modules": [
+        "quiz-session",
+        "round-state",
+        "result-session",
+        "objective-set",
+        "remote-router",
+        "value-label",
+        "team-roster",
+        "team-score"
+      ]
+    },
+    {
+      "id": "open-world",
+      "description": "Grid/voxel data and gathering; no production world streaming.",
+      "modules": [
+        "grid-plan",
+        "sparse-voxel-grid",
+        "resource-node",
+        "resource-ledger",
+        "objective-set",
+        "party-roster",
+        "remote-router",
+        "value-label",
+        "event-schedule",
+        "dialogue-session",
+        "faction-reputation",
+        "grid-path",
+        "spatial-index",
+        "waypoint-cursor",
+        "npc-decision",
+        "trade-invites",
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives",
+        "achievement-book",
+        "farm-session",
+        "quest-chain"
+      ]
+    }
+  ]
+}

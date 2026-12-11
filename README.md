@@ -111,3 +111,179 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [pvp particle pack](assets/models/pvp-particles/README.md): 55 profiles covering 92 source objects decoded from matched binary.
 
 [demon particle pack](assets/models/demon-particles/README.md): 326 profiles covering 572 source objects decoded from matched binary.
+
+## RobloxForge 0.5 — reusable toolkit and offline module bundles
+
+[Server-owned systems](library/systems/README.md) adds Cooldowns, ComboState and ResourceLedger: three independent, bounded mechanics with CLI specs (Studio pending). Registry now contains 35 modules. [Forge Pack](tools/FORGE-PACK.md) resolves selected modules and dependencies, checks authority boundaries, and exports a local ZIP with license and SHA-256 manifest. Example: `python tools/forge_pack.py remote-router store-adapter --output forge.zip`. No new place or archive coverage is claimed. [Reopened-source notes](knowledge/security/toolkit-source-review-2026-12.md).
+
+## RobloxForge 0.6 — multiplayer primitives and standalone project generator
+
+[Forge Project](tools/FORGE-PROJECT.md) creates a standalone Rojo starter ZIP with selected modules, dependency resolution, a baseplate/spawn and separate server/shared/client locations. [PartyRoster, MatchQueue and ObjectiveSet](library/systems/README.md) add bounded server-owned party membership, in-server FIFO matching and multi-objective progress. Registry: 38 modules. CLI test candidates included; Rojo build and Studio playtest pending. No new source-place imports.
+
+## RobloxForge 0.7 — Crystal Expedition
+
+[Crystal Expedition](templates/crystal-expedition/README.md) is an original Rojo source starter combining shared replenishing nodes, private objectives, resource exchange, cooldown and a replicated HUD. Two new original modules (ResourceNode and ExpeditionState) bring the registry to 40 entries. Build the selected template from its project file; Studio playtest pending. No new standalone place file or source intake mapping is claimed.
+
+## RobloxForge 0.8 — economy, equipment and skill progression
+
+[ShopCatalog, EquipmentLoadout and SkillTree](library/systems/README.md#economy-equipment-and-skill-progression) provide fixed server-owned resource exchanges, ownership-checked equipment selection and bounded acyclic skill prerequisites. Includes an integration spec for purchasing, equipping, selling and reconciling ownership. Registry: 43 modules. CI and Studio verification pending; no new place or archive import.
+
+## RobloxForge 0.9 — combat and NPC state
+
+[Combat state primitives](library/combat/SYSTEMS.md) add Vitality (health, shield, resistance), StatusEffects (bounded stacks, expiration and movement modifiers), and ThreatTable (bounded NPC threat ranking and target eligibility). Three pure specs and a CombatRules composition spec; 46 registry entries. CLI/Studio verification are distinct. No new source-place import or NPC runtime/pathfinding.
+
+## RobloxForge 1.0 — genre starters and new simulation primitives
+
+[Forge Genre](tools/FORGE-GENRE.md) selects from 13 curated genre presets and generates independent Rojo starter ZIPs using existing authority-aware tooling. Example: `python tools/forge_genre.py build rpg --output RPG.zip`. New RaceProgress and CropPlot modules include pure CLI specs; registry contains 48 entries. Version 1.0 identifies the library tooling milestone, not a production-ready game or runtime certification. No additional archive games imported.
+
+## RobloxForge 1.1 — bundle verification and persistence helpers
+
+[Forge Verify](tools/FORGE-VERIFY.md) verifies source ZIP integrity without extraction. [SaveSchedule and ProfileMigration](library/persistence/README.md) add bounded autosave scheduling and a pure example schema conversion. Registry: 50 entries. No automatic live DataStore writes or Studio runtime validation; no new archive imports.
+
+## RobloxForge 1.2 — agent discovery and starter inspection
+
+[Forge Discover and Forge Doctor](tools/FORGE-DISCOVERY.md) provide deterministic module discovery across all 50 original registered modules, with exact local paths, summaries, contract links, declared APIs, dependencies and genre membership. Doctor compares a pristine extracted starter to the current trusted generator and registry; it rejects unexpected or modified files. Nine Python tests added. No new runtime module or archive import, no Studio execution.
+
+## RobloxForge 1.3 — complete declared API index and test-runner coverage
+
+All 50 registered modules now have declared API signatures. Three original core specs cover Inventory, Progression and RateLimiter. The CLI runner validates registered source and test paths, executes shared specs once, and reports both unique specs and module coverage. 45 modules are associated with 43 pure CLI specs; engine-dependent tests are explicitly separated. New specs under src/server/Forge are excluded from the framework starter runtime. CI pending; no Studio verification or new archive imports.
+
+## RobloxForge 1.4 — session and payload security
+
+[Session security primitives](library/security/SESSION-SECURITY.md) add strict flat payload schemas, server-local session generation and ordered request handling, plus bounded recent-key deduplication. Three individual CLI specs and an original RemoteRouter composition spec; 53 registered modules. Not authentication, durable idempotency, or live transport certification. No new archive imports.
+
+## RobloxForge 1.5 — team play and timed events
+
+[TeamRoster, TeamScore and EventSchedule](library/systems/README.md#team-play-and-timed-events) add capacity-aware team assignment, finite score matches and explicit event windows. Three individual CLI specs and an original match composition spec. Registry: 56 entries; six existing genre presets expanded. No live match server or Studio certification; no new archive imports.
+
+## RobloxForge 1.6 — Control Arena
+
+[Control Arena](templates/control-arena/README.md) is an original two-team Rojo source template with a recurring match loop, team spawn pads, sampled capture-point occupancy, score-limit/timeout results and replicated HUD. CapturePoint joins the registry (57 modules), with a pure CLI spec and two source-wiring tests. Studio playtest and Rojo build pending; no new standalone place or archive import.
+
+## RobloxForge 1.7 — standalone example exporter
+
+[Forge Example](tools/FORGE-EXAMPLE.md) packages four original templates as independent Rojo source ZIPs with existing game scripts, module dependencies, original license, local model assets where needed, rewritten paths and SHA-256 manifests. Five Python tests; all four examples exported and verified in CI. No new modules or imported games, no Rojo/Studio runtime verification.
+
+## RobloxForge 1.8 — one-command quick start
+
+Use [the unified Forge CLI](tools/FORGE-CLI.md): `python forge.py list`, `python forge.py search QUERY`, `python forge.py wizard`, or `python forge.py build --example control-arena --output Arena.zip`. Windows users can launch the interactive menu by double-clicking forge-wizard.cmd. All exports remain offline and source-only. Six Python tests; no new runtime modules or imported games. Windows launcher and Studio execution remain unverified.
+
+## RobloxForge 1.9 — reproducible original place builds
+
+[Forge Place](tools/FORGE-PLACE.md) builds allowlisted original examples to .rbxlx with locally installed Rojo 7.6.1. The CI workflow verifies the official Linux release archive SHA-256 and builds all four examples. Five fixture tests cover output creation, version checks, invalid outputs and no overwrite. Rojo/CI results pending; Studio gameplay is a distinct test. No new runtime module or archive import.
+
+## RobloxForge 2.0 — downloadable original example builds
+
+[Download instructions](tools/FORGE-DIST.md): CI assembles four built Roblox XML places with matching standalone source ZIPs, checksums and license into a downloadable Actions artifact (30-day retention). Forge Dist reproduces and checks the distribution locally. The 1.9 CI run 48700798638 confirmed all four Rojo builds and original tests. Version 2.0 marks the build-distribution milestone, not production or Studio certification. Five distribution tests added; no new imported games or runtime modules.
+
+## RobloxForge 2.1 — cross-platform build checks
+
+Adds a Windows x64 and macOS build matrix using official pinned Rojo release digests, Python fixture tests, and an explicit Windows launcher cancellation smoke test. Distribution text output uses LF on every platform. The 2.0 build artifact is available from [Actions run 48701435480](https://github.com/K1LAS1K/RobloxForge/actions/runs/48701435480). New platform CI results pending; no new modules, imported games or Studio gameplay certification.
+
+## RobloxForge 2.2 — branching dialogue and reputation
+
+Two original server-owned systems support bounded NPC dialogue graphs, stale-choice rejection, limited session length and atomic faction reputation updates. RPG, social, open-world and horror presets expanded; 59 registered modules. Two pure specs and one composition spec added. 2.1 Linux and Windows jobs succeeded; macOS job was cancelled, not verified. No new archive imports or Studio playtests.
+
+## RobloxForge 2.3 — grid navigation and spatial queries
+
+[World primitives](library/world/README.md) add bounded deterministic shortest-path search and an entity spatial hash with radius queries. Two pure specs, six genre presets expanded, 61 registered modules. 2.2 Linux tests/build and Windows build succeeded; macOS was cancelled. 2.3 CI pending. No engine NPC controller, pathfinding service integration, imported games or Studio testing.
+
+## RobloxForge 2.4 — NPC decisions and route progression
+
+[World primitives](library/world/README.md) add WaypointCursor and NpcDecision for deterministic bounded route progression, stalled movement detection and six NPC decision states. Two pure specs and a four-module composition spec; 63 registered modules and five expanded genre presets. 2.3 Linux tests/build and Windows build succeeded; macOS cancelled. No engine NPC controller, movement implementation, imported games or Studio gameplay testing.
+
+## RobloxForge 2.5 — Guard Escape example
+
+[Guard Escape](templates/guard-escape/README.md) wires original grid navigation, waypoint cursor and NPC decisions into a server-controlled kinematic sentinel, wall visibility, damage, escape objective and HUD. Fifth allowlisted example; included by the exporter, wizard, Rojo build and distribution tools. Two new wiring tests, 63 registered modules unchanged. 2.4 Linux tests/build and Windows build succeeded; macOS cancelled. 2.5 Rojo and Studio gameplay verification pending; no new archive imports.
+
+## RobloxForge 2.6 — in-memory trading and quest rewards
+
+TradeLedger, TradeSession and QuestReward provide bounded atomic two-account exchange, revision-checked mutual consent and retryable fixed objective rewards. Three pure CLI specs and five expanded genre presets; 66 registered modules. 2.5 Linux tests/build and Windows build succeeded; macOS cancelled. Five-example artifact available. No persistent trading, real-money exchange, imported games or Studio testing.
+
+## RobloxForge 2.7 — bounded trade coordination
+
+TradeCoordinator adds exclusive participant membership, fixed expiry, monotonic session IDs, participant-scoped access and disconnect cleanup. TradeLedger account generations invalidate existing TradeSession objects after account removal/reopen. New pure coordinator spec and account-reuse regression; 67 registered modules. 2.6 Linux tests/build and Windows build passed; macOS cancelled. No persistent trading, cross-server settlement or Studio runtime verification.
+
+## RobloxForge 2.8 — trade invitation consent
+
+TradeInvites adds recipient-only acceptance and decline, sender withdrawal, one pending invitation per participant, expiry, account-incarnation checks and one-time handoff to TradeCoordinator. One integrated pure CLI spec, 68 registered modules, three expanded genre selections. 2.7 Linux tests/build and Windows build passed; macOS cancelled. No remote transport, persistent trading or Studio tests.
+
+## RobloxForge 2.9 — Trade Plaza example
+
+[Trade Plaza](templates/trade-plaza/README.md) integrates the original trade invitation, coordination, consent and ledger modules with bounded server RemoteEvent requests, proximity checks, fictional resources and a two-client HUD. Sixth allowlisted source example; distribution and Rojo build automatically include it. Two wiring tests and template script compilation. 68 registered modules unchanged. 2.8 Linux tests/build and Windows succeeded; macOS cancelled. Studio multiplayer verification pending; no archive import or real-money transactions.
+
+## RobloxForge 3.0 — trade wire hardening and usability
+
+Six original examples built successfully in 2.9 on Linux and Windows, with [downloadable output](https://github.com/K1LAS1K/RobloxForge/actions/runs/48706938555/artifacts/16483124789). macOS cancelled. 3.0 adds TradeProtocol (69 modules), exact scalar validation and malformed-request rate charging, invitation cleanup, countdowns, stable peer selection and unsent-offer confirmation guard. One pure protocol spec and updated wiring tests. Not Studio or production certification; no persistent trading or imported games.
+
+## RobloxForge 3.1 — source-backed API evidence
+
+`python forge.py api --check` compares declared module API names and argument counts against actual original Luau declarations, with exact source line numbers and parameter annotations. Reports missing or ambiguous matches; lists unlisted named declarations separately. Four Python tests and CI gate. 69 modules unchanged. 3.0 Linux/Windows passed; macOS cancelled. Static evidence is not type checking, export reachability or Studio validation.
+
+## RobloxForge 3.2 — portable coding-agent context
+
+`python forge.py context --modules trade-invites --output TradeContext.zip` packages exact original source, transitive dependencies, deduplicated contracts, MIT license and source-backed API evidence. Genre selection also supported. Deterministic offline reference ZIP, not a runnable project; no unreviewed archive material or tests executed. Five Python tests and CI export/verify. 69 modules unchanged. 3.1 Linux/Windows and 243 registered API checks passed; macOS cancelled. Studio remains pending.
+
+## RobloxForge 3.3 — version and dependency impact reports
+
+Forge Changes snapshots registered module metadata, source/contract/test hashes and genre membership. Compare snapshots or a baseline with the current checkout; report additions/removals, API edits, authority changes, affected dependent modules and genres. Optional conservative review gate. Six Python tests and CI roundtrip. 69 modules unchanged. 3.2 Linux/Windows passed; macOS cancelled. No behavioral compatibility or Studio guarantees.
+
+## RobloxForge 3.4 — fixed-period rewards and recurring objectives
+
+PeriodClock, DailyReward and RecurringObjectives add fixed UTC-compatible time windows, retryable in-memory reward claims, stale-period protection and objective resets. Three CLI specs; 72 registered modules and five expanded genre presets. 3.3 Linux tests/build and Windows passed; macOS cancelled. No durable daily rewards or Studio runtime validation.
+
+## RobloxForge 3.5 — dedicated periodic reward persistence example
+
+RewardRecord and RewardStore place fixed reward balance and period marker in one strict single-key UpdateAsync transform, with retry-safe callback, bounded in-flight operations and explicit unknown outcomes. Two mock/pure CLI specs, 74 modules. 3.4 Linux/Windows passed; macOS cancelled. Dedicated schema only; not integrated into existing profile balances, no live DataStore or Studio verification.
+
+## RobloxForge 3.6 — reward outcome reconciliation
+
+RewardStore adds an optional trusted cache-bypassing reader, detached balance observations and conservative period reconciliation. Reads and claims share the local per-key lock and 64-operation bound. Extended mock tests cover missing/corrupt data, read failures, concurrent operations, and lost-response verification. 74 modules unchanged. 3.5 Linux/Windows passed; macOS cancelled. No per-request receipt or live DataStore/Studio validation.
+
+## RobloxForge 3.7 — statistics, achievements and scoreboards
+
+PlayerStats, AchievementBook and Scoreboard add bounded atomic stat increments, fixed multi-stat milestones with retryable in-memory claims, and deterministic local score ordering. Three pure CLI specs, 77 registered modules and eight expanded genre selections. 3.6 Linux/Windows passed; macOS cancelled. No global leaderboard, BadgeService or durable reward integration; Studio pending.
+
+## RobloxForge 3.8 — Checkpoint Rally
+
+[Checkpoint Rally](templates/checkpoint-rally/README.md) is the seventh original Rojo example: timed two-lap on-foot course, ordered gates, local personal bests, finish counts, top five and HUD. Reuses RaceProgress, PlayerStats and Scoreboard. Two source wiring tests and script compilation; included in distribution. 77 modules unchanged. 3.7 Linux/Windows passed; macOS cancelled. Studio and competitive movement validation pending.
+
+## RobloxForge 3.9 — race guard primitives and CLI regression fix
+
+RaceMotion and RaceGateTiming add bounded sampled movement and gate interval checks to Checkpoint Rally; 79 modules, two pure CLI specs. Corrects the wizard test's hardcoded menu index after adding the seventh example. 3.8 seven-example Linux/Windows builds succeeded, Linux test failed on menu order; macOS cancelled. 3.9 verification pending. No competitive anti-cheat or Studio validation.
+
+## RobloxForge 4.0 — wave and tower targeting primitives
+
+WaveDirector and TowerTarget add bounded scheduled reservations, terminal outcome accounting and deterministic range/progress/health target selection. Two pure specs and one defense composition spec with WavePlan, Vitality and Cooldowns. 81 modules, expanded tower-defense/survival/racing presets. 3.9 Linux/Windows tests and seven builds passed; macOS cancelled. No engine tower-defense runtime or Studio certification.
+
+## RobloxForge 4.1 — Crystal Defense
+
+[Crystal Defense](templates/crystal-defense/README.md) is the eighth original Rojo example: cooperative fixed-pad turret purchases, shared currency, five deterministic waves, enemy health, base HP, automatic target selection, victory/defeat and reset. Six reusable modules, two wiring tests and CI compilation/distribution. 81 modules unchanged. 4.0 Linux/Windows passed; macOS cancelled. No Studio playtest or balancing certification.
+
+## RobloxForge 4.2 — tower upgrades and target controls
+
+TowerUpgrade adds bounded tier purchases, current-level validation, fixed damage/range and four target modes. Crystal Defense integrates three tiers and separate upgrade/target prompts, shared budget and reset-safe pad state. One new CLI spec, updated export tests, 82 modules. 4.1 Linux/Windows tests and eight example builds passed; macOS cancelled. Studio gameplay and balance pending.
+
+## RobloxForge 4.3 — tower sales and enemy archetypes
+
+TowerUpgrade adds revision-checked 50% sale refunds, cap-safe failure handling and rebuildable pads. Crystal Defense permits sales only between waves and uses EnemyProfile for armored/boss resistance, speed, base damage and reward. 83 modules, one new CLI spec, expanded sale tests and updated example wiring. 4.2 Linux/Windows and eight builds passed; macOS cancelled. Studio playtest and balance pending.
+
+## RobloxForge 4.4 — area targeting and defense feedback
+
+SplashTargets adds bounded deterministic secondary target selection, integrated into level-3 Crystal Defense turrets. Enemy health billboards, reusable neon shot visuals and resistance-aware splash damage improve feedback. 84 modules, one new pure CLI spec and updated wiring tests. 4.3 Linux/Windows and eight builds passed; macOS cancelled. Studio visual and gameplay validation pending.
+
+## RobloxForge 4.5 — farming transactions and sessions
+
+FarmPlot and FarmSession compose CropPlot, ResourceLedger and ShopCatalog into bounded private farm slots, seed debit, retryable capacity-safe harvest and fixed-price exchange. Two pure CLI specs, 86 modules and expanded farming/survival/open-world presets. 4.4 Linux/Windows tests and eight example builds passed; macOS cancelled. No durable/offline growth or engine farming example yet.
+
+## RobloxForge 4.6 — Harvest Valley
+
+[Harvest Valley](templates/harvest-valley/README.md) is the ninth original Rojo example: eight private farms, four beds per player, wheat/berry growth, seed purchases, produce sales, growing crop visuals and personal HUD. Five reusable modules, two static export tests and CI compilation/distribution. 86 modules unchanged. 4.5 Linux/Windows passed; macOS cancelled. No Studio gameplay or durable storage verification.
+
+## RobloxForge 4.7 — watering and growth acceleration
+
+CropPlot, FarmPlot and FarmSession support bounded trusted growth acceleration and one-time revision-checked watering with private resource debit. Harvest Valley adds a water well, water inventory, prompt and HUD updates. Expanded three existing CLI specs; 86 modules unchanged. 4.6 Linux/Windows and nine builds passed; macOS cancelled. No persistent/offline growth or Studio validation.
+
+## RobloxForge 4.8 — sequential quests and farm progression
+
+QuestChain provides bounded sequential objectives and capacity-safe rewards. Harvest Valley adds three verified-action quests, a quest board and HUD progress; one new pure CLI spec and updated example wiring. 87 modules and expanded RPG/farming/simulator/open-world presets. 4.7 Linux/Windows and nine builds passed; macOS cancelled. No durable quest or Studio verification.

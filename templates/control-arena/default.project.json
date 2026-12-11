@@ -1,0 +1,65 @@
+{
+  "name": "ControlArena",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Arena": {
+        "$path": "Arena.server.luau"
+      },
+      "CapturePoint": {
+        "$path": "../../library/systems/CapturePoint.luau"
+      },
+      "TeamRoster": {
+        "$path": "../../library/systems/TeamRoster.luau"
+      },
+      "TeamScore": {
+        "$path": "../../library/systems/TeamScore.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "ArenaHUD": {
+          "$path": "ArenaHUD.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            112,
+            2,
+            80
+          ],
+          "Position": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            6,
+            1,
+            6
+          ],
+          "Position": [
+            0,
+            0.5,
+            30
+          ]
+        }
+      }
+    }
+  }
+}
