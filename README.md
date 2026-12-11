@@ -267,3 +267,7 @@ TowerUpgrade adds bounded tier purchases, current-level validation, fixed damage
 ## RobloxForge 4.3 — tower sales and enemy archetypes
 
 TowerUpgrade adds revision-checked 50% sale refunds, cap-safe failure handling and rebuildable pads. Crystal Defense permits sales only between waves and uses EnemyProfile for armored/boss resistance, speed, base damage and reward. 83 modules, one new CLI spec, expanded sale tests and updated example wiring. 4.2 Linux/Windows and eight builds passed; macOS cancelled. Studio playtest and balance pending.
+
+## RobloxForge 4.4 — area targeting and defense feedback
+
+SplashTargets adds bounded deterministic secondary target selection, integrated into level-3 Crystal Defense turrets. Enemy health billboards, reusable neon shot visuals and resistance-aware splash damage improve feedback. 84 modules, one new pure CLI spec and updated wiring tests. 4.3 Linux/Windows and eight builds passed; macOS cancelled. Studio visual and gameplay validation pending.

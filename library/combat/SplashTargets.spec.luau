@@ -1,0 +1,16 @@
+local S=require("./SplashTargets")
+local rows={{id=1,x=0,z=0,health=5},{id=4,x=2,z=0,health=9},{id=2,x=-2,z=0,health=1},{id=3,x=0,z=0,health=0},{id=5,x=8,z=0,health=10},{id=6,x=1,z=0,health=1}}
+local p={x=0,z=0}
+local ids=S.select(p,2,1,3,rows)
+assert(#ids==3 and ids[1]==6 and ids[2]==2 and ids[3]==4)
+assert(#S.select(p,2,1,1,rows)==1)
+assert(#S.select(p,0,1,3,rows)==0)
+assert(S.select(p,0,1,0,rows)==nil)
+assert(S.select(p,0/0,1,3,rows)==nil)
+assert(S.select(p,2,1,3,{rows[1],rows[1]})==nil)
+assert(S.select(p,2,1,3,{{id=2,x=0,z=0,health=-1}})==nil)
+local V=require("./Vitality")
+local hp=V.new(100,0)
+hp.damage(21,0.35)
+assert(math.abs(hp.snapshot().health-86.35)<1e-8)
+print("SplashTargets OK")

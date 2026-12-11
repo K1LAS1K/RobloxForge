@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "4.3.0",
+  "projectVersion": "4.4.0",
   "modules": [
     {
       "id": "inventory",
@@ -1567,6 +1567,22 @@
         "get(kind)"
       ],
       "summary": "Fixed defense enemy profiles with speed, damage resistance, base damage and reward.",
+      "docs": "library/systems/DEFENSE.md"
+    },
+    {
+      "id": "splash-targets",
+      "path": "library/combat/SplashTargets.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/SplashTargets.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "select(center,radius,primary,limit,candidates)"
+      ],
+      "summary": "Deterministic bounded area target selection excluding primary, dead and out-of-radius candidates.",
       "docs": "library/systems/DEFENSE.md"
     }
   ],

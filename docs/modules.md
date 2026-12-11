@@ -70,3 +70,5 @@ RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing read
 [TowerUpgrade](../library/systems/DEFENSE.md): fixed tiers, shared ledger purchase and four target modes.
 
 [EnemyProfile and TowerUpgrade sales](../library/systems/DEFENSE.md): fixed enemy archetypes and revision-checked partial refunds.
+
+[SplashTargets](../library/systems/DEFENSE.md): bounded deterministic secondary target selection, no damage or engine side effects.

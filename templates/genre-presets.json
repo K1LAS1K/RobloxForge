@@ -32,7 +32,8 @@
         "quest-reward",
         "daily-reward",
         "recurring-objectives",
-        "achievement-book"
+        "achievement-book",
+        "splash-targets"
       ]
     },
     {
@@ -129,7 +130,8 @@
         "payload-schema",
         "capture-point",
         "spatial-index",
-        "scoreboard"
+        "scoreboard",
+        "splash-targets"
       ]
     },
     {
@@ -152,7 +154,8 @@
         "tower-target",
         "cooldowns",
         "tower-upgrade",
-        "enemy-profile"
+        "enemy-profile",
+        "splash-targets"
       ]
     },
     {

@@ -9,6 +9,7 @@ local Ledger=require(script.Parent.ResourceLedger)
 local Cooldowns=require(script.Parent.Cooldowns)
 local TowerUpgrade=require(script.Parent.TowerUpgrade)
 local EnemyProfile=require(script.Parent.EnemyProfile)
+local SplashTargets=require(script.Parent.SplashTargets)
 local MAX_WAVES,MAX_ENEMIES=5,24
 local LENGTH=110
 local TIERS={{cost=35,damage=18,radius=27},{cost=45,damage=28,radius=31},{cost=65,damage=42,radius=36}}
@@ -122,7 +123,10 @@ for i=1,8 do
 			pad.Color=Color3.fromRGB(60,90,140)
 			local turret=block("Turret"..i,pad.Position+Vector3.new(0,3,0),Vector3.new(4,5,4),Color3.fromRGB(70,160,255),runtime)
 			turret.CanCollide=false;info.turret=turret
-			table.insert(towers,{part=turret,clock=Cooldowns.new({fire=0.65}),state=info.state})
+			local flash=block("Shot",turret.Position,Vector3.new(0.2,0.2,1),Color3.fromRGB(130,220,255),turret)
+			flash.CanCollide=false;flash.CanTouch=false;flash.CanQuery=false
+			flash.Material=Enum.Material.Neon;flash.Transparency=1
+			table.insert(towers,{part=turret,clock=Cooldowns.new({fire=0.65}),state=info.state,flash=flash,flashUntil=0})
 		end
 		refresh();publish()
 	end)
@@ -153,8 +157,21 @@ local function spawn(spec)
 	p.CanCollide=false;p.CanTouch=false;p.Material=Enum.Material.SmoothPlastic
 	local hp=Vitality.new(spec.health,0)
 	p:SetAttribute("Health",spec.health)
+	p:SetAttribute("MaxHealth",spec.health)
 	p:SetAttribute("Kind",spec.kind)
-	enemies[spec.id]={part=p,health=hp,progress=0,profile=profile}
+	local bar=Instance.new("BillboardGui")
+	bar.Name="HealthBar";bar.Size=UDim2.fromOffset(72,25);bar.StudsOffset=Vector3.new(0,3,0)
+	bar.AlwaysOnTop=true;bar.MaxDistance=90;bar.Parent=p
+	local label=Instance.new("TextLabel")
+	label.Size=UDim2.new(1,0,0,14);label.BackgroundTransparency=1;label.TextSize=11
+	label.TextColor3=Color3.new(1,1,1);label.TextStrokeTransparency=0.3;label.Text=spec.kind;label.Parent=bar
+	local back=Instance.new("Frame")
+	back.Position=UDim2.fromOffset(0,15);back.Size=UDim2.new(1,0,0,8)
+	back.BackgroundColor3=Color3.fromRGB(45,48,60);back.BorderSizePixel=0;back.Parent=bar
+	local fill=Instance.new("Frame")
+	fill.Size=UDim2.fromScale(1,1);fill.BackgroundColor3=Color3.fromRGB(75,230,120)
+	fill.BorderSizePixel=0;fill.Parent=back
+	enemies[spec.id]={part=p,health=hp,progress=0,profile=profile,fill=fill}
 end
 local function resolve(id,outcome)
 	local e=enemies[id]
@@ -167,6 +184,25 @@ local function resolve(id,outcome)
 		if cash<10000 then ledger.apply({coins=math.min(e.profile.reward,10000-cash)}) end
 	end
 end
+local function hit(id,amount)
+	local e=enemies[id]
+	if not e then return end
+	local _,_,dead=e.health.damage(amount,e.profile.resistance)
+	if dead then resolve(id,"killed");return end
+	local hp=e.health.snapshot()
+	e.part:SetAttribute("Health",hp.health)
+	local ratio=math.clamp(hp.health/hp.maxHealth,0,1)
+	e.fill.Size=UDim2.fromScale(ratio,1)
+	e.fill.BackgroundColor3=Color3.fromHSV(ratio*0.33,0.8,1)
+end
+local function flashShot(tower,target,now)
+	local from=tower.part.Position+Vector3.new(0,2,0)
+	local distance=(target-from).Magnitude
+	if distance<0.01 then return end
+	tower.flash.Size=Vector3.new(0.24,0.24,distance)
+	tower.flash.CFrame=CFrame.lookAt((from+target)/2,target)
+	tower.flash.Transparency=0.12;tower.flashUntil=now+0.12
+end
 local function endMatch(result,now)
 	if director then director.cancel() end
 	for _,e in enemies do e.part:Destroy() end
@@ -175,6 +211,9 @@ local function endMatch(result,now)
 	for _,pad in pads do pad.prompt.Enabled=false;pad.modePrompt.Enabled=false;pad.sellPrompt.Enabled=false end
 end
 local function step(now,dt)
+	for _,tower in towers do
+		if now>=tower.flashUntil and tower.flash.Transparency<1 then tower.flash.Transparency=1 end
+	end
 	if #Players:GetPlayers()==0 then
 		if phase~="waiting" then reset() end
 		return
@@ -217,9 +256,15 @@ local function step(now,dt)
 		local id=Target.select({x=p.X,z=p.Z},stats.radius,stats.mode,candidates)
 		if id and tower.clock.tryUse("fire",now) then
 			local e=enemies[id]
-			local _,_,dead=e.health.damage(stats.damage,e.profile.resistance)
-			if dead then resolve(id,"killed")
-			else e.part:SetAttribute("Health",e.health.snapshot().health) end
+			local impact=e.part.Position
+			-- Select secondary targets before resolving the primary hit.
+			local splash={}
+			if stats.level>=3 then
+				splash=assert(SplashTargets.select({x=impact.X,z=impact.Z},8,id,3,candidates))
+			end
+			flashShot(tower,impact,now)
+			hit(id,stats.damage)
+			for _,other in splash do hit(other,stats.damage*0.5) end
 		end
 	end
 	if director.snapshot(now).phase=="finished" then
