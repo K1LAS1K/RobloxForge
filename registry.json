@@ -388,6 +388,95 @@
         "new(target)",
         "step(state,dt,steer)"
       ]
+    },
+    {
+      "id": "action-fence",
+      "path": "library/combat/ActionFence.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/combat/ActionFence.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new()",
+        "begin(state, now, windup, grace)",
+        "cancel(state)",
+        "consume(state, ticket, now)"
+      ],
+      "description": "Prevent late, duplicate or superseded combat impacts and delayed callbacks."
+    },
+    {
+      "id": "spatial-index",
+      "path": "library/gameplay/SpatialIndex.luau",
+      "category": "gameplay",
+      "authority": "shared",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/SpatialIndex.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(cellSize, capacity)",
+        "put(index, id, x, z)",
+        "remove(index, id)",
+        "near(index, x, z, radius)"
+      ],
+      "description": "Bounded exact-radius search for world prompts, pickups, NPC candidates and streamed objects."
+    },
+    {
+      "id": "barter-session",
+      "path": "library/gameplay/BarterSession.luau",
+      "category": "gameplay",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/gameplay/BarterSession.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(a, b, catalog, now, ttl)",
+        "offer(state, who, item, amount, now)",
+        "accept(state, who, revision, now)",
+        "settle(state, balancesA, balancesB, now)",
+        "cancel(state, who)"
+      ],
+      "description": "Revision-aware two-party offers, stale confirmation rejection, and all-or-nothing in-memory inventory exchange."
+    },
+    {
+      "id": "session-lease",
+      "path": "library/persistence/SessionLease.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/SessionLease.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "acquire(record, token, now, ttl)",
+        "owns(record, token, now)",
+        "renew(record, token, now, ttl)",
+        "release(record, token, now)",
+        "canMutate(record, token, now, margin)"
+      ],
+      "description": "Pure ownership predicates and immutable top-level lease transforms; not integrated with StoreAdapter."
+    },
+    {
+      "id": "proximity-gate",
+      "path": "library/security/ProximityGate.luau",
+      "category": "security",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/security/ProximityGate.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "near(ready, health, dx, dy, dz, range)"
+      ],
+      "description": "Fail-closed server-side 3D proximity, life and readiness predicate."
     }
   ],
   "planned": [

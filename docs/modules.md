@@ -16,3 +16,6 @@ Open the Rojo-built place in Studio and press Play. SmokeTest checks valid and i
 
 ## Gameplay kit (independent examples)
 The four modules in [library/gameplay-kit](../library/gameplay-kit/README.md) are separate from the server Forge framework; select server/client authority as documented. The WeightedPool, CheckpointState and SpectatorRoster pure specs run together, while CosmeticEffects requires Roblox Studio.
+
+## Reusable world systems
+See [world-system contracts](reusable/world-systems.md) for ActionFence, SpatialIndex, BarterSession, SessionLease and ProximityGate. These are independent opt-in modules with per-module authority and CLI specs; not automatically loaded by the server framework.

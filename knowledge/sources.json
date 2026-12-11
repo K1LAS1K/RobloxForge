@@ -116,6 +116,16 @@
       "notes": "knowledge/games/full-static-scan.md",
       "scriptInstances": 215253,
       "readableNonemptySources": 212692
+    },
+    {
+      "id": "owner-world-system-patterns",
+      "snapshot": "Owner-supplied separate game project, selected source review",
+      "license": {
+        "status": "No donor files redistributed; independently authored implementations under repository MIT license"
+      },
+      "review": "semantic-review",
+      "scope": "Targeted review of nine pure rule files and one server interaction boundary; no full project or runtime audit.",
+      "notes": "knowledge/games/world-systems-review.md"
     }
   ]
 }

@@ -1,0 +1,8 @@
+local M=require("./ProximityGate")
+assert(M.near(true,100,3,4,0,5))
+assert(not M.near(true,100,3,4,1,5))
+assert(not M.near(false,100,0,0,0,5))
+assert(not M.near(true,0,0,0,0,5))
+assert(not M.near(true,100,0/0,0,0,5))
+assert(not M.near(true,100,0,0,0,math.huge))
+assert(not M.near(true,100,0,0,0,0))
