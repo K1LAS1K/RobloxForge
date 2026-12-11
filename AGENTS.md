@@ -58,3 +58,5 @@ Registry API metadata is now populated for all modules. Read implementation for 
 Use PayloadSchema for trusted flat request definitions, SessionGate for explicitly ordered session protocols, and ReplayWindow for bounded recent-key duplicate suppression. Derive identity from the server Player, rate-limit and authorize actions separately. Do not confuse router success with action acceptance or replay suppression with durable idempotency.
 
 For team games, use TeamRoster for bounded membership and TeamScore per round, with EventSchedule for explicit timed windows. Derive score from trusted gameplay events, validate round identity and eligibility before mutation, and do not treat event status as reward authorization. Genre presets include selected modules but not runtime composition.
+
+Use [Control Arena](templates/control-arena/README.md) as a casual team-mode integration example. Server-observed occupancy is not proof of legitimate movement. Do not treat syntax checks as a playable Studio verification or claim competitive anti-cheat.

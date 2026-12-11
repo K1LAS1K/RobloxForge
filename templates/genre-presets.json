@@ -100,7 +100,8 @@
         "team-roster",
         "team-score",
         "event-schedule",
-        "payload-schema"
+        "payload-schema",
+        "capture-point"
       ]
     },
     {

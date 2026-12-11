@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "1.5.0",
+  "projectVersion": "1.6.0",
   "modules": [
     {
       "id": "inventory",
@@ -1028,6 +1028,24 @@
         "nextBoundary(now)"
       ],
       "summary": "Explicit bounded event windows and next time boundary.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "capture-point",
+      "path": "library/systems/CapturePoint.luau",
+      "category": "multiplayer",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/CapturePoint.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(teams,captureSeconds,scoreSeconds)",
+        "step(occupancy,dt)",
+        "snapshot()"
+      ],
+      "summary": "Contested control point capture and bounded score accumulation.",
       "docs": "library/systems/README.md"
     }
   ],

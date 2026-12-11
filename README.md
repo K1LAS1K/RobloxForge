@@ -155,3 +155,7 @@ All 50 registered modules now have declared API signatures. Three original core 
 ## RobloxForge 1.5 — team play and timed events
 
 [TeamRoster, TeamScore and EventSchedule](library/systems/README.md#team-play-and-timed-events) add capacity-aware team assignment, finite score matches and explicit event windows. Three individual CLI specs and an original match composition spec. Registry: 56 entries; six existing genre presets expanded. No live match server or Studio certification; no new archive imports.
+
+## RobloxForge 1.6 — Control Arena
+
+[Control Arena](templates/control-arena/README.md) is an original two-team Rojo source template with a recurring match loop, team spawn pads, sampled capture-point occupancy, score-limit/timeout results and replicated HUD. CapturePoint joins the registry (57 modules), with a pure CLI spec and two source-wiring tests. Studio playtest and Rojo build pending; no new standalone place or archive import.

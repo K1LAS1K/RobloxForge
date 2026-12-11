@@ -45,3 +45,7 @@ All three expose detached snapshots, no external dependencies, and independent p
 - [EventSchedule](EventSchedule.luau): new(definitions) accepts up to 128 explicitly configured windows, each active on [start,finish). status(id,now), active(now) in alphabetical order, nextBoundary(now) returns earliest strictly future boundary or nil. Uses a trusted monotonic clock; no recurring calendar, tasks, live operations or persistent event reward claims. Multiple simultaneous windows are allowed.
 
 TeamMatchComposition.spec.luau demonstrates the three modules together, not a complete Roblox match implementation. Server must validate actual gameplay events before awarding points; never allow arbitrary client score input. The arena, RPG, open-world, puzzle, social and racing module presets have been expanded accordingly. Studio playtesting remains separate from CLI checks.
+
+## Control point capture
+
+[CapturePoint](CapturePoint.luau): new(teams,captureSeconds,scoreSeconds), step(occupancy,dt) returns scoring team (or nil), whole points and phase; snapshot returns detached owner/challenger/progress/phase. Trusted occupancy counts, 2–16 teams, dt 0–1 second. Exclusive occupancy captures over continuous sampled time; contested/empty resets progress and score carry, not ownership. No score on capture step. Once held, exclusive presence accumulates points. Invalid inputs leave state unchanged. Caller must verify positions, alive status, team membership, elapsed time and game rules; not physics or movement anti-cheat. See Control Arena for integration.

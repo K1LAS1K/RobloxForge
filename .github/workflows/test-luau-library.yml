@@ -2,9 +2,9 @@ name: Compile original modules and run pure Luau tests
 on:
   push:
     branches: [main]
-    paths: ['library/**','src/**','templates/framework-starter/**','templates/crystal-expedition/**','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   pull_request:
-    paths: ['library/**','src/**','templates/framework-starter/**','templates/crystal-expedition/**','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
+    paths: ['library/**','src/**','templates/framework-starter/**','templates/crystal-expedition/**','templates/control-arena/**','tools/test_control_arena.py','tools/test_expedition_template.py','registry.json','tools/test_luau.py','tools/test_luau_runner.py','tools/forge_pack.py','tools/test_forge_pack.py','tools/forge_project.py','tools/test_forge_project.py','tools/forge_genre.py','tools/test_forge_genre.py','tools/forge_verify.py','tools/test_forge_verify.py','tools/forge_discover.py','tools/test_forge_discover.py','tools/forge_doctor.py','tools/test_forge_doctor.py','templates/genre-presets.json','.github/workflows/test-luau-library.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,6 +26,7 @@ jobs:
           python3 tools/forge_discover.py --genre rpg --authority server
           python3 tools/forge_genre.py build farming --output "$RUNNER_TEMP/farm.zip"
           python3 -m unittest discover -s tools -p test_expedition_template.py
+          python3 -m unittest discover -s tools -p test_control_arena.py
           python3 tools/forge_project.py party-roster match-queue objective-set value-label prop-sampler --output "$RUNNER_TEMP/starter.zip"
           python3 tools/forge_pack.py resource-ledger cooldowns combo-state remote-router store-adapter --output "$RUNNER_TEMP/forge.zip"
           python3 tools/forge_verify.py "$RUNNER_TEMP/forge.zip"
@@ -59,3 +60,8 @@ jobs:
 
       - name: Run original team match composition spec
         run: '"$RUNNER_TEMP/luau/luau" library/systems/TeamMatchComposition.spec.luau'
+
+      - name: Compile original control arena scripts
+        run: |
+          "$RUNNER_TEMP/luau/luau-compile" templates/control-arena/Arena.server.luau > /dev/null
+          "$RUNNER_TEMP/luau/luau-compile" templates/control-arena/ArenaHUD.client.luau > /dev/null

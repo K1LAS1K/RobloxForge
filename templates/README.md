@@ -7,3 +7,5 @@ Choose one template for a new project. These are not a monolithic RobloxForge ga
 [Crystal Expedition](crystal-expedition/README.md): original gathering/reward loop with four shared stations, per-player progress, cooldown and HUD. Rojo source starter; Studio pending.
 
 [13 genre selections](genre-presets.json) are available through [Forge Genre](../tools/FORGE-GENRE.md). The generated source starters contain modules, not a fully wired game loop.
+
+[Control Arena](control-arena/README.md): two-team capture point source game, scoring, repeating rounds, team spawn pads and HUD. Rojo build and Studio verification pending.
