@@ -56,3 +56,6 @@ jobs:
 
       - name: Run original session composition spec
         run: '"$RUNNER_TEMP/luau/luau" library/security/SessionComposition.spec.luau'
+
+      - name: Run original team match composition spec
+        run: '"$RUNNER_TEMP/luau/luau" library/systems/TeamMatchComposition.spec.luau'

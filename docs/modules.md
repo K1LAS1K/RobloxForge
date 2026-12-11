@@ -36,3 +36,5 @@ See [contracts and integration](../library/systems/README.md) for Cooldowns, Com
 All original registered modules now have API signature metadata in registry.json. Discover exact files and declared methods with forge_discover.py; read source for complete behavior. Inventory, Progression and RateLimiter now have pure CLI specs. RateLimiter remains dependent on a fixed server-defined action allowlist and caller cleanup; it is not the bounded RemoteBudget implementation. Engine datatype specs require an appropriate Roblox host and are not executed by the standard CLI.
 
 [Session security contracts](../library/security/SESSION-SECURITY.md): PayloadSchema, SessionGate and ReplayWindow. Server identity and action authorization remain caller responsibilities; no durable exactly-once guarantee.
+
+[Team play and event contracts](../library/systems/README.md#team-play-and-timed-events): team membership, score match, explicit event windows. Server authorization and engine integration remain game-specific.

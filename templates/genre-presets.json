@@ -20,7 +20,8 @@
         "weighted-pool",
         "party-roster",
         "remote-router",
-        "value-label"
+        "value-label",
+        "event-schedule"
       ]
     },
     {
@@ -83,7 +84,7 @@
     },
     {
       "id": "arena",
-      "description": "Round and combat primitives; implement teams, hit verification and match runtime.",
+      "description": "Round, team, score and combat primitives; implement hit verification and match runtime.",
       "modules": [
         "round-state",
         "match-queue",
@@ -95,7 +96,11 @@
         "remote-router",
         "spectator-roster",
         "cosmetic-effects",
-        "value-label"
+        "value-label",
+        "team-roster",
+        "team-score",
+        "event-schedule",
+        "payload-schema"
       ]
     },
     {
@@ -121,7 +126,8 @@
         "match-queue",
         "round-state",
         "remote-router",
-        "value-label"
+        "value-label",
+        "team-roster"
       ]
     },
     {
@@ -146,7 +152,8 @@
         "equipment-loadout",
         "inventory",
         "remote-router",
-        "value-label"
+        "value-label",
+        "team-roster"
       ]
     },
     {
@@ -171,7 +178,9 @@
         "result-session",
         "objective-set",
         "remote-router",
-        "value-label"
+        "value-label",
+        "team-roster",
+        "team-score"
       ]
     },
     {
@@ -185,7 +194,8 @@
         "objective-set",
         "party-roster",
         "remote-router",
-        "value-label"
+        "value-label",
+        "event-schedule"
       ]
     }
   ]

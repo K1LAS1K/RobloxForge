@@ -39,3 +39,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Persistence helpers](persistence/README.md): bounded save scheduling and explicit sample schema migration. Live DataStore integration remains the game author's responsibility.
 
 [Session and payload security](security/SESSION-SECURITY.md): schema validation, generation/sequence checks, recent-key window and RemoteRouter composition example.
+
+[Team play and timed events](systems/README.md#team-play-and-timed-events): bounded roster, deterministic assignment, team score targets and event windows.

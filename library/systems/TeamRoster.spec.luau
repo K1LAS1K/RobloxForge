@@ -1,0 +1,26 @@
+local T = require("./TeamRoster")
+local defs = {Blue=2, Red=2}
+local r = T.new(defs)
+defs.Blue = 99
+assert(r.autoAssign(1) == "Blue")
+assert(r.autoAssign(2) == "Red")
+assert(r.autoAssign(3) == "Blue")
+assert(r.autoAssign(4) == "Red")
+assert(r.autoAssign(5) == nil)
+assert(r.autoAssign(1) == "Blue")
+assert(not r.assign(1, "Red"))
+assert(r.remove(2) and not r.remove(2))
+assert(r.assign(1, "Red"))
+assert(r.snapshot().counts.Blue == 1 and r.snapshot().counts.Red == 2)
+assert(r.autoAssign(5) == "Blue")
+local copy = r.snapshot()
+copy.members[5] = "Red"
+copy.counts.Blue = 0
+assert(r.teamOf(5) == "Blue" and r.snapshot().counts.Blue == 2)
+assert(not r.assign(0/0, "Red") and not r.assign(1, "Missing"))
+assert(not pcall(T.new, {Only=1}))
+local uneven = T.new({Small=1, Large=3})
+assert(uneven.autoAssign(1) == "Large")
+assert(uneven.autoAssign(2) == "Small")
+assert(uneven.autoAssign(3) == "Large")
+print("TeamRoster OK")

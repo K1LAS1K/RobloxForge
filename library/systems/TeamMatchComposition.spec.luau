@@ -1,0 +1,20 @@
+local T = require("./TeamRoster")
+local S = require("./TeamScore")
+local E = require("./EventSchedule")
+local roster = T.new({Blue=2,Red=2})
+local match = S.new({"Blue","Red"},3,0,20)
+local schedule = E.new({match={start=0,finish=20}})
+assert(roster.autoAssign(1) == "Blue" and roster.autoAssign(2) == "Red")
+local function award(user, now)
+	if schedule.status("match",now) ~= "active" then return false end
+	local team = roster.teamOf(user)
+	if not team then return false end
+	return match.add(team,1,now)
+end
+assert(not award(99,1))
+assert(award(1,2) and award(2,3) and award(1,4) and award(1,5))
+assert(match.snapshot(5).winner == "Blue")
+assert(not award(2,6))
+assert(not award(2,20))
+assert(roster.remove(1))
+print("TeamMatchComposition OK")

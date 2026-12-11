@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "1.4.0",
+  "projectVersion": "1.5.0",
   "modules": [
     {
       "id": "inventory",
@@ -971,6 +971,64 @@
       ],
       "summary": "Bounded recent request-key deduplication window.",
       "docs": "library/security/SESSION-SECURITY.md"
+    },
+    {
+      "id": "team-roster",
+      "path": "library/systems/TeamRoster.luau",
+      "category": "multiplayer",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/TeamRoster.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "teamOf(id)",
+        "assign(id,name)",
+        "autoAssign(id)",
+        "remove(id)",
+        "snapshot()"
+      ],
+      "summary": "Bounded team membership and deterministic capacity-aware assignment.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "team-score",
+      "path": "library/systems/TeamScore.luau",
+      "category": "rounds",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/TeamScore.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(teams,target,start,duration)",
+        "add(team,points,now)",
+        "snapshot(now)"
+      ],
+      "summary": "Finite team scoring with target, timeout and tie handling.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "event-schedule",
+      "path": "library/systems/EventSchedule.luau",
+      "category": "world-interaction",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/EventSchedule.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "status(id,now)",
+        "active(now)",
+        "nextBoundary(now)"
+      ],
+      "summary": "Explicit bounded event windows and next time boundary.",
+      "docs": "library/systems/README.md"
     }
   ],
   "planned": [

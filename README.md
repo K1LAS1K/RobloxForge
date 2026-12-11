@@ -151,3 +151,7 @@ All 50 registered modules now have declared API signatures. Three original core 
 ## RobloxForge 1.4 — session and payload security
 
 [Session security primitives](library/security/SESSION-SECURITY.md) add strict flat payload schemas, server-local session generation and ordered request handling, plus bounded recent-key deduplication. Three individual CLI specs and an original RemoteRouter composition spec; 53 registered modules. Not authentication, durable idempotency, or live transport certification. No new archive imports.
+
+## RobloxForge 1.5 — team play and timed events
+
+[TeamRoster, TeamScore and EventSchedule](library/systems/README.md#team-play-and-timed-events) add capacity-aware team assignment, finite score matches and explicit event windows. Three individual CLI specs and an original match composition spec. Registry: 56 entries; six existing genre presets expanded. No live match server or Studio certification; no new archive imports.
