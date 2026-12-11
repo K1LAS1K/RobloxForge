@@ -38,7 +38,7 @@ EXAMPLES = {
                   "templates/trade-plaza/TradeHUD.client.luau": "client"},
     },
     "checkpoint-rally": {
-        "modules": ("race-progress", "scoreboard", "player-stats"),
+        "modules": ("race-progress", "scoreboard", "player-stats", "race-motion", "race-gate-timing"),
         "extra": {"templates/checkpoint-rally/Rally.server.luau": "server",
                   "templates/checkpoint-rally/RallyHUD.client.luau": "client"},
     },

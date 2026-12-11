@@ -74,3 +74,5 @@ These are pure in-memory systems, not production trading or durable reward servi
 [Fixed-period rewards and objectives](PERIOD-REWARDS.md): PeriodClock, DailyReward and RecurringObjectives. Server time, private in-memory state, explicit period checks and reward capacity handling. No durable claim guarantees.
 
 [Statistics, achievements and scoreboards](ACHIEVEMENTS.md): PlayerStats, AchievementBook and Scoreboard. Server-only bounded local state; no persistent rewards or global ranking.
+
+[Race guard primitives](RACE-GUARDS.md): bounded sampled horizontal motion and gate timing, private per attempt.

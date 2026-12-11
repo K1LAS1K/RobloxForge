@@ -47,7 +47,8 @@ class CLITests(unittest.TestCase):
         self.assertIsNone(wizard(ROOT, read=lambda _: "q", say=lambda _: None))
         with tempfile.TemporaryDirectory() as d:
             path = Path(d) / "sample.zip"
-            answers = iter(["1", str(path)])
+            number = overview(ROOT)["examples"].index("control-arena") + 1
+            answers = iter([str(number), str(path)])
             result = wizard(ROOT, read=lambda _: next(answers), say=lambda _: None)
             self.assertEqual(result["example"], "control-arena")
             self.assertTrue(path.is_file())

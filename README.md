@@ -247,3 +247,7 @@ PlayerStats, AchievementBook and Scoreboard add bounded atomic stat increments, 
 ## RobloxForge 3.8 — Checkpoint Rally
 
 [Checkpoint Rally](templates/checkpoint-rally/README.md) is the seventh original Rojo example: timed two-lap on-foot course, ordered gates, local personal bests, finish counts, top five and HUD. Reuses RaceProgress, PlayerStats and Scoreboard. Two source wiring tests and script compilation; included in distribution. 77 modules unchanged. 3.7 Linux/Windows passed; macOS cancelled. Studio and competitive movement validation pending.
+
+## RobloxForge 3.9 — race guard primitives and CLI regression fix
+
+RaceMotion and RaceGateTiming add bounded sampled movement and gate interval checks to Checkpoint Rally; 79 modules, two pure CLI specs. Corrects the wizard test's hardcoded menu index after adding the seventh example. 3.8 seven-example Linux/Windows builds succeeded, Linux test failed on menu order; macOS cancelled. 3.9 verification pending. No competitive anti-cheat or Studio validation.

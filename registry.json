@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "3.8.0",
+  "projectVersion": "3.9.0",
   "modules": [
     {
       "id": "inventory",
@@ -1456,6 +1456,42 @@
       ],
       "summary": "Bounded server-local ordered scores with deterministic tie resolution.",
       "docs": "library/systems/ACHIEVEMENTS.md"
+    },
+    {
+      "id": "race-motion",
+      "path": "library/systems/RaceMotion.luau",
+      "category": "racing",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/RaceMotion.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(position,start,speed,burst,maxGap)",
+        "sample(point,now)",
+        "snapshot()"
+      ],
+      "summary": "Conservative horizontal sampled motion budget with terminal invalid state.",
+      "docs": "library/systems/RACE-GUARDS.md"
+    },
+    {
+      "id": "race-gate-timing",
+      "path": "library/systems/RaceGateTiming.luau",
+      "category": "racing",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/RaceGateTiming.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(first,intervals,start)",
+        "pass(id,now)",
+        "snapshot()"
+      ],
+      "summary": "Ordered gate intervals with independent first-segment minimum time.",
+      "docs": "library/systems/RACE-GUARDS.md"
     }
   ],
   "planned": [

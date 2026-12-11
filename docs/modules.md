@@ -62,3 +62,5 @@ All original registered modules now have API signature metadata in registry.json
 RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing reader; observations do not establish per-request receipts or runtime guarantees.
 
 [PlayerStats, AchievementBook and Scoreboard](../library/systems/ACHIEVEMENTS.md): bounded stat batches, fixed milestone rewards and deterministic local rank ordering.
+
+[RaceMotion and RaceGateTiming](../library/systems/RACE-GUARDS.md): sampled horizontal movement budget and ordered gate timing, not competitive anti-cheat.

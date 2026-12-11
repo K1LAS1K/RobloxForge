@@ -4,9 +4,19 @@ local Players=game:GetService("Players")
 local Race=require(script.Parent.RaceProgress)
 local Scoreboard=require(script.Parent.Scoreboard)
 local Stats=require(script.Parent.PlayerStats)
+local Motion=require(script.Parent.RaceMotion)
+local Timing=require(script.Parent.RaceGateTiming)
 local MAX=32
 local gates={Vector3.new(0,2,-38),Vector3.new(38,2,-38),Vector3.new(38,2,38),Vector3.new(-38,2,38),Vector3.new(-38,2,-38),Vector3.new(0,2,-10)}
 local LAPS,TIMEOUT=2,150
+local SPEED,BURST,MAX_GAP=24,10,2
+local function horizontal(v) return {x=v.X,z=v.Z} end
+local function minTime(a,b,margin)
+	local dx,dz=a.X-b.X,a.Z-b.Z
+	return math.max(0.25,(math.sqrt(dx*dx+dz*dz)-margin)/SPEED)
+end
+local intervals={}
+for i,pos in gates do intervals[i]=minTime(gates[if i==1 then #gates else i-1],pos,15) end
 local board=Scoreboard.new(MAX)
 local entries={}
 local owners={}
@@ -61,6 +71,12 @@ prompt.Triggered:Connect(function(player)
 	if not e or not r or (r.Position-start.Position).Magnitude>12 or now-e.lastStart<1 then return end
 	e.lastStart=now;e.lastGate=now;e.character=player.Character
 	e.race=Race.new(#gates,LAPS,now,TIMEOUT)
+	e.motion=Motion.new(horizontal(r.Position),now,SPEED,BURST,MAX_GAP)
+	e.timing=Timing.new(minTime(r.Position,gates[1],8),intervals,now)
+	player:SetAttribute("RallyReason","")
+	player:SetAttribute("RallyElapsed",0)
+	player:SetAttribute("RallyNextGate",1)
+	player:SetAttribute("RallyLaps",0)
 	player:SetAttribute("RallyPhase","running")
 end)
 local function finish(player,e,snap)
@@ -76,15 +92,29 @@ local function tick(player,e,now)
 	if not e.race then return end
 	local r=root(player)
 	if not r or player.Character~=e.character then
-		e.race=nil;player:SetAttribute("RallyPhase","cancelled");return
+		e.race=nil;player:SetAttribute("RallyPhase","cancelled");player:SetAttribute("RallyReason","Character changed");return
 	end
 	local snap=e.race.snapshot(now)
 	if snap.phase=="running" then
+		local ok,reason=e.motion.sample(horizontal(r.Position),now)
+		if not ok then
+			e.race=nil
+			player:SetAttribute("RallyPhase","cancelled")
+			player:SetAttribute("RallyReason","Movement sample: "..reason)
+			return
+		end
 		local pos=gates[snap.nextGate]
 		local offset=r.Position-pos
 		-- Sample only the expected gate. No client-submitted gate or timer.
 		if math.abs(offset.X)<=5 and math.abs(offset.Z)<=5 and math.abs(offset.Y)<=4 and now-e.lastGate>=0.25 then
-			if e.race.pass(snap.nextGate,now) then e.lastGate=now end
+			local allowed,reason=e.timing.pass(snap.nextGate,now)
+			if allowed then
+				assert(e.race.pass(snap.nextGate,now),"timing/race mismatch")
+				e.lastGate=now
+			elseif reason=="early" then
+				e.race=nil;player:SetAttribute("RallyPhase","cancelled")
+				player:SetAttribute("RallyReason","Checkpoint reached too early");return
+			end
 			snap=e.race.snapshot(now)
 		end
 	end

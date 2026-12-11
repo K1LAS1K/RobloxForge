@@ -102,3 +102,5 @@ RewardStore readFresh must be a server-injected cache-bypassing reader (DataStor
 PlayerStats and Scoreboard changes must derive from trusted server events. AchievementBook assumes the original private PlayerStats and ResourceLedger; claim markers are in memory and resetting the object can repeat rewards. Do not claim global leaderboards, Roblox badges or durable settlement.
 
 Checkpoint Rally is a casual server-sampled position demo. Do not claim legitimate movement verification, persistent ranking or Studio gameplay from source wiring/serialization tests.
+
+RaceMotion/RaceGateTiming are sampled timing heuristics, not movement proof. Cancel only the attempt on invalid observations; do not ban players based on these checks. Calibrate in Studio. Wizard tests should select examples by current menu identity, not fixed index.

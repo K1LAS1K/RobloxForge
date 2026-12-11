@@ -15,6 +15,12 @@
       },
       "PlayerStats": {
         "$path": "../../library/systems/PlayerStats.luau"
+      },
+      "RaceMotion": {
+        "$path": "../../library/systems/RaceMotion.luau"
+      },
+      "RaceGateTiming": {
+        "$path": "../../library/systems/RaceGateTiming.luau"
       }
     },
     "StarterPlayer": {
