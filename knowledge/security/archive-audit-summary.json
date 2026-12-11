@@ -1,0 +1,27 @@
+{
+  "revision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "entries": 779,
+  "hashedEntries": 779,
+  "statusCounts": {
+    "parsed-xml": 261,
+    "parsed": 495,
+    "parse-failed": 23
+  },
+  "scriptSlots": 212154,
+  "nonemptyScripts": 209641,
+  "filesWithSignals": 333,
+  "signalFiles": {
+    "numeric_require": 51,
+    "dynamic_eval": 102,
+    "http_api": 108,
+    "insert_asset": 108,
+    "linked_source": 0,
+    "obfuscation_hint": 96,
+    "purchase_api": 112,
+    "persistent_api": 96
+  },
+  "duplicateGroups": 3,
+  "parsedWithoutListedSignals": 423,
+  "parsedWithNoNonemptyScripts": 26,
+  "notice": "Executed locally on exact uploaded archive. Lexical signals overlap, do not establish maliciousness, and no signal does not establish safety. 23 XML failures quarantined for manual review. No raw scripts included."
+}

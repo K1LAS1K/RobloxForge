@@ -126,3 +126,6 @@ Current catalog: 58 standalone places, 51 source-derived physical files includin
 
 ## Showcase and puzzle review
 [Official showcase adaptations](games/official-showcases/README.md) and [independent examples](games/counterparts/README.md): 80 original-derived records or aliases + 20 independent counterparts = 100/818 combined. 718 remain; 88 places in this branch. Not complete original restorations.
+
+## Archive-wide audit and four independent examples
+[Static security survey](knowledge/security/archive-audit.md) hashed all 779 large-library records (756 parsed, 23 failed). [Counterpart catalog](games/counterparts/README.md): 80 source-derived/alias records + 24 independent counterparts = 104/818; 714 remaining, 92 physical files. No Studio clearance or full original-game restoration.
