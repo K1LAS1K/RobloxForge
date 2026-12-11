@@ -118,3 +118,5 @@ SplashTargets only selects authorized secondary IDs from trusted server-built ca
 FarmPlot/FarmSession require original private non-yielding CropPlot and ResourceLedger. Validate actor, session, slot, proximity and request budget before actions; revisions are instance-scoped. Configure only intended shop exchanges. Capacity failures must leave crops ready; no durable or offline farming claims.
 
 Harvest Valley uses private per-player in-memory farm state and fixed market offers. Verify assignment, current character, proximity and shared action budget before mutations; never authorize using client attributes. Disconnect discards progress and frees the farm. No offline growth, persistence or Studio certification.
+
+CropPlot.accelerate is a trusted primitive, not a payment or repeat guard. Prefer FarmPlot/FarmSession watering for one-use per plant and resource debit; derive time/boost from server config. Well refill must validate actor and proximity and use bounded private balance. No persistence or Studio certification.

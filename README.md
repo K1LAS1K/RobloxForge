@@ -279,3 +279,7 @@ FarmPlot and FarmSession compose CropPlot, ResourceLedger and ShopCatalog into b
 ## RobloxForge 4.6 — Harvest Valley
 
 [Harvest Valley](templates/harvest-valley/README.md) is the ninth original Rojo example: eight private farms, four beds per player, wheat/berry growth, seed purchases, produce sales, growing crop visuals and personal HUD. Five reusable modules, two static export tests and CI compilation/distribution. 86 modules unchanged. 4.5 Linux/Windows passed; macOS cancelled. No Studio gameplay or durable storage verification.
+
+## RobloxForge 4.7 — watering and growth acceleration
+
+CropPlot, FarmPlot and FarmSession support bounded trusted growth acceleration and one-time revision-checked watering with private resource debit. Harvest Valley adds a water well, water inventory, prompt and HUD updates. Expanded three existing CLI specs; 86 modules unchanged. 4.6 Linux/Windows and nine builds passed; macOS cancelled. No persistent/offline growth or Studio validation.

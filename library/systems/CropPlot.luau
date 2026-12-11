@@ -37,6 +37,12 @@ function C.new(definitions: {[string]: Crop})
 		local left = math.max(0, readyAt - now)
 		return {phase = if left == 0 then "ready" else "growing", crop = planted, remaining = left}
 	end
+	-- Trusted caller supplies a configured reduction, not a client time or amount.
+	function plot.accelerate(seconds: number, now: number): boolean
+		if not finite(seconds,0.1,86400) or not advance(now) or planted==nil or now>=readyAt then return false end
+		readyAt=math.max(now,readyAt-seconds)
+		return true
+	end
 	function plot.harvest(now: number): (string?, number?)
 		if not advance(now) or planted == nil or now < readyAt then return nil, nil end
 		local id = planted

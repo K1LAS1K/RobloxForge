@@ -74,3 +74,5 @@ RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing read
 [SplashTargets](../library/systems/DEFENSE.md): bounded deterministic secondary target selection, no damage or engine side effects.
 
 [FarmPlot and FarmSession](../library/systems/FARMING.md): bounded seed debit, retryable harvest and multi-plot shop composition.
+
+[4.7 watering](../library/systems/FARMING.md): trusted crop acceleration, revision-checked once-per-plant water debit and farm slot delegation.

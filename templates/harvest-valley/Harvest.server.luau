@@ -8,8 +8,8 @@ local Ledger=require(script.Parent.ResourceLedger)
 local Shop=require(script.Parent.ShopCatalog)
 local MAX=8
 local DEFINITIONS={
-	wheat={duration=8,yield=3,seed="wheatSeed",product="wheat"},
-	berry={duration=14,yield=4,seed="berrySeed",product="berry"},
+	wheat={duration=8,yield=3,seed="wheatSeed",product="wheat",water="water",boost=3},
+	berry={duration=14,yield=4,seed="berrySeed",product="berry",water="water",boost=5},
 }
 local shop=Shop.new({
 	wheatSeed={currency="coins",item="wheatSeed",buy=3,sell=0},
@@ -60,10 +60,10 @@ local function refresh(player,entry,now)
 		local bed=entry.area.beds[i]
 		local ready=snap.phase=="ready"
 		local empty=snap.phase=="empty"
-		bed.action.Enabled=empty or ready
-		bed.action.ActionText=if empty then "Plant "..bed.kind elseif ready then "Harvest" else "Growing"
+		bed.action.Enabled=empty or ready or snap.canWater
+		bed.action.ActionText=if empty then "Plant "..bed.kind elseif ready then "Harvest" elseif snap.canWater then "Water (1)" else "Growing"
 		bed.action.ObjectText="Plot "..i
-		bed.text.Text=if empty then bed.kind.." | empty" elseif ready then bed.kind.." | ready" else bed.kind.." | "..math.ceil(snap.remaining).."s"
+		bed.text.Text=if empty then bed.kind.." | empty" elseif ready then bed.kind.." | ready" else bed.kind.." | "..math.ceil(snap.remaining).."s"..(if snap.watered then " | watered" else "")
 		bed.visual.Transparency=if empty then 1 else 0
 		local duration=DEFINITIONS[bed.kind].duration
 		local ratio=if empty then 0 else math.clamp(1-snap.remaining/duration,0,1)
@@ -96,8 +96,9 @@ for id=1,MAX do
 			local snap=entry.farm.snapshot(now).plots[i]
 			local ok,reason=false,"not-ready"
 			if snap.phase=="empty" then ok,reason=entry.farm.plant(i,kind,snap.revision,now)
-			elseif snap.phase=="ready" then ok,reason=entry.farm.harvest(i,snap.revision,now) end
-			player:SetAttribute("FarmNotice",if ok then (if snap.phase=="empty" then "Planted "..kind else "Harvested "..kind) else reason)
+			elseif snap.phase=="ready" then ok,reason=entry.farm.harvest(i,snap.revision,now)
+			elseif snap.canWater then ok,reason=entry.farm.water(i,snap.revision,now) end
+			player:SetAttribute("FarmNotice",if ok then (if snap.phase=="empty" then "Planted "..kind elseif snap.phase=="ready" then "Harvested "..kind else "Watered "..kind) else reason)
 			refresh(player,entry,now)
 		end)
 	end
@@ -106,8 +107,8 @@ local function admit(player)
 	if sessions[player] then return end
 	for _,area in farms do
 		if not area.owner then
-			local ledger=Ledger.new({coins=10000,wheatSeed=30,berrySeed=30,wheat=60,berry=60},{coins=12,wheatSeed=2,berrySeed=2})
-			local e={area=area,farm=Farm.new(Plot,Crop,ledger,shop,DEFINITIONS,4),last=-math.huge}
+			local ledger=Ledger.new({coins=10000,wheatSeed=30,berrySeed=30,wheat=60,berry=60,water=12},{coins=12,wheatSeed=2,berrySeed=2,water=4})
+			local e={area=area,farm=Farm.new(Plot,Crop,ledger,shop,DEFINITIONS,4),ledger=ledger,last=-math.huge,lastRefill=-math.huge}
 			area.owner=player;sessions[player]=e;area.sign.Text="Farm "..area.id.." | "..player.Name
 			player:SetAttribute("FarmSlot",area.id);player:SetAttribute("FarmNotice","Visit your numbered farm")
 			refresh(player,e,time())
@@ -124,6 +125,22 @@ Players.PlayerRemoving:Connect(function(player)
 	sessions[player]=nil;area.owner=nil;area.sign.Text="Farm "..area.id.." | available"
 	for _,bed in area.beds do
 		bed.visual.Transparency=1;bed.action.Enabled=false;bed.text.Text=bed.kind.." | empty"
+	end
+end)
+local well=part("WaterWell",Vector3.new(0,1.5,-10),Vector3.new(8,3,8),Color3.fromRGB(75,155,205),world)
+label(well,"Water well | free refill")
+local refill=prompt(well,"Refill water (up to 12)")
+refill.Triggered:Connect(function(player)
+	local entry=sessions[player]
+	local now=time()
+	if not allowed(player,entry,well,now) then return end
+	if now-entry.lastRefill<5 then player:SetAttribute("FarmNotice","Well cooldown");return end
+	local amount=12-entry.ledger.snapshot().water
+	if amount<=0 then player:SetAttribute("FarmNotice","Water full");return end
+	if entry.ledger.apply({water=amount}) then
+		entry.lastRefill=now
+		player:SetAttribute("FarmNotice","Water refilled")
+		refresh(player,entry,now)
 	end
 end)
 local offers={

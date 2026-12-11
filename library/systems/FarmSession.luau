@@ -23,6 +23,10 @@ function F.new(FarmPlot:any,CropPlot:any,ledger:any,shop:any,definitions:any,cap
 		if not validSlot(slot) then return false,"slot" end
 		return plots[slot].plant(id,expectedRevision,now)
 	end
+	function state.water(slot:number,expectedRevision:number,now:number):(boolean,string)
+		if not validSlot(slot) then return false,"slot" end
+		return plots[slot].water(expectedRevision,now)
+	end
 	function state.harvest(slot:number,expectedRevision:number,now:number):(boolean,string)
 		if not validSlot(slot) then return false,"slot" end
 		return plots[slot].harvest(expectedRevision,now)
