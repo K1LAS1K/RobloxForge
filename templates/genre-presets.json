@@ -29,7 +29,9 @@
         "waypoint-cursor",
         "npc-decision",
         "trade-invites",
-        "quest-reward"
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives"
       ]
     },
     {
@@ -63,7 +65,9 @@
         "cooldowns",
         "claim-once",
         "remote-router",
-        "value-label"
+        "value-label",
+        "daily-reward",
+        "recurring-objectives"
       ]
     },
     {
@@ -79,7 +83,9 @@
         "objective-set",
         "remote-router",
         "value-label",
-        "quest-reward"
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives"
       ]
     },
     {
@@ -194,7 +200,9 @@
         "cooldowns",
         "remote-router",
         "value-label",
-        "quest-reward"
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives"
       ]
     },
     {
@@ -231,7 +239,9 @@
         "waypoint-cursor",
         "npc-decision",
         "trade-invites",
-        "quest-reward"
+        "quest-reward",
+        "daily-reward",
+        "recurring-objectives"
       ]
     }
   ]

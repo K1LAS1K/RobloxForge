@@ -227,3 +227,7 @@ Six original examples built successfully in 2.9 on Linux and Windows, with [down
 ## RobloxForge 3.3 — version and dependency impact reports
 
 Forge Changes snapshots registered module metadata, source/contract/test hashes and genre membership. Compare snapshots or a baseline with the current checkout; report additions/removals, API edits, authority changes, affected dependent modules and genres. Optional conservative review gate. Six Python tests and CI roundtrip. 69 modules unchanged. 3.2 Linux/Windows passed; macOS cancelled. No behavioral compatibility or Studio guarantees.
+
+## RobloxForge 3.4 — fixed-period rewards and recurring objectives
+
+PeriodClock, DailyReward and RecurringObjectives add fixed UTC-compatible time windows, retryable in-memory reward claims, stale-period protection and objective resets. Three CLI specs; 72 registered modules and five expanded genre presets. 3.3 Linux tests/build and Windows passed; macOS cancelled. No durable daily rewards or Studio runtime validation.

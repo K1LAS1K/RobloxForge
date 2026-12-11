@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "3.3.0",
+  "projectVersion": "3.4.0",
   "modules": [
     {
       "id": "inventory",
@@ -1293,6 +1293,68 @@
       ],
       "summary": "Exact-arity scalar decoder for the fictional Trade Plaza wire contract.",
       "docs": "library/security/TRADE-PROTOCOL.md"
+    },
+    {
+      "id": "period-clock",
+      "path": "library/systems/PeriodClock.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/PeriodClock.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(anchor,seconds)",
+        "at(now)"
+      ],
+      "summary": "Fixed-duration period boundaries from trusted integer Unix seconds.",
+      "docs": "library/systems/PERIOD-REWARDS.md"
+    },
+    {
+      "id": "daily-reward",
+      "path": "library/systems/DailyReward.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "period-clock",
+        "resource-ledger"
+      ],
+      "test": "library/systems/DailyReward.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(clock,ledger,rewards,lastPeriod?)",
+        "snapshot(now)",
+        "claim(expectedPeriod,now)"
+      ],
+      "summary": "One retryable in-memory reward claim per fixed period.",
+      "docs": "library/systems/PERIOD-REWARDS.md"
+    },
+    {
+      "id": "recurring-objectives",
+      "path": "library/systems/RecurringObjectives.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "period-clock",
+        "objective-set",
+        "quest-reward",
+        "resource-ledger"
+      ],
+      "test": "library/systems/RecurringObjectives.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(clock,Objectives,Reward,ledger,targets,rewards)",
+        "snapshot(now)",
+        "record(expectedPeriod,id,amount,now)",
+        "claim(expectedPeriod,now)"
+      ],
+      "summary": "Fixed-period objective rotation with stale-event checks and private rewards.",
+      "docs": "library/systems/PERIOD-REWARDS.md"
     }
   ],
   "planned": [
