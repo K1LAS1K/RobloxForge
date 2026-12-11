@@ -167,6 +167,16 @@
         "status": "Creator release or MIT upstream evidence for selected material only; independent authored code MIT; whole original place rights and runtime not cleared"
       },
       "notes": "knowledge/games/nexus-source-review.md"
+    },
+    {
+      "id": "official-showcase-review-and-counterparts",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Four exact archive entries opened; selected source excerpts inspected; 18 source primitive blocks retained in two showcase adaptations, two independent counterparts; no original script slots copied",
+      "license": {
+        "status": "Creator reuse evidence for selected showcase material; off-platform distribution scope and mirror identity not established; new code MIT"
+      },
+      "notes": "knowledge/games/showcase-review.md"
     }
   ]
 }

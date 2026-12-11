@@ -113,3 +113,6 @@ Current catalog: 58 standalone places, 51 source-derived physical files includin
 
 ## Creator-authorized recovery
 [Six partial source-associated adaptations](scalewreck/README.md): 76/818 source-derived rows or aliases, 16 separate counterparts, 92/818 combined, 726 remaining; 80 physical places on branch. Not full restorations. Studio pending.
+
+## Official showcase additions
+[Two partial showcase adaptations](official-showcases/README.md) and [20 independent counterparts](counterparts/README.md). 80 source-derived/alias records, 100 combined, 718 without either. 88 physical places on branch; Studio pending.
