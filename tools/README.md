@@ -46,3 +46,5 @@ Run `python tools/review_queue.py local-audit.json --tier rights-first-scriptles
 [Forge Project](FORGE-PROJECT.md): generate a standalone Rojo ZIP from selected modules, with separated runtime authority and baseplate/spawn. Python fixture tests included.
 
 [Forge Genre](FORGE-GENRE.md): list, plan and build curated module starters for 13 genres, with optional extra module IDs.
+
+[Forge Verify](FORGE-VERIFY.md): verify generated ZIP member names, counts, sizes and hashes offline without extracting or executing content.

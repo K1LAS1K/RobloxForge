@@ -48,3 +48,5 @@ For inventory-based shops use ShopCatalog with a private ResourceLedger; reconci
 When composing combat, select Vitality, StatusEffects and ThreatTable from the [combat contracts](library/combat/SYSTEMS.md). Do not treat state utilities as hit verification, movement enforcement or an NPC runtime. Apply server-authorized actions and use one authoritative health state.
 
 For genre-first development, use `python tools/forge_genre.py list` and `python tools/forge_genre.py plan GENRE`. Build a source starter with `python tools/forge_genre.py build GENRE --output Starter.zip`. Select only what the target game needs, review the missing features and test composition; presets do not claim full playable games.
+
+Verify generated ZIPs with `python tools/forge_verify.py Starter.zip` before extraction; a consistent manifest is not a signature or safety clearance. For persistence use explicit SaveSchedule ticket completion and quarantine ambiguous outcomes. ProfileMigration is a pure schema preview, not a live migration.

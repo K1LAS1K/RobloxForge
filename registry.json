@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "1.0.0",
+  "projectVersion": "1.1.0",
   "modules": [
     {
       "id": "inventory",
@@ -672,6 +672,39 @@
         "plant(id,now)",
         "snapshot(now)",
         "harvest(now)"
+      ]
+    },
+    {
+      "id": "save-schedule",
+      "path": "library/persistence/SaveSchedule.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/SaveSchedule.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(capacity,interval)",
+        "add(id,now)",
+        "remove(id)",
+        "take(now,budget)",
+        "finish(id,token,now,result)",
+        "count()"
+      ]
+    },
+    {
+      "id": "profile-migration",
+      "path": "library/persistence/ProfileMigration.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/ProfileMigration.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "convert(record)"
       ]
     }
   ],

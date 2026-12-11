@@ -29,3 +29,5 @@ See [contracts and integration](../library/systems/README.md) for Cooldowns, Com
 [Combat/NPC contracts](../library/combat/SYSTEMS.md): Vitality, StatusEffects and ThreatTable. Integrate only after server authorization; exact expiry, bounded state and detached snapshots are specified.
 
 [Racing and farming contracts](../library/systems/README.md#racing-and-farming) describe race gate order, timeout and crop growth/harvest. Caller owns physical gate verification and plot/inventory authorization.
+
+[Save scheduling and migration](../library/persistence/README.md#save-scheduling-and-migration) provides pure scheduling tickets and explicit example schema validation; no automatic DataStore operations.

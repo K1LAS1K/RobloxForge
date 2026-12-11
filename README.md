@@ -135,3 +135,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 ## RobloxForge 1.0 — genre starters and new simulation primitives
 
 [Forge Genre](tools/FORGE-GENRE.md) selects from 13 curated genre presets and generates independent Rojo starter ZIPs using existing authority-aware tooling. Example: `python tools/forge_genre.py build rpg --output RPG.zip`. New RaceProgress and CropPlot modules include pure CLI specs; registry contains 48 entries. Version 1.0 identifies the library tooling milestone, not a production-ready game or runtime certification. No additional archive games imported.
+
+## RobloxForge 1.1 — bundle verification and persistence helpers
+
+[Forge Verify](tools/FORGE-VERIFY.md) verifies source ZIP integrity without extraction. [SaveSchedule and ProfileMigration](library/persistence/README.md) add bounded autosave scheduling and a pure example schema conversion. Registry: 50 entries. No automatic live DataStore writes or Studio runtime validation; no new archive imports.
