@@ -1,0 +1,20 @@
+{
+  "id": "mechacubes-lobby",
+  "path": "games/community-releases/mechacubes-lobby/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0648",
+  "sourcePath": "2017/Tuning Studios - MechaCubes [LOBBY].rbxl",
+  "sourceSHA256": "5bea198466f254f26fa3c8e47a84c6bf91a52b4ed8aaaf702efa2a8960af82bb",
+  "creatorEvidence": "https://www.roblox.com/games/868962670/MechaCubes",
+  "credit": "tunicus, THEAMAZINGKANG, Len_ny (Tuning Studios)",
+  "sourcePartsRetained": 9,
+  "originalScriptSlots": 75,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse statement for named material; independently authored code MIT; third-party asset rights and exact mirror identity unconfirmed",
+  "description": "Original lobby board geometry and new session-only ready queue with map and difficulty voting, no inter-place teleport.",
+  "limitations": "Not original matchmaking, perk store, or two-place network. Queue is a local demonstration; no live services.",
+  "sourceReview": "Full embedded README_hub reviewed: two-place hub/game architecture, teleport IDs, shared assets and creator release permission. All source scripts excluded.",
+  "verification": "Source primitives packed locally; FNV checked; Studio pending",
+  "rotationGeometryPackedSHA256": "3f41530f88ddaa96c221f78a18efa70d80979efaa571ad72086680e07ad4510e",
+  "serverSource": "games/community-releases/mechacubes-lobby/Runtime.server.luau"
+}

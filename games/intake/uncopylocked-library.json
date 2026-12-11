@@ -7854,11 +7854,15 @@
       "path": "2017/Tuning Studios - MechaCubes [GAME].rbxl",
       "assetReferenceOccurrences": 316,
       "distinctAssetIDs": 79,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Full README_game reviewed: server authority, wave mechanics, tower and map paths, original admin custom commands. Original assets, scripts and commands not imported.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/mechacubes-defense/Game.rbxlx",
+        "sourceSHA256": "e24616b83fee784ac7deea098ebd73ac9743b43dbf73145006dc44ce31421a97",
+        "creatorEvidence": "https://www.roblox.com/games/868962670/MechaCubes",
+        "studio": "not tested",
+        "manifest": "games/community-releases/mechacubes-defense/manifest.json"
       }
     },
     {
@@ -7866,11 +7870,15 @@
       "path": "2017/Tuning Studios - MechaCubes [LOBBY].rbxl",
       "assetReferenceOccurrences": 25,
       "distinctAssetIDs": 8,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Full embedded README_hub reviewed: two-place hub/game architecture, teleport IDs, shared assets and creator release permission. All source scripts excluded.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/mechacubes-lobby/Game.rbxlx",
+        "sourceSHA256": "5bea198466f254f26fa3c8e47a84c6bf91a52b4ed8aaaf702efa2a8960af82bb",
+        "creatorEvidence": "https://www.roblox.com/games/868962670/MechaCubes",
+        "studio": "not tested",
+        "manifest": "games/community-releases/mechacubes-lobby/manifest.json"
       }
     },
     {
@@ -8298,11 +8306,15 @@
       "path": "2020/BADGRAPHIX Creations (BADGRAPHIX) - Project Forward (Unfinished).rbxl",
       "assetReferenceOccurrences": 2015,
       "distinctAssetIDs": 134,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Read MovableBoxes and StickyMovingParts excerpts: collision-aware pushes, moving platform transform, original per-frame connection issue. New bounded server movement.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/project-forward-track/Game.rbxlx",
+        "sourceSHA256": "745c633bce5936dc0e11b976b62e245ebe678d7f745cf106e7ca589597f6f253",
+        "creatorEvidence": "https://devforum.roblox.com/t/badgraphix-creations-full-resource-repository/456989",
+        "studio": "not tested",
+        "manifest": "games/community-releases/project-forward-track/manifest.json"
       }
     },
     {
@@ -8469,11 +8481,15 @@
       "path": "2020/bigbadbob234 - GoodBlockGame.rbxl",
       "assetReferenceOccurrences": 252,
       "distinctAssetIDs": 123,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Rotris excerpt inspected: 11x23 board, seven tetrominoes, hold and focus; mainServer and third-party audio README inspected. Author explicitly grants broad reuse.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/good-block-game/Game.rbxlx",
+        "sourceSHA256": "f4c0ad9756869621a213761d8aa09882f31f88fcabc3bcdfdfbc315a36fdbf12",
+        "creatorEvidence": "https://devforum.roblox.com/t/uncopylocked-tetris-like-game/938411",
+        "studio": "not tested",
+        "manifest": "games/community-releases/good-block-game/manifest.json"
       }
     },
     {
@@ -8712,11 +8728,15 @@
       "path": "2022/BADGRAPHIX Creations (BADGRAPHIX) - Sky of Secrets Castle Kit.rbxl",
       "assetReferenceOccurrences": 2547,
       "distinctAssetIDs": 215,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named creator reuse statement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Embedded README explains castle groups, key spots and door spots. Selected activateBridges excerpt read; all original scripts excluded.; all original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/community-releases/sky-castle-tower/Game.rbxlx",
+        "sourceSHA256": "afa7eef556b17bb13c9ef5836290d8fdc940ab23f7d0fb31301fe6cf49bf886f",
+        "creatorEvidence": "https://devforum.roblox.com/t/badgraphix-creations-full-resource-repository/456989",
+        "studio": "not tested",
+        "manifest": "games/community-releases/sky-castle-tower/manifest.json"
       }
     },
     {

@@ -1,0 +1,20 @@
+{
+  "id": "project-forward-track",
+  "path": "games/community-releases/project-forward-track/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0683",
+  "sourcePath": "2020/BADGRAPHIX Creations (BADGRAPHIX) - Project Forward (Unfinished).rbxl",
+  "sourceSHA256": "745c633bce5936dc0e11b976b62e245ebe678d7f745cf106e7ca589597f6f253",
+  "creatorEvidence": "https://devforum.roblox.com/t/badgraphix-creations-full-resource-repository/456989",
+  "credit": "BADGRAPHIX",
+  "sourcePartsRetained": 5,
+  "originalScriptSlots": 59,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse statement for named material; independently authored code MIT; third-party asset rights and exact mirror identity unconfirmed",
+  "description": "Original track sections and new crate-moving puzzle route with collision checking, checkpoints and personal completion counts.",
+  "limitations": "Original locomotives, custom character movement, levels and models excluded. New platform and puzzle built beside track.",
+  "sourceReview": "Read MovableBoxes and StickyMovingParts excerpts: collision-aware pushes, moving platform transform, original per-frame connection issue. New bounded server movement.",
+  "verification": "Source primitives packed locally; FNV checked; Studio pending",
+  "rotationGeometryPackedSHA256": "5048ad6e08ed44c6fcf3c05c65ed23c964f44255bc52e50f7d94f6a58268a2fa",
+  "serverSource": "games/community-releases/project-forward-track/Runtime.server.luau"
+}

@@ -141,3 +141,6 @@ Six more [GamerKreep partial adaptations](games/gamerkreep/README.md) preserve 5
 
 ## Rotation-preserving recovery
 Four additional [GamerKreep partial source adaptations](games/gamerkreep/README.md): 195 selected blocks, including original rotations; 1,560 original executable slots excluded. 96 source-derived/alias entries + 24 independent counterparts = 120/818. 698 have neither; 108 physical places. Studio and full original restorations pending.
+
+## Community creator releases
+[Five new partial source adaptations](games/community-releases/README.md): 101 source-derived/alias rows + 24 independent counterparts = 125/818; 693 remaining; 113 places. Studio pending.

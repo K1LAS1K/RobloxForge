@@ -188,6 +188,16 @@
         "status": "Creator reuse statement for own material; mirror identity and embedded third-party rights unconfirmed; new runtime MIT"
       },
       "notes": "knowledge/games/gamerkreep-source-review.md"
+    },
+    {
+      "id": "community-creator-releases-review",
+      "snapshot": "Historical ZIP c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "review": "semantic-review",
+      "scope": "Five creator-associated source geometry subsets, new local runtimes, no source executable slots; third-party asset rights and mirror identity unconfirmed",
+      "license": {
+        "status": "Named public creator release permission; new code MIT"
+      },
+      "notes": "knowledge/games/community-release-review.md"
     }
   ]
 }

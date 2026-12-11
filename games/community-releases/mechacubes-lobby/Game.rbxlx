@@ -1,0 +1,47 @@
+<roblox version="4"><Item class="Workspace" referent="RBX12"><Properties><string name="Name">Workspace</string></Properties><Item class="Model" referent="RBX10"><Properties><string name="Name">RecoveredGeometry</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Source_1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>21.8</X><Y>21.8</Y><Z>1</Z></Vector3><CoordinateFrame name="CFrame"><X>33.384</X><Y>64.2</Y><Z>-20.511</Z><R00>-1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>-1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX2"><Properties><string name="Name">Source_2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>-151.508</X><Y>50.818</Y><Z>93.029</Z><R00>-0.999493</R00><R01>0</R01><R02>0.031845</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.031845</R20><R21>0</R21><R22>-0.999493</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">Source_3</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>-151.509</X><Y>63.418</Y><Z>93.029</Z><R00>-0.999493</R00><R01>0</R01><R02>-0.031845</R02><R10>0</R10><R11>-1</R11><R12>0</R12><R20>-0.031845</R20><R21>0</R21><R22>0.999493</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Source_4</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>72.291</X><Y>40.6</Y><Z>46.83</Z><R00>0.579285</R00><R01>0</R01><R02>0.815125</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.815125</R20><R21>0</R21><R22>0.579285</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Source_5</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>72.291</X><Y>53.2</Y><Z>46.83</Z><R00>0.579285</R00><R01>0</R01><R02>-0.815125</R02><R10>0</R10><R11>-1</R11><R12>0</R12><R20>-0.815125</R20><R21>0</R21><R22>-0.579285</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Source_6</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>193.69</X><Y>50.618</Y><Z>75.429</Z><R00>-0.394352</R00><R01>0</R01><R02>-0.91896</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0.91896</R20><R21>0</R21><R22>-0.394352</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX7"><Properties><string name="Name">Source_7</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>193.69</X><Y>63.219</Y><Z>75.429</Z><R00>-0.394352</R00><R01>0</R01><R02>0.91896</R02><R10>0</R10><R11>-1</R11><R12>0</R12><R20>0.91896</R20><R21>0</R21><R22>0.394352</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX8"><Properties><string name="Name">Source_8</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>-4.109</X><Y>40.6</Y><Z>45.829</Z><R00>-0.500003</R00><R01>0</R01><R02>0.866024</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-0.866024</R20><R21>0</R21><R22>-0.500003</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX9"><Properties><string name="Name">Source_9</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>1.61</X><Y>1.4</Y><Z>7.517</Z></Vector3><CoordinateFrame name="CFrame"><X>-4.109</X><Y>53.2</Y><Z>45.83</Z><R00>-0.500003</R00><R01>0</R01><R02>-0.866024</R02><R10>0</R10><R11>-1</R11><R12>0</R12><R20>-0.866024</R20><R21>0</R21><R22>0.500003</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4284177769</Color3uint8><token name="shape">1</token></Properties></Item></Item><Item class="SpawnLocation" referent="RBX11"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>33.384</X><Y>42</Y><Z>-10</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX14"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX13"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local center=Vector3.new(33.384,41,-10)
+part("New hub deck",Vector3.new(75,2,75),center-Vector3.new(0,1,0),Color3.fromRGB(67,86,107))
+local board=label(part("Match status",Vector3.new(8,3,1),center+Vector3.new(0,3,-14),Color3.fromRGB(66,100,139)),"Join queue")
+local queue={};local votes={};local deadline=nil
+local function display()
+ local n=0;for _ in pairs(queue) do n+=1 end
+ local counts={0,0};for p,v in pairs(votes) do if queue[p] then counts[v]+=1 end end
+ board.Text=("Ready %d | Basic %d | Desert %d | %s"):format(n,counts[1],counts[2],deadline and math.ceil(math.max(0,deadline-os.clock())).."s" or "Waiting")
+end
+prompt(part("Ready",Vector3.new(6,1,6),center+Vector3.new(-10,.5,0),Color3.fromRGB(75,160,116)),"Toggle ready",function(p) if queue[p] then queue[p]=nil else queue[p]=true end;display() end)
+for i=1,2 do prompt(part(i==1 and "Basic Breeze" or "Desert Oasis",Vector3.new(6,1,6),center+Vector3.new((i-1.5)*16,.5,12),Color3.fromRGB(68,133,176)),"Vote",function(p) if queue[p] then votes[p]=i;display() end end) end
+Players.PlayerRemoving:Connect(function(p) queue[p]=nil;votes[p]=nil end)
+while world.Parent do task.wait(.5);local n=0;for _ in pairs(queue) do n+=1 end
+ if n&gt;=2 and not deadline then deadline=os.clock()+10 elseif n&lt;2 then deadline=nil end
+ if deadline and os.clock()&gt;=deadline then local counts={0,0};for p in pairs(queue) do if votes[p] then counts[votes[p]]+=1 end;stat(p,"ReadyMatches").Value+=1 end;board.Text=counts[2]&gt;counts[1] and "Selected Desert Oasis" or "Selected Basic Breeze";queue={};votes={};deadline=nil;task.wait(3) end;display()
+end
+</ProtectedString></Properties></Item></Item></roblox>

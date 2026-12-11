@@ -1,0 +1,113 @@
+{
+  "sourceSHA256": "f4c0ad9756869621a213761d8aa09882f31f88fcabc3bcdfdfbc315a36fdbf12",
+  "selection": "All six anchored collidable Workspace block primitives",
+  "packedGeometrySHA256": "ae4eb46c0cbd54a628d3733856eef2ecbac8d6354aa2b5cf0c20086e07535190",
+  "packedGeometryFNV1a": 1549258980,
+  "fields": [
+    "name",
+    "x",
+    "y",
+    "z",
+    "sx",
+    "sy",
+    "sz",
+    "r",
+    "g",
+    "b",
+    "rotationIndex"
+  ],
+  "rotationMatrices": [
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "parts": [
+    [
+      "Source_1",
+      0,
+      1.05,
+      -3.1,
+      153.6,
+      2.1,
+      1,
+      101,
+      238,
+      38,
+      0
+    ],
+    [
+      "Source_2",
+      0,
+      80,
+      -4.5,
+      160,
+      160,
+      1,
+      65,
+      65,
+      65,
+      0
+    ],
+    [
+      "Source_3",
+      0,
+      0,
+      206,
+      55,
+      55,
+      55,
+      6,
+      6,
+      7,
+      0
+    ],
+    [
+      "Source_4",
+      0.5,
+      83,
+      -0.9,
+      12,
+      26,
+      0.5,
+      67,
+      67,
+      67,
+      0
+    ],
+    [
+      "Source_5",
+      0,
+      50.7,
+      0,
+      1,
+      1,
+      1,
+      163,
+      162,
+      165,
+      0
+    ],
+    [
+      "Source_6",
+      12.35,
+      80.8,
+      -0.9,
+      9.1,
+      9.4,
+      0.5,
+      67,
+      67,
+      67,
+      0
+    ]
+  ],
+  "note": "Source positions/sizes rounded to .001; rotations rounded to .000001 with values within .00005 of an integer snapped. Packed hash covers coordinates, RGB and rotation indices, not matrix table."
+}

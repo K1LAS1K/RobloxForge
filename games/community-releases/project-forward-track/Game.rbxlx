@@ -1,0 +1,47 @@
+<roblox version="4"><Item class="Workspace" referent="RBX8"><Properties><string name="Name">Workspace</string></Properties><Item class="Model" referent="RBX6"><Properties><string name="Name">RecoveredGeometry</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Source_1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>68.5</X><Y>0.5</Y><Z>10</Z></Vector3><CoordinateFrame name="CFrame"><X>-383.703</X><Y>-156.423</Y><Z>96.477</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX2"><Properties><string name="Name">Source_2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>46.5</X><Y>0.5</Y><Z>10</Z></Vector3><CoordinateFrame name="CFrame"><X>-344.453</X><Y>-156.423</Y><Z>124.727</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">Source_3</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>27</X><Y>0.5</Y><Z>10</Z></Vector3><CoordinateFrame name="CFrame"><X>-275.953</X><Y>-156.423</Y><Z>171.477</Z><R00>0</R00><R01>0</R01><R02>-1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>1</R20><R21>0</R21><R22>0</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Source_4</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>58.5</X><Y>0.5</Y><Z>10</Z></Vector3><CoordinateFrame name="CFrame"><X>-310.203</X><Y>-156.423</Y><Z>152.977</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Source_5</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>528.45</X><Y>0.5</Y><Z>10</Z></Vector3><CoordinateFrame name="CFrame"><X>-6.728</X><Y>-156.423</Y><Z>189.977</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item></Item><Item class="SpawnLocation" referent="RBX7"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>-383.703</X><Y>-155.673</Y><Z>96.477</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX10"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX9"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local c=Vector3.new(-385,-154,115)
+part("New puzzle deck",Vector3.new(70,2,40),c-Vector3.new(0,2,0),Color3.fromRGB(78,96,117))
+local crate=part("Crate",Vector3.new(4,4,4),c+Vector3.new(-20,1,0),Color3.fromRGB(172,120,74))
+local goal=part("Goal",Vector3.new(6,.3,6),c+Vector3.new(20,-.8,0),Color3.fromRGB(74,172,113));local text=label(goal,"Push crate here")
+local start=crate.Position;local completed=false
+prompt(crate,"Push away",function(p,rr)
+ if completed then return end
+ local d=crate.Position-rr.Position
+ local step=math.abs(d.X)&gt;math.abs(d.Z) and Vector3.new(d.X&gt;=0 and 4 or -4,0,0) or Vector3.new(0,0,d.Z&gt;=0 and 4 or -4)
+ local dest=crate.Position+step;if math.abs(dest.X-c.X)&gt;29 or math.abs(dest.Z-c.Z)&gt;15 then return end
+ local op=OverlapParams.new();op.FilterType=Enum.RaycastFilterType.Exclude;op.FilterDescendantsInstances={crate,goal,p.Character}
+ for _,v in ipairs(workspace:GetPartBoundsInBox(CFrame.new(dest),crate.Size-Vector3.new(.15,.15,.15),op)) do if v.CanCollide then return end end
+ crate.Position=dest
+ if (Vector3.new(dest.X,0,dest.Z)-Vector3.new(goal.Position.X,0,goal.Position.Z)).Magnitude&lt;3 then completed=true;stat(p,"Deliveries").Value+=1;text.Text="Solved";task.delay(3,function() crate.Position=start;completed=false;text.Text="Push crate here" end) end
+end)
+prompt(part("Reset",Vector3.new(5,1,5),c+Vector3.new(0,0,-12),Color3.fromRGB(65,135,167)),"Reset crate",function() if not completed then crate.Position=start end end)
+</ProtectedString></Properties></Item></Item></roblox>

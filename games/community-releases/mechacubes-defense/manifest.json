@@ -1,0 +1,20 @@
+{
+  "id": "mechacubes-defense",
+  "path": "games/community-releases/mechacubes-defense/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0647",
+  "sourcePath": "2017/Tuning Studios - MechaCubes [GAME].rbxl",
+  "sourceSHA256": "e24616b83fee784ac7deea098ebd73ac9743b43dbf73145006dc44ce31421a97",
+  "creatorEvidence": "https://www.roblox.com/games/868962670/MechaCubes",
+  "credit": "tunicus, THEAMAZINGKANG, Len_ny (Tuning Studios)",
+  "sourcePartsRetained": 77,
+  "originalScriptSlots": 94,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse statement for named material; independently authored code MIT; third-party asset rights and exact mirror identity unconfirmed",
+  "description": "Source Basic Breeze track and baseplate, new server-owned cube waves with two tower types, economy and lives.",
+  "limitations": "New practice route, not exact original waypoints, towers, perks, maps or networked hub. Original 94 executable slots excluded, including legacy chat command mechanism.",
+  "sourceReview": "Full README_game reviewed: server authority, wave mechanics, tower and map paths, original admin custom commands. Original assets, scripts and commands not imported.",
+  "verification": "Source primitives packed locally; FNV checked; Studio pending",
+  "rotationGeometryPackedSHA256": "565ca690e9a801c9fe0d458b4d5ceb573965e0bc06be1d9a028b2f3616d95ca4",
+  "serverSource": "games/community-releases/mechacubes-defense/Runtime.server.luau"
+}

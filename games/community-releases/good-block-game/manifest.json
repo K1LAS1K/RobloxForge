@@ -1,0 +1,21 @@
+{
+  "id": "good-block-game",
+  "path": "games/community-releases/good-block-game/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0696",
+  "sourcePath": "2020/bigbadbob234 - GoodBlockGame.rbxl",
+  "sourceSHA256": "f4c0ad9756869621a213761d8aa09882f31f88fcabc3bcdfdfbc315a36fdbf12",
+  "creatorEvidence": "https://devforum.roblox.com/t/uncopylocked-tetris-like-game/938411",
+  "credit": "bigbadbob234",
+  "sourcePartsRetained": 6,
+  "originalScriptSlots": 13,
+  "originalScriptsCopied": 0,
+  "license": "Creator public reuse statement for named material; independently authored code MIT; third-party asset rights and exact mirror identity unconfirmed",
+  "description": "Original decoration primitives and a new 11x23 falling-block game, seven tetrominoes, hold, focus, line clearing and private score.",
+  "limitations": "New GUI and code; no source music, audio, chat relay, legacy animation or original controls module. Cindering audio toolkit explicitly excluded.",
+  "sourceReview": "Rotris excerpt inspected: 11x23 board, seven tetrominoes, hold and focus; mainServer and third-party audio README inspected. Author explicitly grants broad reuse.",
+  "verification": "Source primitives packed locally; FNV checked; Studio pending",
+  "rotationGeometryPackedSHA256": "ae4eb46c0cbd54a628d3733856eef2ecbac8d6354aa2b5cf0c20086e07535190",
+  "serverSource": "games/community-releases/good-block-game/Runtime.server.luau",
+  "clientSource": "games/community-releases/good-block-game/Client.client.luau"
+}
