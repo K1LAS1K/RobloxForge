@@ -1,0 +1,83 @@
+<roblox version="4"><Item class="Workspace" referent="RBX3"><Properties><string name="Name">Workspace</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Ground</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>100</X><Y>2</Y><Z>100</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>-1</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4281881193</Color3uint8></Properties></Item><Item class="SpawnLocation" referent="RBX2"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>0</X><Y>0.5</Y><Z>-18</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX5"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX4"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local rng=Random.new();local states={}
+local remote=Instance.new("RemoteEvent");remote.Name="ForgeAddition";remote.Parent=game:GetService("ReplicatedStorage")
+local modes={Classic={time=30,limit=math.huge},Blitz={time=10,limit=90},Zen={time=90,limit=math.huge},Survival={time=20,limit=math.huge},TimeAttack={time=30,limit=120}}
+local function send(p,s,msg)
+ remote:FireClient(p,s.mode,s.id,s.a,s.b,s.score,s.streak,s.deadline and math.max(0,s.deadline-os.clock()) or 0,s.active,msg)
+end
+local function question(s)
+ s.id+=1;local n=s.mode=="Zen" and 9 or math.min(99,9+math.floor(s.correct/10)*10)
+ s.a=rng:NextInteger(1,n);s.b=rng:NextInteger(1,n);s.begin=os.clock()
+ s.deadline=math.min(s.begin+modes[s.mode].time,s.endTime)
+end
+remote.OnServerEvent:Connect(function(p,action,value,id)
+ local now=os.clock();local s=states[p]
+ if s and now-s.last&lt;.2 then return end
+ if action=="Start" then
+  if type(value)~="string" or not modes[value] then return end
+  local previous=s and s.id or 0;s={mode=value,id=previous,score=0,streak=0,correct=0,active=true,last=now,endTime=now+modes[value].limit};states[p]=s;question(s);send(p,s,"Solve")
+ elseif s then
+  s.last=now
+  if action=="View" then send(p,s,"Ready");return end
+  if action~="Answer" or not s.active or type(id)~="number" or id~=s.id or type(value)~="number" or value~=value or value%1~=0 or value&lt;0 or value&gt;198 then return end
+  if now&gt;=s.deadline then
+   s.streak=0;if s.mode=="Survival" or now&gt;=s.endTime then s.active=false else question(s) end;send(p,s,"Time expired");return
+  end
+  local correct=value==s.a+s.b
+  if correct then
+   s.streak+=1;s.correct+=1;s.score=math.min(999999,s.score+math.floor(10*(1+.5*math.max(0,(s.deadline-now)/modes[s.mode].time))*math.min(3,1+.1*(s.streak-1))*(s.mode=="Blitz" and 1.5 or 1)))
+   stat(p,"Best").Value=math.max(stat(p,"Best").Value,s.score)
+  else s.streak=0;if s.mode=="Survival" then s.active=false end end
+  if now&gt;=s.endTime then s.active=false end
+  if s.active then question(s) end;send(p,s,correct and "Correct" or "Incorrect")
+ end
+end)
+Players.PlayerRemoving:Connect(function(p) states[p]=nil end)
+while world.Parent do task.wait(.5);local now=os.clock();for p,s in pairs(states) do if s.active and now&gt;=s.deadline then s.streak=0;if s.mode=="Survival" or now&gt;=s.endTime then s.active=false else question(s) end;send(p,s,"Time expired") end end end
+</ProtectedString></Properties></Item></Item><Item class="StarterPlayer" referent="RBX8"><Properties><string name="Name">StarterPlayer</string></Properties><Item class="StarterPlayerScripts" referent="RBX7"><Properties><string name="Name">StarterPlayerScripts</string></Properties><Item class="LocalScript" referent="RBX6"><Properties><string name="Name">Client</string><bool name="Disabled">false</bool><ProtectedString name="Source">local p=game:GetService("Players").LocalPlayer
+local r=game:GetService("ReplicatedStorage"):WaitForChild("ForgeAddition",15);if not r then return end
+local gui=Instance.new("ScreenGui");gui.ResetOnSpawn=false;gui.Parent=p:WaitForChild("PlayerGui")
+local id=0;local active=false;local endAt=0
+local function button(name,x,y,w,h)
+ local b=Instance.new("TextButton");b.Text=name;b.Size=UDim2.fromScale(w,h);b.Position=UDim2.fromScale(x,y);b.TextScaled=true;b.BackgroundColor3=Color3.fromRGB(53,91,122);b.TextColor3=Color3.new(1,1,1);b.Parent=gui;return b
+end
+for i,m in ipairs({"Classic","Blitz","Zen","Survival","TimeAttack"}) do local b=button(m,.025+(i-1)*.19,.15,.18,.08);b.Activated:Connect(function() r:FireServer("Start",m) end) end
+local problem=button("Choose mode",.15,.30,.7,.14);local score=button("",.15,.45,.7,.07)
+local answer=Instance.new("TextBox");answer.Size=UDim2.fromScale(.45,.10);answer.Position=UDim2.fromScale(.15,.57);answer.PlaceholderText="Answer";answer.Text="";answer.TextScaled=true;answer.ClearTextOnFocus=false;answer.Parent=gui
+local submit=button("Submit",.62,.57,.23,.10);local timer=button("",.15,.71,.7,.07)
+local function send() local n=tonumber(answer.Text);if active and n then r:FireServer("Answer",n,id);answer.Text="" end end
+submit.Activated:Connect(send);answer.FocusLost:Connect(function(enter) if enter then send() end end)
+r.OnClientEvent:Connect(function(mode,rev,a,b,s,streak,time,playing,msg)
+ id=rev;active=playing;endAt=os.clock()+time;problem.Text=playing and ("%d + %d = ?"):format(a,b) or "Round over";score.Text=("%s | Score %d | Streak %d | %s"):format(mode,s,streak,msg)
+end)
+while gui.Parent do timer.Text=active and ("%ds"):format(math.ceil(math.max(0,endAt-os.clock()))) or "Select mode";task.wait(.2) end
+</ProtectedString></Properties></Item></Item></Item></roblox>

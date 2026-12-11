@@ -1,0 +1,19 @@
+{
+  "id": "vr-motion-course",
+  "path": "games/counterparts/vr-motion-course/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0670",
+  "sourcePath": "2018/TheNexusAvenger - Nexus VR Character Model Demo.rbxl",
+  "sourceSHA256": "0ffcfe53fd5f979102c9393762520b36ff8b70328089b3a966e7c169b3b0a52c",
+  "sourceArchive": "Biggest_Uncopylocked_Roblox_Games_Library-main(1).zip",
+  "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "license": "MIT (original authored code and geometry only)",
+  "description": "Climbing practice platforms, moving panels and bounded destination-based teleport controls, keyboard/touch/VR-compatible prompts.",
+  "limitations": "Independent locomotion demo; no VR rig mapping, hand IK, headset-dependent arc controls or original demo geometry. MIT library does not establish full demo redistribution rights.",
+  "sourceReview": "Embedded SmoothLocomotionController and TeleportController read; exact Git blob identity matches MIT project. Original demo's ClimbingDemo and MovingPanels hierarchies inspected.",
+  "verification": "Fresh allowlisted XML and exact embedded source checked; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/vr-motion-course/Runtime.server.luau"
+}

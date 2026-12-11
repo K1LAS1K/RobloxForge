@@ -120,3 +120,6 @@ Current catalog: 58 standalone places, 51 source-derived physical files includin
 
 ## Creator-authorized recovery
 [Six partial source-associated adaptations](games/scalewreck/README.md): 76/818 source-derived rows or aliases, 16 separate counterparts, 92/818 combined, 726 remaining; 80 physical places on branch. Not full restorations. Studio pending.
+
+## Creator source review and math / locomotion examples
+[New review](knowledge/games/nexus-source-review.md): 78 source-derived rows or aliases and 18 independent counterparts, 96/818 combined. 722 have neither. 84 places in this branch. No Studio runtime test or complete original restoration claim.

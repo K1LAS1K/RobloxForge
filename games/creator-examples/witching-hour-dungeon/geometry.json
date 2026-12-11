@@ -1,0 +1,30 @@
+{
+  "sourceSHA256": "85c9845d7f9e9a8a19d42365b01fda5a6fd6ea9d73911c7eee04ed8157c051d6",
+  "fields": [
+    "name",
+    "x",
+    "y",
+    "z",
+    "sx",
+    "sy",
+    "sz",
+    "r",
+    "g",
+    "b"
+  ],
+  "parts": [
+    [
+      "SpawnPlate",
+      17800,
+      0,
+      1300,
+      100,
+      1,
+      100,
+      163,
+      162,
+      165
+    ]
+  ],
+  "note": "Selected original primitive source coordinates rounded to 0.001, identity or axis-equivalent symmetric rotations; names simplified."
+}

@@ -8006,11 +8006,15 @@
       "path": "2018/Nexus Development (TheNexusAvenger) - Roblox Battles 2018 Edition.rbxl",
       "assetReferenceOccurrences": 497,
       "distinctAssetIDs": 162,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator open-source release / MIT project evidence; exact mirror identity and all embedded asset rights not established; selected primitive geometry only",
+      "review": "Read embedded GameTypes and MainGameScript: 8-second map preview, 5-minute default round, weapon and team lifecycle, KingOfTheHill and other modes. Excluded all 179 Script/LocalScript/ModuleScript slots.; all original script slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/creator-examples/roblox-battle-2018/Game.rbxlx",
+        "sourceSHA256": "9e693c4219b4857e28e3493221e4afce18833643d1cc43da139341e9ef78ccc3",
+        "studio": "not tested",
+        "creatorEvidence": "https://devforum.roblox.com/t/roblox-battle-2018-edition-an-open-sourced-2018-game/168765",
+        "manifest": "games/creator-examples/roblox-battle-2018/manifest.json"
       }
     },
     {
@@ -8409,11 +8413,15 @@
       "path": "2020/Nexus Development ( TheNexusAvenger) - The Witching Hour Remastered.rbxl",
       "assetReferenceOccurrences": 1032,
       "distinctAssetIDs": 377,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator open-source release / MIT project evidence; exact mirror identity and all embedded asset rights not established; selected primitive geometry only",
+      "review": "Embedded GameScript, LocalDungeonController, EnergyService, DungeonAllocation and Attacks read; normalized source Git hashes match MIT creator project. Energy maximum 100, sword cooldown 0.7 and pumpkin energy cost 40 preserved as reviewed gameplay settings.; all original script slots excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/creator-examples/witching-hour-dungeon/Game.rbxlx",
+        "sourceSHA256": "85c9845d7f9e9a8a19d42365b01fda5a6fd6ea9d73911c7eee04ed8157c051d6",
+        "studio": "not tested",
+        "creatorEvidence": "https://github.com/TheNexusAvenger/Roblox-The-Witching-Hour-Remastered/tree/8e516ae1e29c9232e0980c900370274af6f9b534",
+        "manifest": "games/creator-examples/witching-hour-dungeon/manifest.json"
       }
     },
     {

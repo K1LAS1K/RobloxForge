@@ -16,5 +16,7 @@
 - [card-set-lab](card-set-lab/Game.rbxlx): Private server-side seven-card hands, draw/discard, validated three-card rank sets, score and independent deck per player.
 - [dual-tool-inventory](dual-tool-inventory/Game.rbxlx): Server-granted cosmetic tools, two independently selectable visual slots, touch UI and Q/E keyboard switching.
 - [drink-mixing-lab](drink-mixing-lab/Game.rbxlx): Bounded shared cup with colored liquid blending, fill height, ice indicator and reset; server-validated stations.
+- [vr-motion-course](vr-motion-course/Game.rbxlx): Climbing practice platforms, moving panels and bounded destination-based teleport controls, keyboard/touch/VR-compatible prompts.
+- [addition-challenge](addition-challenge/Game.rbxlx): Five math modes, server-generated addition problems, progressive difficulty, score, streaks, time limits and private session state.
 
-16 independent examples and 70 original-derived source rows/aliases = 86/818 represented by a local place. 732 remain without either. These are not original restorations. Studio tests pending.
+18 independent examples, 78 source-derived records or aliases, 96/818 combined. 722 have neither. No original restoration claim. Studio pending.

@@ -4,7 +4,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 catalog=json.loads((ROOT/"games/counterparts/catalog.json").read_text())
-rows={r["id"]:r for r in json.loads((ROOT/"games/intake/uncopylocked-library.json").read_text())["entries"]}
+rows={r["id"]:r for name in ("uncopylocked-library","additive-game") for r in json.loads((ROOT/f"games/intake/{name}.json").read_text())["entries"]}
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--archive",type=Path,help="Optional original historical ZIP for exact source hash validation")
 args=parser.parse_args()
@@ -16,7 +16,7 @@ for m in catalog["games"]:
     seen.add(m["sourceId"])
     row=rows[m["sourceId"]]
     assert row["path"]==m["sourcePath"] and not row["release"].get("path")
-    if archive:
+    if archive and m["sourceId"].startswith("uncopylocked-library:"):
         matches=[i for i in archive.infolist() if i.filename.split("/",1)[-1]==m["sourcePath"]]
         assert len(matches)==1 and matches[0].file_size<100_000_000
         assert hashlib.sha256(archive.read(matches[0])).hexdigest()==m["sourceSHA256"],m["sourcePath"]

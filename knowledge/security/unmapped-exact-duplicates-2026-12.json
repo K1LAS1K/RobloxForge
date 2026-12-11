@@ -1,0 +1,28 @@
+{
+  "archiveRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "directEntriesRehashed": 775,
+  "notice": "Three internal exact duplicate groups, none currently mapped; no new coverage credit. Hash equality establishes only file identity, not safety or rights.",
+  "groups": [
+    {
+      "sha256": "121d6921776d840dde55744f61b602bb118edf8e97482e48a10a08313bdd5373",
+      "ids": [
+        "uncopylocked-library:0100",
+        "uncopylocked-library:0101"
+      ]
+    },
+    {
+      "sha256": "13833873a25830f04ef2e886aa5468dae240419eb0a5edc0920413f2717b288f",
+      "ids": [
+        "uncopylocked-library:0483",
+        "uncopylocked-library:0487"
+      ]
+    },
+    {
+      "sha256": "21cbf84723ef2da2a1564a55590b41be74377273be0f15a8eeead0d41f06a399",
+      "ids": [
+        "uncopylocked-library:0484",
+        "uncopylocked-library:0488"
+      ]
+    }
+  ]
+}
