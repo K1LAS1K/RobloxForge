@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "0.4.0",
+  "projectVersion": "0.5.0",
   "modules": [
     {
       "id": "inventory",
@@ -387,6 +387,55 @@
       "api": [
         "new(target)",
         "step(state,dt,steer)"
+      ]
+    },
+    {
+      "id": "cooldowns",
+      "path": "library/systems/Cooldowns.luau",
+      "category": "combat",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/Cooldowns.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(durations)",
+        "tryUse(id,now)",
+        "remaining(id,now)"
+      ]
+    },
+    {
+      "id": "combo-state",
+      "path": "library/systems/ComboState.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ComboState.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(window,maximum)",
+        "hit(now)",
+        "get(now)",
+        "reset(now)"
+      ]
+    },
+    {
+      "id": "resource-ledger",
+      "path": "library/systems/ResourceLedger.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/ResourceLedger.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(caps,initial?)",
+        "apply(deltas)",
+        "snapshot()"
       ]
     }
   ],

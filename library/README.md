@@ -23,3 +23,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Reviewed Packt references](third-party/packt-reviewed-reference/README.md): twelve additional exact uploaded source examples, inactive format with review notes.
 
 [DesertTrip](gameplay/DesertTrip.luau): pure bounded vehicle trip simulation and CLI spec.
+
+[Server-owned systems](systems/README.md): cooldowns, combo streaks and atomic resource transactions, with separate pure CLI specs. Select them using [Forge Pack](../tools/FORGE-PACK.md).

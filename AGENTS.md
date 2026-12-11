@@ -35,3 +35,6 @@ For native animation reuse, consult knowledge/security/embedded-animation-invent
 
 ## Prioritize remaining intake
 Use `tools/review_queue.py` on the complete local audit to group exact file aliases before manual review. Scriptless candidates are rights-first, not automatically approved. See `knowledge/security/scriptless-source-candidates.json` for 25 source-reopened entries; mapped and unmapped entries distinguished. Preserve source SHA-256 and do not treat title similarity as byte identity.
+
+## Select and export an original module bundle
+Use `python tools/forge_pack.py MODULE_ID ...` to resolve dependencies and inspect authority and paths before copying. Optional `--output bundle.zip` produces a source-only ZIP with manifest and license. It does not install anything in Studio. Check module-specific contracts and test selected code; do not confuse CLI specs with runtime verification.

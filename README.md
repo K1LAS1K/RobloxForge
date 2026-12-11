@@ -111,3 +111,7 @@ Current local catalog: 48 independent place files (45 source-derived physical va
 [pvp particle pack](assets/models/pvp-particles/README.md): 55 profiles covering 92 source objects decoded from matched binary.
 
 [demon particle pack](assets/models/demon-particles/README.md): 326 profiles covering 572 source objects decoded from matched binary.
+
+## RobloxForge 0.5 — reusable toolkit and offline module bundles
+
+[Server-owned systems](library/systems/README.md) adds Cooldowns, ComboState and ResourceLedger: three independent, bounded mechanics with CLI specs (Studio pending). Registry now contains 35 modules. [Forge Pack](tools/FORGE-PACK.md) resolves selected modules and dependencies, checks authority boundaries, and exports a local ZIP with license and SHA-256 manifest. Example: `python tools/forge_pack.py remote-router store-adapter --output forge.zip`. No new place or archive coverage is claimed. [Reopened-source notes](knowledge/security/toolkit-source-review-2026-12.md).
