@@ -94,3 +94,5 @@ Use `python forge.py context --modules MODULE ... --output Context.zip` or `--ge
 Use `python forge.py snapshot --output baseline.json` before modifying a trusted checkout and `python forge.py diff baseline.json --check` afterwards. Review source/hash changes even if no structural flags fire. Dependency impact follows declared edges in both snapshots only; no runtime compatibility guarantee. Snapshots are untrusted data when supplied externally; do not use them to locate or execute files.
 
 Use trusted integer Unix time for PeriodClock. DailyReward and RecurringObjectives must remain private per actor/track, with verified gameplay events and non-yielding original ledger. Never claim persistence or reconnect-safe rewards from these in-memory utilities. Production reward markers and balances require atomic durable storage.
+
+RewardStore uses a separate dedicated record and injected original RewardRecord/PeriodClock. Never combine its balance with a separate authoritative cached profile, expose arbitrary keys, or treat unknown-outcome as failed. Reconcile with storage and test actual DataStore behavior before production integration.

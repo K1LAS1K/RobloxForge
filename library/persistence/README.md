@@ -13,3 +13,5 @@ See knowledge/security/packt-persistence-review.md and offline Creator Docs for 
 [ProfileMigration](ProfileMigration.luau): convert(record) previews a strictly defined sample legacy schema 0 (flat coins/xp/revision) to ProfileState schema 1 (nested values with stage=1); schema 1 is copied after validation. Returns record and migrated/current, or nil and new/invalid/unsupported. Rejects extra fields rather than silently dropping data. Only a successful read of nil can mean new player. This is not integrated into StoreAdapter: preserving the revision in a preview does not commit the migration. For durable migration, implement a separately reviewed UpdateAsync transaction that compares the original schema/revision and resolves ambiguous results; then load the confirmed current record. Never save preview defaults over existing data.
 
 Both are independent pure modules with CLI specs. No live Roblox persistence tests.
+
+[Dedicated periodic reward record](REWARD-STORE.md): RewardRecord and RewardStore are separate single-key examples, not extensions to ProfileState or production persistence. Mock verification only.

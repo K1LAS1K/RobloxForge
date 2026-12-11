@@ -231,3 +231,7 @@ Forge Changes snapshots registered module metadata, source/contract/test hashes 
 ## RobloxForge 3.4 — fixed-period rewards and recurring objectives
 
 PeriodClock, DailyReward and RecurringObjectives add fixed UTC-compatible time windows, retryable in-memory reward claims, stale-period protection and objective resets. Three CLI specs; 72 registered modules and five expanded genre presets. 3.3 Linux tests/build and Windows passed; macOS cancelled. No durable daily rewards or Studio runtime validation.
+
+## RobloxForge 3.5 — dedicated periodic reward persistence example
+
+RewardRecord and RewardStore place fixed reward balance and period marker in one strict single-key UpdateAsync transform, with retry-safe callback, bounded in-flight operations and explicit unknown outcomes. Two mock/pure CLI specs, 74 modules. 3.4 Linux/Windows passed; macOS cancelled. Dedicated schema only; not integrated into existing profile balances, no live DataStore or Studio verification.

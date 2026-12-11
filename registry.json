@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "3.4.0",
+  "projectVersion": "3.5.0",
   "modules": [
     {
       "id": "inventory",
@@ -1355,6 +1355,44 @@
       ],
       "summary": "Fixed-period objective rotation with stale-event checks and private rewards.",
       "docs": "library/systems/PERIOD-REWARDS.md"
+    },
+    {
+      "id": "reward-record",
+      "path": "library/persistence/RewardRecord.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/persistence/RewardRecord.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(cap,amount)",
+        "inspect(raw)",
+        "transform(raw,period)"
+      ],
+      "summary": "Strict dedicated record with atomic coin balance and last claimed period transform.",
+      "docs": "library/persistence/REWARD-STORE.md"
+    },
+    {
+      "id": "reward-store",
+      "path": "library/persistence/RewardStore.luau",
+      "category": "persistence",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "reward-record",
+        "period-clock"
+      ],
+      "test": "library/persistence/RewardStore.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(rules,clock,store)",
+        "claim(key,expectedPeriod,now)"
+      ],
+      "summary": "Injected single-key UpdateAsync adapter with conservative unknown-outcome handling.",
+      "docs": "library/persistence/REWARD-STORE.md"
     }
   ],
   "planned": [

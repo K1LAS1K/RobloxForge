@@ -56,3 +56,5 @@ All original registered modules now have API signature metadata in registry.json
 [TradeProtocol](../library/security/TRADE-PROTOCOL.md): exact-arity bounded scalar decoder specific to Trade Plaza, not authorization.
 
 [PeriodClock, DailyReward and RecurringObjectives](../library/systems/PERIOD-REWARDS.md): fixed-duration windows, one in-memory claim per period and stale objective-event rejection.
+
+[RewardRecord and RewardStore](../library/persistence/REWARD-STORE.md): strict single-key periodic reward transform and injected UpdateAsync example; separate schema and mock-only testing.
