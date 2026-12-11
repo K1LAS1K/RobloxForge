@@ -7,3 +7,6 @@ Noob Defense: deck access, purchase/upgrade/sell, wave cap, base depletion and r
 
 ## Third pass
 Qualification: ordered checkpoints and respawn/timing; missing access transitions and truss. Trucking: driver ownership, moving seat, route and cargo/fuel. Linhaven: fort ground and enemy bounded behavior, supplies and health. Site: clearance, gate timing, diagnostic uniqueness. All Studio tests pending.
+
+## Fourth pass
+Kings Landing: travel prompts, collection cooldown, capacity and market arithmetic, private state cleanup. Las Vegas Arcade: no wager or payout; private question state, repeated incorrect answer and completion. Check missing terrain/geometry and spawn access. Studio pending.

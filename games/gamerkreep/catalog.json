@@ -184,6 +184,44 @@
       "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
       "geometryPackedSHA256": "17a08adce5841f273426c9b94c6284d92e2cca2bce90a2eb999acade5841a697",
       "serverSource": "games/gamerkreep/site-103/Runtime.server.luau"
+    },
+    {
+      "id": "kings-landing",
+      "path": "games/gamerkreep/kings-landing/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0715",
+      "sourcePath": "2022/GamerOkami - Kings Landing.rbxl",
+      "sourceSHA256": "7a86a9048b4bb2f75b878786a1b27129ae8faacf5081ae21300dc27393fc9ba9",
+      "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "sourcePartsRetained": 76,
+      "originalScriptSlots": 818,
+      "originalScriptsCopied": 0,
+      "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+      "description": "Source shed and dock primitives, small medieval supply market, harvest, delivery, capacity upgrades and healing.",
+      "limitations": "Only selected building geometry and independent economy. No original city terrain, media, weapons, character clothing or persistent inventory.",
+      "sourceReview": "ShopCore and Inventory excerpts read: market categories, purchase flow and persisted inventory. New session inventory; no original datastore or code.",
+      "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
+      "geometryPackedSHA256": "5e41221c45da40da9874405519b9a5ecd9da6beb963f5b537c92acb19fa81d0b",
+      "serverSource": "games/gamerkreep/kings-landing/Runtime.server.luau"
+    },
+    {
+      "id": "las-vegas-arcade",
+      "path": "games/gamerkreep/las-vegas-arcade/Game.rbxlx",
+      "kind": "creator-associated-partial-gameplay-adaptation",
+      "sourceId": "uncopylocked-library:0730",
+      "sourcePath": "2023/GamerOkami - Las Vegas at home.rbxl",
+      "sourceSHA256": "22402dfd3e1509cc7297d6d4d9e15f694cbfcf4e0b22b9228674b643827245a4",
+      "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "sourcePartsRetained": 182,
+      "originalScriptSlots": 597,
+      "originalScriptsCopied": 0,
+      "license": "Creator reuse statement for own material; new code MIT; third-party rights not established",
+      "description": "Original arcade architecture subset and private card-pattern classification practice, new fixed questions and completion score.",
+      "limitations": "No wagering, casino payout, currency purchase, slots, original AI, licensed card art or original scripts. Educational card recognition only; source casino layout is partial.",
+      "sourceReview": "Read GameData, BlackjackLocalCore and ThreeCardPokerLocalCore excerpts; source Card module explicitly attributed to third party AlberTajuelo. All original executable slots and card assets excluded.",
+      "verification": "Actual source geometry packed locally, decoded with matching FNV-1a; exact embedded source checked; Studio pending",
+      "geometryPackedSHA256": "b8b2dd2bfbac3e3ae882396b9be7b3f9418ceb2a395270ff1b271736c73567dc",
+      "serverSource": "games/gamerkreep/las-vegas-arcade/Runtime.server.luau"
     }
   ]
 }

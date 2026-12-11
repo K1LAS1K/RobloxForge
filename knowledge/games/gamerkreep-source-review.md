@@ -22,3 +22,9 @@ Current coverage: 86 source-derived rows/aliases, 24 independent counterparts, 1
 - uncopylocked-library:0731: 6920bb36e49f375973f8da1845f916dc8cba16ddca35eb6600d05489930ebbc9; 47 selected source blocks and 77 omitted executable slots. TeamInfo, RadioAccess, TeamAccess, Door/LargeDoor and GameMananger excerpts: role access and RFID doors. Group and radio dependencies omitted. Small source facility section; no original radio, moderation, external group ranks, weapon kit or full map.
 
 Current coverage: 90 source-derived rows/aliases + 24 independent counterparts = 114/818; 704 have neither; 102 physical places. 7 previous named candidates remain. Studio pending.
+
+## Fourth pass
+- uncopylocked-library:0715: 7a86a9048b4bb2f75b878786a1b27129ae8faacf5081ae21300dc27393fc9ba9; 76 selected source primitives and 818 original executable slots omitted. ShopCore and Inventory excerpts read: market categories, purchase flow and persisted inventory. New session inventory; no original datastore or code. Only selected building geometry and independent economy. No original city terrain, media, weapons, character clothing or persistent inventory.
+- uncopylocked-library:0730: 22402dfd3e1509cc7297d6d4d9e15f694cbfcf4e0b22b9228674b643827245a4; 182 selected source primitives and 597 original executable slots omitted. Read GameData, BlackjackLocalCore and ThreeCardPokerLocalCore excerpts; source Card module explicitly attributed to third party AlberTajuelo. All original executable slots and card assets excluded. No wagering, casino payout, currency purchase, slots, original AI, licensed card art or original scripts. Educational card recognition only; source casino layout is partial.
+
+Current coverage: 92 source-derived/alias rows + 24 independent counterparts = 116/818; 702 remain; 104 places. 5 named candidates remain. Training Facility maps were explicitly described as community-sourced and are not cleared for redistribution. Studio pending.

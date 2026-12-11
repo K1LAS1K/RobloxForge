@@ -8720,11 +8720,15 @@
       "path": "2022/GamerOkami - Kings Landing.rbxl",
       "assetReferenceOccurrences": 3555,
       "distinctAssetIDs": 298,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "ShopCore and Inventory excerpts read: market categories, purchase flow and persisted inventory. New session inventory; no original datastore or code.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/kings-landing/Game.rbxlx",
+        "sourceSHA256": "7a86a9048b4bb2f75b878786a1b27129ae8faacf5081ae21300dc27393fc9ba9",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/kings-landing/manifest.json"
       }
     },
     {
@@ -8924,11 +8928,15 @@
       "path": "2023/GamerOkami - Las Vegas at home.rbxl",
       "assetReferenceOccurrences": 7567,
       "distinctAssetIDs": 519,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitive geometry only; exact mirror identity and third-party rights unconfirmed",
+      "review": "Read GameData, BlackjackLocalCore and ThreeCardPokerLocalCore excerpts; source Card module explicitly attributed to third party AlberTajuelo. All original executable slots and card assets excluded.; original executable slots omitted",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/las-vegas-arcade/Game.rbxlx",
+        "sourceSHA256": "22402dfd3e1509cc7297d6d4d9e15f694cbfcf4e0b22b9228674b643827245a4",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/las-vegas-arcade/manifest.json"
       }
     },
     {
