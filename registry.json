@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "3.7.0",
+  "projectVersion": "3.8.0",
   "modules": [
     {
       "id": "inventory",

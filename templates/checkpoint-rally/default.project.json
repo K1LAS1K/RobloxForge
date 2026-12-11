@@ -1,0 +1,65 @@
+{
+  "name": "CheckpointRally",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "Rally": {
+        "$path": "Rally.server.luau"
+      },
+      "RaceProgress": {
+        "$path": "../../library/systems/RaceProgress.luau"
+      },
+      "Scoreboard": {
+        "$path": "../../library/systems/Scoreboard.luau"
+      },
+      "PlayerStats": {
+        "$path": "../../library/systems/PlayerStats.luau"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "RallyHUD": {
+          "$path": "RallyHUD.client.luau"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            112,
+            2,
+            112
+          ],
+          "Position": [
+            0,
+            -1,
+            0
+          ]
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [
+            8,
+            1,
+            8
+          ],
+          "Position": [
+            0,
+            0.5,
+            0
+          ]
+        }
+      }
+    }
+  }
+}

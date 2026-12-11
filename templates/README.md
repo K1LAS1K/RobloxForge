@@ -16,3 +16,5 @@ Use [Forge Example](../tools/FORGE-EXAMPLE.md) to export framework-starter, grid
 [Guard Escape](guard-escape/README.md): original sentinel evasion source game with static obstacle navigation, patrol/chase/search, close-range damage and exit objective. Included in Forge Example and Forge Place; Studio pending.
 
 [Trade Plaza](trade-plaza/README.md): original two-client fictional-resource trading demo with invitations, revisions, consent, bounded remote requests and HUD; Studio pending.
+
+[Checkpoint Rally](checkpoint-rally/README.md): original timed two-lap checkpoint course and local scoreboard; Studio pending.

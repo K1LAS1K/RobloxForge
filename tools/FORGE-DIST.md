@@ -2,7 +2,7 @@
 
 Open the repository's [Actions runs](https://github.com/K1LAS1K/RobloxForge/actions/workflows/test-luau-library.yml), choose a successful run containing the build-original-examples job, and download the robloxforge-original-examples artifact. GitHub login may be required; artifacts expire after 30 days. This is not a tagged release or live Roblox experience.
 
-The artifact contains six .rbxlx files and their matching editable source ZIPs, LICENSE, README.txt, distribution.json and SHA256SUMS. Open a place in Studio and test locally. No game was published. Do not mistake successful Rojo serialization for runtime multiplayer validation.
+The artifact contains seven .rbxlx files and their matching editable source ZIPs, LICENSE, README.txt, distribution.json and SHA256SUMS. Open a place in Studio and test locally. No game was published. Do not mistake successful Rojo serialization for runtime multiplayer validation.
 
 To reproduce locally using a trusted installed Rojo 7.6.1:
 
@@ -16,3 +16,5 @@ The output directory must not exist. All builds finish in temporary storage befo
 2.5 adds Guard Escape as the fifth example; older artifacts contain four examples. The current verifier expects the current allowlist.
 
 2.9 adds Trade Plaza as the sixth example; earlier distributions contain fewer examples.
+
+3.8 adds Checkpoint Rally as the seventh example.

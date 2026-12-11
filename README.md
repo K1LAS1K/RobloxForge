@@ -243,3 +243,7 @@ RewardStore adds an optional trusted cache-bypassing reader, detached balance ob
 ## RobloxForge 3.7 — statistics, achievements and scoreboards
 
 PlayerStats, AchievementBook and Scoreboard add bounded atomic stat increments, fixed multi-stat milestones with retryable in-memory claims, and deterministic local score ordering. Three pure CLI specs, 77 registered modules and eight expanded genre selections. 3.6 Linux/Windows passed; macOS cancelled. No global leaderboard, BadgeService or durable reward integration; Studio pending.
+
+## RobloxForge 3.8 — Checkpoint Rally
+
+[Checkpoint Rally](templates/checkpoint-rally/README.md) is the seventh original Rojo example: timed two-lap on-foot course, ordered gates, local personal bests, finish counts, top five and HUD. Reuses RaceProgress, PlayerStats and Scoreboard. Two source wiring tests and script compilation; included in distribution. 77 modules unchanged. 3.7 Linux/Windows passed; macOS cancelled. Studio and competitive movement validation pending.

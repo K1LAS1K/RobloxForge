@@ -37,6 +37,11 @@ EXAMPLES = {
         "extra": {"templates/trade-plaza/TradePlaza.server.luau": "server",
                   "templates/trade-plaza/TradeHUD.client.luau": "client"},
     },
+    "checkpoint-rally": {
+        "modules": ("race-progress", "scoreboard", "player-stats"),
+        "extra": {"templates/checkpoint-rally/Rally.server.luau": "server",
+                  "templates/checkpoint-rally/RallyHUD.client.luau": "client"},
+    },
     "control-arena": {
         "modules": ("capture-point", "team-roster", "team-score"),
         "extra": {"templates/control-arena/Arena.server.luau": "server",
