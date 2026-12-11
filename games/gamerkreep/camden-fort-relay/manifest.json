@@ -1,0 +1,19 @@
+{
+  "id": "camden-fort-relay",
+  "path": "games/gamerkreep/camden-fort-relay/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0729",
+  "sourcePath": "2023/GamerOkami - Camden at home.rbxl",
+  "sourceSHA256": "92aa4a0ba9f663f0a93c621e6af5152c452a0cda163d6916279b39b4c1f99984",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 128,
+  "originalScriptSlots": 276,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new runtime MIT; third-party rights not established",
+  "description": "Source fort podium architecture with team role selection, ordered supply delivery, bounded building pads and team score.",
+  "limitations": "Partial fort architecture only, no original weapon kit, full terrain, uniforms, group ranks or multiplayer combat.",
+  "sourceReview": "Creator describes construction, classes and flag spawning. GameManager excerpt includes version and messaging/datastore dependencies. None imported.",
+  "verification": "Source binary reopened and geometry extracted with original rotations; packed data fingerprint and XML embedding checked; Studio pending",
+  "rotationGeometryPackedSHA256": "172f5a949a8703f7e6b155ef333ed4e239f795523496f8eb3013da31e241aaf1",
+  "serverSource": "games/gamerkreep/camden-fort-relay/Runtime.server.luau"
+}

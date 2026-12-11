@@ -10,3 +10,6 @@ Qualification: ordered checkpoints and respawn/timing; missing access transition
 
 ## Fourth pass
 Kings Landing: travel prompts, collection cooldown, capacity and market arithmetic, private state cleanup. Las Vegas Arcade: no wager or payout; private question state, repeated incorrect answer and completion. Check missing terrain/geometry and spawn access. Studio pending.
+
+## Fifth pass
+Waterloo: bridge geometry/rotation, relay deck access, travel, team tickets and reset. Camden: podium geometry, private carry flags, team delivery and bounded barricades. Naval: lobby access and guided moving seat, route votes, cancellation and timer. Trenches: boundary and baseplate geometry, team selection, contested control and reset. All Studio pending.

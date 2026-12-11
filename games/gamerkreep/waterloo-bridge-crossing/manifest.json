@@ -1,0 +1,19 @@
+{
+  "id": "waterloo-bridge-crossing",
+  "path": "games/gamerkreep/waterloo-bridge-crossing/Game.rbxlx",
+  "kind": "creator-associated-partial-gameplay-adaptation",
+  "sourceId": "uncopylocked-library:0701",
+  "sourcePath": "2021/GamerOkami - Waterloo at home.rbxl",
+  "sourceSHA256": "8fea4023dab448aaf8accafb2c2d09e84edfb61c1dc0d65bf382194d9b67b9a8",
+  "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "sourcePartsRetained": 32,
+  "originalScriptSlots": 1086,
+  "originalScriptsCopied": 0,
+  "license": "Creator reuse statement for own material; new runtime MIT; third-party rights not established",
+  "description": "Original bridge pieces at three locations; team supply relay and capture-point ticket game on new connecting practice decks.",
+  "limitations": "Not original Napoleonic combat, full terrain, classes, uniforms or weapons; three bridge sections separated by travel prompts.",
+  "sourceReview": "GameManager excerpt read: 45 minute game time and 1000 starting score, team ticket updates. New shortened ticket round and no original code.",
+  "verification": "Source binary reopened and geometry extracted with original rotations; packed data fingerprint and XML embedding checked; Studio pending",
+  "rotationGeometryPackedSHA256": "19315ef4d22adad2a642f2b9c182f81ac700c20014ff73c7b0c54b56e87d9b18",
+  "serverSource": "games/gamerkreep/waterloo-bridge-crossing/Runtime.server.luau"
+}

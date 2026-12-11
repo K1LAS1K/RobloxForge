@@ -8541,11 +8541,15 @@
       "path": "2021/GamerOkami - Waterloo at home.rbxl",
       "assetReferenceOccurrences": 19943,
       "distinctAssetIDs": 2581,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "GameManager excerpt read: 45 minute game time and 1000 starting score, team ticket updates. New shortened ticket round and no original code.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/waterloo-bridge-crossing/Game.rbxlx",
+        "sourceSHA256": "8fea4023dab448aaf8accafb2c2d09e84edfb61c1dc0d65bf382194d9b67b9a8",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/waterloo-bridge-crossing/manifest.json"
       }
     },
     {
@@ -8736,11 +8740,15 @@
       "path": "2022/GamerOkami - Naval warfare at home.rbxl",
       "assetReferenceOccurrences": 1230,
       "distinctAssetIDs": 226,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "GameManager excerpt includes map voting, ship regeneration and external data dependency. All original slots excluded.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/naval-harbor-course/Game.rbxlx",
+        "sourceSHA256": "782fdc183a731b8a7af45200409662de687402193cf981c233c6bf449c0ff330",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/naval-harbor-course/manifest.json"
       }
     },
     {
@@ -8764,11 +8772,15 @@
       "path": "2022/GamerOkami - Trenches at home.rbxl",
       "assetReferenceOccurrences": 14,
       "distinctAssetIDs": 7,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "Creator describes small team-deathmatch map and classes. Archive has seven original script slots; all omitted. Source geometry only.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/trenches-team-objectives/Game.rbxlx",
+        "sourceSHA256": "f43ec2a2956f893221a0b0cd1bbeabfa9c5fa82d833775ccb4d62d7738387153",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/trenches-team-objectives/manifest.json"
       }
     },
     {
@@ -8916,11 +8928,15 @@
       "path": "2023/GamerOkami - Camden at home.rbxl",
       "assetReferenceOccurrences": 8631,
       "distinctAssetIDs": 702,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Named game in creator reuse announcement; selected primitives only; mirror identity and third-party rights unconfirmed",
+      "review": "Creator describes construction, classes and flag spawning. GameManager excerpt includes version and messaging/datastore dependencies. None imported.; source scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/gamerkreep/camden-fort-relay/Game.rbxlx",
+        "sourceSHA256": "92aa4a0ba9f663f0a93c621e6af5152c452a0cda163d6916279b39b4c1f99984",
+        "creatorEvidence": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+        "studio": "not tested",
+        "manifest": "games/gamerkreep/camden-fort-relay/manifest.json"
       }
     },
     {

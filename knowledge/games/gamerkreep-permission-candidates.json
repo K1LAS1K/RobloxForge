@@ -2,39 +2,11 @@
   "notice": "Candidate list only, no coverage credit. The creator warns of old backdoors and third-party assets.",
   "candidates": [
     {
-      "sourceId": "uncopylocked-library:0701",
-      "path": "2021/GamerOkami - Waterloo at home.rbxl",
-      "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
-    },
-    {
       "sourceId": "uncopylocked-library:0707",
       "path": "2021/Phoenix Ιmperium - Training Facility.rbxl",
       "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
-    },
-    {
-      "sourceId": "uncopylocked-library:0716",
-      "path": "2022/GamerOkami - Naval warfare at home.rbxl",
-      "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
-    },
-    {
-      "sourceId": "uncopylocked-library:0718",
-      "path": "2022/GamerOkami - Trenches at home.rbxl",
-      "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
-    },
-    {
-      "sourceId": "uncopylocked-library:0729",
-      "path": "2023/GamerOkami - Camden at home.rbxl",
-      "creatorAnnouncement": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
-      "status": "named-game permission evidence; exact source identity, author-owned portions, code and third-party asset review pending",
-      "next": "reopen archive binary, compare official download where available, inventory safe primitive geometry and inspect source behavior"
+      "status": "blocked: creator explicitly identifies maps and weapons as community-sourced; selected original admin panel not independently cleared",
+      "next": "confirm separate rights or independently implement training mechanics; do not redistribute original maps"
     }
   ]
 }
