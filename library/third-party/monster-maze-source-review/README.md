@@ -1,0 +1,3 @@
+# Monster Maze archive code reference
+
+GameState source extracted from uploaded Monster Maze binary. SHA-256 552b3a15fecf1b52b1f6ffdbc14091d5feb74255256fbbdefbdc7b52fe537b0d. Read fully: local tables and flags only, no network, dynamic execution or asset loading. Creator solsort500 permits reuse of scripts they authored: https://devforum.roblox.com/t/uncopylocked-game-magic-monster-maze/1844840. Exact official download could not be obtained for comparison, so this is an inactive source-review reference, not a verified licensed package. Original toolbox assets and scripts not used. Not included in game runtime.

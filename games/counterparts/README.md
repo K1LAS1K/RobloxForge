@@ -20,5 +20,9 @@
 - [addition-challenge](addition-challenge/Game.rbxlx): Five math modes, server-generated addition problems, progressive difficulty, score, streaks, time limits and private session state.
 - [dialogue-quest-workshop](dialogue-quest-workshop/Game.rbxlx): Branching NPC conversation, conditional responses, quest item, once-only reward and private server-owned dialogue state.
 - [stacking-volume](stacking-volume/Game.rbxlx): Local 3D falling-block puzzle with 4x4x10 volume, translation, three-axis rotation, hard drop, plane clearing and reset.
+- [scam-safety-quest](scam-safety-quest/Game.rbxlx): Five fictional security scenarios, choice-based learning, private once-only clue and shield scoring, completion tracker.
+- [bridge-wave-defense](bridge-wave-defense/Game.rbxlx): Cooperative bridge defense with bounded robot waves, defense-line integrity, server raycast blaster, proportional damage scoring and reset.
+- [monster-maze-expedition](monster-maze-expedition/Game.rbxlx): Generated 13x13 maze, farthest reachable exit, per-player coins, patrolling monsters and round completion.
+- [flood-climb](flood-climb/Game.rbxlx): Timed rising-water obstacle course with checkpoint climbs, bounded temporary personal platforms and server-validated finish.
 
-20 independent examples, 80 source-derived rows or aliases, 100/818 combined. 718 have neither. No full restoration claim. Studio pending.
+24 independent examples, 80 source-derived or alias records, 104/818 combined. 714 have neither. Studio pending.

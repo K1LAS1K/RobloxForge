@@ -45,7 +45,7 @@
   "additionalRestorationVariants": 7,
   "totalPhysicalSourceDerivativesIncludingVariants": 61,
   "independentCounterpartCatalog": "games/counterparts/catalog.json",
-  "independentCounterpartEntries": 20,
-  "sourceEntriesWithDerivativeOrCounterpart": 100,
-  "entriesWithoutDerivativeOrCounterpart": 718
+  "independentCounterpartEntries": 24,
+  "sourceEntriesWithDerivativeOrCounterpart": 104,
+  "entriesWithoutDerivativeOrCounterpart": 714
 }

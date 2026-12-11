@@ -45,7 +45,7 @@
     {
       "catalog": "games/counterparts/catalog.json",
       "kind": "independent-mechanic-counterparts",
-      "committedPlaceCount": 20
+      "committedPlaceCount": 24
     },
     {
       "catalog": "games/scalewreck/catalog.json",
@@ -58,7 +58,7 @@
       "committedPlaceCount": 2
     }
   ],
-  "totalCommittedPlaces": 88,
+  "totalCommittedPlaces": 92,
   "verification": "Git tree and generation checks passed; no Studio runtime testing",
   "independentAssets": "assets/models/game-restorations/manifest.json",
   "classification": {
@@ -66,7 +66,7 @@
     "historicalEnvironments": 22,
     "originalExamples": 3,
     "externalGameAdaptations": 4,
-    "independentMechanicCounterparts": 20
+    "independentMechanicCounterparts": 24
   },
   "exactSourceAliases": 26,
   "representedSourceEntries": 80,
@@ -100,6 +100,6 @@
     "committedPlaceCount": 3
   },
   "sourceDerivedPlaceCount": 61,
-  "independentCounterpartEntries": 20,
-  "sourceEntriesWithDerivativeOrCounterpart": 100
+  "independentCounterpartEntries": 24,
+  "sourceEntriesWithDerivativeOrCounterpart": 104
 }
