@@ -1,0 +1,59 @@
+<roblox version="4"><Item class="Workspace" referent="RBX13"><Properties><string name="Name">Workspace</string></Properties><Item class="Model" referent="RBX11"><Properties><string name="Name">RecoveredGeometry</string></Properties><Item class="Part" referent="RBX1"><Properties><string name="Name">Panel1</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>249.751</X><Y>-8.001</Y><Z>11.95</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX2"><Properties><string name="Name">Panel2</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>249.751</X><Y>-8.001</Y><Z>-12.05</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX3"><Properties><string name="Name">Panel3</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>206.151</X><Y>-8.001</Y><Z>-12.05</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX4"><Properties><string name="Name">Panel4</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>206.151</X><Y>-8.001</Y><Z>11.95</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX5"><Properties><string name="Name">Panel5</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>162.151</X><Y>-8.001</Y><Z>3.95</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX6"><Properties><string name="Name">Panel6</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>162.151</X><Y>-8.001</Y><Z>-4.05</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX7"><Properties><string name="Name">Panel7</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>227.751</X><Y>-8.001</Y><Z>-12.05</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX8"><Properties><string name="Name">Panel8</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>184.251</X><Y>-8.001</Y><Z>11.95</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX9"><Properties><string name="Name">Panel9</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>0.4</X><Y>0.32</Y><Z>6.7</Z></Vector3><CoordinateFrame name="CFrame"><X>184.251</X><Y>-8.001</Y><Z>-12.05</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item><Item class="Part" referent="RBX10"><Properties><string name="Name">Floor_Hole_Blocker</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>15.43</X><Y>1</Y><Z>5.937</Z></Vector3><CoordinateFrame name="CFrame"><X>227.403</X><Y>-7.928</Y><Z>10.597</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4288914085</Color3uint8><token name="shape">1</token></Properties></Item></Item><Item class="SpawnLocation" referent="RBX12"><Properties><string name="Name">Spawn</string><bool name="Anchored">true</bool><bool name="CanCollide">true</bool><Vector3 name="size"><X>6</X><Y>1</Y><Z>6</Z></Vector3><CoordinateFrame name="CFrame"><X>164</X><Y>-6.9</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame><Color3uint8 name="Color3uint8">4283801730</Color3uint8><bool name="Neutral">true</bool><int name="Duration">0</int></Properties></Item></Item><Item class="ServerScriptService" referent="RBX15"><Properties><string name="Name">ServerScriptService</string></Properties><Item class="Script" referent="RBX14"><Properties><string name="Name">Runtime</string><bool name="Disabled">false</bool><ProtectedString name="Source">-- Independently authored server runtime. No imported executable code or external assets.
+local Players=game:GetService("Players")
+local world=Instance.new("Folder");world.Name="ForgeRuntime";world.Parent=workspace
+local function part(name,size,pos,color)
+ local p=Instance.new("Part");p.Name=name;p.Anchored=true;p.Size=size;p.Position=pos;p.Color=color;p.Parent=world;return p
+end
+local function root(p)
+ local c=p.Character;local h=c and c:FindFirstChildOfClass("Humanoid");local r=c and c:FindFirstChild("HumanoidRootPart")
+ if h and h.Health&gt;0 and r then return r,h end
+end
+local function label(p,msg)
+ local g=Instance.new("BillboardGui");g.Size=UDim2.fromOffset(320,72);g.StudsOffset=Vector3.new(0,4,0);g.MaxDistance=120;g.Parent=p
+ local t=Instance.new("TextLabel");t.Size=UDim2.fromScale(1,1);t.BackgroundColor3=Color3.fromRGB(20,32,48);t.TextColor3=Color3.new(1,1,1);t.TextScaled=true;t.TextWrapped=true;t.Text=msg;t.Parent=g;return t
+end
+local function stat(p,name)
+ local f=p:FindFirstChild("leaderstats")
+ if not f then f=Instance.new("Folder");f.Name="leaderstats";f.Parent=p end
+ local v=f:FindFirstChild(name)
+ if not v then v=Instance.new("IntValue");v.Name=name;v.Parent=f end
+ return v
+end
+local function prompt(p,action,callback)
+ local q=Instance.new("ProximityPrompt");q.ActionText=action;q.ObjectText=p.Name;q.MaxActivationDistance=10;q.RequiresLineOfSight=true;q.Parent=p
+ local last=setmetatable({},{__mode="k"})
+ q.Triggered:Connect(function(pl)
+  local r=root(pl);local now=os.clock()
+  if not r or (r.Position-p.Position).Magnitude&gt;12 or now-(last[pl] or -math.huge)&lt;.6 then return end
+  last[pl]=now;callback(pl,r)
+ end)
+end
+local TweenService=game:GetService("TweenService")
+part("New deck",Vector3.new(118,1,36),Vector3.new(207,-8.75,0),Color3.fromRGB(47,61,79))
+for _,z in ipairs({-19,19}) do part("Hull",Vector3.new(118,12,1),Vector3.new(207,-2,z),Color3.fromRGB(65,83,104)) end
+local left=part("Airlock left",Vector3.new(1,10,8),Vector3.new(220,-3,-4),Color3.fromRGB(94,139,163))
+local right=part("Airlock right",Vector3.new(1,10,8),Vector3.new(220,-3,4),Color3.fromRGB(94,139,163))
+local bases={left.CFrame,right.CFrame};local tweens={};local opened=false
+local visited=setmetatable({},{__mode="k"})
+for i=1,4 do
+ local p=part("Diagnostics "..i,Vector3.new(4,3,3),Vector3.new(167+i*20,-6,i%2==0 and 12 or -12),Color3.fromRGB(71,180,158));label(p,"Scan station "..i)
+ prompt(p,"Scan",function(pl)
+  local s=visited[pl] or {};visited[pl]=s;if s[i] then return end;s[i]=true;stat(pl,"Scans").Value+=1
+  if stat(pl,"Scans").Value==4 then stat(pl,"Complete").Value=1 end
+ end)
+end
+while world.Parent do
+ local occupied=false
+ for _,p in ipairs(Players:GetPlayers()) do local rr=root(p);if rr and (rr.Position-Vector3.new(220,-3,0)).Magnitude&lt;13 then occupied=true;break end end
+ if opened~=occupied then
+  opened=occupied
+  for i,p in ipairs({left,right}) do
+   if tweens[i] then tweens[i]:Cancel() end
+   if opened then p.CanCollide=false end
+   local t=TweenService:Create(p,TweenInfo.new(.65),{CFrame=bases[i]*CFrame.new(0,0,opened and (i==1 and -8 or 8) or 0)});tweens[i]=t
+   t.Completed:Once(function(state) if tweens[i]==t and not opened and state==Enum.PlaybackState.Completed then p.CanCollide=true end end);t:Play()
+  end
+ end
+ task.wait(.2)
+end
+</ProtectedString></Properties></Item></Item></roblox>

@@ -1,0 +1,19 @@
+{
+  "id": "dialogue-quest-workshop",
+  "path": "games/counterparts/dialogue-quest-workshop/Game.rbxlx",
+  "kind": "independent-mechanic-counterpart",
+  "sourceId": "uncopylocked-library:0634",
+  "sourcePath": "2017/Davidii - Dialogue Demo.rbxl",
+  "sourceSHA256": "c0fe470206457f4a978a13caa17332f477ec061413264aeecd7f6738f044be74",
+  "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+  "license": "MIT (new original code and geometry only)",
+  "description": "Branching NPC conversation, conditional responses, quest item, once-only reward and private server-owned dialogue state.",
+  "limitations": "Independent implementation of dialogue concepts; no original dialogue text, map, plugin or code copied. Open-source dialogue framework announcement does not itself prove demo map redistribution rights.",
+  "sourceReview": "Selected embedded Action and DataScript read: node metadata and bindable actions. Creator announcement describes conditions/actions and demo: https://devforum.roblox.com/t/official-roblox-dialogue-system-and-dialogue-editor-beta/47865.",
+  "verification": "Generated allowlisted XML and source embedding; Studio pending",
+  "originalSourceCopied": false,
+  "originalMapCopied": false,
+  "externalAssets": false,
+  "serverSource": "games/counterparts/dialogue-quest-workshop/Runtime.server.luau",
+  "clientSource": "games/counterparts/dialogue-quest-workshop/Client.client.luau"
+}

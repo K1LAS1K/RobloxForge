@@ -311,6 +311,44 @@
       "externalAssets": false,
       "serverSource": "games/counterparts/addition-challenge/Runtime.server.luau",
       "clientSource": "games/counterparts/addition-challenge/Client.client.luau"
+    },
+    {
+      "id": "dialogue-quest-workshop",
+      "path": "games/counterparts/dialogue-quest-workshop/Game.rbxlx",
+      "kind": "independent-mechanic-counterpart",
+      "sourceId": "uncopylocked-library:0634",
+      "sourcePath": "2017/Davidii - Dialogue Demo.rbxl",
+      "sourceSHA256": "c0fe470206457f4a978a13caa17332f477ec061413264aeecd7f6738f044be74",
+      "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "license": "MIT (new original code and geometry only)",
+      "description": "Branching NPC conversation, conditional responses, quest item, once-only reward and private server-owned dialogue state.",
+      "limitations": "Independent implementation of dialogue concepts; no original dialogue text, map, plugin or code copied. Open-source dialogue framework announcement does not itself prove demo map redistribution rights.",
+      "sourceReview": "Selected embedded Action and DataScript read: node metadata and bindable actions. Creator announcement describes conditions/actions and demo: https://devforum.roblox.com/t/official-roblox-dialogue-system-and-dialogue-editor-beta/47865.",
+      "verification": "Generated allowlisted XML and source embedding; Studio pending",
+      "originalSourceCopied": false,
+      "originalMapCopied": false,
+      "externalAssets": false,
+      "serverSource": "games/counterparts/dialogue-quest-workshop/Runtime.server.luau",
+      "clientSource": "games/counterparts/dialogue-quest-workshop/Client.client.luau"
+    },
+    {
+      "id": "stacking-volume",
+      "path": "games/counterparts/stacking-volume/Game.rbxlx",
+      "kind": "independent-mechanic-counterpart",
+      "sourceId": "uncopylocked-library:0672",
+      "sourcePath": "2018/Tuning Studios - 3D Tetris.rbxl",
+      "sourceSHA256": "543dea7ca4def9ac68fa8ac26a2f5aaa8246719d2637890507a019192a93dbdc",
+      "sourceRevision": "c2399c10ce929d0dee8b881645b9943ea67b2b1c",
+      "license": "MIT (new original code and geometry only)",
+      "description": "Local 3D falling-block puzzle with 4x4x10 volume, translation, three-axis rotation, hard drop, plane clearing and reset.",
+      "limitations": "Independent puzzle with smaller custom piece set, no original branded assets, multiplayer matchmaking, source code or scoring replication.",
+      "sourceReview": "Embedded board, input and tetris source examined: 3D grid, x/y/z rotations, collision and full-plane collapse; W/A/S/D and R/T/Y bindings.",
+      "verification": "Generated allowlisted XML and source embedding; Studio pending",
+      "originalSourceCopied": false,
+      "originalMapCopied": false,
+      "externalAssets": false,
+      "serverSource": "games/counterparts/stacking-volume/Runtime.server.luau",
+      "clientSource": "games/counterparts/stacking-volume/Client.client.luau"
     }
   ]
 }

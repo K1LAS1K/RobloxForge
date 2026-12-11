@@ -8477,11 +8477,15 @@
       "path": "2021/Alpha Strike Group - 'Beyond the Dark' - Vistech Showcase.rbxl",
       "assetReferenceOccurrences": 65300,
       "distinctAssetIDs": 1865,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator showcase reuse evidence for selected primitive geometry; official mirror identity and external redistribution scope not independently established",
+      "review": "Door_Script, PlayerProgressTrackerClient and BlackHoleFlareOcclusion excerpts read: proximity door tween, discovery UI and raycast visual occlusion. All 314 original script slots excluded.; original scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/official-showcases/beyond-dark-station/Game.rbxlx",
+        "sourceSHA256": "3cc58e32c7016f95c0f26f1265665d156d5f341d98a5a372dfa4b9cf49eda1a4",
+        "studio": "not tested",
+        "creatorEvidence": "https://devforum.roblox.com/t/beyond-the-dark-a-vistech-showcase/1517795 ; https://create.roblox.com/docs/resources/beyond-the-dark",
+        "manifest": "games/official-showcases/beyond-dark-station/manifest.json"
       }
     },
     {
@@ -8489,11 +8493,15 @@
       "path": "2021/Alpha Strike Group - The Mystery of Duvall Drive.rbxl",
       "assetReferenceOccurrences": 140763,
       "distinctAssetIDs": 3004,
-      "rights": "No archive-wide license observed; per-game redistribution rights unconfirmed",
-      "review": "static survey only; individual semantic review not complete unless specifically documented",
+      "rights": "Creator showcase reuse evidence for selected primitive geometry; official mirror identity and external redistribution scope not independently established",
+      "review": "MissionsLogicClient, DoorManager and RitualSupport source excerpts read: mission counters, tween doors and seal dropoff. All 345 original executable slots excluded.; original scripts excluded",
       "release": {
-        "kind": "not published",
-        "blocker": "redistribution rights and semantic review pending"
+        "kind": "creator-associated-partial-gameplay-adaptation",
+        "path": "games/official-showcases/duvall-lobby-mystery/Game.rbxlx",
+        "sourceSHA256": "20af69c3a6119cb6f0e01e5f487748ee9a458d3c04865604941cd748f892c182",
+        "studio": "not tested",
+        "creatorEvidence": "https://devforum.roblox.com/t/the-mystery-of-duvall-drive-a-vistech-showcase/1976263",
+        "manifest": "games/official-showcases/duvall-lobby-mystery/manifest.json"
       }
     },
     {

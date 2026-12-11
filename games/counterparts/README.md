@@ -18,5 +18,7 @@
 - [drink-mixing-lab](drink-mixing-lab/Game.rbxlx): Bounded shared cup with colored liquid blending, fill height, ice indicator and reset; server-validated stations.
 - [vr-motion-course](vr-motion-course/Game.rbxlx): Climbing practice platforms, moving panels and bounded destination-based teleport controls, keyboard/touch/VR-compatible prompts.
 - [addition-challenge](addition-challenge/Game.rbxlx): Five math modes, server-generated addition problems, progressive difficulty, score, streaks, time limits and private session state.
+- [dialogue-quest-workshop](dialogue-quest-workshop/Game.rbxlx): Branching NPC conversation, conditional responses, quest item, once-only reward and private server-owned dialogue state.
+- [stacking-volume](stacking-volume/Game.rbxlx): Local 3D falling-block puzzle with 4x4x10 volume, translation, three-axis rotation, hard drop, plane clearing and reset.
 
-18 independent examples, 78 source-derived records or aliases, 96/818 combined. 722 have neither. No original restoration claim. Studio pending.
+20 independent examples, 80 source-derived rows or aliases, 100/818 combined. 718 have neither. No full restoration claim. Studio pending.

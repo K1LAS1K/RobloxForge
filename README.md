@@ -123,3 +123,6 @@ Current catalog: 58 standalone places, 51 source-derived physical files includin
 
 ## Creator source review and math / locomotion examples
 [New review](knowledge/games/nexus-source-review.md): 78 source-derived rows or aliases and 18 independent counterparts, 96/818 combined. 722 have neither. 84 places in this branch. No Studio runtime test or complete original restoration claim.
+
+## Showcase and puzzle review
+[Official showcase adaptations](games/official-showcases/README.md) and [independent examples](games/counterparts/README.md): 80 original-derived records or aliases + 20 independent counterparts = 100/818 combined. 718 remain; 88 places in this branch. Not complete original restorations.
