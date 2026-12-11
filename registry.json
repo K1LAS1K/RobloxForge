@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "2.1.0",
+  "projectVersion": "2.2.0",
   "modules": [
     {
       "id": "inventory",
@@ -1046,6 +1046,46 @@
         "snapshot()"
       ],
       "summary": "Contested control point capture and bounded score accumulation.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "dialogue-session",
+      "path": "library/systems/DialogueSession.luau",
+      "category": "quests",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/DialogueSession.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "compile(definitions)",
+        "open(start,maxSteps)",
+        "snapshot()",
+        "choose(expectedRevision,id)",
+        "close()"
+      ],
+      "summary": "Bounded branching NPC dialogue sessions with revision-checked choices.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "faction-reputation",
+      "path": "library/systems/FactionReputation.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/systems/FactionReputation.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(definitions)",
+        "get(id)",
+        "meets(id,threshold)",
+        "apply(deltas)",
+        "snapshot()"
+      ],
+      "summary": "Bounded faction reputation with atomic multi-faction changes.",
       "docs": "library/systems/README.md"
     }
   ],

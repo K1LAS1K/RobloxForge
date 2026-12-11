@@ -40,3 +40,5 @@ All original registered modules now have API signature metadata in registry.json
 [Team play and event contracts](../library/systems/README.md#team-play-and-timed-events): team membership, score match, explicit event windows. Server authorization and engine integration remain game-specific.
 
 [CapturePoint](../library/systems/README.md#control-point-capture) handles sampled exclusive capture and scoring; integrate with TeamRoster and TeamScore as in Control Arena.
+
+[Dialogue and reputation](../library/systems/README.md#dialogue-and-reputation): bounded branching NPC conversations and server-owned faction scores. No NPC engine, text filtering service integration, persistence or durable rewards.

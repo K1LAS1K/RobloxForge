@@ -68,3 +68,5 @@ Use the [unified Forge CLI](tools/FORGE-CLI.md) for common workflows. `python fo
 Use `python forge.py place --example EXAMPLE --output Game.rbxlx` with trusted Rojo 7.6.1 for original example builds. Report actual build success separately from Studio playtests. Never execute or publish unreviewed imported places.
 
 Use Forge Dist to assemble only allowlisted original example builds. Record build logs separately from Studio acceptance, and distinguish temporary CI artifacts from permanent releases. Never publish a Roblox experience without explicit approval.
+
+DialogueSession choice IDs are not action authorization. Validate current player/NPC/session, proximity, rate and quest prerequisites before accepting; keep action execution server-owned. FactionReputation applies bounded atomic changes within one reputation object only. Do not claim cross-module durability or Studio validation.

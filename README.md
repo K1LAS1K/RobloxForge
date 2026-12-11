@@ -179,3 +179,7 @@ Use [the unified Forge CLI](tools/FORGE-CLI.md): `python forge.py list`, `python
 ## RobloxForge 2.1 — cross-platform build checks
 
 Adds a Windows x64 and macOS build matrix using official pinned Rojo release digests, Python fixture tests, and an explicit Windows launcher cancellation smoke test. Distribution text output uses LF on every platform. The 2.0 build artifact is available from [Actions run 48701435480](https://github.com/K1LAS1K/RobloxForge/actions/runs/48701435480). New platform CI results pending; no new modules, imported games or Studio gameplay certification.
+
+## RobloxForge 2.2 — branching dialogue and reputation
+
+Two original server-owned systems support bounded NPC dialogue graphs, stale-choice rejection, limited session length and atomic faction reputation updates. RPG, social, open-world and horror presets expanded; 59 registered modules. Two pure specs and one composition spec added. 2.1 Linux and Windows jobs succeeded; macOS job was cancelled, not verified. No new archive imports or Studio playtests.

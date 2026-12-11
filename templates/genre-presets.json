@@ -21,7 +21,9 @@
         "party-roster",
         "remote-router",
         "value-label",
-        "event-schedule"
+        "event-schedule",
+        "dialogue-session",
+        "faction-reputation"
       ]
     },
     {
@@ -142,7 +144,8 @@
         "status-effects",
         "cooldowns",
         "remote-router",
-        "value-label"
+        "value-label",
+        "dialogue-session"
       ]
     },
     {
@@ -154,7 +157,9 @@
         "inventory",
         "remote-router",
         "value-label",
-        "team-roster"
+        "team-roster",
+        "dialogue-session",
+        "faction-reputation"
       ]
     },
     {
@@ -196,7 +201,9 @@
         "party-roster",
         "remote-router",
         "value-label",
-        "event-schedule"
+        "event-schedule",
+        "dialogue-session",
+        "faction-reputation"
       ]
     }
   ]
