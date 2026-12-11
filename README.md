@@ -203,3 +203,7 @@ TradeLedger, TradeSession and QuestReward provide bounded atomic two-account exc
 ## RobloxForge 2.7 — bounded trade coordination
 
 TradeCoordinator adds exclusive participant membership, fixed expiry, monotonic session IDs, participant-scoped access and disconnect cleanup. TradeLedger account generations invalidate existing TradeSession objects after account removal/reopen. New pure coordinator spec and account-reuse regression; 67 registered modules. 2.6 Linux tests/build and Windows build passed; macOS cancelled. No persistent trading, cross-server settlement or Studio runtime verification.
+
+## RobloxForge 2.8 — trade invitation consent
+
+TradeInvites adds recipient-only acceptance and decline, sender withdrawal, one pending invitation per participant, expiry, account-incarnation checks and one-time handoff to TradeCoordinator. One integrated pure CLI spec, 68 registered modules, three expanded genre selections. 2.7 Linux tests/build and Windows build passed; macOS cancelled. No remote transport, persistent trading or Studio tests.

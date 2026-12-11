@@ -88,6 +88,14 @@ function C.new(ledger:any,Session:any,capacity:number,ttl:number)
 		drop(id,entry)
 		return true
 	end
+	function directory.activeSnapshot(now:number):{[number]:number}?
+		if not advance(now) then return nil end
+		return table.clone(active)
+	end
+	function directory.activeSession(actor:number,now:number):number?
+		if not integer(actor,1,MAX) or not advance(now) then return nil end
+		return active[actor]
+	end
 	function directory.count(now:number):number?
 		if not advance(now) then return nil end
 		return count

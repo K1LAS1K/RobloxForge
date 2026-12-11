@@ -50,3 +50,5 @@ All original registered modules now have API signature metadata in registry.json
 [In-memory trading and quest rewards](../library/systems/README.md#in-memory-trading-and-quest-rewards) provide a separate multi-account ledger, revision-checked consent, and fixed objective reward delivery. No durable cross-player or cross-server transaction.
 
 [TradeCoordinator](../library/systems/README.md#in-memory-trading-and-quest-rewards): one trade per participant, bounded session lifetime and account-incarnation checks; server-local only.
+
+[TradeInvites](../library/systems/README.md#trade-invitation-consent): recipient-authorized ephemeral invitation consent and bounded coordination, separate from network authentication or persistent transfers.

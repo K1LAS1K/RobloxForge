@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "2.7.0",
+  "projectVersion": "2.8.0",
   "modules": [
     {
       "id": "inventory",
@@ -1245,9 +1245,37 @@
         "accept(actor,id,revision,now)",
         "cancel(actor,id,now)",
         "disconnect(actor,now)",
-        "count(now)"
+        "count(now)",
+        "activeSession(actor,now)",
+        "activeSnapshot(now)"
       ],
       "summary": "Bounded single-server trade directory with exclusive membership, expiry and session generation.",
+      "docs": "library/systems/README.md"
+    },
+    {
+      "id": "trade-invites",
+      "path": "library/systems/TradeInvites.luau",
+      "category": "economy",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "trade-ledger",
+        "trade-coordinator"
+      ],
+      "test": "library/systems/TradeInvites.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(ledger,coordinator,capacity,ttl)",
+        "send(sender,recipient,now)",
+        "snapshot(actor,now)",
+        "accept(actor,id,now)",
+        "decline(actor,id,now)",
+        "withdraw(actor,id,now)",
+        "disconnect(actor,now)",
+        "count(now)"
+      ],
+      "summary": "Bounded recipient-authorized trade invitations with expiry and account generation checks.",
       "docs": "library/systems/README.md"
     }
   ],
