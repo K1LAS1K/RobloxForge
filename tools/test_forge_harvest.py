@@ -8,11 +8,11 @@ class HarvestTests(unittest.TestCase):
     def test_modules_and_authority(self):
         manifest, payload = generate_example(ROOT, "harvest-valley")
         self.assertEqual({m["id"] for m in manifest["modules"]},
-                         {"farm-session", "farm-plot", "crop-plot", "resource-ledger", "shop-catalog"})
+                         {"farm-session", "farm-plot", "crop-plot", "resource-ledger", "shop-catalog", "objective-set", "quest-reward", "quest-chain"})
         tree = json.loads(payload["default.project.json"])["tree"]
         self.assertEqual(set(tree["ServerScriptService"]) - {"$className"},
-                         {"Harvest", "FarmSession", "FarmPlot", "CropPlot", "ResourceLedger", "ShopCatalog"})
-        self.assertEqual(sum(m["authority"] == "server" for m in manifest["installed"]), 6)
+                         {"Harvest", "FarmSession", "FarmPlot", "CropPlot", "ResourceLedger", "ShopCatalog", "ObjectiveSet", "QuestReward", "QuestChain"})
+        self.assertEqual(sum(m["authority"] == "server" for m in manifest["installed"]), 9)
         self.assertEqual(sum(m["authority"] == "client" for m in manifest["installed"]), 1)
         self.assertNotIn("ReplicatedStorage", tree)
 

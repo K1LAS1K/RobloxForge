@@ -82,3 +82,5 @@ These are pure in-memory systems, not production trading or durable reward servi
 TowerUpgrade adds bounded tier purchase and target-mode selection to the [defense contracts](DEFENSE.md).
 
 [Farming transactions and sessions](FARMING.md): private FarmPlot and FarmSession modules with fixed-price shop integration.
+
+[QuestChain](QUEST-CHAIN.md): private sequential quest stages and reward composition.

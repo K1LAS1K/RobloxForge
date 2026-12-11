@@ -33,7 +33,8 @@
         "daily-reward",
         "recurring-objectives",
         "achievement-book",
-        "splash-targets"
+        "splash-targets",
+        "quest-chain"
       ]
     },
     {
@@ -93,7 +94,8 @@
         "daily-reward",
         "recurring-objectives",
         "achievement-book",
-        "scoreboard"
+        "scoreboard",
+        "quest-chain"
       ]
     },
     {
@@ -224,7 +226,8 @@
         "daily-reward",
         "recurring-objectives",
         "achievement-book",
-        "farm-session"
+        "farm-session",
+        "quest-chain"
       ]
     },
     {
@@ -265,7 +268,8 @@
         "daily-reward",
         "recurring-objectives",
         "achievement-book",
-        "farm-session"
+        "farm-session",
+        "quest-chain"
       ]
     }
   ]

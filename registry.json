@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "4.7.0",
+  "projectVersion": "4.8.0",
   "modules": [
     {
       "id": "inventory",
@@ -1634,6 +1634,29 @@
       ],
       "summary": "Bounded actor-owned farm slots and fixed-price shop integration.",
       "docs": "library/systems/FARMING.md"
+    },
+    {
+      "id": "quest-chain",
+      "path": "library/systems/QuestChain.luau",
+      "category": "progression",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [
+        "objective-set",
+        "quest-reward",
+        "resource-ledger"
+      ],
+      "test": "library/systems/QuestChain.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(Objectives,Reward,ledger,definitions)",
+        "snapshot()",
+        "record(event,amount)",
+        "claim(expectedIndex)"
+      ],
+      "summary": "Bounded sequential objective stages with one-time capacity-safe rewards.",
+      "docs": "library/systems/QUEST-CHAIN.md"
     }
   ],
   "planned": [

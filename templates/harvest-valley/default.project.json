@@ -21,6 +21,15 @@
       },
       "ShopCatalog": {
         "$path": "../../library/systems/ShopCatalog.luau"
+      },
+      "ObjectiveSet": {
+        "$path": "../../library/systems/ObjectiveSet.luau"
+      },
+      "QuestReward": {
+        "$path": "../../library/systems/QuestReward.luau"
+      },
+      "QuestChain": {
+        "$path": "../../library/systems/QuestChain.luau"
       }
     },
     "StarterPlayer": {

@@ -76,3 +76,5 @@ RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing read
 [FarmPlot and FarmSession](../library/systems/FARMING.md): bounded seed debit, retryable harvest and multi-plot shop composition.
 
 [4.7 watering](../library/systems/FARMING.md): trusted crop acceleration, revision-checked once-per-plant water debit and farm slot delegation.
+
+[QuestChain](../library/systems/QUEST-CHAIN.md): sequential verified-event objectives and capacity-safe in-memory stage rewards.

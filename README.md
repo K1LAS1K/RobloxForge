@@ -283,3 +283,7 @@ FarmPlot and FarmSession compose CropPlot, ResourceLedger and ShopCatalog into b
 ## RobloxForge 4.7 — watering and growth acceleration
 
 CropPlot, FarmPlot and FarmSession support bounded trusted growth acceleration and one-time revision-checked watering with private resource debit. Harvest Valley adds a water well, water inventory, prompt and HUD updates. Expanded three existing CLI specs; 86 modules unchanged. 4.6 Linux/Windows and nine builds passed; macOS cancelled. No persistent/offline growth or Studio validation.
+
+## RobloxForge 4.8 — sequential quests and farm progression
+
+QuestChain provides bounded sequential objectives and capacity-safe rewards. Harvest Valley adds three verified-action quests, a quest board and HUD progress; one new pure CLI spec and updated example wiring. 87 modules and expanded RPG/farming/simulator/open-world presets. 4.7 Linux/Windows and nine builds passed; macOS cancelled. No durable quest or Studio verification.

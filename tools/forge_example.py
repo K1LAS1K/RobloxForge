@@ -48,7 +48,7 @@ EXAMPLES = {
                   "templates/crystal-defense/DefenseHUD.client.luau": "client"},
     },
     "harvest-valley": {
-        "modules": ("farm-session",),
+        "modules": ("farm-session", "quest-chain"),
         "extra": {"templates/harvest-valley/Harvest.server.luau": "server",
                   "templates/harvest-valley/HarvestHUD.client.luau": "client"},
     },

@@ -120,3 +120,5 @@ FarmPlot/FarmSession require original private non-yielding CropPlot and Resource
 Harvest Valley uses private per-player in-memory farm state and fixed market offers. Verify assignment, current character, proximity and shared action budget before mutations; never authorize using client attributes. Disconnect discards progress and frees the farm. No offline growth, persistence or Studio certification.
 
 CropPlot.accelerate is a trusted primitive, not a payment or repeat guard. Prefer FarmPlot/FarmSession watering for one-use per plant and resource debit; derive time/boost from server config. Well refill must validate actor and proximity and use bounded private balance. No persistence or Studio certification.
+
+QuestChain must receive exactly-once verified server gameplay events, not raw client counters. Rewards are instance-local; use the original private non-yielding modules and do not reset the chain to retry claims. No durable or reconnect-safe guarantee.

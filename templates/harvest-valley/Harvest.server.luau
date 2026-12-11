@@ -6,10 +6,18 @@ local Plot=require(script.Parent.FarmPlot)
 local Crop=require(script.Parent.CropPlot)
 local Ledger=require(script.Parent.ResourceLedger)
 local Shop=require(script.Parent.ShopCatalog)
+local Objectives=require(script.Parent.ObjectiveSet)
+local Reward=require(script.Parent.QuestReward)
+local QuestChain=require(script.Parent.QuestChain)
 local MAX=8
 local DEFINITIONS={
 	wheat={duration=8,yield=3,seed="wheatSeed",product="wheat",water="water",boost=3},
 	berry={duration=14,yield=4,seed="berrySeed",product="berry",water="water",boost=5},
+}
+local QUESTS={
+	{id="First harvest",targets={harvest=2},rewards={coins=12}},
+	{id="Careful grower",targets={water=2,harvest=3},rewards={coins=20}},
+	{id="Market farmer",targets={sell=12},rewards={coins=30}},
 }
 local shop=Shop.new({
 	wheatSeed={currency="coins",item="wheatSeed",buy=3,sell=0},
@@ -56,6 +64,18 @@ local function refresh(player,entry,now)
 	local s=entry.farm.snapshot(now)
 	if not s then return end
 	for id,value in s.balances do player:SetAttribute("Farm_"..id,value) end
+	local quest=entry.quest.snapshot()
+	local description="All farm quests complete"
+	if quest.phase~="finished" then
+		local lines={}
+		for event,target in quest.targets do
+			table.insert(lines,event.." "..quest.progress[event].."/"..target)
+		end
+		table.sort(lines)
+		description=quest.index.."/"..quest.total.." "..quest.id.." | "..table.concat(lines," | ")
+		if quest.phase=="ready" then description..=" | Claim +"..quest.rewards.coins.." at quest board" end
+	end
+	player:SetAttribute("FarmQuest",description)
 	for i,snap in s.plots do
 		local bed=entry.area.beds[i]
 		local ready=snap.phase=="ready"
@@ -98,6 +118,8 @@ for id=1,MAX do
 			if snap.phase=="empty" then ok,reason=entry.farm.plant(i,kind,snap.revision,now)
 			elseif snap.phase=="ready" then ok,reason=entry.farm.harvest(i,snap.revision,now)
 			elseif snap.canWater then ok,reason=entry.farm.water(i,snap.revision,now) end
+			if ok and snap.phase=="ready" then entry.quest.record("harvest",1)
+			elseif ok and snap.canWater then entry.quest.record("water",1) end
 			player:SetAttribute("FarmNotice",if ok then (if snap.phase=="empty" then "Planted "..kind elseif snap.phase=="ready" then "Harvested "..kind else "Watered "..kind) else reason)
 			refresh(player,entry,now)
 		end)
@@ -108,7 +130,7 @@ local function admit(player)
 	for _,area in farms do
 		if not area.owner then
 			local ledger=Ledger.new({coins=10000,wheatSeed=30,berrySeed=30,wheat=60,berry=60,water=12},{coins=12,wheatSeed=2,berrySeed=2,water=4})
-			local e={area=area,farm=Farm.new(Plot,Crop,ledger,shop,DEFINITIONS,4),ledger=ledger,last=-math.huge,lastRefill=-math.huge}
+			local e={area=area,farm=Farm.new(Plot,Crop,ledger,shop,DEFINITIONS,4),ledger=ledger,quest=QuestChain.new(Objectives,Reward,ledger,QUESTS),last=-math.huge,lastRefill=-math.huge}
 			area.owner=player;sessions[player]=e;area.sign.Text="Farm "..area.id.." | "..player.Name
 			player:SetAttribute("FarmSlot",area.id);player:SetAttribute("FarmNotice","Visit your numbered farm")
 			refresh(player,e,time())
@@ -143,6 +165,18 @@ refill.Triggered:Connect(function(player)
 		refresh(player,entry,now)
 	end
 end)
+local board=part("QuestBoard",Vector3.new(20,2,-10),Vector3.new(8,4,2),Color3.fromRGB(125,90,55),world)
+label(board,"Farm quest rewards")
+local claim=prompt(board,"Claim completed quest")
+claim.Triggered:Connect(function(player)
+	local entry=sessions[player]
+	local now=time()
+	if not allowed(player,entry,board,now) then return end
+	local snap=entry.quest.snapshot()
+	local ok,reason=entry.quest.claim(snap.index)
+	player:SetAttribute("FarmNotice",if ok then "Quest reward received" else reason)
+	refresh(player,entry,now)
+end)
 local offers={
 	{id="wheatSeed",side="buy",text="Buy wheat seed (3)",quantity=1},
 	{id="berrySeed",side="buy",text="Buy berry seed (5)",quantity=1},
@@ -161,6 +195,7 @@ for i,offer in offers do
 		if offer.side=="sell" then quantity=math.min(quantity,entry.farm.snapshot(now).balances[offer.id]) end
 		if quantity<1 then player:SetAttribute("FarmNotice","No produce to sell");return end
 		local ok,reason=entry.farm.exchange(offer.id,offer.side,quantity)
+		if ok and offer.side=="sell" then entry.quest.record("sell",quantity) end
 		player:SetAttribute("FarmNotice",if ok then offer.side.." "..quantity.." "..offer.id else reason)
 		refresh(player,entry,now)
 	end)
