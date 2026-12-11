@@ -96,3 +96,5 @@ Use `python forge.py snapshot --output baseline.json` before modifying a trusted
 Use trusted integer Unix time for PeriodClock. DailyReward and RecurringObjectives must remain private per actor/track, with verified gameplay events and non-yielding original ledger. Never claim persistence or reconnect-safe rewards from these in-memory utilities. Production reward markers and balances require atomic durable storage.
 
 RewardStore uses a separate dedicated record and injected original RewardRecord/PeriodClock. Never combine its balance with a separate authoritative cached profile, expose arbitrary keys, or treat unknown-outcome as failed. Reconcile with storage and test actual DataStore behavior before production integration.
+
+RewardStore readFresh must be a server-injected cache-bypassing reader (DataStoreGetOptions.UseCache=false). Reconciliation reports observed periods, not request identity or final outcome proof. Never automatically refund or grant on earlier-period/absent results or treat failed reads as zero balances. Respect storage budgets.

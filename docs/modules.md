@@ -58,3 +58,5 @@ All original registered modules now have API signature metadata in registry.json
 [PeriodClock, DailyReward and RecurringObjectives](../library/systems/PERIOD-REWARDS.md): fixed-duration windows, one in-memory claim per period and stale objective-event rejection.
 
 [RewardRecord and RewardStore](../library/persistence/REWARD-STORE.md): strict single-key periodic reward transform and injected UpdateAsync example; separate schema and mock-only testing.
+
+RewardStore 3.6 exposes read and reconcile with an injected cache-bypassing reader; observations do not establish per-request receipts or runtime guarantees.

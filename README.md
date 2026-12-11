@@ -235,3 +235,7 @@ PeriodClock, DailyReward and RecurringObjectives add fixed UTC-compatible time w
 ## RobloxForge 3.5 — dedicated periodic reward persistence example
 
 RewardRecord and RewardStore place fixed reward balance and period marker in one strict single-key UpdateAsync transform, with retry-safe callback, bounded in-flight operations and explicit unknown outcomes. Two mock/pure CLI specs, 74 modules. 3.4 Linux/Windows passed; macOS cancelled. Dedicated schema only; not integrated into existing profile balances, no live DataStore or Studio verification.
+
+## RobloxForge 3.6 — reward outcome reconciliation
+
+RewardStore adds an optional trusted cache-bypassing reader, detached balance observations and conservative period reconciliation. Reads and claims share the local per-key lock and 64-operation bound. Extended mock tests cover missing/corrupt data, read failures, concurrent operations, and lost-response verification. 74 modules unchanged. 3.5 Linux/Windows passed; macOS cancelled. No per-request receipt or live DataStore/Studio validation.

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "3.5.0",
+  "projectVersion": "3.6.0",
   "modules": [
     {
       "id": "inventory",
@@ -1388,10 +1388,12 @@
       "test": "library/persistence/RewardStore.spec.luau",
       "testEnvironment": "luau-cli",
       "api": [
-        "new(rules,clock,store)",
-        "claim(key,expectedPeriod,now)"
+        "new(rules,clock,store,readFresh?)",
+        "claim(key,expectedPeriod,now)",
+        "read(key)",
+        "reconcile(key,period)"
       ],
-      "summary": "Injected single-key UpdateAsync adapter with conservative unknown-outcome handling.",
+      "summary": "Single-key reward adapter with injected cache-bypassing read and conservative period reconciliation.",
       "docs": "library/persistence/REWARD-STORE.md"
     }
   ],
