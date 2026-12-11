@@ -70,3 +70,5 @@ Use `python forge.py place --example EXAMPLE --output Game.rbxlx` with trusted R
 Use Forge Dist to assemble only allowlisted original example builds. Record build logs separately from Studio acceptance, and distinguish temporary CI artifacts from permanent releases. Never publish a Roblox experience without explicit approval.
 
 DialogueSession choice IDs are not action authorization. Validate current player/NPC/session, proximity, rate and quest prerequisites before accepting; keep action execution server-owned. FactionReputation applies bounded atomic changes within one reputation object only. Do not claim cross-module durability or Studio validation.
+
+Use GridPath only for bounded uniform-cost static grids and distinguish budget exhaustion from unreachable goals. SpatialIndex contains caller-owned 2D positions; update and remove actors explicitly. Validate server gameplay, line of sight, height and engine path traversal separately. Profile before scaling; no runtime performance claims from CLI tests.

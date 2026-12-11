@@ -1,0 +1,8 @@
+# World and navigation primitives
+
+Original pure server-owned Luau, MIT. No Roblox services, physics, network ownership changes or imported assets.
+
+- [GridPath](GridPath.luau): new(width,depth,blocked) copies a static rectangular grid, 1–64 cells per axis, 1-based integer {x,z} coordinates. find(start,goal,budget) returns a detached shortest four-direction path (including endpoints), reason and number of dequeued cells. Uniform-cost breadth-first search; deterministic east/south/west/north order. Budget 1–grid area; "budget" differs from "unreachable". Blocked endpoints reject. Maximum 4096 cells; no diagonal moves, weighted terrain, dynamic obstacles or continuous steering.
+- [SpatialIndex](SpatialIndex.luau): new(cellSize,capacity), upsert(id,x,z), remove(id), count(), query(x,z,radius,limit). Coordinates finite ±1e6, positive integer entity IDs, capacity up to 4096. A bounded spatial hash with negative coordinates and automatic empty-bucket cleanup. Queries scan at most 17 by 17 buckets, filter exact Euclidean distance in XZ, order by squared distance then ID, and return at most limit detached results. Sorting cost depends on matched entities. Radius <= 8 cell sizes. No line of sight, Y filtering or live Roblox instance lookup.
+
+The game must derive positions from trusted server context, enforce ownership/eligibility and validate physics or navigation separately. Use a budgeted update loop, remove despawned actors, rebuild a static grid if topology changes, and profile representative workloads. Do not use these utilities as movement anti-cheat or claim Roblox PathfindingService compatibility. Pure CLI specs included; Studio testing pending.

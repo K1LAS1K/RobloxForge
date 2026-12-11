@@ -183,3 +183,7 @@ Adds a Windows x64 and macOS build matrix using official pinned Rojo release dig
 ## RobloxForge 2.2 — branching dialogue and reputation
 
 Two original server-owned systems support bounded NPC dialogue graphs, stale-choice rejection, limited session length and atomic faction reputation updates. RPG, social, open-world and horror presets expanded; 59 registered modules. Two pure specs and one composition spec added. 2.1 Linux and Windows jobs succeeded; macOS job was cancelled, not verified. No new archive imports or Studio playtests.
+
+## RobloxForge 2.3 — grid navigation and spatial queries
+
+[World primitives](library/world/README.md) add bounded deterministic shortest-path search and an entity spatial hash with radius queries. Two pure specs, six genre presets expanded, 61 registered modules. 2.2 Linux tests/build and Windows build succeeded; macOS was cancelled. 2.3 CI pending. No engine NPC controller, pathfinding service integration, imported games or Studio testing.

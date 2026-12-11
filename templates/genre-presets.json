@@ -23,7 +23,9 @@
         "value-label",
         "event-schedule",
         "dialogue-session",
-        "faction-reputation"
+        "faction-reputation",
+        "grid-path",
+        "spatial-index"
       ]
     },
     {
@@ -39,7 +41,9 @@
         "status-effects",
         "cooldowns",
         "remote-router",
-        "value-label"
+        "value-label",
+        "grid-path",
+        "spatial-index"
       ]
     },
     {
@@ -103,7 +107,8 @@
         "team-score",
         "event-schedule",
         "payload-schema",
-        "capture-point"
+        "capture-point",
+        "spatial-index"
       ]
     },
     {
@@ -117,7 +122,9 @@
         "shop-catalog",
         "vitality",
         "remote-router",
-        "value-label"
+        "value-label",
+        "grid-path",
+        "spatial-index"
       ]
     },
     {
@@ -145,7 +152,9 @@
         "cooldowns",
         "remote-router",
         "value-label",
-        "dialogue-session"
+        "dialogue-session",
+        "grid-path",
+        "spatial-index"
       ]
     },
     {
@@ -203,7 +212,9 @@
         "value-label",
         "event-schedule",
         "dialogue-session",
-        "faction-reputation"
+        "faction-reputation",
+        "grid-path",
+        "spatial-index"
       ]
     }
   ]

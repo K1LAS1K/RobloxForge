@@ -41,3 +41,5 @@ StoreAdapter connects ProfileState to a caller-provided DataStore-compatible obj
 [Session and payload security](security/SESSION-SECURITY.md): schema validation, generation/sequence checks, recent-key window and RemoteRouter composition example.
 
 [Team play and timed events](systems/README.md#team-play-and-timed-events): bounded roster, deterministic assignment, team score targets and event windows.
+
+[World and navigation primitives](world/README.md): static grid shortest paths and bounded 2D entity radius queries.

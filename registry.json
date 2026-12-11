@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "projectVersion": "2.2.0",
+  "projectVersion": "2.3.0",
   "modules": [
     {
       "id": "inventory",
@@ -1087,6 +1087,43 @@
       ],
       "summary": "Bounded faction reputation with atomic multi-faction changes.",
       "docs": "library/systems/README.md"
+    },
+    {
+      "id": "grid-path",
+      "path": "library/world/GridPath.luau",
+      "category": "npc",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/GridPath.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(width,depth,blocked)",
+        "find(start,goal,budget)"
+      ],
+      "summary": "Bounded deterministic shortest path search on a static four-direction grid.",
+      "docs": "library/world/README.md"
+    },
+    {
+      "id": "spatial-index",
+      "path": "library/world/SpatialIndex.luau",
+      "category": "world-interaction",
+      "authority": "server",
+      "status": "implemented-example",
+      "verification": "studio-pending",
+      "dependencies": [],
+      "test": "library/world/SpatialIndex.spec.luau",
+      "testEnvironment": "luau-cli",
+      "api": [
+        "new(cellSize,capacity)",
+        "upsert(id,x,z)",
+        "remove(id)",
+        "count()",
+        "query(x,z,radius,limit)"
+      ],
+      "summary": "Bounded spatial hash with deterministic radius queries and entity cleanup.",
+      "docs": "library/world/README.md"
     }
   ],
   "planned": [

@@ -42,3 +42,5 @@ All original registered modules now have API signature metadata in registry.json
 [CapturePoint](../library/systems/README.md#control-point-capture) handles sampled exclusive capture and scoring; integrate with TeamRoster and TeamScore as in Control Arena.
 
 [Dialogue and reputation](../library/systems/README.md#dialogue-and-reputation): bounded branching NPC conversations and server-owned faction scores. No NPC engine, text filtering service integration, persistence or durable rewards.
+
+[GridPath and SpatialIndex](../library/world/README.md) supply bounded pure navigation and entity lookup; no engine controller or physics verification.
